@@ -37,7 +37,8 @@
       "icons/icon.ico"
     ],
     "resources": {
-      "../modules/": "modules/"
+      "../modules/": "modules/",
+      "../trackers/": "trackers/"
     },
     "publisher": "Spencer",
     "shortDescription": "Cross-game entrance randomizer",

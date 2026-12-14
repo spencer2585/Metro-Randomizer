@@ -51,13 +51,19 @@ struct Places {
     locations: HashMap<String, String>,
 }
 
-/// Where PopTracker packs go: a trackers/ folder beside an installed app's program, or the
-/// project's trackers/ folder (next to app/) in a build from the source tree.
-pub fn trackers_dir() -> PathBuf {
-    match crate::runs::installed_dir() {
-        Some(dir) => dir.join("trackers"),
-        None => crate::runs::modules_dir().join("..").join("..").join("trackers"),
-    }
+/// A PopTracker pack's folder. Installed: the trackers/ folder beside the program (the
+/// bundled packs, and any the player adds). From the source tree: app/trackers/ (the bundled
+/// ones), else the project's trackers/ folder next to app/.
+pub fn pack_dir(pack: &str) -> PathBuf {
+    let dirs = match crate::runs::installed_dir() {
+        Some(dir) => vec![dir.join("trackers")],
+        None => {
+            let app = Path::new(env!("CARGO_MANIFEST_DIR")).join("..");
+            vec![app.join("trackers"), app.join("..").join("trackers")]
+        }
+    };
+    let candidates: Vec<PathBuf> = dirs.iter().map(|d| d.join(pack)).collect();
+    candidates.iter().find(|d| d.is_dir()).unwrap_or(&candidates[0]).clone()
 }
 
 fn load(preset_dir: &Path) -> Option<TrackerFile> {
@@ -79,7 +85,7 @@ pub fn rooms_with_maps(games: &[(String, PathBuf)]) -> HashSet<String> {
     let mut out = HashSet::new();
     for (id, dir) in games {
         if let Some(t) = load(dir) {
-            if trackers_dir().join(&t.pack).is_dir() {
+            if pack_dir(&t.pack).is_dir() {
                 out.extend(t.rooms.keys().map(|r| format!("{id}|{r}")));
             }
         }
@@ -176,7 +182,7 @@ pub fn image(preset_dir: &Path, img: &str) -> Result<Vec<u8>, String> {
     if rel.components().any(|c| !matches!(c, Component::Normal(_))) {
         return Err("bad image path".into());
     }
-    let path = trackers_dir().join(&t.pack).join(rel);
+    let path = pack_dir(&t.pack).join(rel);
     std::fs::read(&path).map_err(|e| format!("{}: {e}", path.display()))
 }
 

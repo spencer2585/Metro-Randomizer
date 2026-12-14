@@ -38,10 +38,12 @@ Then open Metro and set your games up in the **Library** tab: drop each ROM onto
 
 ## Map images
 
-The run map can show each room's real map. Those images come from
-[PopTracker](https://github.com/black-sliver/PopTracker) packs and aren't included.
-To get them, put the packs (unzipped) in a `trackers` folder next to `Metro.exe`, under the
-pack names Metro expects. Without them the map still works, just without the pictures.
+The run map shows each room's real map, taken from the games'
+[PopTracker](https://github.com/black-sliver/PopTracker) packs. The images for A Link to the
+Past, Emerald and Ocarina of Time come with Metro. FireRed's don't yet: to get them, put the
+Pokémon FireRed/LeafGreen Tracker pack by Vyneras (v4.1.3, unzipped, in a folder named
+`pokemon-frlg-tracker`) in the `trackers` folder next to `Metro.exe`.
+Without it, FireRed's map still works, just without the pictures.
 
 ## Your data
 

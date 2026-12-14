@@ -29,8 +29,10 @@ unchanged from those worlds, which publish them as part of their apworlds.
 ### Map data: from PopTracker packs
 
 Each module's `tracker.json` holds room layouts and location pin positions, generated
-from a PopTracker pack by `tools/export_tracker.py`. The pack images aren't included:
-the app shows them from the player's own copy of the pack.
+from a PopTracker pack by `tools/export_tracker.py`. The map images the app shows for
+ALttP, Emerald and Ocarina of Time are copied unchanged from those packs into
+`trackers/<pack>/`, with each pack's `LICENSE`. FireRed's images aren't included: the app
+shows them from the player's own copy of the pack.
 
 | Module | Pack | Authors | License |
 |---|---|---|---|
