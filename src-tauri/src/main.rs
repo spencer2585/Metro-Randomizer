@@ -5,6 +5,7 @@ mod audio;
 mod emu;
 mod games;
 mod input;
+mod pads;
 mod map;
 mod tracker;
 mod tracking;
@@ -120,6 +121,12 @@ fn controls_info() -> input::ControlsInfo {
 #[tauri::command]
 fn input_devices(emu: State<'_, Emu>) -> Vec<input::PadState> {
     emu.shared.pads.lock().unwrap().clone()
+}
+
+/// Why controllers can't be read (None when they can).
+#[tauri::command]
+fn input_error(emu: State<'_, Emu>) -> Option<String> {
+    emu.shared.pads_error.lock().unwrap().clone()
 }
 
 #[tauri::command]
@@ -433,6 +440,7 @@ fn main() {
             settings_defaults,
             controls_info,
             input_devices,
+            input_error,
             library_check_rom,
             library_install_rom,
             library_install_core,

@@ -51,6 +51,9 @@ shows them from the player's own copy of the pack.
 
 ## Libraries
 
+The program includes SDL2 (zlib License, Copyright (C) 1997-2023 Sam Lantinga), built from
+source and linked in, to read controllers.
+
 The app is built with Tauri, React and other Rust crates and npm packages, listed in
 `Cargo.lock` and `package-lock.json`. Each is under its own license, mostly MIT and/or
 Apache-2.0.

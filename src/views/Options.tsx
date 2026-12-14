@@ -59,6 +59,7 @@ export default function Options() {
   const [gameSel, setGameSel] = useState<string>(""); // "" = the console's profile
   const [capture, setCapture] = useState<Capture | null>(null);
   const [error, setError] = useState("");
+  const [padError, setPadError] = useState<string | null>(null);
   const captureRef = useRef<Capture | null>(null);
   captureRef.current = capture;
 
@@ -68,6 +69,7 @@ export default function Options() {
       setInfo(i);
       setGames(g);
     }, (e) => setError(errText(e)));
+    api.inputError().then(setPadError, () => {});
   }, []);
 
   // Controllers live (also used to capture controller inputs).
@@ -284,7 +286,9 @@ export default function Options() {
       {/* ---------------- controllers ---------------- */}
       <section className="opt-section">
         <h3>Controllers</h3>
-        {pads.length === 0 ? (
+        {padError ? (
+          <div className="banner error">Controllers can't be read: {padError}</div>
+        ) : pads.length === 0 ? (
           <p className="dim">No controllers connected. Plug one in and it shows up here.</p>
         ) : (
           <div className="pad-list">

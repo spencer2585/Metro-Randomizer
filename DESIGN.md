@@ -330,7 +330,7 @@ If the door leads somewhere in the same game, the pending transition is just poi
 **Decided:**
 - **Controls:** each console (GBA, SNES) has a profile of console button → inputs (keyboard keys, controller buttons, stick directions). A game can override single buttons; lookup goes game, then console, then defaults.
 - **Controllers:** each console, and optionally each game, can prefer a controller, remembered by name and model id (plugging order breaks ties between identical ones). If it isn't connected, any controller works and the play screen says so.
-- Controllers are read in the backend (gilrs) inside the emulator loop. Keyboard keys come from the window.
+- Controllers are read in the backend inside the emulator loop (SDL2 since Dec 14, see §36; gilrs before). Keyboard keys come from the window.
 - Input while the window isn't focused: off, with a toggle.
 - **Hotkeys are bindable:** fast forward (hold), fast forward (toggle), switch game, debug panel, back. A controller hotkey can be a combo, and its buttons don't reach the game while held. Switching game and fast forward are handled in the backend; debug and back are sent to the window.
 - **Fast forward:** 1.5×–16× (default 2×; 1.5× alternates one and two frames per frame), sound muted. Door watching still runs on every emulated frame. Defaults: Space, or RT/ZR on a controller.
@@ -882,3 +882,29 @@ The app now logs `external_started` in the run's events when it starts SoH. Toge
 **Fix (Metro 6, libultraship patch):**
 - The DX11 device is made on the adapter `IDXGIFactory6::EnumAdapterByGpuPreference(HIGH_PERFORMANCE)` returns (`gMetroAdapter`). If that fails it falls back to Windows' choice.
 - soh-metro.exe also exports `NvOptimusEnablement` / `AmdPowerXpressRequestHighPerformance`, the drivers' own "use the graphics card" hints.
+
+## 36. Controllers through SDL2 (Dec 14)
+
+A friend's controllers showed up in Options but no button ever read as pressed (Xbox,
+PS5 with and without DS4Windows), and a Switch controller was hard to get detected.
+gilrs's Windows backend is Windows.Gaming.Input, which only gives readings to the app
+it thinks has focus. In a Tauri app, focus is in WebView2's window, which belongs to
+another process, so Windows can decide Metro isn't focused: connected, but every button
+up. (Reported to gilrs too: connection events, no button or axis events.)
+
+Now `pads.rs` reads controllers with SDL2's game controller API, like SoH and most
+emulators: built from source and linked into the program (`sdl2` crate, `bundled` +
+`static-link`). SDL reads input whatever has focus (`SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS`);
+the app still decides whether input counts (window focus or the background input option).
+It knows Xbox, PlayStation and Switch Pro controllers directly and many more from its
+mapping database. Buttons are by position (`SDL_GAMECONTROLLER_USE_BUTTON_LABELS=0`), so a
+Switch controller's right face button is East like on every other controller.
+
+SDL's names are turned into the names the settings already used (gilrs's: South, East,
+LeftTrigger2, LeftStickY up-positive ...), so saved controls keep working. Triggers give an
+axis (LeftZ/RightZ) and, past a third, a button (LeftTrigger2/RightTrigger2). A controller's
+uuid is now SDL's GUID, so a preferred controller saved before this falls back to matching
+by name (and the names SDL gives can differ: pick it again in Options).
+
+If SDL can't start, Options says why instead of just showing no controllers.
+

@@ -8,7 +8,7 @@
 //!     not connected, any controller works (and the UI says so);
 //!   * hotkeys (switch game, debug, back, fast forward) are bindable too, also to
 //!     controller combos (all inputs of a combo held);
-//!   * controllers are read here in the backend (gilrs), keyboard keys come from
+//!   * controllers are read here in the backend (SDL2, see pads.rs), keyboard keys come from
 //!     the window; input while the window isn't focused is off unless enabled.
 //!
 //! Stored in the app data folder as settings.json (shared with other options).
@@ -22,7 +22,7 @@ use std::collections::{BTreeMap, HashSet};
 pub enum Input {
     /// A keyboard key, by KeyboardEvent.code ("KeyX", "ArrowUp", "Enter").
     Key { key: String },
-    /// A controller button, by gilrs name ("South", "DPadUp", "RightTrigger2").
+    /// A controller button, by position name ("South", "DPadUp", "RightTrigger2"; gilrs's names).
     Pad { pad: String },
     /// A stick pushed past half way: axis name and direction (+1/-1).
     Axis { axis: String, dir: i8 },
@@ -242,9 +242,11 @@ impl PadState {
     }
 }
 
-/// Reads controllers (gilrs) and turns everything into buttons and hotkeys.
+/// Reads controllers and turns everything into buttons and hotkeys.
 pub struct Reader {
-    gilrs: Option<gilrs::Gilrs>,
+    pads_reader: Option<crate::pads::Pads>,
+    /// Why controllers can't be read, if they can't.
+    pub error: Option<String>,
     pub pads: Vec<PadState>,
     hotkeys_held: HashSet<String>,
 }
@@ -262,51 +264,21 @@ pub struct Frame {
 
 impl Reader {
     pub fn new() -> Reader {
-        let gilrs = match gilrs::Gilrs::new() {
-            Ok(g) => Some(g),
+        let (pads_reader, error) = match crate::pads::Pads::new() {
+            Ok(p) => (Some(p), None),
             Err(e) => {
                 eprintln!("controllers unavailable: {e}");
-                None
+                (None, Some(e))
             }
         };
-        Reader { gilrs, pads: Vec::new(), hotkeys_held: HashSet::new() }
+        Reader { pads_reader, error, pads: Vec::new(), hotkeys_held: HashSet::new() }
     }
 
-    /// Read controller events and refresh `pads`.
+    /// Read the controllers and refresh `pads`.
     pub fn poll(&mut self) {
-        let Some(g) = self.gilrs.as_mut() else { return };
-        while g.next_event().is_some() {}
-        let mut pads: Vec<PadState> = Vec::new();
-        for (id, pad) in g.gamepads() {
-            if !pad.is_connected() {
-                continue;
-            }
-            let mut st = PadState {
-                index: usize::from(id),
-                name: pad.name().to_string(),
-                uuid: pad.uuid().iter().map(|b| format!("{b:02x}")).collect(),
-                ..Default::default()
-            };
-            use gilrs::{Axis, Button};
-            for b in [
-                Button::South, Button::East, Button::North, Button::West, Button::LeftTrigger, Button::LeftTrigger2,
-                Button::RightTrigger, Button::RightTrigger2, Button::Select, Button::Start, Button::Mode,
-                Button::LeftThumb, Button::RightThumb, Button::DPadUp, Button::DPadDown, Button::DPadLeft, Button::DPadRight,
-            ] {
-                if pad.is_pressed(b) {
-                    st.buttons.push(format!("{b:?}"));
-                }
-            }
-            for a in [Axis::LeftStickX, Axis::LeftStickY, Axis::RightStickX, Axis::RightStickY, Axis::LeftZ, Axis::RightZ] {
-                let v = pad.value(a);
-                if v.abs() > 0.05 {
-                    st.axes.push((format!("{a:?}"), v));
-                }
-            }
-            pads.push(st);
+        if let Some(p) = self.pads_reader.as_mut() {
+            self.pads = p.read();
         }
-        pads.sort_by_key(|p| p.index);
-        self.pads = pads;
     }
 
     /// Buttons + hotkeys for `game` (on `console`) given the keyboard keys held.
@@ -389,7 +361,7 @@ mod tests {
     #[test]
     fn defaults_and_overrides() {
         let mut s = Settings::default();
-        let mut r = Reader { gilrs: None, pads: Vec::new(), hotkeys_held: HashSet::new() };
+        let mut r = Reader { pads_reader: None, error: None, pads: Vec::new(), hotkeys_held: HashSet::new() };
         // default keyboard
         let f = r.frame(&s, "SNES", "alttp", &keys(&["KeyX", "ArrowUp", "KeyS"]), true);
         assert_eq!(f.buttons, joypad::A | joypad::UP | joypad::X);
@@ -415,7 +387,7 @@ mod tests {
         let pad = |i: usize, name: &str, uuid: &str, buttons: &[&str]| PadState {
             index: i, name: name.into(), uuid: uuid.into(), buttons: buttons.iter().map(|b| b.to_string()).collect(), axes: vec![("LeftStickX".into(), -0.9)],
         };
-        let mut r = Reader { gilrs: None, pads: vec![pad(0, "Xbox", "aa", &["East"]), pad(1, "8BitDo", "bb", &["South"])], hotkeys_held: HashSet::new() };
+        let mut r = Reader { pads_reader: None, error: None, pads: vec![pad(0, "Xbox", "aa", &["East"]), pad(1, "8BitDo", "bb", &["South"])], hotkeys_held: HashSet::new() };
         // any controller: both count
         let f = r.frame(&s, "SNES", "alttp", &keys(&[]), true);
         assert_eq!(f.buttons, joypad::A | joypad::B | joypad::LEFT);

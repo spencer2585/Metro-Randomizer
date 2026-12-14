@@ -95,6 +95,8 @@ pub struct Shared {
     pub settings: Mutex<Settings>,
     /// Connected controllers and what they're pressing (for Options).
     pub pads: Mutex<Vec<PadState>>,
+    /// Why controllers can't be read, if they can't.
+    pub pads_error: Mutex<Option<String>>,
     pub status: Mutex<Status>,
 }
 
@@ -149,6 +151,7 @@ pub fn start(settings: Settings, emit: Box<dyn Fn(&str) + Send>) -> Emu {
         input_blocked: AtomicBool::new(false),
         settings: Mutex::new(settings),
         pads: Mutex::new(Vec::new()),
+        pads_error: Mutex::new(None),
         status: Mutex::new(Status::default()),
     });
     let (tx, rx) = mpsc::channel();
@@ -171,6 +174,7 @@ struct Slot {
 
 fn run(shared: Arc<Shared>, rx: Receiver<Cmd>, emit: Box<dyn Fn(&str) + Send>) {
     let mut reader = Reader::new();
+    *shared.pads_error.lock().unwrap() = reader.error.clone();
     let mut ff_toggled = false;
     let mut fast_forward = false;
     // Fractional speeds: frames owed, carried between loops.

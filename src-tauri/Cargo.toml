@@ -19,7 +19,7 @@ sha1 = "0.10"
 md-5 = "0.10"
 base64 = "0.22"
 retro-host = { path = "../crates/retro-host" }
-gilrs = "0.11"
+sdl2 = { version = "0.37", features = ["bundled", "static-link"] }
 generator = { path = "../crates/generator" }
 romgen = { path = "../crates/romgen" }
 session = { path = "../crates/session" }

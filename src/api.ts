@@ -199,6 +199,7 @@ export const api = {
   settingsDefaults: () => invoke<Settings>("settings_defaults"),
   controlsInfo: () => invoke<ControlsInfo>("controls_info"),
   inputDevices: () => invoke<PadState[]>("input_devices"),
+  inputError: () => invoke<string | null>("input_error"),
   status: () => invoke<EmuStatus>("get_status"),
   switchGame: (id: string) => invoke<void>("switch_game", { id }),
   setPaused: (paused: boolean) => invoke<void>("set_paused", { paused }),
