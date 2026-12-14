@@ -1,0 +1,49 @@
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Publish as a release with this tag (e.g. alpha-0.1.0); empty for a plain build"
+        required: false
+        default: ""
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  windows:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 20
+        cache: npm
+    - uses: dtolnay/rust-toolchain@stable
+    - uses: Swatinem/rust-cache@v2
+    - name: Install npm packages
+      run: npm ci
+    - name: Test
+      run: cargo test --workspace --release
+    - name: Build installer
+      run: npx tauri build
+    - name: Upload installer
+      uses: actions/upload-artifact@v4
+      with:
+        name: metro-windows
+        path: target/release/bundle/nsis/*.exe
+    # Run by hand with a release tag: publishes a prerelease of this commit with the
+    # installer. Notes: release-notes.md.
+    - name: Publish release
+      if: inputs.release != ''
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        $tag = "${{ inputs.release }}"
+        $name = "Metro " + ($tag -replace '^alpha-', 'Alpha ')
+        $exe = Get-ChildItem target/release/bundle/nsis/*.exe | Select-Object -First 1
+        gh release create $tag $exe.FullName --repo "${{ github.repository }}" --target "${{ github.sha }}" --title $name --notes-file release-notes.md --prerelease

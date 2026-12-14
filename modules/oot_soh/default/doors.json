@@ -1,0 +1,3213 @@
+{
+ "format": 1,
+ "game": "Ship of Harkinian",
+ "doors": [
+  {
+   "name": "Deku Tree Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "KF Outside Deku Tree -> Deku Tree Entryway",
+    "region": "KF Outside Deku Tree",
+    "to": "Deku Tree Entryway"
+   },
+   "inside": {
+    "exit": "Deku Tree Entryway -> KF Outside Deku Tree",
+    "region": "Deku Tree Entryway",
+    "to": "KF Outside Deku Tree"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 0,
+    "inside": 521
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "Deku Tree"
+  },
+  {
+   "name": "Dodongos Cavern Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Death Mountain Trail -> Dodongos Cavern Entryway",
+    "region": "Death Mountain Trail",
+    "to": "Dodongos Cavern Entryway"
+   },
+   "inside": {
+    "exit": "Dodongos Cavern Entryway -> Death Mountain Trail",
+    "region": "Dodongos Cavern Entryway",
+    "to": "Death Mountain Trail"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 4,
+    "inside": 578
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Death Mountain Trail",
+   "inside_place": "Dodongo's Cavern"
+  },
+  {
+   "name": "Jabu Jabus Belly Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Zoras Fountain -> Jabu Jabus Belly Entryway",
+    "region": "Zoras Fountain",
+    "to": "Jabu Jabus Belly Entryway"
+   },
+   "inside": {
+    "exit": "Jabu Jabus Belly Entryway -> Zoras Fountain",
+    "region": "Jabu Jabus Belly Entryway",
+    "to": "Zoras Fountain"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 40,
+    "inside": 545
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Zora's Fountain",
+   "inside_place": "Jabu-Jabu's Belly"
+  },
+  {
+   "name": "Forest Temple Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Sacred Forest Meadow -> Forest Temple Entryway",
+    "region": "Sacred Forest Meadow",
+    "to": "Forest Temple Entryway"
+   },
+   "inside": {
+    "exit": "Forest Temple Entryway -> Sacred Forest Meadow",
+    "region": "Forest Temple Entryway",
+    "to": "Sacred Forest Meadow"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 361,
+    "inside": 533
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Sacred Forest Meadow",
+   "inside_place": "Forest Temple"
+  },
+  {
+   "name": "Fire Temple Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "DMC Central Local -> Fire Temple Entryway",
+    "region": "DMC Central Local",
+    "to": "Fire Temple Entryway"
+   },
+   "inside": {
+    "exit": "Fire Temple Entryway -> DMC Central Local",
+    "region": "Fire Temple Entryway",
+    "to": "DMC Central Local"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 357,
+    "inside": 586
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Death Mountain Crater",
+   "inside_place": "Fire Temple"
+  },
+  {
+   "name": "Water Temple Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "LH From Water Temple -> Water Temple Entryway",
+    "region": "LH From Water Temple",
+    "to": "Water Temple Entryway"
+   },
+   "inside": {
+    "exit": "Water Temple Entryway -> LH From Water Temple",
+    "region": "Water Temple Entryway",
+    "to": "LH From Water Temple"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 16,
+    "inside": 541
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Lake Hylia",
+   "inside_place": "Water Temple"
+  },
+  {
+   "name": "Spirit Temple Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Desert Colossus -> Spirit Temple Entryway",
+    "region": "Desert Colossus",
+    "to": "Spirit Temple Entryway"
+   },
+   "inside": {
+    "exit": "Spirit Temple Entryway -> Desert Colossus Outside Temple",
+    "region": "Spirit Temple Entryway",
+    "to": "Desert Colossus Outside Temple"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 130,
+    "inside": 481
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Desert Colossus",
+   "inside_place": "Spirit Temple"
+  },
+  {
+   "name": "Shadow Temple Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Graveyard Warp Pad Region -> Shadow Temple Entryway",
+    "region": "Graveyard Warp Pad Region",
+    "to": "Shadow Temple Entryway"
+   },
+   "inside": {
+    "exit": "Shadow Temple Entryway -> Graveyard Warp Pad Region",
+    "region": "Shadow Temple Entryway",
+    "to": "Graveyard Warp Pad Region"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 55,
+    "inside": 517
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Graveyard",
+   "inside_place": "Shadow Temple"
+  },
+  {
+   "name": "Bottom of the Well Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Kak Well -> Bottom of the Well Entryway",
+    "region": "Kak Well",
+    "to": "Bottom of the Well Entryway"
+   },
+   "inside": {
+    "exit": "Bottom of the Well Entryway -> Kak Well",
+    "region": "Bottom of the Well Entryway",
+    "to": "Kak Well"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 152,
+    "inside": 678
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Bottom of the Well"
+  },
+  {
+   "name": "Ice Cavern Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "ZF Ledge -> Ice Cavern Entryway",
+    "region": "ZF Ledge",
+    "to": "Ice Cavern Entryway"
+   },
+   "inside": {
+    "exit": "Ice Cavern Entryway -> ZF Ledge",
+    "region": "Ice Cavern Entryway",
+    "to": "ZF Ledge"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 136,
+    "inside": 980
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Zora's Fountain",
+   "inside_place": "Ice Cavern"
+  },
+  {
+   "name": "Gerudo Training Ground Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "GF to GTG -> Gerudo Training Ground Entryway",
+    "region": "GF to GTG",
+    "to": "Gerudo Training Ground Entryway"
+   },
+   "inside": {
+    "exit": "Gerudo Training Ground Entryway -> GF Exiting GTG",
+    "region": "Gerudo Training Ground Entryway",
+    "to": "GF Exiting GTG"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 8,
+    "inside": 936
+   },
+   "soh_kind": "Dungeon",
+   "outside_place": "Gerudo's Fortress",
+   "inside_place": "Gerudo Training Ground"
+  },
+  {
+   "name": "Ganon's Castle Entryway",
+   "type": "dungeon",
+   "aged": true,
+   "outside": {
+    "exit": "Ganon's Castle Ledge -> Ganon's Castle Entryway",
+    "region": "Ganon's Castle Ledge",
+    "to": "Ganon's Castle Entryway"
+   },
+   "inside": {
+    "exit": "Ganon's Castle Entryway -> Castle Grounds From Ganon's Castle",
+    "region": "Ganon's Castle Entryway",
+    "to": "Castle Grounds From Ganon's Castle"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1127,
+    "inside": 573
+   },
+   "soh_kind": "GanonDungeon",
+   "outside_place": "Hyrule Castle",
+   "inside_place": "Ganon's Castle"
+  },
+  {
+   "name": "KF Mido's House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF Mido's House",
+    "region": "Kokiri Forest",
+    "to": "KF Mido's House"
+   },
+   "inside": {
+    "exit": "KF Mido's House -> Kokiri Forest",
+    "region": "KF Mido's House",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1075,
+    "inside": 1091
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF Mido's House"
+  },
+  {
+   "name": "KF Saria's House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF Saria's House",
+    "region": "Kokiri Forest",
+    "to": "KF Saria's House"
+   },
+   "inside": {
+    "exit": "KF Saria's House -> Kokiri Forest",
+    "region": "KF Saria's House",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1079,
+    "inside": 1095
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF Saria's House"
+  },
+  {
+   "name": "KF House of Twins",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF House of Twins",
+    "region": "Kokiri Forest",
+    "to": "KF House of Twins"
+   },
+   "inside": {
+    "exit": "KF House of Twins -> Kokiri Forest",
+    "region": "KF House of Twins",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 156,
+    "inside": 828
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF House of Twins"
+  },
+  {
+   "name": "KF Know It All House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF Know It All House",
+    "region": "Kokiri Forest",
+    "to": "KF Know It All House"
+   },
+   "inside": {
+    "exit": "KF Know It All House -> Kokiri Forest",
+    "region": "KF Know It All House",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 201,
+    "inside": 618
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF Know It All House"
+  },
+  {
+   "name": "KF Kokiri Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF Kokiri Shop",
+    "region": "Kokiri Forest",
+    "to": "KF Kokiri Shop"
+   },
+   "inside": {
+    "exit": "KF Kokiri Shop -> Kokiri Forest",
+    "region": "KF Kokiri Shop",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 193,
+    "inside": 614
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF Kokiri Shop"
+  },
+  {
+   "name": "LH Lab",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lake Hylia -> LH Lab",
+    "region": "Lake Hylia",
+    "to": "LH Lab"
+   },
+   "inside": {
+    "exit": "LH Lab -> Lake Hylia",
+    "region": "LH Lab",
+    "to": "Lake Hylia"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 67,
+    "inside": 972
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Lake Hylia",
+   "inside_place": "LH Lab"
+  },
+  {
+   "name": "LH Fishing Hole",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "LH Fishing Island -> LH Fishing Hole",
+    "region": "LH Fishing Island",
+    "to": "LH Fishing Hole"
+   },
+   "inside": {
+    "exit": "LH Fishing Hole -> LH Fishing Island",
+    "region": "LH Fishing Hole",
+    "to": "LH Fishing Island"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1119,
+    "inside": 777
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Lake Hylia",
+   "inside_place": "LH Fishing Hole"
+  },
+  {
+   "name": "GV Carpenter Tent",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "GV Fortress Side -> GV Carpenter Tent",
+    "region": "GV Fortress Side",
+    "to": "GV Carpenter Tent"
+   },
+   "inside": {
+    "exit": "GV Carpenter Tent -> GV Fortress Side",
+    "region": "GV Carpenter Tent",
+    "to": "GV Fortress Side"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 928,
+    "inside": 976
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Gerudo Valley",
+   "inside_place": "GV Carpenter Tent"
+  },
+  {
+   "name": "Market Guard House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market Entrance -> Market Guard House",
+    "region": "Market Entrance",
+    "to": "Market Guard House"
+   },
+   "inside": {
+    "exit": "Market Guard House -> Market Entrance",
+    "region": "Market Guard House",
+    "to": "Market Entrance"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 126,
+    "inside": 622
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market Entrance",
+   "inside_place": "Market Guard House"
+  },
+  {
+   "name": "Market Mask Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market -> Market Mask Shop",
+    "region": "Market",
+    "to": "Market Mask Shop"
+   },
+   "inside": {
+    "exit": "Market Mask Shop -> Market",
+    "region": "Market Mask Shop",
+    "to": "Market"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1328,
+    "inside": 465
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market",
+   "inside_place": "Market Mask Shop"
+  },
+  {
+   "name": "Market Bombchu Bowling",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market -> Market Bombchu Bowling",
+    "region": "Market",
+    "to": "Market Bombchu Bowling"
+   },
+   "inside": {
+    "exit": "Market Bombchu Bowling -> Market",
+    "region": "Market Bombchu Bowling",
+    "to": "Market"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1287,
+    "inside": 956
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market",
+   "inside_place": "Market Bombchu Bowling"
+  },
+  {
+   "name": "Market Potion Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market -> Market Potion Shop",
+    "region": "Market",
+    "to": "Market Potion Shop"
+   },
+   "inside": {
+    "exit": "Market Potion Shop -> Market",
+    "region": "Market Potion Shop",
+    "to": "Market"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 904,
+    "inside": 674
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market",
+   "inside_place": "Market Potion Shop"
+  },
+  {
+   "name": "Market Treasure Chest Game",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market -> Market Treasure Chest Game",
+    "region": "Market",
+    "to": "Market Treasure Chest Game"
+   },
+   "inside": {
+    "exit": "Market Treasure Chest Game -> Market",
+    "region": "Market Treasure Chest Game",
+    "to": "Market"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 99,
+    "inside": 469
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market",
+   "inside_place": "Market Treasure Chest Game"
+  },
+  {
+   "name": "Market Bombchu Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market Back Alley -> Market Bombchu Shop",
+    "region": "Market Back Alley",
+    "to": "Market Bombchu Shop"
+   },
+   "inside": {
+    "exit": "Market Bombchu Shop -> Market Back Alley",
+    "region": "Market Bombchu Shop",
+    "to": "Market Back Alley"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1320,
+    "inside": 960
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Back Alley",
+   "inside_place": "Market Bombchu Shop"
+  },
+  {
+   "name": "Market Man in Green House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market Back Alley -> Market Man in Green House",
+    "region": "Market Back Alley",
+    "to": "Market Man in Green House"
+   },
+   "inside": {
+    "exit": "Market Man in Green House -> Market Back Alley",
+    "region": "Market Man in Green House",
+    "to": "Market Back Alley"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1083,
+    "inside": 103
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Back Alley",
+   "inside_place": "Market Man in Green House"
+  },
+  {
+   "name": "Kak Carpenter Boss House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Carpenter Boss House",
+    "region": "Kakariko Village",
+    "to": "Kak Carpenter Boss House"
+   },
+   "inside": {
+    "exit": "Kak Carpenter Boss House -> Kakariko Village",
+    "region": "Kak Carpenter Boss House",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 765,
+    "inside": 841
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Carpenter Boss House"
+  },
+  {
+   "name": "Kak House of Skulltula",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak House of Skulltula",
+    "region": "Kakariko Village",
+    "to": "Kak House of Skulltula"
+   },
+   "inside": {
+    "exit": "Kak House of Skulltula -> Kakariko Village",
+    "region": "Kak House of Skulltula",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1360,
+    "inside": 1262
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak House of Skulltula"
+  },
+  {
+   "name": "Kak Impas House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Impas House",
+    "region": "Kakariko Village",
+    "to": "Kak Impas House"
+   },
+   "inside": {
+    "exit": "Kak Impas House -> Kakariko Village",
+    "region": "Kak Impas House",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 924,
+    "inside": 837
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Impas House"
+  },
+  {
+   "name": "Kak Impas House Back",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kak Impas Ledge -> Kak Impas House Back",
+    "region": "Kak Impas Ledge",
+    "to": "Kak Impas House Back"
+   },
+   "inside": {
+    "exit": "Kak Impas House Back -> Kak Impas Ledge",
+    "region": "Kak Impas House Back",
+    "to": "Kak Impas Ledge"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1480,
+    "inside": 1500
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Impas House Back"
+  },
+  {
+   "name": "Kak Granny's Potion Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kak Backyard -> Kak Granny's Potion Shop",
+    "region": "Kak Backyard",
+    "to": "Kak Granny's Potion Shop"
+   },
+   "inside": {
+    "exit": "Kak Granny's Potion Shop -> Kak Backyard",
+    "region": "Kak Granny's Potion Shop",
+    "to": "Kak Backyard"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 114,
+    "inside": 845
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Granny's Potion Shop"
+  },
+  {
+   "name": "Graveyard Dampes House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "The Graveyard -> Graveyard Dampes House",
+    "region": "The Graveyard",
+    "to": "Graveyard Dampes House"
+   },
+   "inside": {
+    "exit": "Graveyard Dampes House -> The Graveyard",
+    "region": "Graveyard Dampes House",
+    "to": "The Graveyard"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 781,
+    "inside": 853
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Graveyard",
+   "inside_place": "Graveyard Dampes House"
+  },
+  {
+   "name": "GC Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Goron City -> GC Shop",
+    "region": "Goron City",
+    "to": "GC Shop"
+   },
+   "inside": {
+    "exit": "GC Shop -> Goron City",
+    "region": "GC Shop",
+    "to": "Goron City"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 892,
+    "inside": 1020
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Goron City",
+   "inside_place": "GC Shop"
+  },
+  {
+   "name": "ZD Shop",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Zoras Domain -> ZD Shop",
+    "region": "Zoras Domain",
+    "to": "ZD Shop"
+   },
+   "inside": {
+    "exit": "ZD Shop -> Zoras Domain",
+    "region": "ZD Shop",
+    "to": "Zoras Domain"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 896,
+    "inside": 964
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Zora's Domain",
+   "inside_place": "ZD Shop"
+  },
+  {
+   "name": "LLR Talons House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lon Lon Ranch -> LLR Talons House",
+    "region": "Lon Lon Ranch",
+    "to": "LLR Talons House"
+   },
+   "inside": {
+    "exit": "LLR Talons House -> Lon Lon Ranch",
+    "region": "LLR Talons House",
+    "to": "Lon Lon Ranch"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 79,
+    "inside": 888
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Lon Lon Ranch",
+   "inside_place": "LLR Talons House"
+  },
+  {
+   "name": "LLR Stables",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lon Lon Ranch -> LLR Stables",
+    "region": "Lon Lon Ranch",
+    "to": "LLR Stables"
+   },
+   "inside": {
+    "exit": "LLR Stables -> Lon Lon Ranch",
+    "region": "LLR Stables",
+    "to": "Lon Lon Ranch"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 761,
+    "inside": 1071
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Lon Lon Ranch",
+   "inside_place": "LLR Stables"
+  },
+  {
+   "name": "LLR Tower",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lon Lon Ranch -> LLR Tower",
+    "region": "Lon Lon Ranch",
+    "to": "LLR Tower"
+   },
+   "inside": {
+    "exit": "LLR Tower -> Lon Lon Ranch",
+    "region": "LLR Tower",
+    "to": "Lon Lon Ranch"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1488,
+    "inside": 1492
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Lon Lon Ranch",
+   "inside_place": "LLR Tower"
+  },
+  {
+   "name": "Market Bazaar",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market -> Market Bazaar",
+    "region": "Market",
+    "to": "Market Bazaar"
+   },
+   "inside": {
+    "exit": "Market Bazaar -> Market",
+    "region": "Market Bazaar",
+    "to": "Market"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1324,
+    "inside": 952
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market",
+   "inside_place": "Market Bazaar"
+  },
+  {
+   "name": "Market Shooting Gallery",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Market -> Market Shooting Gallery",
+    "region": "Market",
+    "to": "Market Shooting Gallery"
+   },
+   "inside": {
+    "exit": "Market Shooting Gallery -> Market",
+    "region": "Market Shooting Gallery",
+    "to": "Market"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 365,
+    "inside": 461
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Market",
+   "inside_place": "Market Shooting Gallery"
+  },
+  {
+   "name": "Kak Bazaar",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Bazaar",
+    "region": "Kakariko Village",
+    "to": "Kak Bazaar"
+   },
+   "inside": {
+    "exit": "Kak Bazaar -> Kakariko Village",
+    "region": "Kak Bazaar",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 183,
+    "inside": 513
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Bazaar"
+  },
+  {
+   "name": "Kak Shooting Gallery",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Shooting Gallery",
+    "region": "Kakariko Village",
+    "to": "Kak Shooting Gallery"
+   },
+   "inside": {
+    "exit": "Kak Shooting Gallery -> Kakariko Village",
+    "region": "Kak Shooting Gallery",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 59,
+    "inside": 1123
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Shooting Gallery"
+  },
+  {
+   "name": "Colossus Great Fairy Fountain",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Desert Colossus -> Colossus Great Fairy Fountain",
+    "region": "Desert Colossus",
+    "to": "Colossus Great Fairy Fountain"
+   },
+   "inside": {
+    "exit": "Colossus Great Fairy Fountain -> Desert Colossus",
+    "region": "Colossus Great Fairy Fountain",
+    "to": "Desert Colossus"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1416,
+    "inside": 1404
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Desert Colossus",
+   "inside_place": "Colossus Great Fairy Fountain"
+  },
+  {
+   "name": "HC Great Fairy Fountain",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Castle Grounds -> HC Great Fairy Fountain",
+    "region": "Hyrule Castle Grounds",
+    "to": "HC Great Fairy Fountain"
+   },
+   "inside": {
+    "exit": "HC Great Fairy Fountain -> Castle Grounds",
+    "region": "HC Great Fairy Fountain",
+    "to": "Castle Grounds"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1400,
+    "inside": 832
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Hyrule Castle",
+   "inside_place": "HC Great Fairy Fountain"
+  },
+  {
+   "name": "DMC Great Fairy Fountain",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "DMC Lower Nearby -> DMC Great Fairy Fountain",
+    "region": "DMC Lower Nearby",
+    "to": "DMC Great Fairy Fountain"
+   },
+   "inside": {
+    "exit": "DMC Great Fairy Fountain -> DMC Lower Local",
+    "region": "DMC Great Fairy Fountain",
+    "to": "DMC Lower Local"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1214,
+    "inside": 1154
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Death Mountain Crater",
+   "inside_place": "DMC Great Fairy Fountain"
+  },
+  {
+   "name": "DMT Great Fairy Fountain",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Death Mountain Summit -> DMT Great Fairy Fountain",
+    "region": "Death Mountain Summit",
+    "to": "DMT Great Fairy Fountain"
+   },
+   "inside": {
+    "exit": "DMT Great Fairy Fountain -> Death Mountain Summit",
+    "region": "DMT Great Fairy Fountain",
+    "to": "Death Mountain Summit"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 789,
+    "inside": 1115
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Death Mountain Trail",
+   "inside_place": "DMT Great Fairy Fountain"
+  },
+  {
+   "name": "ZF Great Fairy Fountain",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Zoras Fountain -> ZF Great Fairy Fountain",
+    "region": "Zoras Fountain",
+    "to": "ZF Great Fairy Fountain"
+   },
+   "inside": {
+    "exit": "ZF Great Fairy Fountain -> Zoras Fountain",
+    "region": "ZF Great Fairy Fountain",
+    "to": "Zoras Fountain"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 881,
+    "inside": 916
+   },
+   "soh_kind": "Interior",
+   "outside_place": "Zora's Fountain",
+   "inside_place": "ZF Great Fairy Fountain"
+  },
+  {
+   "name": "KF Link's House",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF Link's House",
+    "region": "Kokiri Forest",
+    "to": "KF Link's House"
+   },
+   "inside": {
+    "exit": "KF Link's House -> Kokiri Forest",
+    "region": "KF Link's House",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 626,
+    "inside": 529
+   },
+   "soh_kind": "SpecialInterior",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF Link's House"
+  },
+  {
+   "name": "Temple of Time",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "ToT Entrance -> Temple of Time",
+    "region": "ToT Entrance",
+    "to": "Temple of Time"
+   },
+   "inside": {
+    "exit": "Temple of Time -> ToT Entrance",
+    "region": "Temple of Time",
+    "to": "ToT Entrance"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 83,
+    "inside": 1138
+   },
+   "soh_kind": "SpecialInterior",
+   "outside_place": "Temple of Time Exterior",
+   "inside_place": "Temple of Time"
+  },
+  {
+   "name": "Kak Windmill",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Windmill",
+    "region": "Kakariko Village",
+    "to": "Kak Windmill"
+   },
+   "inside": {
+    "exit": "Kak Windmill -> Kakariko Village",
+    "region": "Kak Windmill",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1107,
+    "inside": 849
+   },
+   "soh_kind": "SpecialInterior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Windmill"
+  },
+  {
+   "name": "Kak Potion Shop Front",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Potion Shop Front",
+    "region": "Kakariko Village",
+    "to": "Kak Potion Shop Front"
+   },
+   "inside": {
+    "exit": "Kak Potion Shop Front -> Kakariko Village",
+    "region": "Kak Potion Shop Front",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 900,
+    "inside": 1099
+   },
+   "soh_kind": "SpecialInterior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Potion Shop Front"
+  },
+  {
+   "name": "Kak Potion Shop Back",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kak Backyard -> Kak Potion Shop Back",
+    "region": "Kak Backyard",
+    "to": "Kak Potion Shop Back"
+   },
+   "inside": {
+    "exit": "Kak Potion Shop Back -> Kak Backyard",
+    "region": "Kak Potion Shop Back",
+    "to": "Kak Backyard"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1004,
+    "inside": 1279
+   },
+   "soh_kind": "SpecialInterior",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Potion Shop Back"
+  },
+  {
+   "name": "Colossus Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Desert Colossus -> Colossus Grotto",
+    "region": "Desert Colossus",
+    "to": "Colossus Grotto"
+   },
+   "inside": {
+    "exit": "Colossus Grotto -> Desert Colossus",
+    "region": "Colossus Grotto",
+    "to": "Desert Colossus"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1792,
+    "inside": 2048
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Desert Colossus",
+   "inside_place": "Colossus Grotto"
+  },
+  {
+   "name": "LH Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lake Hylia -> LH Grotto",
+    "region": "Lake Hylia",
+    "to": "LH Grotto"
+   },
+   "inside": {
+    "exit": "LH Grotto -> Lake Hylia",
+    "region": "LH Grotto",
+    "to": "Lake Hylia"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1793,
+    "inside": 2049
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Lake Hylia",
+   "inside_place": "LH Grotto"
+  },
+  {
+   "name": "ZR Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Zora River -> ZR Storms Grotto",
+    "region": "Zora River",
+    "to": "ZR Storms Grotto"
+   },
+   "inside": {
+    "exit": "ZR Storms Grotto -> Zora River",
+    "region": "ZR Storms Grotto",
+    "to": "Zora River"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1794,
+    "inside": 2050
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Zora's River",
+   "inside_place": "ZR Storms Grotto"
+  },
+  {
+   "name": "ZR Fairy Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Zora River -> ZR Fairy Grotto",
+    "region": "Zora River",
+    "to": "ZR Fairy Grotto"
+   },
+   "inside": {
+    "exit": "ZR Fairy Grotto -> Zora River",
+    "region": "ZR Fairy Grotto",
+    "to": "Zora River"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1795,
+    "inside": 2051
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Zora's River",
+   "inside_place": "ZR Fairy Grotto"
+  },
+  {
+   "name": "ZR Open Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Zora River -> ZR Open Grotto",
+    "region": "Zora River",
+    "to": "ZR Open Grotto"
+   },
+   "inside": {
+    "exit": "ZR Open Grotto -> Zora River",
+    "region": "ZR Open Grotto",
+    "to": "Zora River"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1796,
+    "inside": 2052
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Zora's River",
+   "inside_place": "ZR Open Grotto"
+  },
+  {
+   "name": "DMC Hammer Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "DMC Lower Nearby -> DMC Hammer Grotto",
+    "region": "DMC Lower Nearby",
+    "to": "DMC Hammer Grotto"
+   },
+   "inside": {
+    "exit": "DMC Hammer Grotto -> DMC Lower Local",
+    "region": "DMC Hammer Grotto",
+    "to": "DMC Lower Local"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1797,
+    "inside": 2053
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Death Mountain Crater",
+   "inside_place": "DMC Hammer Grotto"
+  },
+  {
+   "name": "DMC Upper Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "DMC Upper Nearby -> DMC Upper Grotto",
+    "region": "DMC Upper Nearby",
+    "to": "DMC Upper Grotto"
+   },
+   "inside": {
+    "exit": "DMC Upper Grotto -> DMC Upper Local",
+    "region": "DMC Upper Grotto",
+    "to": "DMC Upper Local"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1798,
+    "inside": 2054
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Death Mountain Crater",
+   "inside_place": "DMC Upper Grotto"
+  },
+  {
+   "name": "GC Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "GC Grotto Platform -> GC Grotto",
+    "region": "GC Grotto Platform",
+    "to": "GC Grotto"
+   },
+   "inside": {
+    "exit": "GC Grotto -> GC Grotto Platform",
+    "region": "GC Grotto",
+    "to": "GC Grotto Platform"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1799,
+    "inside": 2055
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Goron City",
+   "inside_place": "GC Grotto"
+  },
+  {
+   "name": "DMT Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Death Mountain Trail -> DMT Storms Grotto",
+    "region": "Death Mountain Trail",
+    "to": "DMT Storms Grotto"
+   },
+   "inside": {
+    "exit": "DMT Storms Grotto -> Death Mountain Trail",
+    "region": "DMT Storms Grotto",
+    "to": "Death Mountain Trail"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1800,
+    "inside": 2056
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Death Mountain Trail",
+   "inside_place": "DMT Storms Grotto"
+  },
+  {
+   "name": "DMT Cow Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Death Mountain Summit -> DMT Cow Grotto",
+    "region": "Death Mountain Summit",
+    "to": "DMT Cow Grotto"
+   },
+   "inside": {
+    "exit": "DMT Cow Grotto -> Death Mountain Summit",
+    "region": "DMT Cow Grotto",
+    "to": "Death Mountain Summit"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1801,
+    "inside": 2057
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Death Mountain Trail",
+   "inside_place": "DMT Cow Grotto"
+  },
+  {
+   "name": "Kak Open Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kak Backyard -> Kak Open Grotto",
+    "region": "Kak Backyard",
+    "to": "Kak Open Grotto"
+   },
+   "inside": {
+    "exit": "Kak Open Grotto -> Kak Backyard",
+    "region": "Kak Open Grotto",
+    "to": "Kak Backyard"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1802,
+    "inside": 2058
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Open Grotto"
+  },
+  {
+   "name": "Kak Redead Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kakariko Village -> Kak Redead Grotto",
+    "region": "Kakariko Village",
+    "to": "Kak Redead Grotto"
+   },
+   "inside": {
+    "exit": "Kak Redead Grotto -> Kakariko Village",
+    "region": "Kak Redead Grotto",
+    "to": "Kakariko Village"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1803,
+    "inside": 2059
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Kakariko Village",
+   "inside_place": "Kak Redead Grotto"
+  },
+  {
+   "name": "HC Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Castle Grounds -> HC Storms Grotto",
+    "region": "Hyrule Castle Grounds",
+    "to": "HC Storms Grotto"
+   },
+   "inside": {
+    "exit": "HC Storms Grotto -> Castle Grounds",
+    "region": "HC Storms Grotto",
+    "to": "Castle Grounds"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1804,
+    "inside": 2060
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Castle",
+   "inside_place": "HC Storms Grotto"
+  },
+  {
+   "name": "HF Tektite Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Tektite Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Tektite Grotto"
+   },
+   "inside": {
+    "exit": "HF Tektite Grotto -> Hyrule Field",
+    "region": "HF Tektite Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1805,
+    "inside": 2061
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Tektite Grotto"
+  },
+  {
+   "name": "HF Near Kak Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Near Kak Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Near Kak Grotto"
+   },
+   "inside": {
+    "exit": "HF Near Kak Grotto -> Hyrule Field",
+    "region": "HF Near Kak Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1806,
+    "inside": 2062
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Near Kak Grotto"
+  },
+  {
+   "name": "HF Fairy Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Fairy Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Fairy Grotto"
+   },
+   "inside": {
+    "exit": "HF Fairy Grotto -> Hyrule Field",
+    "region": "HF Fairy Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1807,
+    "inside": 2063
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Fairy Grotto"
+  },
+  {
+   "name": "HF Near Market Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Near Market Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Near Market Grotto"
+   },
+   "inside": {
+    "exit": "HF Near Market Grotto -> Hyrule Field",
+    "region": "HF Near Market Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1808,
+    "inside": 2064
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Near Market Grotto"
+  },
+  {
+   "name": "HF Cow Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Cow Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Cow Grotto"
+   },
+   "inside": {
+    "exit": "HF Cow Grotto -> Hyrule Field",
+    "region": "HF Cow Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1809,
+    "inside": 2065
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Cow Grotto"
+  },
+  {
+   "name": "HF Inside Fence Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Inside Fence Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Inside Fence Grotto"
+   },
+   "inside": {
+    "exit": "HF Inside Fence Grotto -> Hyrule Field",
+    "region": "HF Inside Fence Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1810,
+    "inside": 2066
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Inside Fence Grotto"
+  },
+  {
+   "name": "HF Open Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Open Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Open Grotto"
+   },
+   "inside": {
+    "exit": "HF Open Grotto -> Hyrule Field",
+    "region": "HF Open Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1811,
+    "inside": 2067
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Open Grotto"
+  },
+  {
+   "name": "HF Southeast Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Hyrule Field -> HF Southeast Grotto",
+    "region": "Hyrule Field",
+    "to": "HF Southeast Grotto"
+   },
+   "inside": {
+    "exit": "HF Southeast Grotto -> Hyrule Field",
+    "region": "HF Southeast Grotto",
+    "to": "Hyrule Field"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1812,
+    "inside": 2068
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Hyrule Field",
+   "inside_place": "HF Southeast Grotto"
+  },
+  {
+   "name": "LLR Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lon Lon Ranch -> LLR Grotto",
+    "region": "Lon Lon Ranch",
+    "to": "LLR Grotto"
+   },
+   "inside": {
+    "exit": "LLR Grotto -> Lon Lon Ranch",
+    "region": "LLR Grotto",
+    "to": "Lon Lon Ranch"
+   },
+   "ages": {
+    "outside": [
+     "child"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1813,
+    "inside": 2069
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Lon Lon Ranch",
+   "inside_place": "LLR Grotto"
+  },
+  {
+   "name": "SFM Wolfos Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "SFM Entryway -> SFM Wolfos Grotto",
+    "region": "SFM Entryway",
+    "to": "SFM Wolfos Grotto"
+   },
+   "inside": {
+    "exit": "SFM Wolfos Grotto -> SFM Entryway",
+    "region": "SFM Wolfos Grotto",
+    "to": "SFM Entryway"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1814,
+    "inside": 2070
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Sacred Forest Meadow",
+   "inside_place": "SFM Wolfos Grotto"
+  },
+  {
+   "name": "SFM Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Sacred Forest Meadow -> SFM Storms Grotto",
+    "region": "Sacred Forest Meadow",
+    "to": "SFM Storms Grotto"
+   },
+   "inside": {
+    "exit": "SFM Storms Grotto -> Sacred Forest Meadow",
+    "region": "SFM Storms Grotto",
+    "to": "Sacred Forest Meadow"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1815,
+    "inside": 2071
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Sacred Forest Meadow",
+   "inside_place": "SFM Storms Grotto"
+  },
+  {
+   "name": "SFM Fairy Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Sacred Forest Meadow -> SFM Fairy Grotto",
+    "region": "Sacred Forest Meadow",
+    "to": "SFM Fairy Grotto"
+   },
+   "inside": {
+    "exit": "SFM Fairy Grotto -> Sacred Forest Meadow",
+    "region": "SFM Fairy Grotto",
+    "to": "Sacred Forest Meadow"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1816,
+    "inside": 2072
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Sacred Forest Meadow",
+   "inside_place": "SFM Fairy Grotto"
+  },
+  {
+   "name": "LW Scrubs Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "LW Beyond Mido -> LW Scrubs Grotto",
+    "region": "LW Beyond Mido",
+    "to": "LW Scrubs Grotto"
+   },
+   "inside": {
+    "exit": "LW Scrubs Grotto -> LW Beyond Mido",
+    "region": "LW Scrubs Grotto",
+    "to": "LW Beyond Mido"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1817,
+    "inside": 2073
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Lost Woods",
+   "inside_place": "LW Scrubs Grotto"
+  },
+  {
+   "name": "LW Near Shortcuts Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Lost Woods -> LW Near Shortcuts Grotto",
+    "region": "Lost Woods",
+    "to": "LW Near Shortcuts Grotto"
+   },
+   "inside": {
+    "exit": "LW Near Shortcuts Grotto -> Lost Woods",
+    "region": "LW Near Shortcuts Grotto",
+    "to": "Lost Woods"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1818,
+    "inside": 2074
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Lost Woods",
+   "inside_place": "LW Near Shortcuts Grotto"
+  },
+  {
+   "name": "KF Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Kokiri Forest -> KF Storms Grotto",
+    "region": "Kokiri Forest",
+    "to": "KF Storms Grotto"
+   },
+   "inside": {
+    "exit": "KF Storms Grotto -> Kokiri Forest",
+    "region": "KF Storms Grotto",
+    "to": "Kokiri Forest"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1819,
+    "inside": 2075
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Kokiri Forest",
+   "inside_place": "KF Storms Grotto"
+  },
+  {
+   "name": "ZD Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "Zoras Domain Island -> ZD Storms Grotto",
+    "region": "Zoras Domain Island",
+    "to": "ZD Storms Grotto"
+   },
+   "inside": {
+    "exit": "ZD Storms Grotto -> Zoras Domain Island",
+    "region": "ZD Storms Grotto",
+    "to": "Zoras Domain Island"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1820,
+    "inside": 2076
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Zora's Domain",
+   "inside_place": "ZD Storms Grotto"
+  },
+  {
+   "name": "GF Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "GF Near Grotto -> GF Storms Grotto",
+    "region": "GF Near Grotto",
+    "to": "GF Storms Grotto"
+   },
+   "inside": {
+    "exit": "GF Storms Grotto -> GF Near Grotto",
+    "region": "GF Storms Grotto",
+    "to": "GF Near Grotto"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1821,
+    "inside": 2077
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Gerudo's Fortress",
+   "inside_place": "GF Storms Grotto"
+  },
+  {
+   "name": "GV Storms Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "GV Fortress Side -> GV Storms Grotto",
+    "region": "GV Fortress Side",
+    "to": "GV Storms Grotto"
+   },
+   "inside": {
+    "exit": "GV Storms Grotto -> GV Fortress Side",
+    "region": "GV Storms Grotto",
+    "to": "GV Fortress Side"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1822,
+    "inside": 2078
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Gerudo Valley",
+   "inside_place": "GV Storms Grotto"
+  },
+  {
+   "name": "GV Octorok Grotto",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "GV Grotto Ledge -> GV Octorok Grotto",
+    "region": "GV Grotto Ledge",
+    "to": "GV Octorok Grotto"
+   },
+   "inside": {
+    "exit": "GV Octorok Grotto -> GV Grotto Ledge",
+    "region": "GV Octorok Grotto",
+    "to": "GV Grotto Ledge"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1823,
+    "inside": 2079
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Gerudo Valley",
+   "inside_place": "GV Octorok Grotto"
+  },
+  {
+   "name": "Deku Theater",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "LW Beyond Mido -> Deku Theater",
+    "region": "LW Beyond Mido",
+    "to": "Deku Theater"
+   },
+   "inside": {
+    "exit": "Deku Theater -> Lost Woods",
+    "region": "Deku Theater",
+    "to": "Lost Woods"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1824,
+    "inside": 2080
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Lost Woods",
+   "inside_place": "Deku Theater"
+  },
+  {
+   "name": "Graveyard Shield Grave",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "The Graveyard -> Graveyard Shield Grave",
+    "region": "The Graveyard",
+    "to": "Graveyard Shield Grave"
+   },
+   "inside": {
+    "exit": "Graveyard Shield Grave -> The Graveyard",
+    "region": "Graveyard Shield Grave",
+    "to": "The Graveyard"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 75,
+    "inside": 861
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Graveyard",
+   "inside_place": "Graveyard Shield Grave"
+  },
+  {
+   "name": "Graveyard Heart Piece Grave",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "The Graveyard -> Graveyard Heart Piece Grave",
+    "region": "The Graveyard",
+    "to": "Graveyard Heart Piece Grave"
+   },
+   "inside": {
+    "exit": "Graveyard Heart Piece Grave -> The Graveyard",
+    "region": "Graveyard Heart Piece Grave",
+    "to": "The Graveyard"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 796,
+    "inside": 865
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Graveyard",
+   "inside_place": "Graveyard Heart Piece Grave"
+  },
+  {
+   "name": "Graveyard Composers Grave",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "The Graveyard -> Graveyard Composers Grave",
+    "region": "The Graveyard",
+    "to": "Graveyard Composers Grave"
+   },
+   "inside": {
+    "exit": "Graveyard Composers Grave -> The Graveyard",
+    "region": "Graveyard Composers Grave",
+    "to": "The Graveyard"
+   },
+   "ages": {
+    "outside": [
+     "child",
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 45,
+    "inside": 1291
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Graveyard",
+   "inside_place": "Graveyard Composers Grave"
+  },
+  {
+   "name": "Graveyard Dampes Grave",
+   "type": "building",
+   "aged": true,
+   "outside": {
+    "exit": "The Graveyard -> Graveyard Dampes Grave",
+    "region": "The Graveyard",
+    "to": "Graveyard Dampes Grave"
+   },
+   "inside": {
+    "exit": "Graveyard Dampes Grave -> The Graveyard",
+    "region": "Graveyard Dampes Grave",
+    "to": "The Graveyard"
+   },
+   "ages": {
+    "outside": [
+     "adult"
+    ],
+    "inside": [
+     "child",
+     "adult"
+    ]
+   },
+   "soh": {
+    "outside": 1103,
+    "inside": 857
+   },
+   "soh_kind": "GrottoGrave",
+   "outside_place": "Graveyard",
+   "inside_place": "Graveyard Dampes Grave"
+  }
+ ],
+ "places": {
+  "locations": {
+   "HC Malon Egg": "Hyrule Castle",
+   "HC Zeldas Letter": "Castle Courtyard",
+   "Song from Impa": "Castle Courtyard",
+   "HC Great Fairy Reward": "HC Great Fairy Fountain",
+   "OGC Great Fairy Reward": "OGC Great Fairy Fountain",
+   "DMC Wall Freestanding PoH": "Death Mountain Crater",
+   "Sheik in Crater": "Death Mountain Crater",
+   "DMC Volcano Freestanding PoH": "Death Mountain Crater",
+   "DMC Great Fairy Reward": "DMC Great Fairy Fountain",
+   "DMC Upper Grotto Chest": "DMC Upper Grotto",
+   "DMT Chest": "Death Mountain Trail",
+   "DMT Freestanding PoH": "Death Mountain Trail",
+   "DMT Trade Claim Check": "Death Mountain Trail",
+   "DMT Storms Grotto Chest": "DMT Storms Grotto",
+   "DMT Great Fairy Reward": "DMT Great Fairy Fountain",
+   "Colossus Freestanding PoH": "Desert Colossus",
+   "Sheik at Colossus": "Desert Colossus",
+   "Colossus Great Fairy Reward": "Colossus Great Fairy Fountain",
+   "GF Chest": "Gerudo's Fortress",
+   "GF HBA 1000 Points": "Gerudo's Fortress",
+   "GF HBA 1500 Points": "Gerudo's Fortress",
+   "GV Waterfall Freestanding PoH": "Gerudo Valley",
+   "GV Crate Freestanding PoH": "Gerudo Valley",
+   "GV Chest": "Gerudo Valley",
+   "GC Maze Left Chest": "Goron City",
+   "GC Maze Center Chest": "Goron City",
+   "GC Maze Right Chest": "Goron City",
+   "GC Pot Freestanding PoH": "Goron City",
+   "GC Rolling Goron as Child": "Goron City",
+   "GC Rolling Goron as Adult": "Goron City",
+   "GC Darunias Joy": "Goron City",
+   "Graveyard Freestanding PoH": "Graveyard",
+   "Graveyard Dampe Gravedigging Tour": "Graveyard",
+   "Graveyard Shield Grave Chest": "Graveyard Shield Grave",
+   "Graveyard Heart Piece Grave Chest": "Graveyard Heart Piece Grave",
+   "Graveyard Royal Family's Tomb Chest": "Graveyard Composers Grave",
+   "Song from Royal Family's Tomb": "Graveyard Composers Grave",
+   "Graveyard Hookshot Chest": "Graveyard Dampes Grave",
+   "Graveyard Dampe Race Freestanding PoH": "Graveyard Dampes Grave",
+   "Wasteland Chest": "Haunted Wasteland",
+   "HF Ocarina of Time Item": "Hyrule Field",
+   "Song from Ocarina of Time": "Hyrule Field",
+   "HF Southeast Grotto Chest": "HF Southeast Grotto",
+   "HF Open Grotto Chest": "HF Open Grotto",
+   "HF Near Market Grotto Chest": "HF Near Market Grotto",
+   "HF Tektite Grotto Freestanding PoH": "HF Tektite Grotto",
+   "Sheik in Kakariko": "Kakariko Village",
+   "Kak Anju as Child": "Kakariko Village",
+   "Kak Anju as Adult": "Kakariko Village",
+   "Kak Man on Roof": "Kakariko Village",
+   "Kak 10 Gold Skulltula Reward": "Kak House of Skulltula",
+   "Kak 20 Gold Skulltula Reward": "Kak House of Skulltula",
+   "Kak 30 Gold Skulltula Reward": "Kak House of Skulltula",
+   "Kak 40 Gold Skulltula Reward": "Kak House of Skulltula",
+   "Kak 50 Gold Skulltula Reward": "Kak House of Skulltula",
+   "Kak Impas House Freestanding PoH": "Kak Impas House Back",
+   "Kak Windmill Freestanding PoH": "Kak Windmill",
+   "Song from Windmill": "Kak Windmill",
+   "Kak Shooting Gallery Reward": "Kak Shooting Gallery",
+   "Kak Redead Grotto Chest": "Kak Redead Grotto",
+   "Kak Open Grotto Chest": "Kak Open Grotto",
+   "KF Kokiri Sword Chest": "Kokiri Forest",
+   "KF Mido Top Left Chest": "KF Mido's House",
+   "KF Mido Top Right Chest": "KF Mido's House",
+   "KF Mido Bottom Left Chest": "KF Mido's House",
+   "KF Mido Bottom Right Chest": "KF Mido's House",
+   "KF Storms Grotto Chest": "KF Storms Grotto",
+   "LH Underwater Item": "Lake Hylia",
+   "LH Sun": "Lake Hylia",
+   "LH Freestanding PoH": "Lake Hylia",
+   "LH Lab Dive": "LH Lab",
+   "LH Child Fishing": "LH Fishing Hole",
+   "LH Adult Fishing": "LH Fishing Hole",
+   "Song from Malon": "Lon Lon Ranch",
+   "LLR Talons Chickens": "LLR Talons House",
+   "LLR Freestanding PoH": "LLR Tower",
+   "LW Skull Kid": "Lost Woods",
+   "LW Ocarina Memory Game": "Lost Woods",
+   "LW Target in Woods": "Lost Woods",
+   "LW Near Shortcuts Grotto Chest": "LW Near Shortcuts Grotto",
+   "LW Deku Theater Skull Mask": "Deku Theater",
+   "LW Deku Theater Mask of Truth": "Deku Theater",
+   "LW Gift From Saria": "Lost Woods",
+   "Market 10 Big Poes": "Market Guard House",
+   "Market Shooting Gallery": "Market Shooting Gallery",
+   "Market Bombchu Bowling First Prize": "Market Bombchu Bowling",
+   "Market Bombchu Bowling Second Prize": "Market Bombchu Bowling",
+   "Market Treasure Chest Game Reward": "Market Treasure Chest Game",
+   "Market Lost Dog": "Market Dog Lady House",
+   "Song from Saria": "Sacred Forest Meadow",
+   "Sheik in Forest": "Sacred Forest Meadow",
+   "SFM Wolfos Grotto Chest": "SFM Wolfos Grotto",
+   "Market ToT Light Arrow Cutscene": "Temple of Time",
+   "Gift from Rauru": "Temple of Time",
+   "Sheik at Temple": "Temple of Time",
+   "GF 1 Torch Carpenter": "Thieves' Hideout",
+   "GF Freed All Carpenters": "Thieves' Hideout",
+   "ZD Diving Minigame": "Zora's Domain",
+   "ZD Chest": "Zora's Domain",
+   "ZD King Zora Thawed": "Zora's Domain",
+   "ZF Iceberg Freestanding PoH": "Zora's Fountain",
+   "ZF Bottom Freestanding PoH": "Zora's Fountain",
+   "ZF Great Fairy Reward": "ZF Great Fairy Fountain",
+   "ZR Frogs Ocarina Game": "Zora's River",
+   "ZR Frogs in the Rain": "Zora's River",
+   "ZR Near Open Grotto Freestanding PoH": "Zora's River",
+   "ZR Near Domain Freestanding PoH": "Zora's River",
+   "ZR Open Grotto Chest": "ZR Open Grotto",
+   "Bottom of the Well Front Center Bombable Chest": "Bottom of the Well",
+   "Bottom of the Well Underwater Front Chest": "Bottom of the Well",
+   "Bottom of the Well Underwater Left Chest": "Bottom of the Well",
+   "Bottom of the Well Front Left Fake Wall Chest": "Bottom of the Well",
+   "Bottom of the Well Right Bottom Fake Wall Chest": "Bottom of the Well",
+   "Bottom of the Well Compass Chest": "Bottom of the Well",
+   "Bottom of the Well Center Skulltula Chest": "Bottom of the Well",
+   "Bottom of the Well Back Left Bombable Chest": "Bottom of the Well",
+   "Bottom of the Well Fire Keese Chest": "Bottom of the Well",
+   "Bottom of the Well Like Like Chest": "Bottom of the Well",
+   "Bottom of the Well Freestanding Key": "Bottom of the Well",
+   "Bottom of the Well Lens of Truth Chest": "Bottom of the Well",
+   "Bottom of the Well Invisible Chest": "Bottom of the Well",
+   "Bottom of the Well Map Chest": "Bottom of the Well",
+   "Deku Tree Map Chest": "Deku Tree",
+   "Deku Tree Slingshot Chest": "Deku Tree",
+   "Deku Tree Slingshot Room Side Chest": "Deku Tree",
+   "Deku Tree Compass Chest": "Deku Tree",
+   "Deku Tree Compass Room Side Chest": "Deku Tree",
+   "Deku Tree Basement Chest": "Deku Tree",
+   "Queen Gohma": "Deku Tree",
+   "Deku Tree Queen Gohma Heart Container": "Deku Tree",
+   "Dodongos Cavern Map Chest": "Dodongo's Cavern",
+   "Dodongos Cavern Compass Chest": "Dodongo's Cavern",
+   "Dodongos Cavern Bomb Flower Platform Chest": "Dodongo's Cavern",
+   "Dodongos Cavern Bomb Bag Chest": "Dodongo's Cavern",
+   "Dodongos Cavern End Of Bridge Chest": "Dodongo's Cavern",
+   "Dodongos Cavern Boss Room Chest": "Dodongo's Cavern",
+   "Dodongos Cavern King Dodongo Heart Container": "Dodongo's Cavern",
+   "King Dodongo": "Dodongo's Cavern",
+   "Fire Temple Near Boss Chest": "Fire Temple",
+   "Fire Temple Flare Dancer Chest": "Fire Temple",
+   "Fire Temple Boss Key Chest": "Fire Temple",
+   "Fire Temple Big Lava Room Lower Open Door Chest": "Fire Temple",
+   "Fire Temple Big Lava Room Blocked Door Chest": "Fire Temple",
+   "Fire Temple Boulder Maze Shortcut Chest": "Fire Temple",
+   "Fire Temple Boulder Maze Lower Chest": "Fire Temple",
+   "Fire Temple Boulder Maze Side Room Chest": "Fire Temple",
+   "Fire Temple Map Chest": "Fire Temple",
+   "Fire Temple Boulder Maze Upper Chest": "Fire Temple",
+   "Fire Temple Scarecrow Chest": "Fire Temple",
+   "Fire Temple Compass Chest": "Fire Temple",
+   "Fire Temple Highest Goron Chest": "Fire Temple",
+   "Fire Temple Megaton Hammer Chest": "Fire Temple",
+   "Fire Temple Volvagia Heart Container": "Fire Temple",
+   "Volvagia": "Fire Temple",
+   "Forest Temple First Room Chest": "Forest Temple",
+   "Forest Temple First Stalfos Chest": "Forest Temple",
+   "Forest Temple Raised Island Courtyard Chest": "Forest Temple",
+   "Forest Temple Map Chest": "Forest Temple",
+   "Forest Temple Well Chest": "Forest Temple",
+   "Forest Temple Floormaster Chest": "Forest Temple",
+   "Forest Temple Eye Switch Chest": "Forest Temple",
+   "Forest Temple Boss Key Chest": "Forest Temple",
+   "Forest Temple Red Poe Chest": "Forest Temple",
+   "Forest Temple Bow Chest": "Forest Temple",
+   "Forest Temple Blue Poe Chest": "Forest Temple",
+   "Forest Temple Falling Ceiling Room Chest": "Forest Temple",
+   "Forest Temple Basement Chest": "Forest Temple",
+   "Forest Temple Phantom Ganon Heart Container": "Forest Temple",
+   "Phantom Ganon": "Forest Temple",
+   "Ganon's Castle Forest Trial Chest": "Ganon's Castle",
+   "Ganon's Castle Water Trial Left Chest": "Ganon's Castle",
+   "Ganon's Castle Water Trial Right Chest": "Ganon's Castle",
+   "Ganon's Castle Shadow Trial Front Chest": "Ganon's Castle",
+   "Ganon's Castle Shadow Trial Golden Gauntlets Chest": "Ganon's Castle",
+   "Ganon's Castle Spirit Trial Crystal Switch Chest": "Ganon's Castle",
+   "Ganon's Castle Spirit Trial Invisible Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial First Left Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial Second Left Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial Third Left Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial First Right Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial Second Right Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial Third Right Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial Invisible Enemies Chest": "Ganon's Castle",
+   "Ganon's Castle Light Trial Lullaby Chest": "Ganon's Castle",
+   "Ganon's Castle Tower Boss Key Chest": "Ganon's Tower",
+   "Gerudo Training Ground Lobby Left Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Lobby Right Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Stalfos Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Beamos Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Hidden Ceiling Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Maze Path First Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Maze Path Second Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Maze Path Third Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Maze Path Final Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Freestanding Key": "Gerudo Training Ground",
+   "Gerudo Training Ground Maze Right Side Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Maze Right Central Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Underwater Silver Rupee Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Hammer Room Clear Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Hammer Room Switch Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Eye Statue Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Near Scarecrow Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Before Heavy Block Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Heavy Block First Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Heavy Block Second Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Heavy Block Third Chest": "Gerudo Training Ground",
+   "Gerudo Training Ground Heavy Block Fourth Chest": "Gerudo Training Ground",
+   "Ice Cavern Map Chest": "Ice Cavern",
+   "Ice Cavern Compass Chest": "Ice Cavern",
+   "Ice Cavern Freestanding PoH": "Ice Cavern",
+   "Ice Cavern Iron Boots Chest": "Ice Cavern",
+   "Sheik in Ice Cavern": "Ice Cavern",
+   "Jabu Jabus Belly Boomerang Chest": "Jabu-Jabu's Belly",
+   "Jabu Jabus Belly Map Chest": "Jabu-Jabu's Belly",
+   "Jabu Jabus Belly Compass Chest": "Jabu-Jabu's Belly",
+   "Jabu Jabus Belly Barinade Heart Container": "Jabu-Jabu's Belly",
+   "Barinade": "Jabu-Jabu's Belly",
+   "Shadow Temple Map Chest": "Shadow Temple",
+   "Shadow Temple Hover Boots Chest": "Shadow Temple",
+   "Shadow Temple Compass Chest": "Shadow Temple",
+   "Shadow Temple Early Silver Rupee Chest": "Shadow Temple",
+   "Shadow Temple Invisible Blades Visible Chest": "Shadow Temple",
+   "Shadow Temple Invisible Blades Invisible Chest": "Shadow Temple",
+   "Shadow Temple Falling Spikes Lower Chest": "Shadow Temple",
+   "Shadow Temple Falling Spikes Upper Chest": "Shadow Temple",
+   "Shadow Temple Falling Spikes Switch Chest": "Shadow Temple",
+   "Shadow Temple Invisible Spikes Chest": "Shadow Temple",
+   "Shadow Temple Freestanding Key": "Shadow Temple",
+   "Shadow Temple Wind Hint Chest": "Shadow Temple",
+   "Shadow Temple After Wind Enemy Chest": "Shadow Temple",
+   "Shadow Temple After Wind Hidden Chest": "Shadow Temple",
+   "Shadow Temple Spike Walls Left Chest": "Shadow Temple",
+   "Shadow Temple Boss Key Chest": "Shadow Temple",
+   "Shadow Temple Invisible Floormaster Chest": "Shadow Temple",
+   "Shadow Temple Bongo Bongo Heart Container": "Shadow Temple",
+   "Bongo Bongo": "Shadow Temple",
+   "Spirit Temple Child Bridge Chest": "Spirit Temple",
+   "Spirit Temple Child Early Torches Chest": "Spirit Temple",
+   "Spirit Temple Child Climb North Chest": "Spirit Temple",
+   "Spirit Temple Child Climb East Chest": "Spirit Temple",
+   "Spirit Temple Compass Chest": "Spirit Temple",
+   "Spirit Temple Early Adult Right Chest": "Spirit Temple",
+   "Spirit Temple First Mirror Left Chest": "Spirit Temple",
+   "Spirit Temple First Mirror Right Chest": "Spirit Temple",
+   "Spirit Temple Map Chest": "Spirit Temple",
+   "Spirit Temple Sun Block Room Chest": "Spirit Temple",
+   "Spirit Temple Statue Room Hand Chest": "Spirit Temple",
+   "Spirit Temple Statue Room Northeast Chest": "Spirit Temple",
+   "Spirit Temple Silver Gauntlets Chest": "Spirit Temple",
+   "Spirit Temple Mirror Shield Chest": "Spirit Temple",
+   "Spirit Temple Near Four Armos Chest": "Spirit Temple",
+   "Spirit Temple Hallway Left Invisible Chest": "Spirit Temple",
+   "Spirit Temple Hallway Right Invisible Chest": "Spirit Temple",
+   "Spirit Temple Boss Key Chest": "Spirit Temple",
+   "Spirit Temple Topmost Chest": "Spirit Temple",
+   "Spirit Temple Twinrova Heart Container": "Spirit Temple",
+   "Twinrova": "Spirit Temple",
+   "Water Temple Map Chest": "Water Temple",
+   "Water Temple Cracked Wall Chest": "Water Temple",
+   "Water Temple Torches Chest": "Water Temple",
+   "Water Temple Boss Key Chest": "Water Temple",
+   "Water Temple Central Pillar Chest": "Water Temple",
+   "Water Temple Compass Chest": "Water Temple",
+   "Water Temple Central Bow Target Chest": "Water Temple",
+   "Water Temple Longshot Chest": "Water Temple",
+   "Water Temple River Chest": "Water Temple",
+   "Water Temple Dragon Chest": "Water Temple",
+   "Water Temple Morpha Heart Container": "Water Temple",
+   "Morpha": "Water Temple"
+  },
+  "unplaced": [
+   "Link's Pocket"
+  ],
+  "scenes": {
+   "0": "Deku Tree",
+   "1": "Dodongo's Cavern",
+   "2": "Jabu-Jabu's Belly",
+   "3": "Forest Temple",
+   "4": "Fire Temple",
+   "5": "Water Temple",
+   "6": "Spirit Temple",
+   "7": "Shadow Temple",
+   "8": "Bottom of the Well",
+   "9": "Ice Cavern",
+   "10": "Ganon's Tower",
+   "11": "Gerudo Training Ground",
+   "12": "Thieves' Hideout",
+   "13": "Ganon's Castle",
+   "14": "Ganon's Tower",
+   "15": "Ganon's Castle",
+   "16": "Market Treasure Chest Game",
+   "17": "Deku Tree",
+   "18": "Dodongo's Cavern",
+   "19": "Jabu-Jabu's Belly",
+   "20": "Forest Temple",
+   "21": "Fire Temple",
+   "22": "Water Temple",
+   "23": "Spirit Temple",
+   "24": "Shadow Temple",
+   "25": "Ganon's Tower",
+   "26": "Ganon's Tower",
+   "27": "Market Entrance",
+   "28": "Market Entrance",
+   "29": "Market Entrance",
+   "30": "Back Alley",
+   "31": "Back Alley",
+   "32": "Market",
+   "33": "Market",
+   "34": "Market",
+   "35": "Temple of Time Exterior",
+   "36": "Temple of Time Exterior",
+   "37": "Temple of Time Exterior",
+   "38": "KF Know It All House",
+   "39": "KF House of Twins",
+   "40": "KF Mido's House",
+   "41": "KF Saria's House",
+   "42": "Kak Carpenter Boss House",
+   "43": "Market Man in Green House",
+   "45": "KF Kokiri Shop",
+   "46": "GC Shop",
+   "47": "ZD Shop",
+   "48": "Kak Potion Shop Front",
+   "49": "Market Potion Shop",
+   "50": "Market Bombchu Shop",
+   "51": "Market Mask Shop",
+   "52": "KF Link's House",
+   "53": "Market Dog Lady House",
+   "54": "LLR Stables",
+   "55": "Kak Impas House",
+   "56": "LH Lab",
+   "57": "GV Carpenter Tent",
+   "58": "Graveyard Dampes House",
+   "63": "Graveyard Heart Piece Grave",
+   "64": "Graveyard Shield Grave",
+   "65": "Graveyard Composers Grave",
+   "67": "Temple of Time",
+   "69": "Castle Courtyard",
+   "70": "Castle Courtyard",
+   "73": "LH Fishing Hole",
+   "74": "Castle Courtyard",
+   "75": "Market Bombchu Bowling",
+   "77": "Market Guard House",
+   "78": "Kak Granny's Potion Shop",
+   "79": "Ganon's Tower",
+   "80": "Kak House of Skulltula",
+   "81": "Hyrule Field",
+   "82": "Kakariko Village",
+   "83": "Graveyard",
+   "84": "Zora's River",
+   "85": "Kokiri Forest",
+   "86": "Sacred Forest Meadow",
+   "87": "Lake Hylia",
+   "88": "Zora's Domain",
+   "89": "Zora's Fountain",
+   "90": "Gerudo Valley",
+   "91": "Lost Woods",
+   "92": "Desert Colossus",
+   "93": "Gerudo's Fortress",
+   "94": "Haunted Wasteland",
+   "95": "Hyrule Castle",
+   "96": "Death Mountain Trail",
+   "97": "Death Mountain Crater",
+   "98": "Goron City",
+   "99": "Lon Lon Ranch",
+   "100": "Hyrule Castle"
+  },
+  "jump_entrances": [
+   270,
+   497,
+   1111,
+   1146,
+   1270,
+   1380,
+   1384,
+   1408,
+   1524,
+   1536,
+   1540,
+   1544,
+   1548,
+   1552
+  ]
+ },
+ "drop_start_exits": []
+}

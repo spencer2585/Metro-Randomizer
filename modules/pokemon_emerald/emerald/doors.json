@@ -1,0 +1,7180 @@
+{
+ "format": 1,
+ "game": "Pokemon Emerald",
+ "doors": [
+  {
+   "name": "Oldale Town \u2192 Oldale Town House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_OLDALE_TOWN:0/MAP_OLDALE_TOWN_HOUSE1:0",
+    "region": "REGION_OLDALE_TOWN/MAIN",
+    "to": "REGION_OLDALE_TOWN_HOUSE1/MAIN",
+    "dest": [
+     2,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_OLDALE_TOWN_HOUSE1:0,1/MAP_OLDALE_TOWN:0",
+    "region": "REGION_OLDALE_TOWN_HOUSE1/MAIN",
+    "to": "REGION_OLDALE_TOWN/MAIN",
+    "dest": [
+     0,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      10,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Oldale Town",
+   "inside_place": "Oldale Town House 1"
+  },
+  {
+   "name": "Oldale Town \u2192 Oldale Town House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_OLDALE_TOWN:1/MAP_OLDALE_TOWN_HOUSE2:0",
+    "region": "REGION_OLDALE_TOWN/MAIN",
+    "to": "REGION_OLDALE_TOWN_HOUSE2/MAIN",
+    "dest": [
+     2,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_OLDALE_TOWN_HOUSE2:0,1/MAP_OLDALE_TOWN:1",
+    "region": "REGION_OLDALE_TOWN_HOUSE2/MAIN",
+    "to": "REGION_OLDALE_TOWN/MAIN",
+    "dest": [
+     0,
+     10,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      10,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Oldale Town",
+   "inside_place": "Oldale Town House 2"
+  },
+  {
+   "name": "Oldale Town \u2192 Oldale Town Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_OLDALE_TOWN:2/MAP_OLDALE_TOWN_POKEMON_CENTER_1F:0",
+    "region": "REGION_OLDALE_TOWN/MAIN",
+    "to": "REGION_OLDALE_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     2,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_OLDALE_TOWN_POKEMON_CENTER_1F:0,1/MAP_OLDALE_TOWN:2",
+    "region": "REGION_OLDALE_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_OLDALE_TOWN/MAIN",
+    "dest": [
+     0,
+     10,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      10,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Oldale Town",
+   "inside_place": "Oldale Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Oldale Town \u2192 Oldale Town Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_OLDALE_TOWN:3/MAP_OLDALE_TOWN_MART:0",
+    "region": "REGION_OLDALE_TOWN/MAIN",
+    "to": "REGION_OLDALE_TOWN_MART/MAIN",
+    "dest": [
+     2,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_OLDALE_TOWN_MART:0,1/MAP_OLDALE_TOWN:3",
+    "region": "REGION_OLDALE_TOWN_MART/MAIN",
+    "to": "REGION_OLDALE_TOWN/MAIN",
+    "dest": [
+     0,
+     10,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      10,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Oldale Town",
+   "inside_place": "Oldale Town Mart"
+  },
+  {
+   "name": "Petalburg City \u2192 Petalburg City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PETALBURG_CITY:0/MAP_PETALBURG_CITY_HOUSE1:0",
+    "region": "REGION_PETALBURG_CITY/MAIN",
+    "to": "REGION_PETALBURG_CITY_HOUSE1/MAIN",
+    "dest": [
+     8,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PETALBURG_CITY_HOUSE1:0,1/MAP_PETALBURG_CITY:0",
+    "region": "REGION_PETALBURG_CITY_HOUSE1/MAIN",
+    "to": "REGION_PETALBURG_CITY/MAIN",
+    "dest": [
+     0,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Petalburg City",
+   "inside_place": "Petalburg City House 1"
+  },
+  {
+   "name": "Petalburg City \u2192 Petalburg City Wallys House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PETALBURG_CITY:1/MAP_PETALBURG_CITY_WALLYS_HOUSE:0",
+    "region": "REGION_PETALBURG_CITY/MAIN",
+    "to": "REGION_PETALBURG_CITY_WALLYS_HOUSE/MAIN",
+    "dest": [
+     8,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PETALBURG_CITY_WALLYS_HOUSE:0,1/MAP_PETALBURG_CITY:1",
+    "region": "REGION_PETALBURG_CITY_WALLYS_HOUSE/MAIN",
+    "to": "REGION_PETALBURG_CITY/MAIN",
+    "dest": [
+     0,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Petalburg City",
+   "inside_place": "Petalburg City Wallys House"
+  },
+  {
+   "name": "Petalburg City \u2192 Petalburg City Gym",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PETALBURG_CITY:2/MAP_PETALBURG_CITY_GYM:0",
+    "region": "REGION_PETALBURG_CITY/MAIN",
+    "to": "REGION_PETALBURG_CITY_GYM/ROOM_1",
+    "dest": [
+     8,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PETALBURG_CITY_GYM:0,1/MAP_PETALBURG_CITY:2",
+    "region": "REGION_PETALBURG_CITY_GYM/ROOM_1",
+    "to": "REGION_PETALBURG_CITY/MAIN",
+    "dest": [
+     0,
+     0,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      0,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Petalburg City",
+   "inside_place": "Petalburg City Gym"
+  },
+  {
+   "name": "Petalburg City \u2192 Petalburg City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PETALBURG_CITY:3/MAP_PETALBURG_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_PETALBURG_CITY/MAIN",
+    "to": "REGION_PETALBURG_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     8,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PETALBURG_CITY_POKEMON_CENTER_1F:0,1/MAP_PETALBURG_CITY:3",
+    "region": "REGION_PETALBURG_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_PETALBURG_CITY/MAIN",
+    "dest": [
+     0,
+     0,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      0,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Petalburg City",
+   "inside_place": "Petalburg City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Petalburg City \u2192 Petalburg City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PETALBURG_CITY:4/MAP_PETALBURG_CITY_HOUSE2:0",
+    "region": "REGION_PETALBURG_CITY/MAIN",
+    "to": "REGION_PETALBURG_CITY_HOUSE2/MAIN",
+    "dest": [
+     8,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PETALBURG_CITY_HOUSE2:0,1/MAP_PETALBURG_CITY:4",
+    "region": "REGION_PETALBURG_CITY_HOUSE2/MAIN",
+    "to": "REGION_PETALBURG_CITY/MAIN",
+    "dest": [
+     0,
+     0,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      0,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Petalburg City",
+   "inside_place": "Petalburg City House 2"
+  },
+  {
+   "name": "Petalburg City \u2192 Petalburg City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PETALBURG_CITY:5/MAP_PETALBURG_CITY_MART:0",
+    "region": "REGION_PETALBURG_CITY/MAIN",
+    "to": "REGION_PETALBURG_CITY_MART/MAIN",
+    "dest": [
+     8,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PETALBURG_CITY_MART:0,1/MAP_PETALBURG_CITY:5",
+    "region": "REGION_PETALBURG_CITY_MART/MAIN",
+    "to": "REGION_PETALBURG_CITY/MAIN",
+    "dest": [
+     0,
+     0,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      0,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Petalburg City",
+   "inside_place": "Petalburg City Mart"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Gym",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:0/MAP_RUSTBORO_CITY_GYM:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_GYM/MAIN",
+    "dest": [
+     11,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_GYM:0,1/MAP_RUSTBORO_CITY:0",
+    "region": "REGION_RUSTBORO_CITY_GYM/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Gym"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Flat 1 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:1/MAP_RUSTBORO_CITY_FLAT1_1F:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_FLAT1_1F/MAIN",
+    "dest": [
+     11,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_FLAT1_1F:0,1/MAP_RUSTBORO_CITY:1",
+    "region": "REGION_RUSTBORO_CITY_FLAT1_1F/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Flat 1"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:2/MAP_RUSTBORO_CITY_MART:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_MART/MAIN",
+    "dest": [
+     11,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_MART:0,1/MAP_RUSTBORO_CITY:2",
+    "region": "REGION_RUSTBORO_CITY_MART/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Mart"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:3/MAP_RUSTBORO_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     11,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_POKEMON_CENTER_1F:0,1/MAP_RUSTBORO_CITY:3",
+    "region": "REGION_RUSTBORO_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Pok\u00e9mon School",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:4/MAP_RUSTBORO_CITY_POKEMON_SCHOOL:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_POKEMON_SCHOOL/MAIN",
+    "dest": [
+     11,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_POKEMON_SCHOOL:0,1/MAP_RUSTBORO_CITY:4",
+    "region": "REGION_RUSTBORO_CITY_POKEMON_SCHOOL/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Pok\u00e9mon School"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Devon Corp 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:5,6/MAP_RUSTBORO_CITY_DEVON_CORP_1F:0,1",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_DEVON_CORP_1F/MAIN",
+    "dest": [
+     11,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      11,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_DEVON_CORP_1F:0,1/MAP_RUSTBORO_CITY:5,6",
+    "region": "REGION_RUSTBORO_CITY_DEVON_CORP_1F/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      5
+     ],
+     [
+      0,
+      3,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Devon Corp"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:7/MAP_RUSTBORO_CITY_HOUSE1:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_HOUSE1/MAIN",
+    "dest": [
+     11,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      10,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_HOUSE1:0,1/MAP_RUSTBORO_CITY:7",
+    "region": "REGION_RUSTBORO_CITY_HOUSE1/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     7
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City House 1"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Cutters House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:8/MAP_RUSTBORO_CITY_CUTTERS_HOUSE:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_CUTTERS_HOUSE/MAIN",
+    "dest": [
+     11,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_CUTTERS_HOUSE:0,1/MAP_RUSTBORO_CITY:8",
+    "region": "REGION_RUSTBORO_CITY_CUTTERS_HOUSE/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     8
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Cutters House"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:9/MAP_RUSTBORO_CITY_HOUSE2:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_HOUSE2/MAIN",
+    "dest": [
+     11,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_HOUSE2:0,1/MAP_RUSTBORO_CITY:9",
+    "region": "REGION_RUSTBORO_CITY_HOUSE2/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     9
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City House 2"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City Flat 2 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:10/MAP_RUSTBORO_CITY_FLAT2_1F:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_FLAT2_1F/MAIN",
+    "dest": [
+     11,
+     13,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      13,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_FLAT2_1F:0,1/MAP_RUSTBORO_CITY:10",
+    "region": "REGION_RUSTBORO_CITY_FLAT2_1F/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     10
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      10
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City Flat 2"
+  },
+  {
+   "name": "Rustboro City \u2192 Rustboro City House 3",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_RUSTBORO_CITY:11/MAP_RUSTBORO_CITY_HOUSE3:0",
+    "region": "REGION_RUSTBORO_CITY/MAIN",
+    "to": "REGION_RUSTBORO_CITY_HOUSE3/MAIN",
+    "dest": [
+     11,
+     16,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      16,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTBORO_CITY_HOUSE3:0,1/MAP_RUSTBORO_CITY:11",
+    "region": "REGION_RUSTBORO_CITY_HOUSE3/MAIN",
+    "to": "REGION_RUSTBORO_CITY/MAIN",
+    "dest": [
+     0,
+     3,
+     11
+    ],
+    "dests": [
+     [
+      0,
+      3,
+      11
+     ]
+    ]
+   },
+   "outside_place": "Rustboro City",
+   "inside_place": "Rustboro City House 3"
+  },
+  {
+   "name": "Dewford Town \u2192 Dewford Town Hall",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_DEWFORD_TOWN:0/MAP_DEWFORD_TOWN_HALL:0",
+    "region": "REGION_DEWFORD_TOWN/MAIN",
+    "to": "REGION_DEWFORD_TOWN_HALL/MAIN",
+    "dest": [
+     3,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_DEWFORD_TOWN_HALL:0,1/MAP_DEWFORD_TOWN:0",
+    "region": "REGION_DEWFORD_TOWN_HALL/MAIN",
+    "to": "REGION_DEWFORD_TOWN/MAIN",
+    "dest": [
+     0,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      11,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Dewford Town",
+   "inside_place": "Dewford Town Hall"
+  },
+  {
+   "name": "Dewford Town \u2192 Dewford Town Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_DEWFORD_TOWN:1/MAP_DEWFORD_TOWN_POKEMON_CENTER_1F:0",
+    "region": "REGION_DEWFORD_TOWN/MAIN",
+    "to": "REGION_DEWFORD_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     3,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_DEWFORD_TOWN_POKEMON_CENTER_1F:0,1/MAP_DEWFORD_TOWN:1",
+    "region": "REGION_DEWFORD_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_DEWFORD_TOWN/MAIN",
+    "dest": [
+     0,
+     11,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      11,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Dewford Town",
+   "inside_place": "Dewford Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Dewford Town \u2192 Dewford Town Gym",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_DEWFORD_TOWN:2/MAP_DEWFORD_TOWN_GYM:0",
+    "region": "REGION_DEWFORD_TOWN/MAIN",
+    "to": "REGION_DEWFORD_TOWN_GYM/MAIN",
+    "dest": [
+     3,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_DEWFORD_TOWN_GYM:0,1/MAP_DEWFORD_TOWN:2",
+    "region": "REGION_DEWFORD_TOWN_GYM/MAIN",
+    "to": "REGION_DEWFORD_TOWN/MAIN",
+    "dest": [
+     0,
+     11,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      11,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Dewford Town",
+   "inside_place": "Dewford Town Gym"
+  },
+  {
+   "name": "Dewford Town \u2192 Dewford Town House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_DEWFORD_TOWN:3/MAP_DEWFORD_TOWN_HOUSE1:0",
+    "region": "REGION_DEWFORD_TOWN/MAIN",
+    "to": "REGION_DEWFORD_TOWN_HOUSE1/MAIN",
+    "dest": [
+     3,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_DEWFORD_TOWN_HOUSE1:0,1/MAP_DEWFORD_TOWN:3",
+    "region": "REGION_DEWFORD_TOWN_HOUSE1/MAIN",
+    "to": "REGION_DEWFORD_TOWN/MAIN",
+    "dest": [
+     0,
+     11,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      11,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Dewford Town",
+   "inside_place": "Dewford Town House 1"
+  },
+  {
+   "name": "Dewford Town \u2192 Dewford Town House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_DEWFORD_TOWN:4/MAP_DEWFORD_TOWN_HOUSE2:0",
+    "region": "REGION_DEWFORD_TOWN/MAIN",
+    "to": "REGION_DEWFORD_TOWN_HOUSE2/MAIN",
+    "dest": [
+     3,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_DEWFORD_TOWN_HOUSE2:0,1/MAP_DEWFORD_TOWN:4",
+    "region": "REGION_DEWFORD_TOWN_HOUSE2/MAIN",
+    "to": "REGION_DEWFORD_TOWN/MAIN",
+    "dest": [
+     0,
+     11,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      11,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Dewford Town",
+   "inside_place": "Dewford Town House 2"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:0/MAP_SLATEPORT_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     9,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_POKEMON_CENTER_1F:0,1/MAP_SLATEPORT_CITY:0",
+    "region": "REGION_SLATEPORT_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:1/MAP_SLATEPORT_CITY_MART:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_MART/MAIN",
+    "dest": [
+     9,
+     13,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      13,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_MART:0,1/MAP_SLATEPORT_CITY:1",
+    "region": "REGION_SLATEPORT_CITY_MART/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Mart"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Sterns Shipyard 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:2/MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_STERNS_SHIPYARD_1F/MAIN",
+    "dest": [
+     9,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F:0,1/MAP_SLATEPORT_CITY:2",
+    "region": "REGION_SLATEPORT_CITY_STERNS_SHIPYARD_1F/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Sterns Shipyard"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Battle Tent Lobby",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:3/MAP_SLATEPORT_CITY_BATTLE_TENT_LOBBY:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_BATTLE_TENT_LOBBY/MAIN",
+    "dest": [
+     9,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_BATTLE_TENT_LOBBY:0,1/MAP_SLATEPORT_CITY:3",
+    "region": "REGION_SLATEPORT_CITY_BATTLE_TENT_LOBBY/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Battle Tent"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Pok\u00e9mon Fan Club",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:4/MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_POKEMON_FAN_CLUB/MAIN",
+    "dest": [
+     9,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB:0,1/MAP_SLATEPORT_CITY:4",
+    "region": "REGION_SLATEPORT_CITY_POKEMON_FAN_CLUB/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Pok\u00e9mon Fan Club"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Oceanic Museum 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:5,7/MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F:0,1",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_OCEANIC_MUSEUM_1F/MAIN",
+    "dest": [
+     9,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      7,
+      0
+     ],
+     [
+      9,
+      7,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F:0,1/MAP_SLATEPORT_CITY:5,7",
+    "region": "REGION_SLATEPORT_CITY_OCEANIC_MUSEUM_1F/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      5
+     ],
+     [
+      0,
+      1,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Oceanic Museum"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Name Raters House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:6/MAP_SLATEPORT_CITY_NAME_RATERS_HOUSE:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_NAME_RATERS_HOUSE/MAIN",
+    "dest": [
+     9,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_NAME_RATERS_HOUSE:0,1/MAP_SLATEPORT_CITY:6",
+    "region": "REGION_SLATEPORT_CITY_NAME_RATERS_HOUSE/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Name Raters House"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Harbor (8)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:8/MAP_SLATEPORT_CITY_HARBOR:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_HARBOR/MAIN",
+    "dest": [
+     9,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_HARBOR:0,1/MAP_SLATEPORT_CITY:8",
+    "region": "REGION_SLATEPORT_CITY_HARBOR/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     8
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Harbor"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City Harbor (9)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:9/MAP_SLATEPORT_CITY_HARBOR:2",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_HARBOR/MAIN",
+    "dest": [
+     9,
+     9,
+     2
+    ],
+    "dests": [
+     [
+      9,
+      9,
+      2
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_HARBOR:2,3/MAP_SLATEPORT_CITY:9",
+    "region": "REGION_SLATEPORT_CITY_HARBOR/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     9
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City Harbor"
+  },
+  {
+   "name": "Slateport City \u2192 Slateport City House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SLATEPORT_CITY:10/MAP_SLATEPORT_CITY_HOUSE:0",
+    "region": "REGION_SLATEPORT_CITY/MAIN",
+    "to": "REGION_SLATEPORT_CITY_HOUSE/MAIN",
+    "dest": [
+     9,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      10,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SLATEPORT_CITY_HOUSE:0,1/MAP_SLATEPORT_CITY:10",
+    "region": "REGION_SLATEPORT_CITY_HOUSE/MAIN",
+    "to": "REGION_SLATEPORT_CITY/MAIN",
+    "dest": [
+     0,
+     1,
+     10
+    ],
+    "dests": [
+     [
+      0,
+      1,
+      10
+     ]
+    ]
+   },
+   "outside_place": "Slateport City",
+   "inside_place": "Slateport City House"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City Gym",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:0/MAP_MAUVILLE_CITY_GYM:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_GYM/MAIN",
+    "dest": [
+     10,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_GYM:0,1/MAP_MAUVILLE_CITY:0",
+    "region": "REGION_MAUVILLE_CITY_GYM/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City Gym"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:1/MAP_MAUVILLE_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     10,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_POKEMON_CENTER_1F:0,1/MAP_MAUVILLE_CITY:1",
+    "region": "REGION_MAUVILLE_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City Bike Shop",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:2/MAP_MAUVILLE_CITY_BIKE_SHOP:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_BIKE_SHOP/MAIN",
+    "dest": [
+     10,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_BIKE_SHOP:0,1/MAP_MAUVILLE_CITY:2",
+    "region": "REGION_MAUVILLE_CITY_BIKE_SHOP/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City Bike Shop"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:3/MAP_MAUVILLE_CITY_MART:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_MART/MAIN",
+    "dest": [
+     10,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_MART:0,1/MAP_MAUVILLE_CITY:3",
+    "region": "REGION_MAUVILLE_CITY_MART/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City Mart"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:4/MAP_MAUVILLE_CITY_HOUSE1:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_HOUSE1/MAIN",
+    "dest": [
+     10,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_HOUSE1:0,1/MAP_MAUVILLE_CITY:4",
+    "region": "REGION_MAUVILLE_CITY_HOUSE1/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City House 1"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City Game Corner",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:5/MAP_MAUVILLE_CITY_GAME_CORNER:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_GAME_CORNER/MAIN",
+    "dest": [
+     10,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_GAME_CORNER:0,1/MAP_MAUVILLE_CITY:5",
+    "region": "REGION_MAUVILLE_CITY_GAME_CORNER/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City Game Corner"
+  },
+  {
+   "name": "Mauville City \u2192 Mauville City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MAUVILLE_CITY:6/MAP_MAUVILLE_CITY_HOUSE2:0",
+    "region": "REGION_MAUVILLE_CITY/MAIN",
+    "to": "REGION_MAUVILLE_CITY_HOUSE2/MAIN",
+    "dest": [
+     10,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAUVILLE_CITY_HOUSE2:0,1/MAP_MAUVILLE_CITY:6",
+    "region": "REGION_MAUVILLE_CITY_HOUSE2/MAIN",
+    "to": "REGION_MAUVILLE_CITY/MAIN",
+    "dest": [
+     0,
+     2,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      2,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Mauville City",
+   "inside_place": "Mauville City House 2"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Verdanturf Town Battle Tent Lobby",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:0/MAP_VERDANTURF_TOWN_BATTLE_TENT_LOBBY:0",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_VERDANTURF_TOWN_BATTLE_TENT_LOBBY/MAIN",
+    "dest": [
+     6,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VERDANTURF_TOWN_BATTLE_TENT_LOBBY:0,1/MAP_VERDANTURF_TOWN:0",
+    "region": "REGION_VERDANTURF_TOWN_BATTLE_TENT_LOBBY/MAIN",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Verdanturf Town Battle Tent"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Verdanturf Town Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:1/MAP_VERDANTURF_TOWN_MART:0",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_VERDANTURF_TOWN_MART/MAIN",
+    "dest": [
+     6,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VERDANTURF_TOWN_MART:0,1/MAP_VERDANTURF_TOWN:1",
+    "region": "REGION_VERDANTURF_TOWN_MART/MAIN",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Verdanturf Town Mart"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Verdanturf Town Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:2/MAP_VERDANTURF_TOWN_POKEMON_CENTER_1F:0",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_VERDANTURF_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     6,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VERDANTURF_TOWN_POKEMON_CENTER_1F:0,1/MAP_VERDANTURF_TOWN:2",
+    "region": "REGION_VERDANTURF_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Verdanturf Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Verdanturf Town Wandas House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:3/MAP_VERDANTURF_TOWN_WANDAS_HOUSE:0",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_VERDANTURF_TOWN_WANDAS_HOUSE/MAIN",
+    "dest": [
+     6,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VERDANTURF_TOWN_WANDAS_HOUSE:0,1/MAP_VERDANTURF_TOWN:3",
+    "region": "REGION_VERDANTURF_TOWN_WANDAS_HOUSE/MAIN",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Verdanturf Town Wandas House"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Rusturf Tunnel",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:4/MAP_RUSTURF_TUNNEL:1",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_RUSTURF_TUNNEL/EAST",
+    "dest": [
+     24,
+     4,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      4,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTURF_TUNNEL:1/MAP_VERDANTURF_TOWN:4",
+    "region": "REGION_RUSTURF_TUNNEL/EAST",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Rusturf Tunnel"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Verdanturf Town Friendship Raters House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:5/MAP_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE:0",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE/MAIN",
+    "dest": [
+     6,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE:0,1/MAP_VERDANTURF_TOWN:5",
+    "region": "REGION_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE/MAIN",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Verdanturf Town Friendship Raters House"
+  },
+  {
+   "name": "Verdanturf Town \u2192 Verdanturf Town House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_VERDANTURF_TOWN:6/MAP_VERDANTURF_TOWN_HOUSE:0",
+    "region": "REGION_VERDANTURF_TOWN/MAIN",
+    "to": "REGION_VERDANTURF_TOWN_HOUSE/MAIN",
+    "dest": [
+     6,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VERDANTURF_TOWN_HOUSE:0,1/MAP_VERDANTURF_TOWN:6",
+    "region": "REGION_VERDANTURF_TOWN_HOUSE/MAIN",
+    "to": "REGION_VERDANTURF_TOWN/MAIN",
+    "dest": [
+     0,
+     14,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      14,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Verdanturf Town",
+   "inside_place": "Verdanturf Town House"
+  },
+  {
+   "name": "Fallarbor Town \u2192 Fallarbor Town Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FALLARBOR_TOWN:0/MAP_FALLARBOR_TOWN_MART:0",
+    "region": "REGION_FALLARBOR_TOWN/MAIN",
+    "to": "REGION_FALLARBOR_TOWN_MART/MAIN",
+    "dest": [
+     5,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FALLARBOR_TOWN_MART:0,1/MAP_FALLARBOR_TOWN:0",
+    "region": "REGION_FALLARBOR_TOWN_MART/MAIN",
+    "to": "REGION_FALLARBOR_TOWN/MAIN",
+    "dest": [
+     0,
+     13,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      13,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Fallarbor Town",
+   "inside_place": "Fallarbor Town Mart"
+  },
+  {
+   "name": "Fallarbor Town \u2192 Fallarbor Town Battle Tent Lobby",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FALLARBOR_TOWN:1/MAP_FALLARBOR_TOWN_BATTLE_TENT_LOBBY:0",
+    "region": "REGION_FALLARBOR_TOWN/MAIN",
+    "to": "REGION_FALLARBOR_TOWN_BATTLE_TENT_LOBBY/MAIN",
+    "dest": [
+     5,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FALLARBOR_TOWN_BATTLE_TENT_LOBBY:0,1/MAP_FALLARBOR_TOWN:1",
+    "region": "REGION_FALLARBOR_TOWN_BATTLE_TENT_LOBBY/MAIN",
+    "to": "REGION_FALLARBOR_TOWN/MAIN",
+    "dest": [
+     0,
+     13,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      13,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Fallarbor Town",
+   "inside_place": "Fallarbor Town Battle Tent"
+  },
+  {
+   "name": "Fallarbor Town \u2192 Fallarbor Town Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FALLARBOR_TOWN:2/MAP_FALLARBOR_TOWN_POKEMON_CENTER_1F:0",
+    "region": "REGION_FALLARBOR_TOWN/MAIN",
+    "to": "REGION_FALLARBOR_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     5,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FALLARBOR_TOWN_POKEMON_CENTER_1F:0,1/MAP_FALLARBOR_TOWN:2",
+    "region": "REGION_FALLARBOR_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_FALLARBOR_TOWN/MAIN",
+    "dest": [
+     0,
+     13,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      13,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Fallarbor Town",
+   "inside_place": "Fallarbor Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Fallarbor Town \u2192 Fallarbor Town Cozmos House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FALLARBOR_TOWN:3/MAP_FALLARBOR_TOWN_COZMOS_HOUSE:0",
+    "region": "REGION_FALLARBOR_TOWN/MAIN",
+    "to": "REGION_FALLARBOR_TOWN_COZMOS_HOUSE/MAIN",
+    "dest": [
+     5,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FALLARBOR_TOWN_COZMOS_HOUSE:0,1/MAP_FALLARBOR_TOWN:3",
+    "region": "REGION_FALLARBOR_TOWN_COZMOS_HOUSE/MAIN",
+    "to": "REGION_FALLARBOR_TOWN/MAIN",
+    "dest": [
+     0,
+     13,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      13,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Fallarbor Town",
+   "inside_place": "Fallarbor Town Cozmos House"
+  },
+  {
+   "name": "Fallarbor Town \u2192 Fallarbor Town Move Relearners House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FALLARBOR_TOWN:4/MAP_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE:0",
+    "region": "REGION_FALLARBOR_TOWN/MAIN",
+    "to": "REGION_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE/MAIN",
+    "dest": [
+     5,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE:0,1/MAP_FALLARBOR_TOWN:4",
+    "region": "REGION_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE/MAIN",
+    "to": "REGION_FALLARBOR_TOWN/MAIN",
+    "dest": [
+     0,
+     13,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      13,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Fallarbor Town",
+   "inside_place": "Fallarbor Town Move Relearners House"
+  },
+  {
+   "name": "Lavaridge Town \u2192 Lavaridge Town Herb Shop",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LAVARIDGE_TOWN:0/MAP_LAVARIDGE_TOWN_HERB_SHOP:0",
+    "region": "REGION_LAVARIDGE_TOWN/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN_HERB_SHOP/MAIN",
+    "dest": [
+     4,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LAVARIDGE_TOWN_HERB_SHOP:0,1/MAP_LAVARIDGE_TOWN:0",
+    "region": "REGION_LAVARIDGE_TOWN_HERB_SHOP/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN/MAIN",
+    "dest": [
+     0,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      12,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Lavaridge Town",
+   "inside_place": "Lavaridge Town Herb Shop"
+  },
+  {
+   "name": "Lavaridge Town \u2192 Lavaridge Town Gym 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LAVARIDGE_TOWN:1/MAP_LAVARIDGE_TOWN_GYM_1F:0",
+    "region": "REGION_LAVARIDGE_TOWN/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN_GYM_1F/ENTRANCE",
+    "dest": [
+     4,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LAVARIDGE_TOWN_GYM_1F:0,1/MAP_LAVARIDGE_TOWN:1",
+    "region": "REGION_LAVARIDGE_TOWN_GYM_1F/ENTRANCE",
+    "to": "REGION_LAVARIDGE_TOWN/MAIN",
+    "dest": [
+     0,
+     12,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      12,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Lavaridge Town",
+   "inside_place": "Lavaridge Town Gym"
+  },
+  {
+   "name": "Lavaridge Town \u2192 Lavaridge Town Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LAVARIDGE_TOWN:2/MAP_LAVARIDGE_TOWN_MART:0",
+    "region": "REGION_LAVARIDGE_TOWN/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN_MART/MAIN",
+    "dest": [
+     4,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LAVARIDGE_TOWN_MART:0,1/MAP_LAVARIDGE_TOWN:2",
+    "region": "REGION_LAVARIDGE_TOWN_MART/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN/MAIN",
+    "dest": [
+     0,
+     12,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      12,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Lavaridge Town",
+   "inside_place": "Lavaridge Town Mart"
+  },
+  {
+   "name": "Lavaridge Town \u2192 Lavaridge Town Pok\u00e9mon Center 1F (3)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LAVARIDGE_TOWN:3/MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F:0",
+    "region": "REGION_LAVARIDGE_TOWN/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     4,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F:0,1/MAP_LAVARIDGE_TOWN:3",
+    "region": "REGION_LAVARIDGE_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN/MAIN",
+    "dest": [
+     0,
+     12,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      12,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Lavaridge Town",
+   "inside_place": "Lavaridge Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Lavaridge Town \u2192 Lavaridge Town House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LAVARIDGE_TOWN:4/MAP_LAVARIDGE_TOWN_HOUSE:0",
+    "region": "REGION_LAVARIDGE_TOWN/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN_HOUSE/MAIN",
+    "dest": [
+     4,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LAVARIDGE_TOWN_HOUSE:0,1/MAP_LAVARIDGE_TOWN:4",
+    "region": "REGION_LAVARIDGE_TOWN_HOUSE/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN/MAIN",
+    "dest": [
+     0,
+     12,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      12,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Lavaridge Town",
+   "inside_place": "Lavaridge Town House"
+  },
+  {
+   "name": "Lavaridge Town \u2192 Lavaridge Town Pok\u00e9mon Center 1F (5)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LAVARIDGE_TOWN:5/MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F:3",
+    "region": "REGION_LAVARIDGE_TOWN/SPRINGS",
+    "to": "REGION_LAVARIDGE_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     4,
+     5,
+     3
+    ],
+    "dests": [
+     [
+      4,
+      5,
+      3
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F:3/MAP_LAVARIDGE_TOWN:5",
+    "region": "REGION_LAVARIDGE_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_LAVARIDGE_TOWN/SPRINGS",
+    "dest": [
+     0,
+     12,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      12,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Lavaridge Town",
+   "inside_place": "Lavaridge Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:0/MAP_FORTREE_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     12,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_POKEMON_CENTER_1F:0,1/MAP_FORTREE_CITY:0",
+    "region": "REGION_FORTREE_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:1/MAP_FORTREE_CITY_HOUSE1:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_HOUSE1/MAIN",
+    "dest": [
+     12,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_HOUSE1:0,1/MAP_FORTREE_CITY:1",
+    "region": "REGION_FORTREE_CITY_HOUSE1/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City House 1"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:3/MAP_FORTREE_CITY_MART:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_MART/MAIN",
+    "dest": [
+     12,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_MART:0,1/MAP_FORTREE_CITY:3",
+    "region": "REGION_FORTREE_CITY_MART/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City Mart"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:4/MAP_FORTREE_CITY_HOUSE2:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_HOUSE2/MAIN",
+    "dest": [
+     12,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_HOUSE2:0,1/MAP_FORTREE_CITY:4",
+    "region": "REGION_FORTREE_CITY_HOUSE2/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City House 2"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City House 3",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:5/MAP_FORTREE_CITY_HOUSE3:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_HOUSE3/MAIN",
+    "dest": [
+     12,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_HOUSE3:0,1/MAP_FORTREE_CITY:5",
+    "region": "REGION_FORTREE_CITY_HOUSE3/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City House 3"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City House 4",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:6/MAP_FORTREE_CITY_HOUSE4:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_HOUSE4/MAIN",
+    "dest": [
+     12,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_HOUSE4:0,1/MAP_FORTREE_CITY:6",
+    "region": "REGION_FORTREE_CITY_HOUSE4/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City House 4"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City House 5",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:7/MAP_FORTREE_CITY_HOUSE5:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_HOUSE5/MAIN",
+    "dest": [
+     12,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_HOUSE5:0,1/MAP_FORTREE_CITY:7",
+    "region": "REGION_FORTREE_CITY_HOUSE5/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     7
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City House 5"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City Decoration Shop",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:8/MAP_FORTREE_CITY_DECORATION_SHOP:0",
+    "region": "REGION_FORTREE_CITY/MAIN",
+    "to": "REGION_FORTREE_CITY_DECORATION_SHOP/MAIN",
+    "dest": [
+     12,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_DECORATION_SHOP:0,1/MAP_FORTREE_CITY:8",
+    "region": "REGION_FORTREE_CITY_DECORATION_SHOP/MAIN",
+    "to": "REGION_FORTREE_CITY/MAIN",
+    "dest": [
+     0,
+     4,
+     8
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City Decoration Shop"
+  },
+  {
+   "name": "Fortree City \u2192 Fortree City Gym",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_FORTREE_CITY:2/MAP_FORTREE_CITY_GYM:0",
+    "region": "REGION_FORTREE_CITY/BEFORE_GYM",
+    "to": "REGION_FORTREE_CITY_GYM/MAIN",
+    "dest": [
+     12,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FORTREE_CITY_GYM:0,1/MAP_FORTREE_CITY:2",
+    "region": "REGION_FORTREE_CITY_GYM/MAIN",
+    "to": "REGION_FORTREE_CITY/BEFORE_GYM",
+    "dest": [
+     0,
+     4,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      4,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Fortree City",
+   "inside_place": "Fortree City Gym"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Department Store 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:0/MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_DEPARTMENT_STORE_1F/MAIN",
+    "dest": [
+     13,
+     16,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      16,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F:0,1/MAP_LILYCOVE_CITY:0",
+    "region": "REGION_LILYCOVE_CITY_DEPARTMENT_STORE_1F/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Department Store"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Cove Lily Motel 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:1/MAP_LILYCOVE_CITY_COVE_LILY_MOTEL_1F:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_COVE_LILY_MOTEL_1F/MAIN",
+    "dest": [
+     13,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_COVE_LILY_MOTEL_1F:0,1/MAP_LILYCOVE_CITY:1",
+    "region": "REGION_LILYCOVE_CITY_COVE_LILY_MOTEL_1F/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Cove Lily Motel"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:2/MAP_LILYCOVE_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     13,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_POKEMON_CENTER_1F:0,1/MAP_LILYCOVE_CITY:2",
+    "region": "REGION_LILYCOVE_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Lilycove Museum 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:3,13/MAP_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F:0,1",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F/MAIN",
+    "dest": [
+     13,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      2,
+      0
+     ],
+     [
+      13,
+      2,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F:0,1/MAP_LILYCOVE_CITY:3,13",
+    "region": "REGION_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      3
+     ],
+     [
+      0,
+      5,
+      13
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Lilycove Museum"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Contest Lobby",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:4/MAP_LILYCOVE_CITY_CONTEST_LOBBY:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_CONTEST_LOBBY/MAIN",
+    "dest": [
+     13,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_CONTEST_LOBBY:0,1/MAP_LILYCOVE_CITY:4",
+    "region": "REGION_LILYCOVE_CITY_CONTEST_LOBBY/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Contest"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Pok\u00e9mon Trainer Fan Club",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:5/MAP_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB:1",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB/MAIN",
+    "dest": [
+     13,
+     9,
+     1
+    ],
+    "dests": [
+     [
+      13,
+      9,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB:0,1/MAP_LILYCOVE_CITY:5",
+    "region": "REGION_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Pok\u00e9mon Trainer Fan Club"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Move Deleters House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:7/MAP_LILYCOVE_CITY_MOVE_DELETERS_HOUSE:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_MOVE_DELETERS_HOUSE/MAIN",
+    "dest": [
+     13,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_MOVE_DELETERS_HOUSE:0,1/MAP_LILYCOVE_CITY:7",
+    "region": "REGION_LILYCOVE_CITY_MOVE_DELETERS_HOUSE/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     7
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Move Deleters House"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:8/MAP_LILYCOVE_CITY_HOUSE1:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_HOUSE1/MAIN",
+    "dest": [
+     13,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_HOUSE1:0,1/MAP_LILYCOVE_CITY:8",
+    "region": "REGION_LILYCOVE_CITY_HOUSE1/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     8
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City House 1"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:9/MAP_LILYCOVE_CITY_HOUSE2:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_HOUSE2/MAIN",
+    "dest": [
+     13,
+     13,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      13,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_HOUSE2:0,1/MAP_LILYCOVE_CITY:9",
+    "region": "REGION_LILYCOVE_CITY_HOUSE2/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     9
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City House 2"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City House 3",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:10/MAP_LILYCOVE_CITY_HOUSE3:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_HOUSE3/MAIN",
+    "dest": [
+     13,
+     14,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      14,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_HOUSE3:0,1/MAP_LILYCOVE_CITY:10",
+    "region": "REGION_LILYCOVE_CITY_HOUSE3/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     10
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      10
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City House 3"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City House 4",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:11/MAP_LILYCOVE_CITY_HOUSE4:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_HOUSE4/MAIN",
+    "dest": [
+     13,
+     15,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      15,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_HOUSE4:0,1/MAP_LILYCOVE_CITY:11",
+    "region": "REGION_LILYCOVE_CITY_HOUSE4/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     11
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      11
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City House 4"
+  },
+  {
+   "name": "Lilycove City \u2192 Lilycove City Harbor",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:12/MAP_LILYCOVE_CITY_HARBOR:0",
+    "region": "REGION_LILYCOVE_CITY/MAIN",
+    "to": "REGION_LILYCOVE_CITY_HARBOR/MAIN",
+    "dest": [
+     13,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      10,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_LILYCOVE_CITY_HARBOR:0,1/MAP_LILYCOVE_CITY:12",
+    "region": "REGION_LILYCOVE_CITY_HARBOR/MAIN",
+    "to": "REGION_LILYCOVE_CITY/MAIN",
+    "dest": [
+     0,
+     5,
+     12
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      12
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Lilycove City Harbor"
+  },
+  {
+   "name": "Lilycove City \u2192 Aqua Hideout 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_LILYCOVE_CITY:6/MAP_AQUA_HIDEOUT_1F:0",
+    "region": "REGION_LILYCOVE_CITY/SEA",
+    "to": "REGION_AQUA_HIDEOUT_1F/WATER",
+    "dest": [
+     24,
+     23,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      23,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_AQUA_HIDEOUT_1F:0,1/MAP_LILYCOVE_CITY:6",
+    "region": "REGION_AQUA_HIDEOUT_1F/WATER",
+    "to": "REGION_LILYCOVE_CITY/SEA",
+    "dest": [
+     0,
+     5,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      5,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Lilycove City",
+   "inside_place": "Aqua Hideout"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:0/MAP_MOSSDEEP_CITY_HOUSE1:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_HOUSE1/MAIN",
+    "dest": [
+     14,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_HOUSE1:0,1/MAP_MOSSDEEP_CITY:0",
+    "region": "REGION_MOSSDEEP_CITY_HOUSE1/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City House 1"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City Gym",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:1/MAP_MOSSDEEP_CITY_GYM:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_GYM/ROOM_1",
+    "dest": [
+     14,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_GYM:0,1/MAP_MOSSDEEP_CITY:1",
+    "region": "REGION_MOSSDEEP_CITY_GYM/ROOM_1",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City Gym"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:2/MAP_MOSSDEEP_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     14,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_POKEMON_CENTER_1F:0,1/MAP_MOSSDEEP_CITY:2",
+    "region": "REGION_MOSSDEEP_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:3/MAP_MOSSDEEP_CITY_HOUSE2:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_HOUSE2/MAIN",
+    "dest": [
+     14,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_HOUSE2:0,1/MAP_MOSSDEEP_CITY:3",
+    "region": "REGION_MOSSDEEP_CITY_HOUSE2/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City House 2"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:4/MAP_MOSSDEEP_CITY_MART:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_MART/MAIN",
+    "dest": [
+     14,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_MART:0,1/MAP_MOSSDEEP_CITY:4",
+    "region": "REGION_MOSSDEEP_CITY_MART/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City Mart"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City House 3",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:5/MAP_MOSSDEEP_CITY_HOUSE3:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_HOUSE3/MAIN",
+    "dest": [
+     14,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_HOUSE3:0,1/MAP_MOSSDEEP_CITY:5",
+    "region": "REGION_MOSSDEEP_CITY_HOUSE3/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City House 3"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City Stevens House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:6/MAP_MOSSDEEP_CITY_STEVENS_HOUSE:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_STEVENS_HOUSE/MAIN",
+    "dest": [
+     14,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_STEVENS_HOUSE:0,1/MAP_MOSSDEEP_CITY:6",
+    "region": "REGION_MOSSDEEP_CITY_STEVENS_HOUSE/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City Stevens House"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City House 4",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:7/MAP_MOSSDEEP_CITY_HOUSE4:1",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_HOUSE4/MAIN",
+    "dest": [
+     14,
+     8,
+     1
+    ],
+    "dests": [
+     [
+      14,
+      8,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_HOUSE4:0,1/MAP_MOSSDEEP_CITY:7",
+    "region": "REGION_MOSSDEEP_CITY_HOUSE4/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     7
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City House 4"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City Space Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:8/MAP_MOSSDEEP_CITY_SPACE_CENTER_1F:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_SPACE_CENTER_1F/MAIN",
+    "dest": [
+     14,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_SPACE_CENTER_1F:0,1/MAP_MOSSDEEP_CITY:8",
+    "region": "REGION_MOSSDEEP_CITY_SPACE_CENTER_1F/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     8
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City Space Center"
+  },
+  {
+   "name": "Mossdeep City \u2192 Mossdeep City Game Corner 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MOSSDEEP_CITY:9/MAP_MOSSDEEP_CITY_GAME_CORNER_1F:0",
+    "region": "REGION_MOSSDEEP_CITY/MAIN",
+    "to": "REGION_MOSSDEEP_CITY_GAME_CORNER_1F/MAIN",
+    "dest": [
+     14,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MOSSDEEP_CITY_GAME_CORNER_1F:0,1/MAP_MOSSDEEP_CITY:9",
+    "region": "REGION_MOSSDEEP_CITY_GAME_CORNER_1F/MAIN",
+    "to": "REGION_MOSSDEEP_CITY/MAIN",
+    "dest": [
+     0,
+     6,
+     9
+    ],
+    "dests": [
+     [
+      0,
+      6,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Mossdeep City",
+   "inside_place": "Mossdeep City Game Corner"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:0/MAP_SOOTOPOLIS_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_SOOTOPOLIS_CITY/EAST",
+    "to": "REGION_SOOTOPOLIS_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     15,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_POKEMON_CENTER_1F:0,1/MAP_SOOTOPOLIS_CITY:0",
+    "region": "REGION_SOOTOPOLIS_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/EAST",
+    "dest": [
+     0,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:5/MAP_SOOTOPOLIS_CITY_HOUSE2:0",
+    "region": "REGION_SOOTOPOLIS_CITY/EAST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE2/MAIN",
+    "dest": [
+     15,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE2:0,1/MAP_SOOTOPOLIS_CITY:5",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE2/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/EAST",
+    "dest": [
+     0,
+     7,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 2"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 4",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:7/MAP_SOOTOPOLIS_CITY_HOUSE4:0",
+    "region": "REGION_SOOTOPOLIS_CITY/EAST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE4/MAIN",
+    "dest": [
+     15,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE4:0,1/MAP_SOOTOPOLIS_CITY:7",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE4/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/EAST",
+    "dest": [
+     0,
+     7,
+     7
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 4"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 6",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:9/MAP_SOOTOPOLIS_CITY_HOUSE6:0",
+    "region": "REGION_SOOTOPOLIS_CITY/EAST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE6/MAIN",
+    "dest": [
+     15,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      10,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE6:0,1/MAP_SOOTOPOLIS_CITY:9",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE6/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/EAST",
+    "dest": [
+     0,
+     7,
+     9
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 6"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City Lotad And Seedot House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:11/MAP_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE:0",
+    "region": "REGION_SOOTOPOLIS_CITY/EAST",
+    "to": "REGION_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE/MAIN",
+    "dest": [
+     15,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE:0,1/MAP_SOOTOPOLIS_CITY:11",
+    "region": "REGION_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/EAST",
+    "dest": [
+     0,
+     7,
+     11
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      11
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City Lotad And Seedot House"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City Mystery Events House 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:12/MAP_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F:0",
+    "region": "REGION_SOOTOPOLIS_CITY/EAST",
+    "to": "REGION_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F/MAIN",
+    "dest": [
+     15,
+     13,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      13,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F:0,1/MAP_SOOTOPOLIS_CITY:12",
+    "region": "REGION_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/EAST",
+    "dest": [
+     0,
+     7,
+     12
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      12
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City Mystery Events House"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City Mart",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:1/MAP_SOOTOPOLIS_CITY_MART:0",
+    "region": "REGION_SOOTOPOLIS_CITY/WEST",
+    "to": "REGION_SOOTOPOLIS_CITY_MART/MAIN",
+    "dest": [
+     15,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_MART:0,1/MAP_SOOTOPOLIS_CITY:1",
+    "region": "REGION_SOOTOPOLIS_CITY_MART/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/WEST",
+    "dest": [
+     0,
+     7,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City Mart"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 3",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:6/MAP_SOOTOPOLIS_CITY_HOUSE3:0",
+    "region": "REGION_SOOTOPOLIS_CITY/WEST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE3/MAIN",
+    "dest": [
+     15,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE3:0,1/MAP_SOOTOPOLIS_CITY:6",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE3/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/WEST",
+    "dest": [
+     0,
+     7,
+     6
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 3"
+  },
+  {
+   "name": "Sootopolis City \u2192 Cave Of Origin Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:3/MAP_CAVE_OF_ORIGIN_ENTRANCE:0",
+    "region": "REGION_SOOTOPOLIS_CITY/WEST",
+    "to": "REGION_CAVE_OF_ORIGIN_ENTRANCE/MAIN",
+    "dest": [
+     24,
+     37,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      37,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_CAVE_OF_ORIGIN_ENTRANCE:0/MAP_SOOTOPOLIS_CITY:3",
+    "region": "REGION_CAVE_OF_ORIGIN_ENTRANCE/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/WEST",
+    "dest": [
+     0,
+     7,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Cave Of Origin"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:4/MAP_SOOTOPOLIS_CITY_HOUSE1:0",
+    "region": "REGION_SOOTOPOLIS_CITY/WEST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE1/MAIN",
+    "dest": [
+     15,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE1:0,1/MAP_SOOTOPOLIS_CITY:4",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE1/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/WEST",
+    "dest": [
+     0,
+     7,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 1"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 5",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:8/MAP_SOOTOPOLIS_CITY_HOUSE5:0",
+    "region": "REGION_SOOTOPOLIS_CITY/WEST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE5/MAIN",
+    "dest": [
+     15,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE5:0,1/MAP_SOOTOPOLIS_CITY:8",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE5/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/WEST",
+    "dest": [
+     0,
+     7,
+     8
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 5"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City House 7",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:10/MAP_SOOTOPOLIS_CITY_HOUSE7:0",
+    "region": "REGION_SOOTOPOLIS_CITY/WEST",
+    "to": "REGION_SOOTOPOLIS_CITY_HOUSE7/MAIN",
+    "dest": [
+     15,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_HOUSE7:0,1/MAP_SOOTOPOLIS_CITY:10",
+    "region": "REGION_SOOTOPOLIS_CITY_HOUSE7/MAIN",
+    "to": "REGION_SOOTOPOLIS_CITY/WEST",
+    "dest": [
+     0,
+     7,
+     10
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      10
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City House 7"
+  },
+  {
+   "name": "Sootopolis City \u2192 Sootopolis City Gym 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SOOTOPOLIS_CITY:2/MAP_SOOTOPOLIS_CITY_GYM_1F:0",
+    "region": "REGION_SOOTOPOLIS_CITY/ISLAND",
+    "to": "REGION_SOOTOPOLIS_CITY_GYM_1F/ENTRANCE",
+    "dest": [
+     15,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SOOTOPOLIS_CITY_GYM_1F:0,1/MAP_SOOTOPOLIS_CITY:2",
+    "region": "REGION_SOOTOPOLIS_CITY_GYM_1F/ENTRANCE",
+    "to": "REGION_SOOTOPOLIS_CITY/ISLAND",
+    "dest": [
+     0,
+     7,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      7,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Sootopolis City",
+   "inside_place": "Sootopolis City Gym"
+  },
+  {
+   "name": "Pacifidlog Town \u2192 Pacifidlog Town Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PACIFIDLOG_TOWN:0/MAP_PACIFIDLOG_TOWN_POKEMON_CENTER_1F:0",
+    "region": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     7,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PACIFIDLOG_TOWN_POKEMON_CENTER_1F:0,1/MAP_PACIFIDLOG_TOWN:0",
+    "region": "REGION_PACIFIDLOG_TOWN_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "dest": [
+     0,
+     15,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      15,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Pacifidlog Town",
+   "inside_place": "Pacifidlog Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Pacifidlog Town \u2192 Pacifidlog Town House 1",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PACIFIDLOG_TOWN:1/MAP_PACIFIDLOG_TOWN_HOUSE1:0",
+    "region": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN_HOUSE1/MAIN",
+    "dest": [
+     7,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PACIFIDLOG_TOWN_HOUSE1:0,1/MAP_PACIFIDLOG_TOWN:1",
+    "region": "REGION_PACIFIDLOG_TOWN_HOUSE1/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "dest": [
+     0,
+     15,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      15,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Pacifidlog Town",
+   "inside_place": "Pacifidlog Town House 1"
+  },
+  {
+   "name": "Pacifidlog Town \u2192 Pacifidlog Town House 2",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PACIFIDLOG_TOWN:2/MAP_PACIFIDLOG_TOWN_HOUSE2:0",
+    "region": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN_HOUSE2/MAIN",
+    "dest": [
+     7,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PACIFIDLOG_TOWN_HOUSE2:0,1/MAP_PACIFIDLOG_TOWN:2",
+    "region": "REGION_PACIFIDLOG_TOWN_HOUSE2/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "dest": [
+     0,
+     15,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      15,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Pacifidlog Town",
+   "inside_place": "Pacifidlog Town House 2"
+  },
+  {
+   "name": "Pacifidlog Town \u2192 Pacifidlog Town House 3",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PACIFIDLOG_TOWN:3/MAP_PACIFIDLOG_TOWN_HOUSE3:0",
+    "region": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN_HOUSE3/MAIN",
+    "dest": [
+     7,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PACIFIDLOG_TOWN_HOUSE3:0,1/MAP_PACIFIDLOG_TOWN:3",
+    "region": "REGION_PACIFIDLOG_TOWN_HOUSE3/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "dest": [
+     0,
+     15,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      15,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Pacifidlog Town",
+   "inside_place": "Pacifidlog Town House 3"
+  },
+  {
+   "name": "Pacifidlog Town \u2192 Pacifidlog Town House 4",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PACIFIDLOG_TOWN:4/MAP_PACIFIDLOG_TOWN_HOUSE4:0",
+    "region": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN_HOUSE4/MAIN",
+    "dest": [
+     7,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PACIFIDLOG_TOWN_HOUSE4:0,1/MAP_PACIFIDLOG_TOWN:4",
+    "region": "REGION_PACIFIDLOG_TOWN_HOUSE4/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "dest": [
+     0,
+     15,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      15,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Pacifidlog Town",
+   "inside_place": "Pacifidlog Town House 4"
+  },
+  {
+   "name": "Pacifidlog Town \u2192 Pacifidlog Town House 5",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_PACIFIDLOG_TOWN:5/MAP_PACIFIDLOG_TOWN_HOUSE5:0",
+    "region": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN_HOUSE5/MAIN",
+    "dest": [
+     7,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_PACIFIDLOG_TOWN_HOUSE5:0,1/MAP_PACIFIDLOG_TOWN:5",
+    "region": "REGION_PACIFIDLOG_TOWN_HOUSE5/MAIN",
+    "to": "REGION_PACIFIDLOG_TOWN/MAIN",
+    "dest": [
+     0,
+     15,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      15,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Pacifidlog Town",
+   "inside_place": "Pacifidlog Town House 5"
+  },
+  {
+   "name": "Ever Grande City \u2192 Ever Grande City Pok\u00e9mon Center 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_EVER_GRANDE_CITY:1/MAP_EVER_GRANDE_CITY_POKEMON_CENTER_1F:0",
+    "region": "REGION_EVER_GRANDE_CITY/SOUTH",
+    "to": "REGION_EVER_GRANDE_CITY_POKEMON_CENTER_1F/MAIN",
+    "dest": [
+     16,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      16,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_EVER_GRANDE_CITY_POKEMON_CENTER_1F:0,1/MAP_EVER_GRANDE_CITY:1",
+    "region": "REGION_EVER_GRANDE_CITY_POKEMON_CENTER_1F/MAIN",
+    "to": "REGION_EVER_GRANDE_CITY/SOUTH",
+    "dest": [
+     0,
+     8,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      8,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Ever Grande City",
+   "inside_place": "Ever Grande City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Ever Grande City \u2192 Victory Road 1F (2)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_EVER_GRANDE_CITY:2/MAP_VICTORY_ROAD_1F:0",
+    "region": "REGION_EVER_GRANDE_CITY/SOUTH",
+    "to": "REGION_VICTORY_ROAD_1F/SOUTH_WEST",
+    "dest": [
+     24,
+     43,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      43,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VICTORY_ROAD_1F:0/MAP_EVER_GRANDE_CITY:2",
+    "region": "REGION_VICTORY_ROAD_1F/SOUTH_WEST",
+    "to": "REGION_EVER_GRANDE_CITY/SOUTH",
+    "dest": [
+     0,
+     8,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      8,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Ever Grande City",
+   "inside_place": "Victory Road"
+  },
+  {
+   "name": "Ever Grande City \u2192 Ever Grande City Pok\u00e9mon League 1F",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_EVER_GRANDE_CITY:0/MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F:0",
+    "region": "REGION_EVER_GRANDE_CITY/NORTH",
+    "to": "REGION_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F/MAIN",
+    "dest": [
+     16,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      16,
+      10,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F:0,1/MAP_EVER_GRANDE_CITY:0",
+    "region": "REGION_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F/MAIN",
+    "to": "REGION_EVER_GRANDE_CITY/NORTH",
+    "dest": [
+     0,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      8,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Ever Grande City",
+   "inside_place": "Ever Grande City Pok\u00e9mon League"
+  },
+  {
+   "name": "Ever Grande City \u2192 Victory Road 1F (3)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_EVER_GRANDE_CITY:3/MAP_VICTORY_ROAD_1F:1",
+    "region": "REGION_EVER_GRANDE_CITY/NORTH",
+    "to": "REGION_VICTORY_ROAD_1F/NORTH_EAST",
+    "dest": [
+     24,
+     43,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      43,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_VICTORY_ROAD_1F:1/MAP_EVER_GRANDE_CITY:3",
+    "region": "REGION_VICTORY_ROAD_1F/NORTH_EAST",
+    "to": "REGION_EVER_GRANDE_CITY/NORTH",
+    "dest": [
+     0,
+     8,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      8,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Ever Grande City",
+   "inside_place": "Victory Road"
+  },
+  {
+   "name": "Mt. Pyre Exterior \u2192 Mt. Pyre 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_MT_PYRE_EXTERIOR:0/MAP_MT_PYRE_1F:1",
+    "region": "REGION_MT_PYRE_EXTERIOR/MAIN",
+    "to": "REGION_MT_PYRE_1F/MAIN",
+    "dest": [
+     24,
+     15,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      15,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MT_PYRE_1F:1,3/MAP_MT_PYRE_EXTERIOR:0",
+    "region": "REGION_MT_PYRE_1F/MAIN",
+    "to": "REGION_MT_PYRE_EXTERIOR/MAIN",
+    "dest": [
+     24,
+     21,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      21,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Mt. Pyre Exterior",
+   "inside_place": "Mt. Pyre"
+  },
+  {
+   "name": "Sky Pillar Outside \u2192 Sky Pillar Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_SKY_PILLAR_OUTSIDE:0/MAP_SKY_PILLAR_ENTRANCE:1",
+    "region": "REGION_SKY_PILLAR_OUTSIDE/MAIN",
+    "to": "REGION_SKY_PILLAR_ENTRANCE/MAIN",
+    "dest": [
+     24,
+     77,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      77,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SKY_PILLAR_ENTRANCE:1/MAP_SKY_PILLAR_OUTSIDE:0",
+    "region": "REGION_SKY_PILLAR_ENTRANCE/MAIN",
+    "to": "REGION_SKY_PILLAR_OUTSIDE/MAIN",
+    "dest": [
+     24,
+     78,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      78,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Sky Pillar Outside",
+   "inside_place": "Sky Pillar"
+  },
+  {
+   "name": "Sky Pillar Outside \u2192 Sky Pillar 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_SKY_PILLAR_OUTSIDE:1/MAP_SKY_PILLAR_1F:0",
+    "region": "REGION_SKY_PILLAR_OUTSIDE/MAIN",
+    "to": "REGION_SKY_PILLAR_1F/MAIN",
+    "dest": [
+     24,
+     79,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      79,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SKY_PILLAR_1F:0,1/MAP_SKY_PILLAR_OUTSIDE:1",
+    "region": "REGION_SKY_PILLAR_1F/MAIN",
+    "to": "REGION_SKY_PILLAR_OUTSIDE/MAIN",
+    "dest": [
+     24,
+     78,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      78,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Sky Pillar Outside",
+   "inside_place": "Sky Pillar"
+  },
+  {
+   "name": "Sky Pillar Top \u2192 Sky Pillar 5F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_SKY_PILLAR_TOP:0/MAP_SKY_PILLAR_5F:1",
+    "region": "REGION_SKY_PILLAR_TOP/MAIN",
+    "to": "REGION_SKY_PILLAR_5F/MAIN",
+    "dest": [
+     24,
+     84,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      84,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SKY_PILLAR_5F:1/MAP_SKY_PILLAR_TOP:0",
+    "region": "REGION_SKY_PILLAR_5F/MAIN",
+    "to": "REGION_SKY_PILLAR_TOP/MAIN",
+    "dest": [
+     24,
+     85,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      85,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Sky Pillar Top",
+   "inside_place": "Sky Pillar"
+  },
+  {
+   "name": "Route 104 \u2192 Route 104 Mr Brineys House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE104:0/MAP_ROUTE104_MR_BRINEYS_HOUSE:0",
+    "region": "REGION_ROUTE104/SOUTH",
+    "to": "REGION_ROUTE104_MR_BRINEYS_HOUSE/MAIN",
+    "dest": [
+     17,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      17,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE104_MR_BRINEYS_HOUSE:0,1/MAP_ROUTE104:0",
+    "region": "REGION_ROUTE104_MR_BRINEYS_HOUSE/MAIN",
+    "to": "REGION_ROUTE104/SOUTH",
+    "dest": [
+     0,
+     19,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      19,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 104",
+   "inside_place": "Route 104 Mr Brineys House"
+  },
+  {
+   "name": "Route 104 \u2192 Route 104 Pretty Petal Flower Shop",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE104:1/MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP:0",
+    "region": "REGION_ROUTE104/NORTH",
+    "to": "REGION_ROUTE104_PRETTY_PETAL_FLOWER_SHOP/MAIN",
+    "dest": [
+     17,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      17,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP:0,1/MAP_ROUTE104:1",
+    "region": "REGION_ROUTE104_PRETTY_PETAL_FLOWER_SHOP/MAIN",
+    "to": "REGION_ROUTE104/NORTH",
+    "dest": [
+     0,
+     19,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      19,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 104",
+   "inside_place": "Route 104 Pretty Petal Flower Shop"
+  },
+  {
+   "name": "Route 105 \u2192 Island Cave",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE105:0/MAP_ISLAND_CAVE:0",
+    "region": "REGION_ROUTE105/MAIN",
+    "to": "REGION_ISLAND_CAVE/FRONT",
+    "dest": [
+     24,
+     67,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      67,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ISLAND_CAVE:0/MAP_ROUTE105:0",
+    "region": "REGION_ISLAND_CAVE/FRONT",
+    "to": "REGION_ROUTE105/MAIN",
+    "dest": [
+     0,
+     20,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      20,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 105",
+   "inside_place": "Island Cave"
+  },
+  {
+   "name": "Route 106 \u2192 Granite Cave 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE106:0/MAP_GRANITE_CAVE_1F:0",
+    "region": "REGION_ROUTE106/EAST",
+    "to": "REGION_GRANITE_CAVE_1F/LOWER",
+    "dest": [
+     24,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_GRANITE_CAVE_1F:0/MAP_ROUTE106:0",
+    "region": "REGION_GRANITE_CAVE_1F/LOWER",
+    "to": "REGION_ROUTE106/EAST",
+    "dest": [
+     0,
+     21,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      21,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 106",
+   "inside_place": "Granite Cave"
+  },
+  {
+   "name": "Route 108 \u2192 Abandoned Ship Deck",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE108:0/MAP_ABANDONED_SHIP_DECK:0",
+    "region": "REGION_ROUTE108/MAIN",
+    "to": "REGION_ABANDONED_SHIP_DECK/ENTRANCE",
+    "dest": [
+     24,
+     54,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      54,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ABANDONED_SHIP_DECK:0,1/MAP_ROUTE108:0",
+    "region": "REGION_ABANDONED_SHIP_DECK/ENTRANCE",
+    "to": "REGION_ROUTE108/MAIN",
+    "dest": [
+     0,
+     23,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      23,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 108",
+   "inside_place": "Abandoned Ship"
+  },
+  {
+   "name": "Route 109 \u2192 Route 109 Seashore House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE109:0/MAP_ROUTE109_SEASHORE_HOUSE:0",
+    "region": "REGION_ROUTE109/BEACH",
+    "to": "REGION_ROUTE109_SEASHORE_HOUSE/MAIN",
+    "dest": [
+     28,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      28,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE109_SEASHORE_HOUSE:0,1/MAP_ROUTE109:0",
+    "region": "REGION_ROUTE109_SEASHORE_HOUSE/MAIN",
+    "to": "REGION_ROUTE109/BEACH",
+    "dest": [
+     0,
+     24,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      24,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 109",
+   "inside_place": "Route 109 Seashore House"
+  },
+  {
+   "name": "Route 110 \u2192 Route 110 Seaside Cycling Road South Entrance (2)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE110:2/MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE:0",
+    "region": "REGION_ROUTE110/MAIN",
+    "to": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE/WEST",
+    "dest": [
+     29,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      29,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE:0,1/MAP_ROUTE110:2",
+    "region": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE/WEST",
+    "to": "REGION_ROUTE110/MAIN",
+    "dest": [
+     0,
+     25,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      25,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 110",
+   "inside_place": "Route 110 Seaside Cycling Road South"
+  },
+  {
+   "name": "Route 110 \u2192 Route 110 Seaside Cycling Road North Entrance (4)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE110:4/MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE:0",
+    "region": "REGION_ROUTE110/SOUTH",
+    "to": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE/WEST",
+    "dest": [
+     29,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      29,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE:0,1/MAP_ROUTE110:4",
+    "region": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE/WEST",
+    "to": "REGION_ROUTE110/SOUTH",
+    "dest": [
+     0,
+     25,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      25,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Route 110",
+   "inside_place": "Route 110 Seaside Cycling Road North"
+  },
+  {
+   "name": "Route 110 \u2192 Route 110 Seaside Cycling Road South Entrance (3)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE110:3/MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE:2",
+    "region": "REGION_ROUTE110/CYCLING_ROAD",
+    "to": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE/EAST",
+    "dest": [
+     29,
+     12,
+     2
+    ],
+    "dests": [
+     [
+      29,
+      12,
+      2
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE:2,3/MAP_ROUTE110:3",
+    "region": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE/EAST",
+    "to": "REGION_ROUTE110/CYCLING_ROAD",
+    "dest": [
+     0,
+     25,
+     3
+    ],
+    "dests": [
+     [
+      0,
+      25,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Route 110",
+   "inside_place": "Route 110 Seaside Cycling Road South"
+  },
+  {
+   "name": "Route 110 \u2192 Route 110 Seaside Cycling Road North Entrance (5)",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE110:5/MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE:2",
+    "region": "REGION_ROUTE110/CYCLING_ROAD",
+    "to": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE/EAST",
+    "dest": [
+     29,
+     11,
+     2
+    ],
+    "dests": [
+     [
+      29,
+      11,
+      2
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE:2,3/MAP_ROUTE110:5",
+    "region": "REGION_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE/EAST",
+    "to": "REGION_ROUTE110/CYCLING_ROAD",
+    "dest": [
+     0,
+     25,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      25,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Route 110",
+   "inside_place": "Route 110 Seaside Cycling Road North"
+  },
+  {
+   "name": "Route 110 \u2192 New Mauville Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE110:0/MAP_NEW_MAUVILLE_ENTRANCE:0",
+    "region": "REGION_ROUTE110/NORTH_WATER",
+    "to": "REGION_NEW_MAUVILLE_ENTRANCE/MAIN",
+    "dest": [
+     24,
+     52,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      52,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_NEW_MAUVILLE_ENTRANCE:0/MAP_ROUTE110:0",
+    "region": "REGION_NEW_MAUVILLE_ENTRANCE/MAIN",
+    "to": "REGION_ROUTE110/NORTH_WATER",
+    "dest": [
+     0,
+     25,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      25,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 110",
+   "inside_place": "New Mauville"
+  },
+  {
+   "name": "Route 111 \u2192 Route 111 Winstrate Familys House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE111:0/MAP_ROUTE111_WINSTRATE_FAMILYS_HOUSE:0",
+    "region": "REGION_ROUTE111/SOUTH",
+    "to": "REGION_ROUTE111_WINSTRATE_FAMILYS_HOUSE/MAIN",
+    "dest": [
+     18,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      18,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE111_WINSTRATE_FAMILYS_HOUSE:0,1/MAP_ROUTE111:0",
+    "region": "REGION_ROUTE111_WINSTRATE_FAMILYS_HOUSE/MAIN",
+    "to": "REGION_ROUTE111/SOUTH",
+    "dest": [
+     0,
+     26,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      26,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 111",
+   "inside_place": "Route 111 Winstrate Familys House"
+  },
+  {
+   "name": "Route 111 \u2192 Desert Ruins",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE111:1/MAP_DESERT_RUINS:0",
+    "region": "REGION_ROUTE111/DESERT",
+    "to": "REGION_DESERT_RUINS/FRONT",
+    "dest": [
+     24,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_DESERT_RUINS:0/MAP_ROUTE111:1",
+    "region": "REGION_DESERT_RUINS/FRONT",
+    "to": "REGION_ROUTE111/DESERT",
+    "dest": [
+     0,
+     26,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      26,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 111",
+   "inside_place": "Desert Ruins"
+  },
+  {
+   "name": "Route 111 \u2192 Route 111 Old Ladys Rest Stop",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE111:2/MAP_ROUTE111_OLD_LADYS_REST_STOP:0",
+    "region": "REGION_ROUTE111/NORTH",
+    "to": "REGION_ROUTE111_OLD_LADYS_REST_STOP/MAIN",
+    "dest": [
+     18,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      18,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE111_OLD_LADYS_REST_STOP:0,1/MAP_ROUTE111:2",
+    "region": "REGION_ROUTE111_OLD_LADYS_REST_STOP/MAIN",
+    "to": "REGION_ROUTE111/NORTH",
+    "dest": [
+     0,
+     26,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      26,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 111",
+   "inside_place": "Route 111 Old Ladys Rest Stop"
+  },
+  {
+   "name": "Route 112 \u2192 Fiery Path (4)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE112:4/MAP_FIERY_PATH:0",
+    "region": "REGION_ROUTE112/SOUTH_EAST",
+    "to": "REGION_FIERY_PATH/MAIN",
+    "dest": [
+     24,
+     14,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      14,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FIERY_PATH:0/MAP_ROUTE112:4",
+    "region": "REGION_FIERY_PATH/MAIN",
+    "to": "REGION_ROUTE112/SOUTH_EAST",
+    "dest": [
+     0,
+     27,
+     4
+    ],
+    "dests": [
+     [
+      0,
+      27,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Route 112",
+   "inside_place": "Fiery Path"
+  },
+  {
+   "name": "Route 112 \u2192 Route 112 Cable Car Station",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE112:0,1/MAP_ROUTE112_CABLE_CAR_STATION:0,1",
+    "region": "REGION_ROUTE112/CABLE_CAR_STATION_ENTRANCE",
+    "to": "REGION_ROUTE112_CABLE_CAR_STATION/MAIN",
+    "dest": [
+     19,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      19,
+      0,
+      0
+     ],
+     [
+      19,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE112_CABLE_CAR_STATION:0,1/MAP_ROUTE112:0,1",
+    "region": "REGION_ROUTE112_CABLE_CAR_STATION/MAIN",
+    "to": "REGION_ROUTE112/CABLE_CAR_STATION_ENTRANCE",
+    "dest": [
+     0,
+     27,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      27,
+      0
+     ],
+     [
+      0,
+      27,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 112",
+   "inside_place": "Route 112 Cable Car Station"
+  },
+  {
+   "name": "Route 112 \u2192 Fiery Path (5)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE112:5/MAP_FIERY_PATH:1",
+    "region": "REGION_ROUTE112/NORTH",
+    "to": "REGION_FIERY_PATH/MAIN",
+    "dest": [
+     24,
+     14,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      14,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_FIERY_PATH:1/MAP_ROUTE112:5",
+    "region": "REGION_FIERY_PATH/MAIN",
+    "to": "REGION_ROUTE112/NORTH",
+    "dest": [
+     0,
+     27,
+     5
+    ],
+    "dests": [
+     [
+      0,
+      27,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Route 112",
+   "inside_place": "Fiery Path"
+  },
+  {
+   "name": "Mt. Chimney \u2192 Mt. Chimney Cable Car Station",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_MT_CHIMNEY:0,1/MAP_MT_CHIMNEY_CABLE_CAR_STATION:0,1",
+    "region": "REGION_MT_CHIMNEY/MAIN",
+    "to": "REGION_MT_CHIMNEY_CABLE_CAR_STATION/MAIN",
+    "dest": [
+     19,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      19,
+      1,
+      0
+     ],
+     [
+      19,
+      1,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MT_CHIMNEY_CABLE_CAR_STATION:0,1/MAP_MT_CHIMNEY:0,1",
+    "region": "REGION_MT_CHIMNEY_CABLE_CAR_STATION/MAIN",
+    "to": "REGION_MT_CHIMNEY/MAIN",
+    "dest": [
+     24,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      12,
+      0
+     ],
+     [
+      24,
+      12,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Mt. Chimney",
+   "inside_place": "Mt. Chimney Cable Car Station"
+  },
+  {
+   "name": "Jagged Pass \u2192 Magma Hideout 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_JAGGED_PASS:4/MAP_MAGMA_HIDEOUT_1F:0",
+    "region": "REGION_JAGGED_PASS/MIDDLE",
+    "to": "REGION_MAGMA_HIDEOUT_1F/ENTRANCE",
+    "dest": [
+     24,
+     86,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      86,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MAGMA_HIDEOUT_1F:0/MAP_JAGGED_PASS:4",
+    "region": "REGION_MAGMA_HIDEOUT_1F/ENTRANCE",
+    "to": "REGION_JAGGED_PASS/MIDDLE",
+    "dest": [
+     24,
+     13,
+     4
+    ],
+    "dests": [
+     [
+      24,
+      13,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Jagged Pass",
+   "inside_place": "Magma Hideout"
+  },
+  {
+   "name": "Route 113 \u2192 Route 113 Glass Workshop",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE113:0/MAP_ROUTE113_GLASS_WORKSHOP:0",
+    "region": "REGION_ROUTE113/MAIN",
+    "to": "REGION_ROUTE113_GLASS_WORKSHOP/MAIN",
+    "dest": [
+     30,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      30,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE113_GLASS_WORKSHOP:0,1/MAP_ROUTE113:0",
+    "region": "REGION_ROUTE113_GLASS_WORKSHOP/MAIN",
+    "to": "REGION_ROUTE113/MAIN",
+    "dest": [
+     0,
+     28,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      28,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 113",
+   "inside_place": "Route 113 Glass Workshop"
+  },
+  {
+   "name": "Route 114 \u2192 Meteor Falls 1F 1R",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE114:0/MAP_METEOR_FALLS_1F_1R:0",
+    "region": "REGION_ROUTE114/MAIN",
+    "to": "REGION_METEOR_FALLS_1F_1R/MAIN",
+    "dest": [
+     24,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_METEOR_FALLS_1F_1R:0/MAP_ROUTE114:0",
+    "region": "REGION_METEOR_FALLS_1F_1R/MAIN",
+    "to": "REGION_ROUTE114/MAIN",
+    "dest": [
+     0,
+     29,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      29,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 114",
+   "inside_place": "Meteor Falls"
+  },
+  {
+   "name": "Route 114 \u2192 Route 114 Fossil Maniacs House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE114:1/MAP_ROUTE114_FOSSIL_MANIACS_HOUSE:0",
+    "region": "REGION_ROUTE114/MAIN",
+    "to": "REGION_ROUTE114_FOSSIL_MANIACS_HOUSE/MAIN",
+    "dest": [
+     20,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      20,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE114_FOSSIL_MANIACS_HOUSE:0,1/MAP_ROUTE114:1",
+    "region": "REGION_ROUTE114_FOSSIL_MANIACS_HOUSE/MAIN",
+    "to": "REGION_ROUTE114/MAIN",
+    "dest": [
+     0,
+     29,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      29,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 114",
+   "inside_place": "Route 114 Fossil Maniacs House"
+  },
+  {
+   "name": "Route 114 \u2192 Route 114 Lanettes House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE114:2/MAP_ROUTE114_LANETTES_HOUSE:0",
+    "region": "REGION_ROUTE114/MAIN",
+    "to": "REGION_ROUTE114_LANETTES_HOUSE/MAIN",
+    "dest": [
+     20,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      20,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE114_LANETTES_HOUSE:0,1/MAP_ROUTE114:2",
+    "region": "REGION_ROUTE114_LANETTES_HOUSE/MAIN",
+    "to": "REGION_ROUTE114/MAIN",
+    "dest": [
+     0,
+     29,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      29,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 114",
+   "inside_place": "Route 114 Lanettes House"
+  },
+  {
+   "name": "Route 115 \u2192 Meteor Falls 1F 1R",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE115:0/MAP_METEOR_FALLS_1F_1R:1",
+    "region": "REGION_ROUTE115/SOUTH_ABOVE_LEDGE",
+    "to": "REGION_METEOR_FALLS_1F_1R/MAIN",
+    "dest": [
+     24,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_METEOR_FALLS_1F_1R:1/MAP_ROUTE115:0",
+    "region": "REGION_METEOR_FALLS_1F_1R/MAIN",
+    "to": "REGION_ROUTE115/SOUTH_ABOVE_LEDGE",
+    "dest": [
+     0,
+     30,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      30,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 115",
+   "inside_place": "Meteor Falls"
+  },
+  {
+   "name": "Route 116 \u2192 Rusturf Tunnel (0)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE116:0/MAP_RUSTURF_TUNNEL:0",
+    "region": "REGION_ROUTE116/WEST",
+    "to": "REGION_RUSTURF_TUNNEL/WEST",
+    "dest": [
+     24,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTURF_TUNNEL:0/MAP_ROUTE116:0",
+    "region": "REGION_RUSTURF_TUNNEL/WEST",
+    "to": "REGION_ROUTE116/WEST",
+    "dest": [
+     0,
+     31,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      31,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 116",
+   "inside_place": "Rusturf Tunnel"
+  },
+  {
+   "name": "Route 116 \u2192 Route 116 Tunnelers Rest House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE116:1/MAP_ROUTE116_TUNNELERS_REST_HOUSE:0",
+    "region": "REGION_ROUTE116/WEST",
+    "to": "REGION_ROUTE116_TUNNELERS_REST_HOUSE/MAIN",
+    "dest": [
+     21,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      21,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE116_TUNNELERS_REST_HOUSE:0,1/MAP_ROUTE116:1",
+    "region": "REGION_ROUTE116_TUNNELERS_REST_HOUSE/MAIN",
+    "to": "REGION_ROUTE116/WEST",
+    "dest": [
+     0,
+     31,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      31,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 116",
+   "inside_place": "Route 116 Tunnelers Rest House"
+  },
+  {
+   "name": "Route 116 \u2192 Rusturf Tunnel (2)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE116:2/MAP_RUSTURF_TUNNEL:2",
+    "region": "REGION_ROUTE116/EAST",
+    "to": "REGION_RUSTURF_TUNNEL/EAST",
+    "dest": [
+     24,
+     4,
+     2
+    ],
+    "dests": [
+     [
+      24,
+      4,
+      2
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_RUSTURF_TUNNEL:2/MAP_ROUTE116:2",
+    "region": "REGION_RUSTURF_TUNNEL/EAST",
+    "to": "REGION_ROUTE116/EAST",
+    "dest": [
+     0,
+     31,
+     2
+    ],
+    "dests": [
+     [
+      0,
+      31,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 116",
+   "inside_place": "Rusturf Tunnel"
+  },
+  {
+   "name": "Route 117 \u2192 Route 117 Pok\u00e9mon Day Care",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE117:0/MAP_ROUTE117_POKEMON_DAY_CARE:0",
+    "region": "REGION_ROUTE117/MAIN",
+    "to": "REGION_ROUTE117_POKEMON_DAY_CARE/MAIN",
+    "dest": [
+     22,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      22,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE117_POKEMON_DAY_CARE:0,1/MAP_ROUTE117:0",
+    "region": "REGION_ROUTE117_POKEMON_DAY_CARE/MAIN",
+    "to": "REGION_ROUTE117/MAIN",
+    "dest": [
+     0,
+     32,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      32,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 117",
+   "inside_place": "Route 117 Pok\u00e9mon Day Care"
+  },
+  {
+   "name": "Route 119 \u2192 Route 119 House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE119:1/MAP_ROUTE119_HOUSE:0",
+    "region": "REGION_ROUTE119/LOWER",
+    "to": "REGION_ROUTE119_HOUSE/MAIN",
+    "dest": [
+     32,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      32,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE119_HOUSE:0,1/MAP_ROUTE119:1",
+    "region": "REGION_ROUTE119_HOUSE/MAIN",
+    "to": "REGION_ROUTE119/LOWER",
+    "dest": [
+     0,
+     34,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      34,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 119",
+   "inside_place": "Route 119 House"
+  },
+  {
+   "name": "Route 119 \u2192 Route 119 Weather Institute 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE119:0/MAP_ROUTE119_WEATHER_INSTITUTE_1F:0",
+    "region": "REGION_ROUTE119/MIDDLE",
+    "to": "REGION_ROUTE119_WEATHER_INSTITUTE_1F/MAIN",
+    "dest": [
+     32,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      32,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE119_WEATHER_INSTITUTE_1F:0,1/MAP_ROUTE119:0",
+    "region": "REGION_ROUTE119_WEATHER_INSTITUTE_1F/MAIN",
+    "to": "REGION_ROUTE119/MIDDLE",
+    "dest": [
+     0,
+     34,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      34,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 119",
+   "inside_place": "Route 119 Weather Institute"
+  },
+  {
+   "name": "Route 120 \u2192 Scorched Slab",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE120:1/MAP_SCORCHED_SLAB:0",
+    "region": "REGION_ROUTE120/NORTH_POND",
+    "to": "REGION_SCORCHED_SLAB/MAIN",
+    "dest": [
+     24,
+     73,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      73,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SCORCHED_SLAB:0/MAP_ROUTE120:1",
+    "region": "REGION_SCORCHED_SLAB/MAIN",
+    "to": "REGION_ROUTE120/NORTH_POND",
+    "dest": [
+     0,
+     35,
+     1
+    ],
+    "dests": [
+     [
+      0,
+      35,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 120",
+   "inside_place": "Scorched Slab"
+  },
+  {
+   "name": "Route 120 \u2192 Ancient Tomb",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE120:0/MAP_ANCIENT_TOMB:0",
+    "region": "REGION_ROUTE120/SOUTH",
+    "to": "REGION_ANCIENT_TOMB/FRONT",
+    "dest": [
+     24,
+     68,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      68,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ANCIENT_TOMB:0/MAP_ROUTE120:0",
+    "region": "REGION_ANCIENT_TOMB/FRONT",
+    "to": "REGION_ROUTE120/SOUTH",
+    "dest": [
+     0,
+     35,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      35,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 120",
+   "inside_place": "Ancient Tomb"
+  },
+  {
+   "name": "Route 121 \u2192 Route 121 Safari Zone Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE121:0/MAP_ROUTE121_SAFARI_ZONE_ENTRANCE:2",
+    "region": "REGION_ROUTE121/EAST",
+    "to": "REGION_ROUTE121_SAFARI_ZONE_ENTRANCE/MAIN",
+    "dest": [
+     23,
+     0,
+     2
+    ],
+    "dests": [
+     [
+      23,
+      0,
+      2
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE121_SAFARI_ZONE_ENTRANCE:2,3/MAP_ROUTE121:0",
+    "region": "REGION_ROUTE121_SAFARI_ZONE_ENTRANCE/MAIN",
+    "to": "REGION_ROUTE121/EAST",
+    "dest": [
+     0,
+     36,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      36,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 121",
+   "inside_place": "Route 121 Safari Zone"
+  },
+  {
+   "name": "Safari Zone South \u2192 Route 121 Safari Zone Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SAFARI_ZONE_SOUTH:0/MAP_ROUTE121_SAFARI_ZONE_ENTRANCE:0",
+    "region": "REGION_SAFARI_ZONE_SOUTH/MAIN",
+    "to": "REGION_ROUTE121_SAFARI_ZONE_ENTRANCE/MAIN",
+    "dest": [
+     23,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      23,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE121_SAFARI_ZONE_ENTRANCE:0,1/MAP_SAFARI_ZONE_SOUTH:0",
+    "region": "REGION_ROUTE121_SAFARI_ZONE_ENTRANCE/MAIN",
+    "to": "REGION_SAFARI_ZONE_SOUTH/MAIN",
+    "dest": [
+     26,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      26,
+      3,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Safari Zone South",
+   "inside_place": "Route 121 Safari Zone"
+  },
+  {
+   "name": "Safari Zone Southwest \u2192 Safari Zone Rest House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_SAFARI_ZONE_SOUTHWEST:0/MAP_SAFARI_ZONE_REST_HOUSE:0",
+    "region": "REGION_SAFARI_ZONE_SOUTHWEST/MAIN",
+    "to": "REGION_SAFARI_ZONE_REST_HOUSE/MAIN",
+    "dest": [
+     26,
+     11,
+     0
+    ],
+    "dests": [
+     [
+      26,
+      11,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SAFARI_ZONE_REST_HOUSE:0,1/MAP_SAFARI_ZONE_SOUTHWEST:0",
+    "region": "REGION_SAFARI_ZONE_REST_HOUSE/MAIN",
+    "to": "REGION_SAFARI_ZONE_SOUTHWEST/MAIN",
+    "dest": [
+     26,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      26,
+      2,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Safari Zone Southwest",
+   "inside_place": "Safari Zone Rest House"
+  },
+  {
+   "name": "Route 122 \u2192 Mt. Pyre 1F",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE122:0/MAP_MT_PYRE_1F:0",
+    "region": "REGION_ROUTE122/MT_PYRE_ENTRANCE",
+    "to": "REGION_MT_PYRE_1F/MAIN",
+    "dest": [
+     24,
+     15,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      15,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_MT_PYRE_1F:0,2/MAP_ROUTE122:0",
+    "region": "REGION_MT_PYRE_1F/MAIN",
+    "to": "REGION_ROUTE122/MT_PYRE_ENTRANCE",
+    "dest": [
+     0,
+     37,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      37,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 122",
+   "inside_place": "Mt. Pyre"
+  },
+  {
+   "name": "Route 123 \u2192 Route 123 Berry Masters House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE123:0/MAP_ROUTE123_BERRY_MASTERS_HOUSE:0",
+    "region": "REGION_ROUTE123/WEST",
+    "to": "REGION_ROUTE123_BERRY_MASTERS_HOUSE/MAIN",
+    "dest": [
+     31,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      31,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE123_BERRY_MASTERS_HOUSE:0,1/MAP_ROUTE123:0",
+    "region": "REGION_ROUTE123_BERRY_MASTERS_HOUSE/MAIN",
+    "to": "REGION_ROUTE123/WEST",
+    "dest": [
+     0,
+     38,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      38,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 123",
+   "inside_place": "Route 123 Berry Masters House"
+  },
+  {
+   "name": "Route 124 \u2192 Route 124 Diving Treasure Hunters House",
+   "type": "building",
+   "outside": {
+    "exit": "MAP_ROUTE124:0/MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE:0",
+    "region": "REGION_ROUTE124/MAIN",
+    "to": "REGION_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE/MAIN",
+    "dest": [
+     33,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      33,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE:0,1/MAP_ROUTE124:0",
+    "region": "REGION_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE/MAIN",
+    "to": "REGION_ROUTE124/MAIN",
+    "dest": [
+     0,
+     39,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      39,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 124",
+   "inside_place": "Route 124 Diving Treasure Hunters House"
+  },
+  {
+   "name": "Route 125 \u2192 Shoal Cave Low Tide Entrance Room",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE125:0/MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM:0",
+    "region": "REGION_ROUTE125/SHOAL_CAVE_ENTRANCE",
+    "to": "REGION_SHOAL_CAVE_ENTRANCE_ROOM/SOUTH",
+    "dest": [
+     24,
+     46,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      46,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM:0/MAP_ROUTE125:0",
+    "region": "REGION_SHOAL_CAVE_ENTRANCE_ROOM/SOUTH",
+    "to": "REGION_ROUTE125/SHOAL_CAVE_ENTRANCE",
+    "dest": [
+     0,
+     40,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      40,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 125",
+   "inside_place": "Shoal Cave"
+  },
+  {
+   "name": "Route 131 \u2192 Sky Pillar Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "MAP_ROUTE131:0/MAP_SKY_PILLAR_ENTRANCE:0",
+    "region": "REGION_ROUTE131/MAIN",
+    "to": "REGION_SKY_PILLAR_ENTRANCE/MAIN",
+    "dest": [
+     24,
+     77,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      77,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "MAP_SKY_PILLAR_ENTRANCE:0/MAP_ROUTE131:0",
+    "region": "REGION_SKY_PILLAR_ENTRANCE/MAIN",
+    "to": "REGION_ROUTE131/MAIN",
+    "dest": [
+     0,
+     46,
+     0
+    ],
+    "dests": [
+     [
+      0,
+      46,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 131",
+   "inside_place": "Sky Pillar"
+  }
+ ],
+ "places": {
+  "maps": {
+   "24.63": "Abandoned Ship",
+   "24.55": "Abandoned Ship",
+   "24.57": "Abandoned Ship",
+   "24.54": "Abandoned Ship",
+   "24.65": "Abandoned Ship",
+   "24.66": "Abandoned Ship",
+   "24.62": "Abandoned Ship",
+   "24.59": "Abandoned Ship",
+   "24.56": "Abandoned Ship",
+   "24.58": "Abandoned Ship",
+   "24.61": "Abandoned Ship",
+   "24.60": "Abandoned Ship",
+   "24.64": "Abandoned Ship",
+   "24.106": "Altering Cave",
+   "24.68": "Ancient Tomb",
+   "24.23": "Aqua Hideout",
+   "24.24": "Aqua Hideout",
+   "24.25": "Aqua Hideout",
+   "24.74": "Aqua Hideout Unused Ruby Map 1",
+   "24.75": "Aqua Hideout Unused Ruby Map 2",
+   "24.76": "Aqua Hideout Unused Ruby Map 3",
+   "24.100": "Artisan Cave",
+   "24.99": "Artisan Cave",
+   "25.24": "Battle Colosseum 2P",
+   "25.27": "Battle Colosseum 4P",
+   "26.30": "Battle Frontier Battle Arena Battle",
+   "26.29": "Battle Frontier Battle Arena",
+   "26.28": "Battle Frontier Battle Arena",
+   "26.21": "Battle Frontier Battle Dome Battle",
+   "26.19": "Battle Frontier Battle Dome",
+   "26.18": "Battle Frontier Battle Dome",
+   "26.20": "Battle Frontier Battle Dome Pre Battle",
+   "26.33": "Battle Frontier Battle Factory Battle",
+   "26.31": "Battle Frontier Battle Factory",
+   "26.32": "Battle Frontier Battle Factory Pre Battle",
+   "26.24": "Battle Frontier Battle Palace Battle",
+   "26.23": "Battle Frontier Battle Palace",
+   "26.22": "Battle Frontier Battle Palace",
+   "26.35": "Battle Frontier Battle Pike",
+   "26.34": "Battle Frontier Battle Pike",
+   "26.38": "Battle Frontier Battle Pike",
+   "26.37": "Battle Frontier Battle Pike",
+   "26.39": "Battle Frontier Battle Pike",
+   "26.36": "Battle Frontier Battle Pike Three Path",
+   "26.26": "Battle Frontier Battle Pyramid Floor",
+   "26.25": "Battle Frontier Battle Pyramid",
+   "26.27": "Battle Frontier Battle Pyramid Top",
+   "26.8": "Battle Frontier Battle Tower Battle",
+   "26.7": "Battle Frontier Battle Tower",
+   "26.6": "Battle Frontier Battle Tower",
+   "26.5": "Battle Frontier Battle Tower",
+   "26.17": "Battle Frontier Battle Tower Multi Battle",
+   "26.16": "Battle Frontier Battle Tower Multi",
+   "26.15": "Battle Frontier Battle Tower Multi Partner",
+   "26.42": "Battle Frontier Exchange Service Corner",
+   "26.41": "Battle Frontier Lounge 1",
+   "26.43": "Battle Frontier Lounge 2",
+   "26.44": "Battle Frontier Lounge 3",
+   "26.45": "Battle Frontier Lounge 4",
+   "26.47": "Battle Frontier Lounge 5",
+   "26.48": "Battle Frontier Lounge 6",
+   "26.49": "Battle Frontier Lounge 7",
+   "26.51": "Battle Frontier Lounge 8",
+   "26.52": "Battle Frontier Lounge 9",
+   "26.55": "Battle Frontier Mart",
+   "26.14": "Battle Frontier Outside East",
+   "26.4": "Battle Frontier Outside West",
+   "26.53": "Battle Frontier Pok\u00e9mon Center",
+   "26.54": "Battle Frontier Pok\u00e9mon Center",
+   "26.40": "Battle Frontier Ranking Hall",
+   "26.50": "Battle Frontier Reception Gate",
+   "26.46": "Battle Frontier Scotts House",
+   "25.44": "Battle Pyramid Square 01",
+   "25.45": "Battle Pyramid Square 02",
+   "25.46": "Battle Pyramid Square 03",
+   "25.47": "Battle Pyramid Square 04",
+   "25.48": "Battle Pyramid Square 05",
+   "25.49": "Battle Pyramid Square 06",
+   "25.50": "Battle Pyramid Square 07",
+   "25.51": "Battle Pyramid Square 08",
+   "25.52": "Battle Pyramid Square 09",
+   "25.53": "Battle Pyramid Square 10",
+   "25.54": "Battle Pyramid Square 11",
+   "25.55": "Battle Pyramid Square 12",
+   "25.56": "Battle Pyramid Square 13",
+   "25.57": "Battle Pyramid Square 14",
+   "25.58": "Battle Pyramid Square 15",
+   "25.59": "Battle Pyramid Square 16",
+   "26.58": "Birth Island Exterior",
+   "26.59": "Birth Island Harbor",
+   "24.38": "Cave Of Origin",
+   "24.42": "Cave Of Origin",
+   "24.37": "Cave Of Origin",
+   "24.39": "Cave Of Origin Unused Ruby Sapphire Map 1",
+   "24.40": "Cave Of Origin Unused Ruby Sapphire Map 2",
+   "24.41": "Cave Of Origin Unused Ruby Sapphire Map 3",
+   "25.28": "Contest Hall",
+   "25.35": "Contest Hall Beauty",
+   "25.37": "Contest Hall Cool",
+   "25.39": "Contest Hall Cute",
+   "25.38": "Contest Hall Smart",
+   "25.36": "Contest Hall Tough",
+   "24.6": "Desert Ruins",
+   "24.98": "Desert Underpass",
+   "0.11": "Dewford Town",
+   "3.3": "Dewford Town Gym",
+   "3.4": "Dewford Town Hall",
+   "3.0": "Dewford Town House 1",
+   "3.5": "Dewford Town House 2",
+   "3.1": "Dewford Town Pok\u00e9mon Center",
+   "3.2": "Dewford Town Pok\u00e9mon Center",
+   "0.8": "Ever Grande City",
+   "16.4": "Ever Grande City Champions",
+   "16.3": "Ever Grande City Drakes",
+   "16.2": "Ever Grande City Glacias",
+   "16.5": "Ever Grande City Hall 1",
+   "16.6": "Ever Grande City Hall 2",
+   "16.7": "Ever Grande City Hall 3",
+   "16.8": "Ever Grande City Hall 4",
+   "16.9": "Ever Grande City Hall 5",
+   "16.11": "Ever Grande City Hall Of Fame",
+   "16.1": "Ever Grande City Phoebes",
+   "16.12": "Ever Grande City Pok\u00e9mon Center",
+   "16.13": "Ever Grande City Pok\u00e9mon Center",
+   "16.10": "Ever Grande City Pok\u00e9mon League",
+   "16.14": "Ever Grande City Pok\u00e9mon League",
+   "16.0": "Ever Grande City Sidneys",
+   "0.13": "Fallarbor Town",
+   "5.3": "Fallarbor Town Battle Tent Battle",
+   "5.2": "Fallarbor Town Battle Tent",
+   "5.1": "Fallarbor Town Battle Tent",
+   "5.6": "Fallarbor Town Cozmos House",
+   "5.0": "Fallarbor Town Mart",
+   "5.7": "Fallarbor Town Move Relearners House",
+   "5.4": "Fallarbor Town Pok\u00e9mon Center",
+   "5.5": "Fallarbor Town Pok\u00e9mon Center",
+   "26.56": "Faraway Island",
+   "26.57": "Faraway Island Interior",
+   "24.14": "Fiery Path",
+   "0.4": "Fortree City",
+   "12.9": "Fortree City Decoration Shop",
+   "12.1": "Fortree City Gym",
+   "12.0": "Fortree City House 1",
+   "12.5": "Fortree City House 2",
+   "12.6": "Fortree City House 3",
+   "12.7": "Fortree City House 4",
+   "12.8": "Fortree City House 5",
+   "12.4": "Fortree City Mart",
+   "12.2": "Fortree City Pok\u00e9mon Center",
+   "12.3": "Fortree City Pok\u00e9mon Center",
+   "24.7": "Granite Cave",
+   "24.8": "Granite Cave",
+   "24.9": "Granite Cave",
+   "24.10": "Granite Cave",
+   "25.40": "Inside Of Truck",
+   "24.67": "Island Cave",
+   "24.13": "Jagged Pass",
+   "0.12": "Lavaridge Town",
+   "4.1": "Lavaridge Town Gym",
+   "4.2": "Lavaridge Town Gym",
+   "4.0": "Lavaridge Town Herb Shop",
+   "4.3": "Lavaridge Town House",
+   "4.4": "Lavaridge Town Mart",
+   "4.5": "Lavaridge Town Pok\u00e9mon Center",
+   "4.6": "Lavaridge Town Pok\u00e9mon Center",
+   "0.5": "Lilycove City",
+   "13.5": "Lilycove City Contest Hall",
+   "13.4": "Lilycove City Contest",
+   "13.0": "Lilycove City Cove Lily Motel",
+   "13.1": "Lilycove City Cove Lily Motel",
+   "13.16": "Lilycove City Department Store",
+   "13.17": "Lilycove City Department Store",
+   "13.18": "Lilycove City Department Store",
+   "13.19": "Lilycove City Department Store",
+   "13.20": "Lilycove City Department Store",
+   "13.22": "Lilycove City Department Store",
+   "13.21": "Lilycove City Department Store Rooftop",
+   "13.10": "Lilycove City Harbor",
+   "13.12": "Lilycove City House 1",
+   "13.13": "Lilycove City House 2",
+   "13.14": "Lilycove City House 3",
+   "13.15": "Lilycove City House 4",
+   "13.2": "Lilycove City Lilycove Museum",
+   "13.3": "Lilycove City Lilycove Museum",
+   "13.11": "Lilycove City Move Deleters House",
+   "13.6": "Lilycove City Pok\u00e9mon Center",
+   "13.7": "Lilycove City Pok\u00e9mon Center",
+   "13.9": "Lilycove City Pok\u00e9mon Trainer Fan Club",
+   "13.8": "Lilycove City Unused Mart",
+   "0.9": "Littleroot Town",
+   "1.0": "Littleroot Town Brendans House",
+   "1.1": "Littleroot Town Brendans House",
+   "1.2": "Littleroot Town Mays House",
+   "1.3": "Littleroot Town Mays House",
+   "1.4": "Littleroot Town Professor Birchs Lab",
+   "24.86": "Magma Hideout",
+   "24.87": "Magma Hideout",
+   "24.88": "Magma Hideout",
+   "24.93": "Magma Hideout",
+   "24.89": "Magma Hideout",
+   "24.90": "Magma Hideout",
+   "24.92": "Magma Hideout",
+   "24.91": "Magma Hideout",
+   "24.103": "Marine Cave End",
+   "24.102": "Marine Cave",
+   "0.2": "Mauville City",
+   "10.1": "Mauville City Bike Shop",
+   "10.3": "Mauville City Game Corner",
+   "10.0": "Mauville City Gym",
+   "10.2": "Mauville City House 1",
+   "10.4": "Mauville City House 2",
+   "10.7": "Mauville City Mart",
+   "10.5": "Mauville City Pok\u00e9mon Center",
+   "10.6": "Mauville City Pok\u00e9mon Center",
+   "24.0": "Meteor Falls",
+   "24.1": "Meteor Falls",
+   "24.2": "Meteor Falls",
+   "24.3": "Meteor Falls",
+   "24.107": "Meteor Falls Stevens Cave",
+   "24.94": "Mirage Tower",
+   "24.95": "Mirage Tower",
+   "24.96": "Mirage Tower",
+   "24.97": "Mirage Tower",
+   "0.6": "Mossdeep City",
+   "14.11": "Mossdeep City Game Corner",
+   "14.12": "Mossdeep City Game Corner",
+   "14.0": "Mossdeep City Gym",
+   "14.1": "Mossdeep City House 1",
+   "14.2": "Mossdeep City House 2",
+   "14.6": "Mossdeep City House 3",
+   "14.8": "Mossdeep City House 4",
+   "14.5": "Mossdeep City Mart",
+   "14.3": "Mossdeep City Pok\u00e9mon Center",
+   "14.4": "Mossdeep City Pok\u00e9mon Center",
+   "14.9": "Mossdeep City Space Center",
+   "14.10": "Mossdeep City Space Center",
+   "14.7": "Mossdeep City Stevens House",
+   "24.12": "Mt. Chimney",
+   "19.1": "Mt. Chimney Cable Car Station",
+   "24.15": "Mt. Pyre",
+   "24.16": "Mt. Pyre",
+   "24.17": "Mt. Pyre",
+   "24.18": "Mt. Pyre",
+   "24.19": "Mt. Pyre",
+   "24.20": "Mt. Pyre",
+   "24.21": "Mt. Pyre Exterior",
+   "24.22": "Mt. Pyre Summit",
+   "26.69": "Navel Rock",
+   "26.87": "Navel Rock Bottom",
+   "26.76": "Navel Rock Down 01",
+   "26.77": "Navel Rock Down 02",
+   "26.78": "Navel Rock Down 03",
+   "26.79": "Navel Rock Down 04",
+   "26.80": "Navel Rock Down 05",
+   "26.81": "Navel Rock Down 06",
+   "26.82": "Navel Rock Down 07",
+   "26.83": "Navel Rock Down 08",
+   "26.84": "Navel Rock Down 09",
+   "26.85": "Navel Rock Down 10",
+   "26.86": "Navel Rock Down 11",
+   "26.68": "Navel Rock",
+   "26.66": "Navel Rock Exterior",
+   "26.70": "Navel Rock Fork",
+   "26.67": "Navel Rock Harbor",
+   "26.75": "Navel Rock Top",
+   "26.71": "Navel Rock Up 1",
+   "26.72": "Navel Rock Up 2",
+   "26.73": "Navel Rock Up 3",
+   "26.74": "Navel Rock Up 4",
+   "24.52": "New Mauville",
+   "24.53": "New Mauville Inside",
+   "0.10": "Oldale Town",
+   "2.0": "Oldale Town House 1",
+   "2.1": "Oldale Town House 2",
+   "2.4": "Oldale Town Mart",
+   "2.2": "Oldale Town Pok\u00e9mon Center",
+   "2.3": "Oldale Town Pok\u00e9mon Center",
+   "0.15": "Pacifidlog Town",
+   "7.2": "Pacifidlog Town House 1",
+   "7.3": "Pacifidlog Town House 2",
+   "7.4": "Pacifidlog Town House 3",
+   "7.5": "Pacifidlog Town House 4",
+   "7.6": "Pacifidlog Town House 5",
+   "7.0": "Pacifidlog Town Pok\u00e9mon Center",
+   "7.1": "Pacifidlog Town Pok\u00e9mon Center",
+   "0.0": "Petalburg City",
+   "8.1": "Petalburg City Gym",
+   "8.2": "Petalburg City House 1",
+   "8.3": "Petalburg City House 2",
+   "8.6": "Petalburg City Mart",
+   "8.4": "Petalburg City Pok\u00e9mon Center",
+   "8.5": "Petalburg City Pok\u00e9mon Center",
+   "8.0": "Petalburg City Wallys House",
+   "24.11": "Petalburg Woods",
+   "25.26": "Record Corner",
+   "0.16": "Route 101",
+   "0.17": "Route 102",
+   "0.18": "Route 103",
+   "0.19": "Route 104",
+   "17.0": "Route 104 Mr Brineys House",
+   "17.1": "Route 104 Pretty Petal Flower Shop",
+   "27.0": "Route 104 Prototype",
+   "27.1": "Route 104 Prototype Pretty Petal Flower Shop",
+   "0.20": "Route 105",
+   "0.21": "Route 106",
+   "0.22": "Route 107",
+   "0.23": "Route 108",
+   "0.24": "Route 109",
+   "28.0": "Route 109 Seashore House",
+   "0.25": "Route 110",
+   "29.11": "Route 110 Seaside Cycling Road North",
+   "29.12": "Route 110 Seaside Cycling Road South",
+   "29.2": "Route 110 Trick House",
+   "29.1": "Route 110 Trick House End",
+   "29.0": "Route 110 Trick House",
+   "29.3": "Route 110 Trick House Puzzle 1",
+   "29.4": "Route 110 Trick House Puzzle 2",
+   "29.5": "Route 110 Trick House Puzzle 3",
+   "29.6": "Route 110 Trick House Puzzle 4",
+   "29.7": "Route 110 Trick House Puzzle 5",
+   "29.8": "Route 110 Trick House Puzzle 6",
+   "29.9": "Route 110 Trick House Puzzle 7",
+   "29.10": "Route 110 Trick House Puzzle 8",
+   "0.26": "Route 111",
+   "18.1": "Route 111 Old Ladys Rest Stop",
+   "18.0": "Route 111 Winstrate Familys House",
+   "0.27": "Route 112",
+   "19.0": "Route 112 Cable Car Station",
+   "0.28": "Route 113",
+   "30.0": "Route 113 Glass Workshop",
+   "0.29": "Route 114",
+   "20.0": "Route 114 Fossil Maniacs House",
+   "20.1": "Route 114 Fossil Maniacs Tunnel",
+   "20.2": "Route 114 Lanettes House",
+   "0.30": "Route 115",
+   "0.31": "Route 116",
+   "21.0": "Route 116 Tunnelers Rest House",
+   "0.32": "Route 117",
+   "22.0": "Route 117 Pok\u00e9mon Day Care",
+   "0.33": "Route 118",
+   "0.34": "Route 119",
+   "32.2": "Route 119 House",
+   "32.0": "Route 119 Weather Institute",
+   "32.1": "Route 119 Weather Institute",
+   "0.35": "Route 120",
+   "0.36": "Route 121",
+   "23.0": "Route 121 Safari Zone",
+   "0.37": "Route 122",
+   "0.38": "Route 123",
+   "31.0": "Route 123 Berry Masters House",
+   "0.39": "Route 124",
+   "33.0": "Route 124 Diving Treasure Hunters House",
+   "0.40": "Route 125",
+   "0.41": "Route 126",
+   "0.42": "Route 127",
+   "0.43": "Route 128",
+   "0.44": "Route 129",
+   "0.45": "Route 130",
+   "0.46": "Route 131",
+   "0.47": "Route 132",
+   "0.48": "Route 133",
+   "0.49": "Route 134",
+   "0.3": "Rustboro City",
+   "11.11": "Rustboro City Cutters House",
+   "11.0": "Rustboro City Devon Corp",
+   "11.1": "Rustboro City Devon Corp",
+   "11.2": "Rustboro City Devon Corp",
+   "11.8": "Rustboro City Flat 1",
+   "11.9": "Rustboro City Flat 1",
+   "11.13": "Rustboro City Flat 2",
+   "11.14": "Rustboro City Flat 2",
+   "11.15": "Rustboro City Flat 2",
+   "11.3": "Rustboro City Gym",
+   "11.10": "Rustboro City House 1",
+   "11.12": "Rustboro City House 2",
+   "11.16": "Rustboro City House 3",
+   "11.7": "Rustboro City Mart",
+   "11.5": "Rustboro City Pok\u00e9mon Center",
+   "11.6": "Rustboro City Pok\u00e9mon Center",
+   "11.4": "Rustboro City Pok\u00e9mon School",
+   "24.4": "Rusturf Tunnel",
+   "26.1": "Safari Zone North",
+   "26.12": "Safari Zone Northeast",
+   "26.0": "Safari Zone Northwest",
+   "26.11": "Safari Zone Rest House",
+   "26.3": "Safari Zone South",
+   "26.13": "Safari Zone Southeast",
+   "26.2": "Safari Zone Southwest",
+   "24.73": "Scorched Slab",
+   "24.27": "Seafloor Cavern",
+   "24.28": "Seafloor Cavern",
+   "24.29": "Seafloor Cavern",
+   "24.30": "Seafloor Cavern",
+   "24.31": "Seafloor Cavern",
+   "24.32": "Seafloor Cavern",
+   "24.33": "Seafloor Cavern",
+   "24.34": "Seafloor Cavern",
+   "24.35": "Seafloor Cavern",
+   "24.36": "Seafloor Cavern",
+   "24.72": "Sealed Chamber",
+   "24.71": "Sealed Chamber Outer",
+   "25.2": "Secret Base Blue Cave 1",
+   "25.8": "Secret Base Blue Cave 2",
+   "25.14": "Secret Base Blue Cave 3",
+   "25.20": "Secret Base Blue Cave 4",
+   "25.1": "Secret Base Brown Cave 1",
+   "25.7": "Secret Base Brown Cave 2",
+   "25.13": "Secret Base Brown Cave 3",
+   "25.19": "Secret Base Brown Cave 4",
+   "25.0": "Secret Base Red Cave 1",
+   "25.6": "Secret Base Red Cave 2",
+   "25.12": "Secret Base Red Cave 3",
+   "25.18": "Secret Base Red Cave 4",
+   "25.5": "Secret Base Shrub 1",
+   "25.11": "Secret Base Shrub 2",
+   "25.17": "Secret Base Shrub 3",
+   "25.23": "Secret Base Shrub 4",
+   "25.4": "Secret Base Tree 1",
+   "25.10": "Secret Base Tree 2",
+   "25.16": "Secret Base Tree 3",
+   "25.22": "Secret Base Tree 4",
+   "25.3": "Secret Base Yellow Cave 1",
+   "25.9": "Secret Base Yellow Cave 2",
+   "25.15": "Secret Base Yellow Cave 3",
+   "25.21": "Secret Base Yellow Cave 4",
+   "24.50": "Shoal Cave",
+   "24.51": "Shoal Cave",
+   "24.46": "Shoal Cave",
+   "24.83": "Shoal Cave",
+   "24.47": "Shoal Cave",
+   "24.49": "Shoal Cave",
+   "24.48": "Shoal Cave",
+   "24.79": "Sky Pillar",
+   "24.80": "Sky Pillar",
+   "24.81": "Sky Pillar",
+   "24.82": "Sky Pillar",
+   "24.84": "Sky Pillar",
+   "24.77": "Sky Pillar",
+   "24.78": "Sky Pillar Outside",
+   "24.85": "Sky Pillar Top",
+   "0.1": "Slateport City",
+   "9.4": "Slateport City Battle Tent Battle",
+   "9.3": "Slateport City Battle Tent",
+   "9.2": "Slateport City Battle Tent",
+   "9.9": "Slateport City Harbor",
+   "9.10": "Slateport City House",
+   "9.13": "Slateport City Mart",
+   "9.5": "Slateport City Name Raters House",
+   "9.7": "Slateport City Oceanic Museum",
+   "9.8": "Slateport City Oceanic Museum",
+   "9.11": "Slateport City Pok\u00e9mon Center",
+   "9.12": "Slateport City Pok\u00e9mon Center",
+   "9.6": "Slateport City Pok\u00e9mon Fan Club",
+   "9.0": "Slateport City Sterns Shipyard",
+   "9.1": "Slateport City Sterns Shipyard",
+   "0.7": "Sootopolis City",
+   "15.0": "Sootopolis City Gym",
+   "15.1": "Sootopolis City Gym",
+   "15.5": "Sootopolis City House 1",
+   "15.6": "Sootopolis City House 2",
+   "15.7": "Sootopolis City House 3",
+   "15.8": "Sootopolis City House 4",
+   "15.9": "Sootopolis City House 5",
+   "15.10": "Sootopolis City House 6",
+   "15.11": "Sootopolis City House 7",
+   "15.12": "Sootopolis City Lotad And Seedot House",
+   "15.4": "Sootopolis City Mart",
+   "15.13": "Sootopolis City Mystery Events House",
+   "15.14": "Sootopolis City Mystery Events House",
+   "15.2": "Sootopolis City Pok\u00e9mon Center",
+   "15.3": "Sootopolis City Pok\u00e9mon Center",
+   "26.9": "Southern Island Exterior",
+   "26.10": "Southern Island Interior",
+   "25.41": "Ss Tidal",
+   "25.42": "Ss Tidal Lower",
+   "25.43": "Ss Tidal",
+   "24.105": "Terra Cave End",
+   "24.104": "Terra Cave",
+   "25.25": "Trade Center",
+   "26.61": "Trainer Hill",
+   "26.62": "Trainer Hill",
+   "26.63": "Trainer Hill",
+   "26.64": "Trainer Hill",
+   "26.88": "Trainer Hill",
+   "26.60": "Trainer Hill",
+   "26.65": "Trainer Hill",
+   "24.101": "Underwater Marine Cave",
+   "0.55": "Underwater Route 105",
+   "0.50": "Underwater Route 124",
+   "0.56": "Underwater Route 125",
+   "0.51": "Underwater Route 126",
+   "0.52": "Underwater Route 127",
+   "0.53": "Underwater Route 128",
+   "0.54": "Underwater Route 129",
+   "24.69": "Underwater Route 134",
+   "24.26": "Underwater Seafloor Cavern",
+   "24.70": "Underwater Sealed Chamber",
+   "24.5": "Underwater Sootopolis City",
+   "25.60": "Union",
+   "25.29": "Unused Contest Hall 1",
+   "25.30": "Unused Contest Hall 2",
+   "25.31": "Unused Contest Hall 3",
+   "25.32": "Unused Contest Hall 4",
+   "25.33": "Unused Contest Hall 5",
+   "25.34": "Unused Contest Hall 6",
+   "0.14": "Verdanturf Town",
+   "6.2": "Verdanturf Town Battle Tent Battle",
+   "6.1": "Verdanturf Town Battle Tent",
+   "6.0": "Verdanturf Town Battle Tent",
+   "6.7": "Verdanturf Town Friendship Raters House",
+   "6.8": "Verdanturf Town House",
+   "6.3": "Verdanturf Town Mart",
+   "6.4": "Verdanturf Town Pok\u00e9mon Center",
+   "6.5": "Verdanturf Town Pok\u00e9mon Center",
+   "6.6": "Verdanturf Town Wandas House",
+   "24.43": "Victory Road",
+   "24.44": "Victory Road",
+   "24.45": "Victory Road"
+  },
+  "locations": {
+   "Littleroot Town - S.S. Ticket from Norman": "Littleroot Town Brendans House",
+   "Petalburg City - Item Past Pond North": "Petalburg City",
+   "Petalburg City - Item Past Pond South": "Petalburg City",
+   "Petalburg City - HM03 from Wally's Uncle": "Petalburg City Wallys House",
+   "Petalburg Gym - Balance Badge": "Petalburg City Gym",
+   "Rustboro City - Item Behind Fences": "Rustboro City",
+   "Rustboro Gym - Stone Badge": "Rustboro City Gym",
+   "Devon Corp 3F - Letter from Mr. Stone": "Rustboro City Devon Corp",
+   "Rustboro City - HM01 from Cutter's House": "Rustboro City Cutters House",
+   "Dewford Gym - Knuckle Badge": "Dewford Town Gym",
+   "Mauville City - Item": "Mauville City",
+   "Mauville City - Basement Key from Wattson": "Mauville City",
+   "Mauville Gym - Dynamo Badge": "Mauville City Gym",
+   "Mauville City - HM06 from Rock Smash Guy": "Mauville City House 1",
+   "Mauville City - Coin Case from Lady in House": "Mauville City House 2",
+   "Lavaridge Town - Go Goggles from Rival": "Lavaridge Town",
+   "Lavaridge Gym - Heat Badge": "Lavaridge Town Gym",
+   "Fortree Gym - Feather Badge": "Fortree City Gym",
+   "Lilycove City - Item on Peninsula": "Lilycove City",
+   "Lilycove City - Pokeblock Case from Contest Hall": "Lilycove City Contest",
+   "Mossdeep City - Item": "Mossdeep City",
+   "Mossdeep Gym - Mind Badge": "Mossdeep City Gym",
+   "Mossdeep City - HM08 from Steven's House": "Mossdeep City Stevens House",
+   "Sootopolis City - HM07 from Wallace": "Sootopolis City",
+   "Sootopolis Gym - Rain Badge": "Sootopolis City Gym",
+   "Petalburg Woods - Item Northwest": "Petalburg Woods",
+   "Petalburg Woods - Item Southwest": "Petalburg Woods",
+   "Petalburg Woods - Item Past Tree Northeast": "Petalburg Woods",
+   "Petalburg Woods - Item Past Tree South": "Petalburg Woods",
+   "Rusturf Tunnel - Item West": "Rusturf Tunnel",
+   "Rusturf Tunnel - Recover Devon Goods": "Rusturf Tunnel",
+   "Rusturf Tunnel - Item East": "Rusturf Tunnel",
+   "Rusturf Tunnel - HM04 from Tunneler": "Rusturf Tunnel",
+   "Granite Cave 1F - Item Before Ladder": "Granite Cave",
+   "Granite Cave 1F - HM05 from Hiker": "Granite Cave",
+   "Granite Cave B1F - Item in Alcove": "Granite Cave",
+   "Granite Cave B2F - Item After Mud Slope": "Granite Cave",
+   "Granite Cave B2F - Item After Crumbling Floor": "Granite Cave",
+   "Fiery Path - Item Behind Boulders 1": "Fiery Path",
+   "Fiery Path - Item Behind Boulders 2": "Fiery Path",
+   "Magma Hideout 1F - Item on Ledge": "Magma Hideout",
+   "Magma Hideout 2F - Item on West Platform": "Magma Hideout",
+   "Magma Hideout 2F - Item on East Platform": "Magma Hideout",
+   "Magma Hideout 3F - Item Before Last Floor": "Magma Hideout",
+   "Magma Hideout 3F - Item in Drill Room": "Magma Hideout",
+   "Magma Hideout 3F - Item After Groudon": "Magma Hideout",
+   "Magma Hideout 4F - Item Before Groudon": "Magma Hideout",
+   "Meteor Falls 1F - Item Northeast": "Meteor Falls",
+   "Meteor Falls 1F - Item West": "Meteor Falls",
+   "Meteor Falls 1F - Item Before Steven's Cave": "Meteor Falls",
+   "Meteor Falls 1F - Item Below Waterfall": "Meteor Falls",
+   "Meteor Falls B1F - Item in North Cave": "Meteor Falls",
+   "Abandoned Ship - Captain's Office Key": "Abandoned Ship",
+   "Abandoned Ship 1F - Item in East Side Northwest Room": "Abandoned Ship",
+   "Abandoned Ship 1F - Item in West Side North Room": "Abandoned Ship",
+   "Abandoned Ship B1F - Item in South Rooms": "Abandoned Ship",
+   "Abandoned Ship B1F - Item in North Rooms": "Abandoned Ship",
+   "Abandoned Ship B1F - Item in Storage Room": "Abandoned Ship",
+   "Abandoned Ship HF - Room 6 Key": "Abandoned Ship",
+   "Abandoned Ship HF - Room 2 Key": "Abandoned Ship",
+   "Abandoned Ship HF - Item in Room 6": "Abandoned Ship",
+   "Abandoned Ship HF - Room 4 Key": "Abandoned Ship",
+   "Abandoned Ship HF - Item in Room 1": "Abandoned Ship",
+   "Abandoned Ship HF - Scanner": "Abandoned Ship",
+   "Abandoned Ship HF - Room 1 Key": "Abandoned Ship",
+   "Abandoned Ship HF - Item in Room 3": "Abandoned Ship",
+   "New Mauville - Item 1": "New Mauville Inside",
+   "New Mauville - Item 3": "New Mauville Inside",
+   "New Mauville - Item 2": "New Mauville Inside",
+   "New Mauville - Item 4": "New Mauville Inside",
+   "New Mauville - Item 5": "New Mauville Inside",
+   "Scorched Slab - Item": "Scorched Slab",
+   "Mt Pyre 2F - Item": "Mt. Pyre",
+   "Mt Pyre 3F - Item": "Mt. Pyre",
+   "Mt Pyre 4F - Item": "Mt. Pyre",
+   "Mt Pyre 5F - Item": "Mt. Pyre",
+   "Mt Pyre 6F - Item": "Mt. Pyre",
+   "Mt Pyre Exterior - Item 2": "Mt. Pyre Exterior",
+   "Mt Pyre Exterior - Item 1": "Mt. Pyre Exterior",
+   "Mt Pyre Summit - Magma Emblem from Old Lady": "Mt. Pyre Summit",
+   "Aqua Hideout B1F - Item in East Room": "Aqua Hideout",
+   "Aqua Hideout B1F - Item in Center Room 1": "Aqua Hideout",
+   "Aqua Hideout B1F - Item in Center Room 2": "Aqua Hideout",
+   "Aqua Hideout B2F - Item in Long Hallway": "Aqua Hideout",
+   "Shoal Cave Entrance - Item on Ledge": "Shoal Cave",
+   "Shoal Cave Inner Room - Item in Center": "Shoal Cave",
+   "Shoal Cave Stairs Room - Item": "Shoal Cave",
+   "Shoal Cave Ice Room - Item 1": "Shoal Cave",
+   "Shoal Cave Ice Room - Item 2": "Shoal Cave",
+   "Seafloor Cavern Room 9 - Item Before Kyogre": "Seafloor Cavern",
+   "Victory Road 1F - Item East": "Victory Road",
+   "Victory Road 1F - Item on Southeast Ledge": "Victory Road",
+   "Victory Road B1F - Item on Northeast Ledge": "Victory Road",
+   "Victory Road B1F - Item Behind Boulders": "Victory Road",
+   "Victory Road B2F - Item Above Waterfall": "Victory Road",
+   "Route 102 - Item": "Route 102",
+   "Route 103 - Item Near Berries": "Route 103",
+   "Route 103 - Item in Tree Maze": "Route 103",
+   "Route 104 - Item Near Briney on Ledge": "Route 104",
+   "Route 104 - Item Behind Flower Shop": "Route 104",
+   "Route 104 - Item East Past Pond": "Route 104",
+   "Route 104 - Item Behind Tree": "Route 104",
+   "Route 104 - Wailmer Pail from Flower Shop Lady": "Route 104 Pretty Petal Flower Shop",
+   "Route 105 - Item on Island": "Route 105",
+   "Route 106 - Item on West Beach": "Route 106",
+   "Route 108 - Item Between Trainers": "Route 108",
+   "Route 109 - Item on Island": "Route 109",
+   "Route 109 - Item on Beach": "Route 109",
+   "Route 110 - Item South of Rival": "Route 110",
+   "Route 110 - Item South of Berries": "Route 110",
+   "Route 110 - Itemfinder from Rival": "Route 110",
+   "Route 110 - Item on Island": "Route 110",
+   "Trick House Puzzle 1 - Item": "Route 110 Trick House Puzzle 1",
+   "Trick House Puzzle 2 - Item 1": "Route 110 Trick House Puzzle 2",
+   "Trick House Puzzle 2 - Item 2": "Route 110 Trick House Puzzle 2",
+   "Trick House Puzzle 3 - Item 1": "Route 110 Trick House Puzzle 3",
+   "Trick House Puzzle 3 - Item 2": "Route 110 Trick House Puzzle 3",
+   "Trick House Puzzle 4 - Item": "Route 110 Trick House Puzzle 4",
+   "Trick House Puzzle 6 - Item": "Route 110 Trick House Puzzle 6",
+   "Trick House Puzzle 7 - Item": "Route 110 Trick House Puzzle 7",
+   "Trick House Puzzle 8 - Item": "Route 110 Trick House Puzzle 8",
+   "Route 111 - Item Near Winstrates": "Route 111",
+   "Route 111 - Item West of Pond Near Winstrates": "Route 111",
+   "Route 111 - Item Desert Near Tower": "Route 111",
+   "Route 111 - Item Desert South": "Route 111",
+   "Route 112 - Item on Ledges": "Route 112",
+   "Mt Chimney - Meteorite from Machine": "Mt. Chimney",
+   "Jagged Pass - Item Below Hideout": "Jagged Pass",
+   "Route 113 - Item Near Fallarbor South": "Route 113",
+   "Route 113 - Item on Ledge": "Route 113",
+   "Route 113 - Item Past Three Trainers": "Route 113",
+   "Route 114 - Item Between Trainers": "Route 114",
+   "Route 114 - Item Behind Smashable Rock": "Route 114",
+   "Route 114 - Item Above Waterfall": "Route 114",
+   "Route 115 - Item on Beach": "Route 115",
+   "Route 115 - Item on Ledge": "Route 115",
+   "Route 115 - Item Behind Smashable Rock": "Route 115",
+   "Route 115 - Item North Near Trainers": "Route 115",
+   "Route 115 - Item Near Mud Slope": "Route 115",
+   "Route 115 - Item Past Mud Slope": "Route 115",
+   "Route 116 - Item in Grass": "Route 116",
+   "Route 116 - Item Near Tunnel": "Route 116",
+   "Route 116 - Item in Tree Maze 2": "Route 116",
+   "Route 116 - Item in Tree Maze 1": "Route 116",
+   "Route 116 - Item in East": "Route 116",
+   "Route 117 - Item Behind Flower Patch": "Route 117",
+   "Route 117 - Item Behind Tree": "Route 117",
+   "Route 118 - Item": "Route 118",
+   "Route 119 - Item in South Tall Grass 2": "Route 119",
+   "Route 119 - Item in South Tall Grass 1": "Route 119",
+   "Route 119 - Item Across River South": "Route 119",
+   "Route 119 - Item East of Mud Slope": "Route 119",
+   "Route 119 - Item Near Mud Slope": "Route 119",
+   "Route 119 - Item on River Bank": "Route 119",
+   "Route 119 - HM02 from Rival Battle": "Route 119",
+   "Route 119 - Item Near South Waterfall": "Route 119",
+   "Route 119 - Item Above North Waterfall 1": "Route 119",
+   "Route 119 - Item Above North Waterfall 2": "Route 119",
+   "Route 120 - Devon Scope from Steven": "Route 120",
+   "Route 120 - Item Near North Pond": "Route 120",
+   "Route 120 - Item in Tall Grass South": "Route 120",
+   "Route 120 - Item in Tall Grass Maze": "Route 120",
+   "Route 120 - Item in North Puddles": "Route 120",
+   "Route 120 - Item Behind Southwest Pool": "Route 120",
+   "Route 121 - Item in Maze 2": "Route 121",
+   "Route 121 - Item in Maze 1": "Route 121",
+   "Route 121 - Item Near Safari Zone": "Route 121",
+   "Safari Zone N - Item in Grass": "Safari Zone North",
+   "Safari Zone NW - Item Behind Pond": "Safari Zone Northwest",
+   "Safari Zone NE - Item on Ledge": "Safari Zone Northeast",
+   "Safari Zone SW - Item Behind Pond": "Safari Zone Southwest",
+   "Safari Zone SE - Item in Grass": "Safari Zone Southeast",
+   "Route 123 - Item Below Ledges": "Route 123",
+   "Route 123 - Item on Ledges 4": "Route 123",
+   "Route 123 - Item on Ledges 1": "Route 123",
+   "Route 123 - Item on Ledges 3": "Route 123",
+   "Route 123 - Item on Ledges 2": "Route 123",
+   "Route 124 - Item in Northwest Area": "Route 124",
+   "Route 124 - Item in Northeast Area": "Route 124",
+   "Route 124 - Item in Southwest Area": "Route 124",
+   "Route 125 - Item Between Trainers": "Route 125",
+   "Route 126 - Item in Separated Area": "Route 126",
+   "Route 127 - Item Between Trainers": "Route 127",
+   "Route 127 - Item North": "Route 127",
+   "Route 127 - Item East": "Route 127",
+   "Route 132 - Item 1": "Route 132",
+   "Route 132 - Item 2": "Route 132",
+   "Route 133 - Item 1": "Route 133",
+   "Route 133 - Item 2": "Route 133",
+   "Route 133 - Item 3": "Route 133",
+   "Route 134 - Item 1": "Route 134",
+   "Route 134 - Item 2": "Route 134",
+   "Artisan Cave 1F - Item": "Artisan Cave",
+   "Artisan Cave B1F - Item": "Artisan Cave"
+  }
+ },
+ "drop_start_exits": [
+  "Start Game"
+ ],
+ "runtime": {
+  "warp_destination": 33760616
+ }
+}

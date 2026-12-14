@@ -1,0 +1,8 @@
+[package]
+name = "retro-host"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal libretro frontend: loads cores, runs frames, exposes video/audio/input/RAM/save states"
+
+[dependencies]
+libloading = "0.8"

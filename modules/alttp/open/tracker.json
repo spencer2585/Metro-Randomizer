@@ -1,0 +1,4037 @@
+{
+ "format": 1,
+ "pack": "alttp-ap-tracker-v0.5.1",
+ "maps": {
+  "Lightworld": {
+   "img": "images/maps/lttp_lightworld.png",
+   "size": [
+    2007,
+    2007
+   ]
+  },
+  "Darkworld": {
+   "img": "images/maps/lttp_darkworld.png",
+   "size": [
+    2007,
+    2007
+   ]
+  },
+  "HC": {
+   "img": "images/dungeon/HC.png",
+   "size": [
+    552,
+    321
+   ]
+  },
+  "CE": {
+   "img": "images/dungeon/HC_escape.png",
+   "size": [
+    513,
+    297
+   ]
+  },
+  "EP": {
+   "img": "images/dungeon/EP.png",
+   "size": [
+    588,
+    512
+   ]
+  },
+  "DP": {
+   "img": "images/dungeon/DP.png",
+   "size": [
+    590,
+    254
+   ]
+  },
+  "ToH": {
+   "img": "images/dungeon/ToH.png",
+   "size": [
+    257,
+    468
+   ]
+  },
+  "AT": {
+   "img": "images/dungeon/AT.png",
+   "size": [
+    403,
+    320
+   ]
+  },
+  "PoD": {
+   "img": "images/dungeon/PoD.png",
+   "size": [
+    841,
+    384
+   ]
+  },
+  "SP": {
+   "img": "images/dungeon/SP.png",
+   "size": [
+    705,
+    581
+   ]
+  },
+  "TT": {
+   "img": "images/dungeon/TT.png",
+   "size": [
+    792,
+    256
+   ]
+  },
+  "SW": {
+   "img": "images/dungeon/SW.png",
+   "size": [
+    588,
+    322
+   ]
+  },
+  "MM": {
+   "img": "images/dungeon/MM.png",
+   "size": [
+    818,
+    422
+   ]
+  },
+  "IP": {
+   "img": "images/dungeon/IP.png",
+   "size": [
+    567,
+    456
+   ]
+  },
+  "TR": {
+   "img": "images/dungeon/TR.png",
+   "size": [
+    778,
+    438
+   ]
+  },
+  "GT_Bottom": {
+   "img": "images/dungeon/GT_bottom.png",
+   "size": [
+    716,
+    446
+   ]
+  },
+  "GT_Top": {
+   "img": "images/dungeon/GT_top.png",
+   "size": [
+    838,
+    384
+   ]
+  },
+  "lightworld_caves_er": {
+   "img": "images/maps/lightworld_caves.png",
+   "size": [
+    1849,
+    1644
+   ]
+  },
+  "darkworld_caves_er": {
+   "img": "images/maps/darkworld_caves.png",
+   "size": [
+    1553,
+    1366
+   ]
+  }
+ },
+ "pins": [
+  {
+   "map": "AT",
+   "x": 110,
+   "y": 235,
+   "label": "Front",
+   "locations": [
+    "Castle Tower - Room 03"
+   ]
+  },
+  {
+   "map": "AT",
+   "x": 215,
+   "y": 110,
+   "label": "Dark Archer Key Drop",
+   "locations": [
+    "Castle Tower - Dark Archer Key Drop"
+   ]
+  },
+  {
+   "map": "AT",
+   "x": 12,
+   "y": 115,
+   "label": "Maze Chest",
+   "locations": [
+    "Castle Tower - Dark Maze"
+   ]
+  },
+  {
+   "map": "AT",
+   "x": 160,
+   "y": 290,
+   "label": "Circle of Pots Key Drop",
+   "locations": [
+    "Castle Tower - Circle of Pots Key Drop"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 80,
+   "y": 25,
+   "label": "Torch",
+   "locations": [
+    "Desert Palace - Torch"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 30,
+   "y": 30,
+   "label": "Big Chest",
+   "locations": [
+    "Desert Palace - Big Chest"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 190,
+   "y": 30,
+   "label": "Map Chest",
+   "locations": [
+    "Desert Palace - Map Chest"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 350,
+   "y": 20,
+   "label": "Big Key Chest",
+   "locations": [
+    "Desert Palace - Big Key Chest"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 350,
+   "y": 150,
+   "label": "Compass Chest",
+   "locations": [
+    "Desert Palace - Compass Chest"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 455,
+   "y": 30,
+   "label": "Boss",
+   "locations": [
+    "Desert Palace - Boss"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 412,
+   "y": 175,
+   "label": "Desert Tiles 1 Pot Key",
+   "locations": [
+    "Desert Palace - Desert Tiles 1 Pot Key"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 564,
+   "y": 172,
+   "label": "Beamos Hall Pot Key",
+   "locations": [
+    "Desert Palace - Beamos Hall Pot Key"
+   ]
+  },
+  {
+   "map": "DP",
+   "x": 575,
+   "y": 81,
+   "label": "Desert Tiles 2 Pot Key",
+   "locations": [
+    "Desert Palace - Desert Tiles 2 Pot Key"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 435,
+   "y": 330,
+   "label": "Cannonball Chest",
+   "locations": [
+    "Eastern Palace - Cannonball Chest"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 570,
+   "y": 220,
+   "label": "Map Chest",
+   "locations": [
+    "Eastern Palace - Map Chest"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 230,
+   "y": 150,
+   "label": "Compass Chest",
+   "locations": [
+    "Eastern Palace - Compass Chest"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 300,
+   "y": 290,
+   "label": "Big Key Chest",
+   "locations": [
+    "Eastern Palace - Big Key Chest"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 397,
+   "y": 183,
+   "label": "Big Chest",
+   "locations": [
+    "Eastern Palace - Big Chest"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 574,
+   "y": 282,
+   "label": "Dark Square Pot Key",
+   "locations": [
+    "Eastern Palace - Dark Square Pot Key"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 404,
+   "y": 96,
+   "label": "Dark Eyegore Key Drop",
+   "locations": [
+    "Eastern Palace - Dark Eyegore Key Drop"
+   ]
+  },
+  {
+   "map": "EP",
+   "x": 30,
+   "y": 220,
+   "label": "Boss",
+   "locations": [
+    "Eastern Palace - Boss"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 370,
+   "y": 220,
+   "label": "Bob's Torch",
+   "locations": [
+    "Ganons Tower - Bob's Torch"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 114,
+   "y": 17,
+   "label": "DMs Room Top Right",
+   "locations": [
+    "Ganons Tower - DMs Room - Top Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 114,
+   "y": 33,
+   "label": "DMs Room Bottom Right",
+   "locations": [
+    "Ganons Tower - DMs Room - Bottom Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 77,
+   "y": 17,
+   "label": "DMs Room Top Left",
+   "locations": [
+    "Ganons Tower - DMs Room - Top Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 77,
+   "y": 33,
+   "label": "DMs Room Bottom Left",
+   "locations": [
+    "Ganons Tower - DMs Room - Bottom Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 162,
+   "y": 160,
+   "label": "Map Chest",
+   "locations": [
+    "Ganons Tower - Map Chest"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 114,
+   "y": 240,
+   "label": "Double Switch Pot Key",
+   "locations": [
+    "Ganons Tower - Double Switch Pot Key"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 178,
+   "y": 113,
+   "label": "Conveyor Cross Pot Key",
+   "locations": [
+    "Ganons Tower - Conveyor Cross Pot Key"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 93,
+   "y": 287,
+   "label": "Firesnake Room",
+   "locations": [
+    "Ganons Tower - Firesnake Room"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 25,
+   "y": 299,
+   "label": "Randomizer Room Bottom Left",
+   "locations": [
+    "Ganons Tower - Randomizer Room - Bottom Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 38,
+   "y": 299,
+   "label": "Randomizer Room Bottom Right",
+   "locations": [
+    "Ganons Tower - Randomizer Room - Bottom Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 25,
+   "y": 287,
+   "label": "Randomizer Room Top Left",
+   "locations": [
+    "Ganons Tower - Randomizer Room - Top Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 38,
+   "y": 287,
+   "label": "Randomizer Room Top Right",
+   "locations": [
+    "Ganons Tower - Randomizer Room - Top Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 408,
+   "y": 208,
+   "label": "Hope Room Left",
+   "locations": [
+    "Ganons Tower - Hope Room - Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 445,
+   "y": 208,
+   "label": "Hope Room Right",
+   "locations": [
+    "Ganons Tower - Hope Room - Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 557,
+   "y": 142,
+   "label": "Tile Room",
+   "locations": [
+    "Ganons Tower - Tile Room"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 550,
+   "y": 280,
+   "label": "Compass Chest",
+   "locations": [
+    "Ganons Tower - Compass Room - Top Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 562,
+   "y": 280,
+   "label": "Compass Room Top Right",
+   "locations": [
+    "Ganons Tower - Compass Room - Top Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 550,
+   "y": 295,
+   "label": "Compass Room Bottom Left",
+   "locations": [
+    "Ganons Tower - Compass Room - Bottom Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 562,
+   "y": 295,
+   "label": "Compass Room Bottom Right",
+   "locations": [
+    "Ganons Tower - Compass Room - Bottom Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 585,
+   "y": 335,
+   "label": "Conveyor Star Pits Pot Key",
+   "locations": [
+    "Ganons Tower - Conveyor Star Pits Pot Key"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 363,
+   "y": 285,
+   "label": "Big Chest",
+   "locations": [
+    "Ganons Tower - Big Chest"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 445,
+   "y": 300,
+   "label": "Bob's Chest",
+   "locations": [
+    "Ganons Tower - Bob's Chest"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 288,
+   "y": 272,
+   "label": "Big Key Room Left",
+   "locations": [
+    "Ganons Tower - Big Key Room - Left"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 300,
+   "y": 272,
+   "label": "Big Key Room Right",
+   "locations": [
+    "Ganons Tower - Big Key Room - Right"
+   ]
+  },
+  {
+   "map": "GT_Bottom",
+   "x": 293,
+   "y": 280,
+   "label": "Big Key Chest",
+   "locations": [
+    "Ganons Tower - Big Key Chest"
+   ]
+  },
+  {
+   "map": "GT_Top",
+   "x": 288,
+   "y": 34,
+   "label": "Mini Helmasaur Key Drop",
+   "locations": [
+    "Ganons Tower - Mini Helmasaur Key Drop"
+   ]
+  },
+  {
+   "map": "GT_Top",
+   "x": 270,
+   "y": 17,
+   "label": "Mini Helmasaur Room Left",
+   "locations": [
+    "Ganons Tower - Mini Helmasaur Room - Left"
+   ]
+  },
+  {
+   "map": "GT_Top",
+   "x": 305,
+   "y": 17,
+   "label": "Mini Helmasaur Room Right",
+   "locations": [
+    "Ganons Tower - Mini Helmasaur Room - Right"
+   ]
+  },
+  {
+   "map": "GT_Top",
+   "x": 222,
+   "y": 97,
+   "label": "Pre-Moldorm Chest",
+   "locations": [
+    "Ganons Tower - Pre-Moldorm Chest"
+   ]
+  },
+  {
+   "map": "GT_Top",
+   "x": 265,
+   "y": 222,
+   "label": "Validation Chest",
+   "locations": [
+    "Ganons Tower - Validation Chest"
+   ]
+  },
+  {
+   "map": "HC",
+   "x": 190,
+   "y": 40,
+   "label": "Map Chest",
+   "locations": [
+    "Hyrule Castle - Map Chest"
+   ]
+  },
+  {
+   "map": "HC",
+   "x": 95,
+   "y": 100,
+   "label": "Boomerang Chest",
+   "locations": [
+    "Hyrule Castle - Boomerang Chest"
+   ]
+  },
+  {
+   "map": "HC",
+   "x": 135,
+   "y": 17,
+   "label": "Zelda's Chest",
+   "locations": [
+    "Hyrule Castle - Zelda's Chest"
+   ]
+  },
+  {
+   "map": "HC",
+   "x": 200,
+   "y": 30,
+   "label": "Map Guard Key Drop",
+   "locations": [
+    "Hyrule Castle - Map Guard Key Drop"
+   ]
+  },
+  {
+   "map": "HC",
+   "x": 105,
+   "y": 105,
+   "label": "Boomerang Guard Key Drop",
+   "locations": [
+    "Hyrule Castle - Boomerang Guard Key Drop"
+   ]
+  },
+  {
+   "map": "HC",
+   "x": 155,
+   "y": 43,
+   "label": "Big Key Drop",
+   "locations": [
+    "Hyrule Castle - Big Key Drop"
+   ]
+  },
+  {
+   "map": "CE",
+   "x": 345,
+   "y": 120,
+   "label": "Dark Cross",
+   "locations": [
+    "Sewers - Dark Cross"
+   ]
+  },
+  {
+   "map": "CE",
+   "x": 125,
+   "y": 70,
+   "label": "Secret Passage Left",
+   "locations": [
+    "Sewers - Secret Room - Left"
+   ]
+  },
+  {
+   "map": "CE",
+   "x": 133,
+   "y": 70,
+   "label": "Secret Passage Middle",
+   "locations": [
+    "Sewers - Secret Room - Middle"
+   ]
+  },
+  {
+   "map": "CE",
+   "x": 141,
+   "y": 70,
+   "label": "Secret Passage Right",
+   "locations": [
+    "Sewers - Secret Room - Right"
+   ]
+  },
+  {
+   "map": "CE",
+   "x": 133,
+   "y": 175,
+   "label": "Key Rat Key Drop",
+   "locations": [
+    "Sewers - Key Rat Key Drop"
+   ]
+  },
+  {
+   "map": "CE",
+   "x": 35,
+   "y": 190,
+   "label": "Sanctuary Chest",
+   "locations": [
+    "Sanctuary"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 21,
+   "y": 34,
+   "label": "Jelly Key Drop",
+   "locations": [
+    "Ice Palace - Jelly Key Drop"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 84,
+   "y": 363,
+   "label": "Conveyor Key Drop",
+   "locations": [
+    "Ice Palace - Conveyor Key Drop"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 159,
+   "y": 424,
+   "label": "Hammer Block Key Drop",
+   "locations": [
+    "Ice Palace - Hammer Block Key Drop"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 514,
+   "y": 88,
+   "label": "Many Pots Pot Key",
+   "locations": [
+    "Ice Palace - Many Pots Pot Key"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 95,
+   "y": 235,
+   "label": "Compass Chest",
+   "locations": [
+    "Ice Palace - Compass Chest"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 205,
+   "y": 100,
+   "label": "Freezor Chest",
+   "locations": [
+    "Ice Palace - Freezor Chest"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 320,
+   "y": 310,
+   "label": "Spike Room",
+   "locations": [
+    "Ice Palace - Spike Room"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 173,
+   "y": 438,
+   "label": "Map Chest",
+   "locations": [
+    "Ice Palace - Map Chest"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 455,
+   "y": 175,
+   "label": "Iced T Room",
+   "locations": [
+    "Ice Palace - Iced T Room"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 220,
+   "y": 180,
+   "label": "Big Key Chest",
+   "locations": [
+    "Ice Palace - Big Key Chest"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 390,
+   "y": 85,
+   "label": "Big Chest",
+   "locations": [
+    "Ice Palace - Big Chest"
+   ]
+  },
+  {
+   "map": "IP",
+   "x": 470,
+   "y": 425,
+   "label": "Boss",
+   "locations": [
+    "Ice Palace - Boss"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 367,
+   "y": 89,
+   "label": "Spikes Pot Key",
+   "locations": [
+    "Misery Mire - Spikes Pot Key"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 521,
+   "y": 282,
+   "label": "Fishbone Pot Key",
+   "locations": [
+    "Misery Mire - Fishbone Pot Key"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 185,
+   "y": 240,
+   "label": "Conveyor Crystal Key Drop",
+   "locations": [
+    "Misery Mire - Conveyor Crystal Key Drop"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 720,
+   "y": 292,
+   "label": "Bridge Chest",
+   "locations": [
+    "Misery Mire - Bridge Chest"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 300,
+   "y": 155,
+   "label": "Main Lobby",
+   "locations": [
+    "Misery Mire - Main Lobby"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 130,
+   "y": 165,
+   "label": "Compass Chest",
+   "locations": [
+    "Misery Mire - Compass Chest"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 195,
+   "y": 360,
+   "label": "Big Key Chest",
+   "locations": [
+    "Misery Mire - Big Key Chest"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 395,
+   "y": 105,
+   "label": "Spike Chest",
+   "locations": [
+    "Misery Mire - Spike Chest"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 370,
+   "y": 170,
+   "label": "Map Chest",
+   "locations": [
+    "Misery Mire - Map Chest"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 450,
+   "y": 155,
+   "label": "Big Chest",
+   "locations": [
+    "Misery Mire - Big Chest"
+   ]
+  },
+  {
+   "map": "MM",
+   "x": 465,
+   "y": 40,
+   "label": "Boss",
+   "locations": [
+    "Misery Mire - Boss"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 115,
+   "y": 300,
+   "label": "Shooter Room",
+   "locations": [
+    "Palace of Darkness - Shooter Room"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 60,
+   "y": 175,
+   "label": "Stalfos Basement",
+   "locations": [
+    "Palace of Darkness - Stalfos Basement"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 190,
+   "y": 165,
+   "label": "Big Key Chest",
+   "locations": [
+    "Palace of Darkness - Big Key Chest"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 460,
+   "y": 148,
+   "label": "Dark Maze Top",
+   "locations": [
+    "Palace of Darkness - Dark Maze - Top"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 505,
+   "y": 235,
+   "label": "Dark Maze Bottom",
+   "locations": [
+    "Palace of Darkness - Dark Maze - Bottom"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 618,
+   "y": 162,
+   "label": "Compass Chest",
+   "locations": [
+    "Palace of Darkness - Compass Chest"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 600,
+   "y": 225,
+   "label": "Harmless Hellway",
+   "locations": [
+    "Palace of Darkness - Harmless Hellway"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 615,
+   "y": 345,
+   "label": "The Arena Bridge",
+   "locations": [
+    "Palace of Darkness - The Arena - Bridge"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 635,
+   "y": 350,
+   "label": "The Arena Ledge",
+   "locations": [
+    "Palace of Darkness - The Arena - Ledge"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 745,
+   "y": 355,
+   "label": "Map Chest",
+   "locations": [
+    "Palace of Darkness - Map Chest"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 665,
+   "y": 220,
+   "label": "Dark Basement Left",
+   "locations": [
+    "Palace of Darkness - Dark Basement - Left"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 700,
+   "y": 220,
+   "label": "Dark Basement Right",
+   "locations": [
+    "Palace of Darkness - Dark Basement - Right"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 540,
+   "y": 190,
+   "label": "Big Chest",
+   "locations": [
+    "Palace of Darkness - Big Chest"
+   ]
+  },
+  {
+   "map": "PoD",
+   "x": 680,
+   "y": 100,
+   "label": "Boss",
+   "locations": [
+    "Palace of Darkness - Boss"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 622,
+   "y": 350,
+   "label": "Entrance",
+   "locations": [
+    "Swamp Palace - Entrance"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 465,
+   "y": 360,
+   "label": "Map Chest",
+   "locations": [
+    "Swamp Palace - Map Chest"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 550,
+   "y": 405,
+   "label": "Pot Row Pot Key",
+   "locations": [
+    "Swamp Palace - Pot Row Pot Key"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 447,
+   "y": 352,
+   "label": "Trench 1 Pot Key",
+   "locations": [
+    "Swamp Palace - Trench 1 Pot Key"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 175,
+   "y": 360,
+   "label": "Big Key Chest",
+   "locations": [
+    "Swamp Palace - Big Key Chest"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 373,
+   "y": 392,
+   "label": "Hookshot Pot Key",
+   "locations": [
+    "Swamp Palace - Hookshot Pot Key"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 190,
+   "y": 351,
+   "label": "Trench 2 Pot Key",
+   "locations": [
+    "Swamp Palace - Trench 2 Pot Key"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 47,
+   "y": 360,
+   "label": "West Chest",
+   "locations": [
+    "Swamp Palace - West Chest"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 287,
+   "y": 475,
+   "label": "Compass Chest",
+   "locations": [
+    "Swamp Palace - Compass Chest"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 475,
+   "y": 285,
+   "label": "Flooded Room Left",
+   "locations": [
+    "Swamp Palace - Flooded Room - Left"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 485,
+   "y": 285,
+   "label": "Flooded Room Right",
+   "locations": [
+    "Swamp Palace - Flooded Room - Right"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 460,
+   "y": 160,
+   "label": "Waterfall Room",
+   "locations": [
+    "Swamp Palace - Waterfall Room"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 631,
+   "y": 144,
+   "label": "Waterway Pot Key",
+   "locations": [
+    "Swamp Palace - Waterway Pot Key"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 320,
+   "y": 380,
+   "label": "Big Chest",
+   "locations": [
+    "Swamp Palace - Big Chest"
+   ]
+  },
+  {
+   "map": "SP",
+   "x": 550,
+   "y": 35,
+   "label": "Boss",
+   "locations": [
+    "Swamp Palace - Boss"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 410,
+   "y": 150,
+   "label": "Pot Prison",
+   "locations": [
+    "Skull Woods - Pot Prison"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 430,
+   "y": 250,
+   "label": "Compass Chest",
+   "locations": [
+    "Skull Woods - Compass Chest"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 525,
+   "y": 250,
+   "label": "Pinball Room",
+   "locations": [
+    "Skull Woods - Pinball Room"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 575,
+   "y": 150,
+   "label": "Map Chest",
+   "locations": [
+    "Skull Woods - Map Chest"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 295,
+   "y": 97,
+   "label": "Big Key Chest",
+   "locations": [
+    "Skull Woods - Big Key Chest"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 148,
+   "y": 149,
+   "label": "West Lobby Pot Key",
+   "locations": [
+    "Skull Woods - West Lobby Pot Key"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 495,
+   "y": 155,
+   "label": "Big Chest",
+   "locations": [
+    "Skull Woods - Big Chest"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 42,
+   "y": 288,
+   "label": "Bridge Room",
+   "locations": [
+    "Skull Woods - Bridge Room"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 32,
+   "y": 32,
+   "label": "Spike Corner Key Drop",
+   "locations": [
+    "Skull Woods - Spike Corner Key Drop"
+   ]
+  },
+  {
+   "map": "SW",
+   "x": 160,
+   "y": 35,
+   "label": "Boss",
+   "locations": [
+    "Skull Woods - Boss"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 555,
+   "y": 385,
+   "label": "Compass Chest",
+   "locations": [
+    "Turtle Rock - Compass Chest"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 555,
+   "y": 75,
+   "label": "Chain Chomps",
+   "locations": [
+    "Turtle Rock - Chain Chomps"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 554,
+   "y": 145,
+   "label": "Pokey 1 Key Drop",
+   "locations": [
+    "Turtle Rock - Pokey 1 Key Drop"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 675,
+   "y": 75,
+   "label": "Map Chest",
+   "locations": [
+    "Turtle Rock - Roller Room - Left"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 688,
+   "y": 75,
+   "label": "Roller Room Right",
+   "locations": [
+    "Turtle Rock - Roller Room - Right"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 217,
+   "y": 283,
+   "label": "Pokey 2 Key Drop",
+   "locations": [
+    "Turtle Rock - Pokey 2 Key Drop"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 312,
+   "y": 232,
+   "label": "Big Key Chest",
+   "locations": [
+    "Turtle Rock - Big Key Chest"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 272,
+   "y": 88,
+   "label": "Crystalroller Room",
+   "locations": [
+    "Turtle Rock - Crystaroller Room"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 142,
+   "y": 353,
+   "label": "Eye Bridge Top Left",
+   "locations": [
+    "Turtle Rock - Eye Bridge - Top Left"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 142,
+   "y": 385,
+   "label": "Eye Bridge Bottom Left",
+   "locations": [
+    "Turtle Rock - Eye Bridge - Bottom Left"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 178,
+   "y": 340,
+   "label": "Eye Bridge Top Right",
+   "locations": [
+    "Turtle Rock - Eye Bridge - Top Right"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 178,
+   "y": 370,
+   "label": "Eye Bridge Bottom Right",
+   "locations": [
+    "Turtle Rock - Eye Bridge - Bottom Right"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 355,
+   "y": 400,
+   "label": "Big Chest",
+   "locations": [
+    "Turtle Rock - Big Chest"
+   ]
+  },
+  {
+   "map": "TR",
+   "x": 30,
+   "y": 35,
+   "label": "Boss",
+   "locations": [
+    "Turtle Rock - Boss"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 35,
+   "y": 170,
+   "label": "Map Chest",
+   "locations": [
+    "Thieves' Town - Map Chest"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 50,
+   "y": 75,
+   "label": "Ambush Chest",
+   "locations": [
+    "Thieves' Town - Ambush Chest"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 175,
+   "y": 204,
+   "label": "Compass Chest",
+   "locations": [
+    "Thieves' Town - Compass Chest"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 100,
+   "y": 215,
+   "label": "Big Key Chest",
+   "locations": [
+    "Thieves' Town - Big Key Chest"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 500,
+   "y": 145,
+   "label": "Hallway Pot Key",
+   "locations": [
+    "Thieves' Town - Hallway Pot Key"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 291,
+   "y": 98,
+   "label": "Spike Switch Pot Key",
+   "locations": [
+    "Thieves' Town - Spike Switch Pot Key"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 774,
+   "y": 152,
+   "label": "Blind's Cell",
+   "locations": [
+    "Thieves' Town - Blind's Cell"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 473,
+   "y": 18,
+   "label": "Attic",
+   "locations": [
+    "Thieves' Town - Attic"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 568,
+   "y": 222,
+   "label": "Big Chest",
+   "locations": [
+    "Thieves' Town - Big Chest"
+   ]
+  },
+  {
+   "map": "TT",
+   "x": 490,
+   "y": 100,
+   "label": "Boss",
+   "locations": [
+    "Thieves' Town - Boss"
+   ]
+  },
+  {
+   "map": "ToH",
+   "x": 35,
+   "y": 375,
+   "label": "Basement Cage",
+   "locations": [
+    "Tower of Hera - Basement Cage"
+   ]
+  },
+  {
+   "map": "ToH",
+   "x": 95,
+   "y": 380,
+   "label": "Big Key Chest",
+   "locations": [
+    "Tower of Hera - Big Key Chest"
+   ]
+  },
+  {
+   "map": "ToH",
+   "x": 190,
+   "y": 305,
+   "label": "Map Chest",
+   "locations": [
+    "Tower of Hera - Map Chest"
+   ]
+  },
+  {
+   "map": "ToH",
+   "x": 190,
+   "y": 210,
+   "label": "Compass Chest",
+   "locations": [
+    "Tower of Hera - Compass Chest"
+   ]
+  },
+  {
+   "map": "ToH",
+   "x": 190,
+   "y": 155,
+   "label": "Big Chest",
+   "locations": [
+    "Tower of Hera - Big Chest"
+   ]
+  },
+  {
+   "map": "ToH",
+   "x": 195,
+   "y": 70,
+   "label": "Boss",
+   "locations": [
+    "Tower of Hera - Boss"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 670,
+   "y": 295,
+   "label": "Bumper Cave",
+   "locations": [
+    "Bumper Cave Ledge"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 95,
+   "y": 925,
+   "label": "Chest Game (Money Making Game)",
+   "locations": [
+    "Chest Game"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 60,
+   "y": 610,
+   "label": "Chest Game (Money Making Game)",
+   "locations": [
+    "Chest Game"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 600,
+   "y": 1050,
+   "label": "Breadsmiths",
+   "locations": [
+    "Blacksmith"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 710,
+   "y": 800,
+   "label": "Breadsmiths",
+   "locations": [
+    "Blacksmith"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 300,
+   "y": 1330,
+   "label": "Breadsmiths",
+   "locations": [
+    "Blacksmith"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 410,
+   "y": 960,
+   "label": "C-Shaped House",
+   "locations": [
+    "C-Shaped House"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 320,
+   "y": 590,
+   "label": "C-Shaped House",
+   "locations": [
+    "C-Shaped House"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 215,
+   "y": 1165,
+   "label": "Brewery (Glory Hole)",
+   "locations": [
+    "Brewery"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 190,
+   "y": 850,
+   "label": "Brewery (Glory Hole)",
+   "locations": [
+    "Brewery"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 625,
+   "y": 1205,
+   "label": "Peg Cave",
+   "locations": [
+    "Peg Cave"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 480,
+   "y": 850,
+   "label": "Peg Cave",
+   "locations": [
+    "Peg Cave"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1095,
+   "y": 1385,
+   "label": "Link's House",
+   "locations": [
+    "Link's House"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 955,
+   "y": 1335,
+   "label": "Link's House",
+   "locations": [
+    "Link's House"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 690,
+   "y": 1800,
+   "label": "Purple Chest Return",
+   "locations": [
+    "Purple Chest"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 610,
+   "y": 1050,
+   "label": "Purple Chest Return",
+   "locations": [
+    "Purple Chest"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 110,
+   "y": 1385,
+   "label": "Digging Game",
+   "locations": [
+    "Digging Game"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 615,
+   "y": 1365,
+   "label": "Stumpy",
+   "locations": [
+    "Stumpy"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1195,
+   "y": 1555,
+   "label": "Hype Cave",
+   "locations": [
+    "Hype Cave - Bottom",
+    "Hype Cave - Generous Guy",
+    "Hype Cave - Middle Left",
+    "Hype Cave - Middle Right",
+    "Hype Cave - Top"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 905,
+   "y": 1145,
+   "label": "Hype Cave",
+   "locations": [
+    "Hype Cave - Bottom",
+    "Hype Cave - Generous Guy",
+    "Hype Cave - Middle Left",
+    "Hype Cave - Middle Right",
+    "Hype Cave - Top"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1160,
+   "y": 910,
+   "label": "Pyramid Ledge",
+   "locations": [
+    "Pyramid"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 935,
+   "y": 965,
+   "label": "Big Bomb Fairy",
+   "locations": [
+    "Pyramid Fairy - Left",
+    "Pyramid Fairy - Right"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 905,
+   "y": 830,
+   "label": "Big Bomb Fairy",
+   "locations": [
+    "Pyramid Fairy - Left",
+    "Pyramid Fairy - Right"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1795,
+   "y": 340,
+   "label": "Catfish",
+   "locations": [
+    "Catfish"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 75,
+   "y": 1600,
+   "label": "Mire Shed",
+   "locations": [
+    "Mire Shed - Left",
+    "Mire Shed - Right"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 65,
+   "y": 1130,
+   "label": "Mire Shed",
+   "locations": [
+    "Mire Shed - Left",
+    "Mire Shed - Right"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1145,
+   "y": 280,
+   "label": "Spike Cave",
+   "locations": [
+    "Spike Cave"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 840,
+   "y": 290,
+   "label": "Spike Cave",
+   "locations": [
+    "Spike Cave"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 713,
+   "y": 352,
+   "label": "Rescue Old Man",
+   "locations": [
+    "Old Man"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 895,
+   "y": 460,
+   "label": "Rescue Old Man",
+   "locations": [
+    "Old Man"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1660,
+   "y": 125,
+   "label": "Hookshot Cave",
+   "locations": [
+    "Hookshot Cave - Bottom Left",
+    "Hookshot Cave - Bottom Right",
+    "Hookshot Cave - Top Left",
+    "Hookshot Cave - Top Right"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1125,
+   "y": 95,
+   "label": "Hookshot Cave",
+   "locations": [
+    "Hookshot Cave - Bottom Left",
+    "Hookshot Cave - Bottom Right",
+    "Hookshot Cave - Top Left",
+    "Hookshot Cave - Top Right"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1725,
+   "y": 125,
+   "label": "Superbunny Cave",
+   "locations": [
+    "Superbunny Cave - Bottom",
+    "Superbunny Cave - Top"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1680,
+   "y": 290,
+   "label": "Superbunny Cave",
+   "locations": [
+    "Superbunny Cave - Bottom",
+    "Superbunny Cave - Top"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1270,
+   "y": 360,
+   "label": "Superbunny Cave",
+   "locations": [
+    "Superbunny Cave - Bottom",
+    "Superbunny Cave - Top"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1925,
+   "y": 800,
+   "label": "Palace of Darkness",
+   "locations": [
+    "Palace of Darkness - Big Chest",
+    "Palace of Darkness - Big Key Chest",
+    "Palace of Darkness - Boss",
+    "Palace of Darkness - Compass Chest",
+    "Palace of Darkness - Dark Basement - Left",
+    "Palace of Darkness - Dark Basement - Right",
+    "Palace of Darkness - Dark Maze - Bottom",
+    "Palace of Darkness - Dark Maze - Top",
+    "Palace of Darkness - Harmless Hellway",
+    "Palace of Darkness - Map Chest",
+    "Palace of Darkness - Shooter Room",
+    "Palace of Darkness - Stalfos Basement",
+    "Palace of Darkness - The Arena - Bridge",
+    "Palace of Darkness - The Arena - Ledge"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1490,
+   "y": 540,
+   "label": "Palace of Darkness",
+   "locations": [
+    "Palace of Darkness - Big Chest",
+    "Palace of Darkness - Big Key Chest",
+    "Palace of Darkness - Boss",
+    "Palace of Darkness - Compass Chest",
+    "Palace of Darkness - Dark Basement - Left",
+    "Palace of Darkness - Dark Basement - Right",
+    "Palace of Darkness - Dark Maze - Bottom",
+    "Palace of Darkness - Dark Maze - Top",
+    "Palace of Darkness - Harmless Hellway",
+    "Palace of Darkness - Map Chest",
+    "Palace of Darkness - Shooter Room",
+    "Palace of Darkness - Stalfos Basement",
+    "Palace of Darkness - The Arena - Bridge",
+    "Palace of Darkness - The Arena - Ledge"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1887,
+   "y": 163,
+   "label": "Turtle Rock Front",
+   "locations": [
+    "Turtle Rock - Big Key Chest",
+    "Turtle Rock - Chain Chomps",
+    "Turtle Rock - Compass Chest",
+    "Turtle Rock - Pokey 1 Key Drop",
+    "Turtle Rock - Pokey 2 Key Drop",
+    "Turtle Rock - Roller Room - Left",
+    "Turtle Rock - Roller Room - Right"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1597,
+   "y": 178,
+   "label": "Turtle Rock Front",
+   "locations": [
+    "Turtle Rock - Big Key Chest",
+    "Turtle Rock - Chain Chomps",
+    "Turtle Rock - Compass Chest",
+    "Turtle Rock - Pokey 1 Key Drop",
+    "Turtle Rock - Pokey 2 Key Drop",
+    "Turtle Rock - Roller Room - Left",
+    "Turtle Rock - Roller Room - Right"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1490,
+   "y": 190,
+   "label": "Turtle Rock Front",
+   "locations": [
+    "Turtle Rock - Big Key Chest",
+    "Turtle Rock - Chain Chomps",
+    "Turtle Rock - Compass Chest",
+    "Turtle Rock - Pokey 1 Key Drop",
+    "Turtle Rock - Pokey 2 Key Drop",
+    "Turtle Rock - Roller Room - Left",
+    "Turtle Rock - Roller Room - Right"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1692,
+   "y": 181,
+   "label": "Turtle Rock Back",
+   "locations": [
+    "Turtle Rock - Big Chest",
+    "Turtle Rock - Boss",
+    "Turtle Rock - Crystaroller Room",
+    "Turtle Rock - Eye Bridge - Bottom Left",
+    "Turtle Rock - Eye Bridge - Bottom Right",
+    "Turtle Rock - Eye Bridge - Top Left",
+    "Turtle Rock - Eye Bridge - Top Right"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1230,
+   "y": 180,
+   "label": "Turtle Rock Back",
+   "locations": [
+    "Turtle Rock - Big Chest",
+    "Turtle Rock - Boss",
+    "Turtle Rock - Crystaroller Room",
+    "Turtle Rock - Eye Bridge - Bottom Left",
+    "Turtle Rock - Eye Bridge - Bottom Right",
+    "Turtle Rock - Eye Bridge - Top Left",
+    "Turtle Rock - Eye Bridge - Top Right"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1135,
+   "y": 320,
+   "label": "Turtle Rock Back",
+   "locations": [
+    "Turtle Rock - Big Chest",
+    "Turtle Rock - Boss",
+    "Turtle Rock - Crystaroller Room",
+    "Turtle Rock - Eye Bridge - Bottom Left",
+    "Turtle Rock - Eye Bridge - Bottom Right",
+    "Turtle Rock - Eye Bridge - Top Left",
+    "Turtle Rock - Eye Bridge - Top Right"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 365,
+   "y": 295,
+   "label": "Skull Woods Front",
+   "locations": [
+    "Skull Woods - Big Chest",
+    "Skull Woods - Big Key Chest",
+    "Skull Woods - Compass Chest",
+    "Skull Woods - Map Chest",
+    "Skull Woods - Pinball Room",
+    "Skull Woods - Pot Prison",
+    "Skull Woods - West Lobby Pot Key"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 420,
+   "y": 185,
+   "label": "Skull Woods Front",
+   "locations": [
+    "Skull Woods - Big Chest",
+    "Skull Woods - Big Key Chest",
+    "Skull Woods - Compass Chest",
+    "Skull Woods - Map Chest",
+    "Skull Woods - Pinball Room",
+    "Skull Woods - Pot Prison",
+    "Skull Woods - West Lobby Pot Key"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 80,
+   "y": 100,
+   "label": "Skull Woods Back",
+   "locations": [
+    "Skull Woods - Boss",
+    "Skull Woods - Bridge Room",
+    "Skull Woods - Spike Corner Key Drop"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 35,
+   "y": 160,
+   "label": "Skull Woods Back",
+   "locations": [
+    "Skull Woods - Boss",
+    "Skull Woods - Bridge Room",
+    "Skull Woods - Spike Corner Key Drop"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 147,
+   "y": 1615,
+   "label": "Misery Mire",
+   "locations": [
+    "Misery Mire - Big Chest",
+    "Misery Mire - Big Key Chest",
+    "Misery Mire - Boss",
+    "Misery Mire - Bridge Chest",
+    "Misery Mire - Compass Chest",
+    "Misery Mire - Conveyor Crystal Key Drop",
+    "Misery Mire - Fishbone Pot Key",
+    "Misery Mire - Main Lobby",
+    "Misery Mire - Map Chest",
+    "Misery Mire - Spike Chest",
+    "Misery Mire - Spikes Pot Key"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 220,
+   "y": 1170,
+   "label": "Misery Mire",
+   "locations": [
+    "Misery Mire - Big Chest",
+    "Misery Mire - Big Key Chest",
+    "Misery Mire - Boss",
+    "Misery Mire - Bridge Chest",
+    "Misery Mire - Compass Chest",
+    "Misery Mire - Conveyor Crystal Key Drop",
+    "Misery Mire - Fishbone Pot Key",
+    "Misery Mire - Main Lobby",
+    "Misery Mire - Map Chest",
+    "Misery Mire - Spike Chest",
+    "Misery Mire - Spikes Pot Key"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 940,
+   "y": 1880,
+   "label": "Swamp Palace",
+   "locations": [
+    "Swamp Palace - Big Chest",
+    "Swamp Palace - Big Key Chest",
+    "Swamp Palace - Boss",
+    "Swamp Palace - Compass Chest",
+    "Swamp Palace - Entrance",
+    "Swamp Palace - Flooded Room - Left",
+    "Swamp Palace - Flooded Room - Right",
+    "Swamp Palace - Hookshot Pot Key",
+    "Swamp Palace - Map Chest",
+    "Swamp Palace - Pot Row Pot Key",
+    "Swamp Palace - Trench 1 Pot Key",
+    "Swamp Palace - Trench 2 Pot Key",
+    "Swamp Palace - Waterfall Room",
+    "Swamp Palace - Waterway Pot Key",
+    "Swamp Palace - West Chest"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 620,
+   "y": 1285,
+   "label": "Swamp Palace",
+   "locations": [
+    "Swamp Palace - Big Chest",
+    "Swamp Palace - Big Key Chest",
+    "Swamp Palace - Boss",
+    "Swamp Palace - Compass Chest",
+    "Swamp Palace - Entrance",
+    "Swamp Palace - Flooded Room - Left",
+    "Swamp Palace - Flooded Room - Right",
+    "Swamp Palace - Hookshot Pot Key",
+    "Swamp Palace - Map Chest",
+    "Swamp Palace - Pot Row Pot Key",
+    "Swamp Palace - Trench 1 Pot Key",
+    "Swamp Palace - Trench 2 Pot Key",
+    "Swamp Palace - Waterfall Room",
+    "Swamp Palace - Waterway Pot Key",
+    "Swamp Palace - West Chest"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1600,
+   "y": 1730,
+   "label": "Ice Palace",
+   "locations": [
+    "Ice Palace - Big Chest",
+    "Ice Palace - Big Key Chest",
+    "Ice Palace - Boss",
+    "Ice Palace - Compass Chest",
+    "Ice Palace - Conveyor Key Drop",
+    "Ice Palace - Freezor Chest",
+    "Ice Palace - Hammer Block Key Drop",
+    "Ice Palace - Iced T Room",
+    "Ice Palace - Jelly Key Drop",
+    "Ice Palace - Many Pots Pot Key",
+    "Ice Palace - Map Chest",
+    "Ice Palace - Spike Room"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 1200,
+   "y": 1280,
+   "label": "Ice Palace",
+   "locations": [
+    "Ice Palace - Big Chest",
+    "Ice Palace - Big Key Chest",
+    "Ice Palace - Boss",
+    "Ice Palace - Compass Chest",
+    "Ice Palace - Conveyor Key Drop",
+    "Ice Palace - Freezor Chest",
+    "Ice Palace - Hammer Block Key Drop",
+    "Ice Palace - Iced T Room",
+    "Ice Palace - Jelly Key Drop",
+    "Ice Palace - Many Pots Pot Key",
+    "Ice Palace - Map Chest",
+    "Ice Palace - Spike Room"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 250,
+   "y": 975,
+   "label": "Thieves Town",
+   "locations": [
+    "Thieves' Town - Ambush Chest",
+    "Thieves' Town - Attic",
+    "Thieves' Town - Big Chest",
+    "Thieves' Town - Big Key Chest",
+    "Thieves' Town - Blind's Cell",
+    "Thieves' Town - Boss",
+    "Thieves' Town - Compass Chest",
+    "Thieves' Town - Hallway Pot Key",
+    "Thieves' Town - Map Chest",
+    "Thieves' Town - Spike Switch Pot Key"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 190,
+   "y": 590,
+   "label": "Thieves Town",
+   "locations": [
+    "Thieves' Town - Ambush Chest",
+    "Thieves' Town - Attic",
+    "Thieves' Town - Big Chest",
+    "Thieves' Town - Big Key Chest",
+    "Thieves' Town - Blind's Cell",
+    "Thieves' Town - Boss",
+    "Thieves' Town - Compass Chest",
+    "Thieves' Town - Hallway Pot Key",
+    "Thieves' Town - Map Chest",
+    "Thieves' Town - Spike Switch Pot Key"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1130,
+   "y": 35,
+   "label": "Ganon's Tower",
+   "locations": [
+    "Ganons Tower - Big Chest",
+    "Ganons Tower - Big Key Chest",
+    "Ganons Tower - Big Key Room - Left",
+    "Ganons Tower - Big Key Room - Right",
+    "Ganons Tower - Bob's Chest",
+    "Ganons Tower - Bob's Torch",
+    "Ganons Tower - Compass Room - Bottom Left",
+    "Ganons Tower - Compass Room - Bottom Right",
+    "Ganons Tower - Compass Room - Top Left",
+    "Ganons Tower - Compass Room - Top Right",
+    "Ganons Tower - Conveyor Cross Pot Key",
+    "Ganons Tower - Conveyor Star Pits Pot Key",
+    "Ganons Tower - DMs Room - Bottom Left",
+    "Ganons Tower - DMs Room - Bottom Right",
+    "Ganons Tower - DMs Room - Top Left",
+    "Ganons Tower - DMs Room - Top Right",
+    "Ganons Tower - Double Switch Pot Key",
+    "Ganons Tower - Firesnake Room",
+    "Ganons Tower - Hope Room - Left",
+    "Ganons Tower - Hope Room - Right",
+    "Ganons Tower - Map Chest",
+    "Ganons Tower - Mini Helmasaur Key Drop",
+    "Ganons Tower - Mini Helmasaur Room - Left",
+    "Ganons Tower - Mini Helmasaur Room - Right",
+    "Ganons Tower - Pre-Moldorm Chest",
+    "Ganons Tower - Randomizer Room - Bottom Left",
+    "Ganons Tower - Randomizer Room - Bottom Right",
+    "Ganons Tower - Randomizer Room - Top Left",
+    "Ganons Tower - Randomizer Room - Top Right",
+    "Ganons Tower - Tile Room",
+    "Ganons Tower - Validation Chest"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 845,
+   "y": 115,
+   "label": "Ganon's Tower",
+   "locations": [
+    "Ganons Tower - Big Chest",
+    "Ganons Tower - Big Key Chest",
+    "Ganons Tower - Big Key Room - Left",
+    "Ganons Tower - Big Key Room - Right",
+    "Ganons Tower - Bob's Chest",
+    "Ganons Tower - Bob's Torch",
+    "Ganons Tower - Compass Room - Bottom Left",
+    "Ganons Tower - Compass Room - Bottom Right",
+    "Ganons Tower - Compass Room - Top Left",
+    "Ganons Tower - Compass Room - Top Right",
+    "Ganons Tower - Conveyor Cross Pot Key",
+    "Ganons Tower - Conveyor Star Pits Pot Key",
+    "Ganons Tower - DMs Room - Bottom Left",
+    "Ganons Tower - DMs Room - Bottom Right",
+    "Ganons Tower - DMs Room - Top Left",
+    "Ganons Tower - DMs Room - Top Right",
+    "Ganons Tower - Double Switch Pot Key",
+    "Ganons Tower - Firesnake Room",
+    "Ganons Tower - Hope Room - Left",
+    "Ganons Tower - Hope Room - Right",
+    "Ganons Tower - Map Chest",
+    "Ganons Tower - Mini Helmasaur Key Drop",
+    "Ganons Tower - Mini Helmasaur Room - Left",
+    "Ganons Tower - Mini Helmasaur Room - Right",
+    "Ganons Tower - Pre-Moldorm Chest",
+    "Ganons Tower - Randomizer Room - Bottom Left",
+    "Ganons Tower - Randomizer Room - Bottom Right",
+    "Ganons Tower - Randomizer Room - Top Left",
+    "Ganons Tower - Randomizer Room - Top Right",
+    "Ganons Tower - Tile Room",
+    "Ganons Tower - Validation Chest"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 1130,
+   "y": 40,
+   "label": "Agahnim's Tower",
+   "locations": [
+    "Castle Tower - Circle of Pots Key Drop",
+    "Castle Tower - Dark Archer Key Drop",
+    "Castle Tower - Dark Maze",
+    "Castle Tower - Room 03"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1060,
+   "y": 845,
+   "label": "Agahnim's Tower",
+   "locations": [
+    "Castle Tower - Circle of Pots Key Drop",
+    "Castle Tower - Dark Archer Key Drop",
+    "Castle Tower - Dark Maze",
+    "Castle Tower - Room 03"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 40,
+   "y": 850,
+   "label": "Kakariko Well",
+   "locations": [
+    "Kakariko Well - Bottom",
+    "Kakariko Well - Left",
+    "Kakariko Well - Middle",
+    "Kakariko Well - Right",
+    "Kakariko Well - Top"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 125,
+   "y": 580,
+   "label": "Kakariko Well",
+   "locations": [
+    "Kakariko Well - Bottom",
+    "Kakariko Well - Left",
+    "Kakariko Well - Middle",
+    "Kakariko Well - Right",
+    "Kakariko Well - Top"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 250,
+   "y": 840,
+   "label": "Blind's Hideout",
+   "locations": [
+    "Blind's Hideout - Far Left",
+    "Blind's Hideout - Far Right",
+    "Blind's Hideout - Left",
+    "Blind's Hideout - Right",
+    "Blind's Hideout - Top"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 325,
+   "y": 540,
+   "label": "Blind's Hideout",
+   "locations": [
+    "Blind's Hideout - Far Left",
+    "Blind's Hideout - Far Right",
+    "Blind's Hideout - Left",
+    "Blind's Hideout - Right",
+    "Blind's Hideout - Top"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 190,
+   "y": 930,
+   "label": "Bottle Merchant",
+   "locations": [
+    "Bottle Merchant"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 190,
+   "y": 1080,
+   "label": "Chicken Hut",
+   "locations": [
+    "Chicken House"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 320,
+   "y": 800,
+   "label": "Chicken Hut",
+   "locations": [
+    "Chicken House"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 320,
+   "y": 1060,
+   "label": "Sick Kid",
+   "locations": [
+    "Sick Kid"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 450,
+   "y": 800,
+   "label": "Sick Kid",
+   "locations": [
+    "Sick Kid"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 315,
+   "y": 1130,
+   "label": "Backside Pub",
+   "locations": [
+    "Kakariko Tavern"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 450,
+   "y": 940,
+   "label": "Backside Pub",
+   "locations": [
+    "Kakariko Tavern"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 640,
+   "y": 1120,
+   "label": "Magic Bat",
+   "locations": [
+    "Magic Bat"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 635,
+   "y": 940,
+   "label": "Magic Bat",
+   "locations": [
+    "Magic Bat"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 250,
+   "y": 235,
+   "label": "Lost Woods",
+   "locations": [
+    "Mushroom"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 380,
+   "y": 260,
+   "label": "Lost Woods - Hideout",
+   "locations": [
+    "Lost Woods Hideout"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 155,
+   "y": 295,
+   "label": "Lost Woods - Hideout",
+   "locations": [
+    "Lost Woods Hideout"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 80,
+   "y": 90,
+   "label": "Master Sword Pedestal",
+   "locations": [
+    "Master Sword Pedestal"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 60,
+   "y": 75,
+   "label": "Master Sword Pedestal",
+   "locations": [
+    "Master Sword Pedestal"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 590,
+   "y": 130,
+   "label": "Lumberjacks",
+   "locations": [
+    "Lumberjack Tree"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 335,
+   "y": 70,
+   "label": "Lumberjacks",
+   "locations": [
+    "Lumberjack Tree"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 775,
+   "y": 580,
+   "label": "Bonk Pile",
+   "locations": [
+    "Bonk Rock Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 865,
+   "y": 665,
+   "label": "Bonk Pile",
+   "locations": [
+    "Bonk Rock Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 325,
+   "y": 1310,
+   "label": "Library",
+   "locations": [
+    "Library"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 450,
+   "y": 1155,
+   "label": "Library",
+   "locations": [
+    "Library"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 55,
+   "y": 1400,
+   "label": "Race",
+   "locations": [
+    "Maze Race"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 525,
+   "y": 1645,
+   "label": "Cave 45",
+   "locations": [
+    "Cave 45"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 555,
+   "y": 1445,
+   "label": "Cave 45",
+   "locations": [
+    "Cave 45"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 575,
+   "y": 1320,
+   "label": "Flute Spot",
+   "locations": [
+    "Flute Spot"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 45,
+   "y": 1830,
+   "label": "Desert Ledge",
+   "locations": [
+    "Desert Ledge"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 390,
+   "y": 1645,
+   "label": "Aginah's Cave",
+   "locations": [
+    "Aginah's Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 450,
+   "y": 1445,
+   "label": "Aginah's Cave",
+   "locations": [
+    "Aginah's Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 345,
+   "y": 1550,
+   "label": "Checkerboard Cave",
+   "locations": [
+    "Checkerboard Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 450,
+   "y": 1320,
+   "label": "Checkerboard Cave",
+   "locations": [
+    "Checkerboard Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 935,
+   "y": 1870,
+   "label": "Dam",
+   "locations": [
+    "Floodgate Chest",
+    "Sunken Treasure"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 955,
+   "y": 1570,
+   "label": "Dam",
+   "locations": [
+    "Floodgate Chest",
+    "Sunken Treasure"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1300,
+   "y": 1875,
+   "label": "Mini Moldorm Cave",
+   "locations": [
+    "Mini Moldorm Cave - Far Left",
+    "Mini Moldorm Cave - Far Right",
+    "Mini Moldorm Cave - Generous Guy",
+    "Mini Moldorm Cave - Left",
+    "Mini Moldorm Cave - Right"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1270,
+   "y": 1560,
+   "label": "Mini Moldorm Cave",
+   "locations": [
+    "Mini Moldorm Cave - Far Left",
+    "Mini Moldorm Cave - Far Right",
+    "Mini Moldorm Cave - Generous Guy",
+    "Mini Moldorm Cave - Left",
+    "Mini Moldorm Cave - Right"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1790,
+   "y": 1540,
+   "label": "Ice Rod Cave",
+   "locations": [
+    "Ice Rod Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1656,
+   "y": 1385,
+   "label": "Ice Rod Cave",
+   "locations": [
+    "Ice Rod Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1420,
+   "y": 1390,
+   "label": "Hobo",
+   "locations": [
+    "Hobo"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1455,
+   "y": 1660,
+   "label": "Lake Hylia",
+   "locations": [
+    "Lake Hylia Island"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1085,
+   "y": 1375,
+   "label": "Link's House",
+   "locations": [
+    "Link's House"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 955,
+   "y": 1335,
+   "label": "Link's House",
+   "locations": [
+    "Link's House"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1620,
+   "y": 900,
+   "label": "Sahasrahla's Hut",
+   "locations": [
+    "Sahasrahla",
+    "Sahasrahla's Hut - Left",
+    "Sahasrahla's Hut - Middle",
+    "Sahasrahla's Hut - Right"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1655,
+   "y": 795,
+   "label": "Sahasrahla's Hut",
+   "locations": [
+    "Sahasrahla",
+    "Sahasrahla's Hut - Left",
+    "Sahasrahla's Hut - Middle",
+    "Sahasrahla's Hut - Right"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1600,
+   "y": 660,
+   "label": "Potion Shop (Witch Hut)",
+   "locations": [
+    "Potion Shop"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1655,
+   "y": 675,
+   "label": "Potion Shop (Witch Hut)",
+   "locations": [
+    "Potion Shop"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1800,
+   "y": 265,
+   "label": "Waterfall Fairy",
+   "locations": [
+    "Waterfall Fairy - Left",
+    "Waterfall Fairy - Right"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1785,
+   "y": 380,
+   "label": "Waterfall Fairy",
+   "locations": [
+    "Waterfall Fairy - Left",
+    "Waterfall Fairy - Right"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1915,
+   "y": 250,
+   "label": "Zora's Domain",
+   "locations": [
+    "King Zora",
+    "Zora's Ledge"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1100,
+   "y": 855,
+   "label": "Secret Passage",
+   "locations": [
+    "Link's Uncle",
+    "Secret Passage"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1190,
+   "y": 830,
+   "label": "Secret Passage",
+   "locations": [
+    "Link's Uncle",
+    "Secret Passage"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1320,
+   "y": 915,
+   "label": "Secret Passage",
+   "locations": [
+    "Link's Uncle",
+    "Secret Passage"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1135,
+   "y": 540,
+   "label": "Graveyard Ledge",
+   "locations": [
+    "Graveyard Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1155,
+   "y": 535,
+   "label": "Graveyard Ledge",
+   "locations": [
+    "Graveyard Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1200,
+   "y": 585,
+   "label": "King's Tomb",
+   "locations": [
+    "King's Tomb"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1250,
+   "y": 665,
+   "label": "King's Tomb",
+   "locations": [
+    "King's Tomb"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 435,
+   "y": 1840,
+   "label": "Bombos Tablet",
+   "locations": [
+    "Bombos Tablet"
+   ]
+  },
+  {
+   "map": "Darkworld",
+   "x": 670,
+   "y": 295,
+   "label": "Bumper Cave",
+   "locations": [
+    "Bumper Cave Ledge"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 705,
+   "y": 350,
+   "label": "Rescue Old Man",
+   "locations": [
+    "Old Man"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 900,
+   "y": 460,
+   "label": "Rescue Old Man",
+   "locations": [
+    "Old Man"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1010,
+   "y": 161,
+   "label": "Spectacle Rock Top",
+   "locations": [
+    "Spectacle Rock"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 970,
+   "y": 280,
+   "label": "Spectacle Rock inside",
+   "locations": [
+    "Spectacle Rock Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 975,
+   "y": 110,
+   "label": "Spectacle Rock inside",
+   "locations": [
+    "Spectacle Rock Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 835,
+   "y": 32,
+   "label": "Ether Tablet",
+   "locations": [
+    "Ether Tablet"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1625,
+   "y": 35,
+   "label": "Floating Island",
+   "locations": [
+    "Floating Island"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1725,
+   "y": 430,
+   "label": "Paradox Cave",
+   "locations": [
+    "Paradox Cave Lower - Far Left",
+    "Paradox Cave Lower - Far Right",
+    "Paradox Cave Lower - Left",
+    "Paradox Cave Lower - Middle",
+    "Paradox Cave Lower - Right",
+    "Paradox Cave Upper - Left",
+    "Paradox Cave Upper - Right"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1715,
+   "y": 115,
+   "label": "Paradox Cave",
+   "locations": [
+    "Paradox Cave Lower - Far Left",
+    "Paradox Cave Lower - Far Right",
+    "Paradox Cave Lower - Left",
+    "Paradox Cave Lower - Middle",
+    "Paradox Cave Lower - Right",
+    "Paradox Cave Upper - Left",
+    "Paradox Cave Upper - Right"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1675,
+   "y": 360,
+   "label": "Paradox Cave",
+   "locations": [
+    "Paradox Cave Lower - Far Left",
+    "Paradox Cave Lower - Far Right",
+    "Paradox Cave Lower - Left",
+    "Paradox Cave Lower - Middle",
+    "Paradox Cave Lower - Right",
+    "Paradox Cave Upper - Left",
+    "Paradox Cave Upper - Right"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1685,
+   "y": 175,
+   "label": "Mimic Cave",
+   "locations": [
+    "Mimic Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1500,
+   "y": 110,
+   "label": "Mimic Cave",
+   "locations": [
+    "Mimic Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1595,
+   "y": 175,
+   "label": "Spiral Cave",
+   "locations": [
+    "Spiral Cave"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1280,
+   "y": 235,
+   "label": "Spiral Cave",
+   "locations": [
+    "Spiral Cave"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 147,
+   "y": 1600,
+   "label": "Desert Palace",
+   "locations": [
+    "Desert Palace - Big Chest",
+    "Desert Palace - Big Key Chest",
+    "Desert Palace - Compass Chest",
+    "Desert Palace - Map Chest",
+    "Desert Palace - Torch"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 195,
+   "y": 1455,
+   "label": "Desert Palace",
+   "locations": [
+    "Desert Palace - Big Chest",
+    "Desert Palace - Big Key Chest",
+    "Desert Palace - Compass Chest",
+    "Desert Palace - Map Chest",
+    "Desert Palace - Torch"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 147,
+   "y": 1540,
+   "label": "Desert Palace Back",
+   "locations": [
+    "Desert Palace - Beamos Hall Pot Key",
+    "Desert Palace - Boss",
+    "Desert Palace - Desert Tiles 1 Pot Key",
+    "Desert Palace - Desert Tiles 2 Pot Key"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 195,
+   "y": 1315,
+   "label": "Desert Palace Back",
+   "locations": [
+    "Desert Palace - Beamos Hall Pot Key",
+    "Desert Palace - Boss",
+    "Desert Palace - Desert Tiles 1 Pot Key",
+    "Desert Palace - Desert Tiles 2 Pot Key"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1925,
+   "y": 775,
+   "label": "Eastern Palace",
+   "locations": [
+    "Eastern Palace - Big Chest",
+    "Eastern Palace - Big Key Chest",
+    "Eastern Palace - Boss",
+    "Eastern Palace - Cannonball Chest",
+    "Eastern Palace - Compass Chest",
+    "Eastern Palace - Dark Eyegore Key Drop",
+    "Eastern Palace - Dark Square Pot Key",
+    "Eastern Palace - Map Chest"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1785,
+   "y": 810,
+   "label": "Eastern Palace",
+   "locations": [
+    "Eastern Palace - Big Chest",
+    "Eastern Palace - Big Key Chest",
+    "Eastern Palace - Boss",
+    "Eastern Palace - Cannonball Chest",
+    "Eastern Palace - Compass Chest",
+    "Eastern Palace - Dark Eyegore Key Drop",
+    "Eastern Palace - Dark Square Pot Key",
+    "Eastern Palace - Map Chest"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1000,
+   "y": 800,
+   "label": "Agahnim's Tower",
+   "locations": [
+    "Castle Tower - Circle of Pots Key Drop",
+    "Castle Tower - Dark Archer Key Drop",
+    "Castle Tower - Dark Maze",
+    "Castle Tower - Room 03"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1060,
+   "y": 845,
+   "label": "Agahnim's Tower",
+   "locations": [
+    "Castle Tower - Circle of Pots Key Drop",
+    "Castle Tower - Dark Archer Key Drop",
+    "Castle Tower - Dark Maze",
+    "Castle Tower - Room 03"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1000,
+   "y": 885,
+   "label": "Hyrule Castle",
+   "locations": [
+    "Hyrule Castle - Big Key Drop",
+    "Hyrule Castle - Boomerang Chest",
+    "Hyrule Castle - Boomerang Guard Key Drop",
+    "Hyrule Castle - Map Chest",
+    "Hyrule Castle - Map Guard Key Drop",
+    "Hyrule Castle - Zelda's Chest"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1060,
+   "y": 970,
+   "label": "Hyrule Castle",
+   "locations": [
+    "Hyrule Castle - Big Key Drop",
+    "Hyrule Castle - Boomerang Chest",
+    "Hyrule Castle - Boomerang Guard Key Drop",
+    "Hyrule Castle - Map Chest",
+    "Hyrule Castle - Map Guard Key Drop",
+    "Hyrule Castle - Zelda's Chest"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1040,
+   "y": 590,
+   "label": "Castle Escape",
+   "locations": [
+    "Sewers - Dark Cross",
+    "Sewers - Key Rat Key Drop",
+    "Sewers - Secret Room - Left",
+    "Sewers - Secret Room - Middle",
+    "Sewers - Secret Room - Right"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1060,
+   "y": 695,
+   "label": "Castle Escape",
+   "locations": [
+    "Sewers - Dark Cross",
+    "Sewers - Key Rat Key Drop",
+    "Sewers - Secret Room - Left",
+    "Sewers - Secret Room - Middle",
+    "Sewers - Secret Room - Right"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 925,
+   "y": 530,
+   "label": "Sanctuary",
+   "locations": [
+    "Sanctuary"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 965,
+   "y": 530,
+   "label": "Sanctuary",
+   "locations": [
+    "Sanctuary"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1123,
+   "y": 65,
+   "label": "Tower of Hera",
+   "locations": [
+    "Tower of Hera - Basement Cage",
+    "Tower of Hera - Big Chest",
+    "Tower of Hera - Big Key Chest",
+    "Tower of Hera - Boss",
+    "Tower of Hera - Compass Chest",
+    "Tower of Hera - Map Chest"
+   ]
+  },
+  {
+   "map": "lightworld_caves_er",
+   "x": 1080,
+   "y": 20,
+   "label": "Tower of Hera",
+   "locations": [
+    "Tower of Hera - Basement Cage",
+    "Tower of Hera - Big Chest",
+    "Tower of Hera - Big Key Chest",
+    "Tower of Hera - Boss",
+    "Tower of Hera - Compass Chest",
+    "Tower of Hera - Map Chest"
+   ]
+  },
+  {
+   "map": "Lightworld",
+   "x": 1000,
+   "y": 800,
+   "label": "Ganon's Tower",
+   "locations": [
+    "Ganons Tower - Big Chest",
+    "Ganons Tower - Big Key Chest",
+    "Ganons Tower - Big Key Room - Left",
+    "Ganons Tower - Big Key Room - Right",
+    "Ganons Tower - Bob's Chest",
+    "Ganons Tower - Bob's Torch",
+    "Ganons Tower - Compass Room - Bottom Left",
+    "Ganons Tower - Compass Room - Bottom Right",
+    "Ganons Tower - Compass Room - Top Left",
+    "Ganons Tower - Compass Room - Top Right",
+    "Ganons Tower - Conveyor Cross Pot Key",
+    "Ganons Tower - Conveyor Star Pits Pot Key",
+    "Ganons Tower - DMs Room - Bottom Left",
+    "Ganons Tower - DMs Room - Bottom Right",
+    "Ganons Tower - DMs Room - Top Left",
+    "Ganons Tower - DMs Room - Top Right",
+    "Ganons Tower - Double Switch Pot Key",
+    "Ganons Tower - Firesnake Room",
+    "Ganons Tower - Hope Room - Left",
+    "Ganons Tower - Hope Room - Right",
+    "Ganons Tower - Map Chest",
+    "Ganons Tower - Mini Helmasaur Key Drop",
+    "Ganons Tower - Mini Helmasaur Room - Left",
+    "Ganons Tower - Mini Helmasaur Room - Right",
+    "Ganons Tower - Pre-Moldorm Chest",
+    "Ganons Tower - Randomizer Room - Bottom Left",
+    "Ganons Tower - Randomizer Room - Bottom Right",
+    "Ganons Tower - Randomizer Room - Top Left",
+    "Ganons Tower - Randomizer Room - Top Right",
+    "Ganons Tower - Tile Room",
+    "Ganons Tower - Validation Chest"
+   ]
+  },
+  {
+   "map": "darkworld_caves_er",
+   "x": 845,
+   "y": 115,
+   "label": "Ganon's Tower",
+   "locations": [
+    "Ganons Tower - Big Chest",
+    "Ganons Tower - Big Key Chest",
+    "Ganons Tower - Big Key Room - Left",
+    "Ganons Tower - Big Key Room - Right",
+    "Ganons Tower - Bob's Chest",
+    "Ganons Tower - Bob's Torch",
+    "Ganons Tower - Compass Room - Bottom Left",
+    "Ganons Tower - Compass Room - Bottom Right",
+    "Ganons Tower - Compass Room - Top Left",
+    "Ganons Tower - Compass Room - Top Right",
+    "Ganons Tower - Conveyor Cross Pot Key",
+    "Ganons Tower - Conveyor Star Pits Pot Key",
+    "Ganons Tower - DMs Room - Bottom Left",
+    "Ganons Tower - DMs Room - Bottom Right",
+    "Ganons Tower - DMs Room - Top Left",
+    "Ganons Tower - DMs Room - Top Right",
+    "Ganons Tower - Double Switch Pot Key",
+    "Ganons Tower - Firesnake Room",
+    "Ganons Tower - Hope Room - Left",
+    "Ganons Tower - Hope Room - Right",
+    "Ganons Tower - Map Chest",
+    "Ganons Tower - Mini Helmasaur Key Drop",
+    "Ganons Tower - Mini Helmasaur Room - Left",
+    "Ganons Tower - Mini Helmasaur Room - Right",
+    "Ganons Tower - Pre-Moldorm Chest",
+    "Ganons Tower - Randomizer Room - Bottom Left",
+    "Ganons Tower - Randomizer Room - Bottom Right",
+    "Ganons Tower - Randomizer Room - Top Left",
+    "Ganons Tower - Randomizer Room - Top Right",
+    "Ganons Tower - Tile Room",
+    "Ganons Tower - Validation Chest"
+   ]
+  }
+ ],
+ "rooms": {
+  "Agahnim's Tower": [
+   {
+    "map": "AT",
+    "crop": null
+   }
+  ],
+  "Desert Palace": [
+   {
+    "map": "DP",
+    "crop": null
+   }
+  ],
+  "Eastern Palace": [
+   {
+    "map": "EP",
+    "crop": null
+   }
+  ],
+  "Ganon's Tower": [
+   {
+    "map": "GT_Bottom",
+    "crop": null
+   },
+   {
+    "map": "GT_Top",
+    "crop": null
+   }
+  ],
+  "Hyrule Castle": [
+   {
+    "map": "HC",
+    "crop": null
+   }
+  ],
+  "Sanctuary": [
+   {
+    "map": "CE",
+    "crop": [
+     0,
+     62,
+     163,
+     297
+    ]
+   }
+  ],
+  "Ice Palace": [
+   {
+    "map": "IP",
+    "crop": null
+   }
+  ],
+  "Misery Mire": [
+   {
+    "map": "MM",
+    "crop": null
+   }
+  ],
+  "Palace of Darkness": [
+   {
+    "map": "PoD",
+    "crop": null
+   }
+  ],
+  "Swamp Palace": [
+   {
+    "map": "SP",
+    "crop": null
+   }
+  ],
+  "Skull Woods": [
+   {
+    "map": "SW",
+    "crop": null
+   }
+  ],
+  "Turtle Rock": [
+   {
+    "map": "TR",
+    "crop": null
+   }
+  ],
+  "Thieves Town": [
+   {
+    "map": "TT",
+    "crop": null
+   }
+  ],
+  "Tower of Hera": [
+   {
+    "map": "ToH",
+    "crop": null
+   }
+  ],
+  "Bumper Cave ridge": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     542,
+     167,
+     798,
+     423
+    ]
+   }
+  ],
+  "Chest Game": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     0,
+     482,
+     188,
+     738
+    ]
+   }
+  ],
+  "Blacksmith's Hut": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     172,
+     1202,
+     428,
+     1458
+    ]
+   }
+  ],
+  "C-Shaped House": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     192,
+     462,
+     448,
+     718
+    ]
+   }
+  ],
+  "Brewery": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     62,
+     722,
+     318,
+     978
+    ]
+   }
+  ],
+  "Dark World Hammer Peg Cave": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     352,
+     722,
+     608,
+     978
+    ]
+   }
+  ],
+  "Link's House": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     967,
+     1257,
+     1223,
+     1513
+    ]
+   }
+  ],
+  "Desert pass": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     482,
+     922,
+     738,
+     1178
+    ]
+   }
+  ],
+  "Digging Game": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     0,
+     1257,
+     238,
+     1513
+    ]
+   }
+  ],
+  "Stumpy's grove": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     487,
+     1237,
+     743,
+     1493
+    ]
+   }
+  ],
+  "Hype Cave": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     777,
+     1017,
+     1033,
+     1273
+    ]
+   }
+  ],
+  "Pyramid of Power": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     1032,
+     782,
+     1288,
+     1038
+    ]
+   }
+  ],
+  "Pyramid Fairy": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     777,
+     702,
+     1033,
+     958
+    ]
+   }
+  ],
+  "Catfish's lake": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     1667,
+     212,
+     1923,
+     468
+    ]
+   }
+  ],
+  "Mire Shed": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     0,
+     1002,
+     193,
+     1258
+    ]
+   }
+  ],
+  "Spike Cave": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     712,
+     162,
+     968,
+     418
+    ]
+   }
+  ],
+  "Old Man Cave": [
+   {
+    "map": "Darkworld",
+    "crop": [
+     585,
+     224,
+     841,
+     480
+    ]
+   }
+  ],
+  "Hookshot Cave": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     997,
+     0,
+     1253,
+     223
+    ]
+   }
+  ],
+  "Superbunny Cave": [
+   {
+    "map": "darkworld_caves_er",
+    "crop": [
+     1142,
+     232,
+     1398,
+     488
+    ]
+   }
+  ],
+  "Kakariko Well": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     0,
+     452,
+     253,
+     708
+    ]
+   }
+  ],
+  "Blind's Hideout": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     197,
+     412,
+     453,
+     668
+    ]
+   }
+  ],
+  "Kakariko Village": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     62,
+     802,
+     318,
+     1058
+    ]
+   }
+  ],
+  "Chicken House": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     192,
+     672,
+     448,
+     928
+    ]
+   }
+  ],
+  "Sick Kids House": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     322,
+     672,
+     578,
+     928
+    ]
+   }
+  ],
+  "Tavern North": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     322,
+     812,
+     578,
+     1068
+    ]
+   }
+  ],
+  "Bat Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     507,
+     812,
+     763,
+     1068
+    ]
+   }
+  ],
+  "Lost Woods": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     32,
+     34,
+     298,
+     290
+    ]
+   }
+  ],
+  "Lost Woods Hideout": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     27,
+     167,
+     283,
+     423
+    ]
+   }
+  ],
+  "Lumberjack Tree": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     207,
+     0,
+     463,
+     198
+    ]
+   }
+  ],
+  "Bonk Rock Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     737,
+     537,
+     993,
+     793
+    ]
+   }
+  ],
+  "Library": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     322,
+     1027,
+     578,
+     1283
+    ]
+   }
+  ],
+  "Maze Race": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     0,
+     1272,
+     183,
+     1528
+    ]
+   }
+  ],
+  "Cave 45": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     427,
+     1317,
+     683,
+     1573
+    ]
+   }
+  ],
+  "Haunted Grove": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     447,
+     1192,
+     703,
+     1448
+    ]
+   }
+  ],
+  "Desert of Mystery": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     0,
+     1707,
+     483,
+     1963
+    ]
+   }
+  ],
+  "Aginah's Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     322,
+     1317,
+     578,
+     1573
+    ]
+   }
+  ],
+  "Checkerboard Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     322,
+     1192,
+     578,
+     1448
+    ]
+   }
+  ],
+  "Dam": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     827,
+     1442,
+     1083,
+     1644
+    ]
+   }
+  ],
+  "Dam riverbank": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     807,
+     1742,
+     1063,
+     1998
+    ]
+   }
+  ],
+  "Mini Moldorm Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1142,
+     1432,
+     1398,
+     1644
+    ]
+   }
+  ],
+  "Ice Rod Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1528,
+     1257,
+     1784,
+     1513
+    ]
+   }
+  ],
+  "Hyrule Bridge": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     1292,
+     1262,
+     1548,
+     1518
+    ]
+   }
+  ],
+  "Lake Hylia": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     1327,
+     1532,
+     1583,
+     1788
+    ]
+   }
+  ],
+  "Sahasrahla's Hut": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1527,
+     667,
+     1783,
+     923
+    ]
+   }
+  ],
+  "Potion Shop": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1527,
+     547,
+     1783,
+     803
+    ]
+   }
+  ],
+  "Waterfall of Wishing": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1657,
+     252,
+     1849,
+     508
+    ]
+   }
+  ],
+  "Zora's Domain": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     1787,
+     122,
+     2007,
+     378
+    ]
+   }
+  ],
+  "Secret Passage": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1192,
+     787,
+     1448,
+     1043
+    ]
+   }
+  ],
+  "Graveyard Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1027,
+     407,
+     1283,
+     663
+    ]
+   }
+  ],
+  "King's Grave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1122,
+     537,
+     1378,
+     793
+    ]
+   }
+  ],
+  "West Death Mountain": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     787,
+     0,
+     1058,
+     224
+    ]
+   }
+  ],
+  "Spectacle Rock Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     847,
+     0,
+     1103,
+     238
+    ]
+   }
+  ],
+  "East Death Mountain": [
+   {
+    "map": "Lightworld",
+    "crop": [
+     1497,
+     0,
+     1753,
+     163
+    ]
+   }
+  ],
+  "Paradox Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1547,
+     232,
+     1803,
+     488
+    ]
+   }
+  ],
+  "Mimic Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1372,
+     0,
+     1628,
+     238
+    ]
+   }
+  ],
+  "Spiral Cave": [
+   {
+    "map": "lightworld_caves_er",
+    "crop": [
+     1152,
+     107,
+     1408,
+     363
+    ]
+   }
+  ]
+ }
+}

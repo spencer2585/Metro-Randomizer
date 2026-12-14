@@ -1,0 +1,4393 @@
+{
+ "format": 1,
+ "pack": "pokemon-frlg-tracker",
+ "maps": {
+  "players_house_2f": {
+   "img": "images/maps/players_house_2f.png",
+   "size": [
+    192,
+    144
+   ]
+  },
+  "rivals_house": {
+   "img": "images/maps/rivals_house.png",
+   "size": [
+    208,
+    160
+   ]
+  },
+  "oaks_lab": {
+   "img": "images/maps/oaks_lab.png",
+   "size": [
+    208,
+    224
+   ]
+  },
+  "viridian_city": {
+   "img": "images/maps/viridian_city.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "viridian_gym": {
+   "img": "images/maps/viridian_gym.png",
+   "size": [
+    320,
+    384
+   ]
+  },
+  "viridian_mart": {
+   "img": "images/maps/viridian_mart.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "pewter_city": {
+   "img": "images/maps/pewter_city.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "pewter_museum_1f": {
+   "img": "images/maps/pewter_museum_1f.png",
+   "size": [
+    448,
+    176
+   ]
+  },
+  "pewter_gym": {
+   "img": "images/maps/pewter_gym.png",
+   "size": [
+    208,
+    256
+   ]
+  },
+  "cerulean_city": {
+   "img": "images/maps/cerulean_city.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "cerulean_gym": {
+   "img": "images/maps/cerulean_gym.png",
+   "size": [
+    272,
+    320
+   ]
+  },
+  "bike_shop": {
+   "img": "images/maps/bike_shop.png",
+   "size": [
+    176,
+    160
+   ]
+  },
+  "berry_powder_mans_house": {
+   "img": "images/maps/berry_powder_mans_house.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "vermilion_fishing_house": {
+   "img": "images/maps/vermilion_fishing_house.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "vermilion_pokemon_center_1f": {
+   "img": "images/maps/vermilion_pokemon_center_1f.png",
+   "size": [
+    240,
+    160
+   ]
+  },
+  "pokemon_fan_club": {
+   "img": "images/maps/pokemon_fan_club.png",
+   "size": [
+    192,
+    192
+   ]
+  },
+  "vermilion_gym": {
+   "img": "images/maps/vermilion_gym.png",
+   "size": [
+    176,
+    336
+   ]
+  },
+  "volunteer_pokemon_house": {
+   "img": "images/maps/volunteer_pokemon_house.png",
+   "size": [
+    192,
+    144
+   ]
+  },
+  "celadon_city": {
+   "img": "images/maps/celadon_city.png",
+   "size": [
+    960,
+    640
+   ]
+  },
+  "celadon_department_store_roof": {
+   "img": "images/maps/celadon_department_store_roof.png",
+   "size": [
+    304,
+    224
+   ]
+  },
+  "celadon_game_corner": {
+   "img": "images/maps/celadon_game_corner.png",
+   "size": [
+    288,
+    240
+   ]
+  },
+  "celadon_gym": {
+   "img": "images/maps/celadon_gym.png",
+   "size": [
+    208,
+    320
+   ]
+  },
+  "celadon_restaurant": {
+   "img": "images/maps/celadon_restaurant.png",
+   "size": [
+    240,
+    176
+   ]
+  },
+  "fuchsia_gym": {
+   "img": "images/maps/fuchsia_gym.png",
+   "size": [
+    240,
+    368
+   ]
+  },
+  "safari_zone_wardens_house": {
+   "img": "images/maps/safari_zone_wardens_house.png",
+   "size": [
+    208,
+    176
+   ]
+  },
+  "fuchsia_fishing_house": {
+   "img": "images/maps/fuchsia_fishing_house.png",
+   "size": [
+    160,
+    160
+   ]
+  },
+  "saffron_gym": {
+   "img": "images/maps/saffron_gym.png",
+   "size": [
+    464,
+    400
+   ]
+  },
+  "mr_psychics_house": {
+   "img": "images/maps/mr_psychics_house.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "cinnabar_gym": {
+   "img": "images/maps/cinnabar_gym.png",
+   "size": [
+    480,
+    400
+   ]
+  },
+  "pokemon_lab_experiment_room": {
+   "img": "images/maps/pokemon_lab_experiment_room.png",
+   "size": [
+    240,
+    176
+   ]
+  },
+  "indigo_plateau": {
+   "img": "images/maps/indigo_plateau.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "hall_of_fame": {
+   "img": "images/maps/hall_of_fame.png",
+   "size": [
+    176,
+    208
+   ]
+  },
+  "viridian_forest_north": {
+   "img": "images/maps/viridian_forest_north.png",
+   "size": [
+    864,
+    576
+   ]
+  },
+  "viridian_forest_south": {
+   "img": "images/maps/viridian_forest_south.png",
+   "size": [
+    864,
+    528
+   ]
+  },
+  "viridian_forest_south_entrance": {
+   "img": "images/maps/viridian_forest_south_entrance.png",
+   "size": [
+    240,
+    192
+   ]
+  },
+  "viridian_forest_north_entrance": {
+   "img": "images/maps/viridian_forest_north_entrance.png",
+   "size": [
+    240,
+    192
+   ]
+  },
+  "mt_moon_1f": {
+   "img": "images/maps/mt_moon_1f.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "mt_moon_b2f": {
+   "img": "images/maps/mt_moon_b2f.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "ss_anne_1f_corridor": {
+   "img": "images/maps/ss_anne_1f_corridor.png",
+   "size": [
+    496,
+    336
+   ]
+  },
+  "ss_anne_kitchen": {
+   "img": "images/maps/ss_anne_kitchen.png",
+   "size": [
+    256,
+    224
+   ]
+  },
+  "ss_anne_1f_room_2": {
+   "img": "images/maps/ss_anne_1f_room_2.png",
+   "size": [
+    96,
+    128
+   ]
+  },
+  "ss_anne_b1f_corridor": {
+   "img": "images/maps/ss_anne_b1f_corridor.png",
+   "size": [
+    368,
+    112
+   ]
+  },
+  "ss_anne_b1f_room_2": {
+   "img": "images/maps/ss_anne_b1f_room_2.png",
+   "size": [
+    96,
+    144
+   ]
+  },
+  "ss_anne_b1f_room_3": {
+   "img": "images/maps/ss_anne_b1f_room_3.png",
+   "size": [
+    96,
+    144
+   ]
+  },
+  "ss_anne_b1f_room_5": {
+   "img": "images/maps/ss_anne_b1f_room_5.png",
+   "size": [
+    96,
+    144
+   ]
+  },
+  "ss_anne_2f_corridor": {
+   "img": "images/maps/ss_anne_2f_corridor.png",
+   "size": [
+    544,
+    256
+   ]
+  },
+  "ss_anne_2f_room_2": {
+   "img": "images/maps/ss_anne_2f_room_2.png",
+   "size": [
+    96,
+    144
+   ]
+  },
+  "ss_anne_2f_room_4": {
+   "img": "images/maps/ss_anne_2f_room_4.png",
+   "size": [
+    96,
+    144
+   ]
+  },
+  "ss_anne_captains_office": {
+   "img": "images/maps/ss_anne_captains_office.png",
+   "size": [
+    144,
+    160
+   ]
+  },
+  "rock_tunnel_1f": {
+   "img": "images/maps/rock_tunnel_1f.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "rock_tunnel_b1f": {
+   "img": "images/maps/rock_tunnel_b1f.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "power_plant": {
+   "img": "images/maps/power_plant.png",
+   "size": [
+    784,
+    640
+   ]
+  },
+  "pokemon_tower_3f": {
+   "img": "images/maps/pokemon_tower_3f.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "pokemon_tower_4f": {
+   "img": "images/maps/pokemon_tower_4f.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "pokemon_tower_5f": {
+   "img": "images/maps/pokemon_tower_5f.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "pokemon_tower_6f": {
+   "img": "images/maps/pokemon_tower_6f.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "rocket_hideout_b1f": {
+   "img": "images/maps/rocket_hideout_b1f.png",
+   "size": [
+    448,
+    544
+   ]
+  },
+  "rocket_hideout_b2f": {
+   "img": "images/maps/rocket_hideout_b2f.png",
+   "size": [
+    512,
+    352
+   ]
+  },
+  "rocket_hideout_b3f": {
+   "img": "images/maps/rocket_hideout_b3f.png",
+   "size": [
+    352,
+    432
+   ]
+  },
+  "rocket_hideout_b4f": {
+   "img": "images/maps/rocket_hideout_b4f.png",
+   "size": [
+    384,
+    416
+   ]
+  },
+  "safari_zone_center": {
+   "img": "images/maps/safari_zone_center.png",
+   "size": [
+    816,
+    576
+   ]
+  },
+  "safari_zone_east": {
+   "img": "images/maps/safari_zone_east.png",
+   "size": [
+    864,
+    560
+   ]
+  },
+  "safari_zone_north": {
+   "img": "images/maps/safari_zone_north.png",
+   "size": [
+    912,
+    640
+   ]
+  },
+  "safari_zone_west": {
+   "img": "images/maps/safari_zone_west.png",
+   "size": [
+    768,
+    576
+   ]
+  },
+  "safari_zone_secret_house": {
+   "img": "images/maps/safari_zone_secret_house.png",
+   "size": [
+    208,
+    176
+   ]
+  },
+  "silph_co_3f": {
+   "img": "images/maps/silph_co_3f.png",
+   "size": [
+    576,
+    352
+   ]
+  },
+  "silph_co_4f": {
+   "img": "images/maps/silph_co_4f.png",
+   "size": [
+    576,
+    352
+   ]
+  },
+  "silph_co_5f": {
+   "img": "images/maps/silph_co_5f.png",
+   "size": [
+    576,
+    352
+   ]
+  },
+  "silph_co_6f": {
+   "img": "images/maps/silph_co_6f.png",
+   "size": [
+    496,
+    304
+   ]
+  },
+  "silph_co_7f": {
+   "img": "images/maps/silph_co_7f.png",
+   "size": [
+    496,
+    304
+   ]
+  },
+  "silph_co_8f": {
+   "img": "images/maps/silph_co_8f.png",
+   "size": [
+    496,
+    304
+   ]
+  },
+  "silph_co_10f": {
+   "img": "images/maps/silph_co_10f.png",
+   "size": [
+    272,
+    304
+   ]
+  },
+  "silph_co_11f": {
+   "img": "images/maps/silph_co_11f.png",
+   "size": [
+    272,
+    320
+   ]
+  },
+  "seafoam_islands_1f": {
+   "img": "images/maps/seafoam_islands_1f.png",
+   "size": [
+    608,
+    384
+   ]
+  },
+  "seafoam_islands_b1f": {
+   "img": "images/maps/seafoam_islands_b1f.png",
+   "size": [
+    608,
+    368
+   ]
+  },
+  "seafoam_islands_b2f": {
+   "img": "images/maps/seafoam_islands_b2f.png",
+   "size": [
+    608,
+    384
+   ]
+  },
+  "seafoam_islands_b4f": {
+   "img": "images/maps/seafoam_islands_b4f.png",
+   "size": [
+    608,
+    384
+   ]
+  },
+  "pokemon_mansion_1f": {
+   "img": "images/maps/pokemon_mansion_1f.png",
+   "size": [
+    608,
+    560
+   ]
+  },
+  "pokemon_mansion_2f": {
+   "img": "images/maps/pokemon_mansion_2f.png",
+   "size": [
+    608,
+    608
+   ]
+  },
+  "pokemon_mansion_3f": {
+   "img": "images/maps/pokemon_mansion_3f.png",
+   "size": [
+    608,
+    560
+   ]
+  },
+  "pokemon_mansion_b1f": {
+   "img": "images/maps/pokemon_mansion_b1f.png",
+   "size": [
+    608,
+    560
+   ]
+  },
+  "mt_ember_exterior": {
+   "img": "images/maps/mt_ember_exterior.png",
+   "size": [
+    912,
+    864
+   ]
+  },
+  "mt_ember_ruby_path_b5f": {
+   "img": "images/maps/mt_ember_ruby_path_b5f.png",
+   "size": [
+    256,
+    240
+   ]
+  },
+  "berry_forest": {
+   "img": "images/maps/berry_forest.png",
+   "size": [
+    912,
+    752
+   ]
+  },
+  "icefall_cave_1f": {
+   "img": "images/maps/icefall_cave_1f.png",
+   "size": [
+    320,
+    320
+   ]
+  },
+  "icefall_cave_b1f": {
+   "img": "images/maps/icefall_cave_b1f.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "rocket_warehouse": {
+   "img": "images/maps/rocket_warehouse.png",
+   "size": [
+    464,
+    432
+   ]
+  },
+  "lost_cave_room_10": {
+   "img": "images/maps/lost_cave_room_10.png",
+   "size": [
+    176,
+    176
+   ]
+  },
+  "lost_cave_room_11": {
+   "img": "images/maps/lost_cave_room_11.png",
+   "size": [
+    176,
+    176
+   ]
+  },
+  "lost_cave_room_12": {
+   "img": "images/maps/lost_cave_room_12.png",
+   "size": [
+    176,
+    176
+   ]
+  },
+  "lost_cave_room_13": {
+   "img": "images/maps/lost_cave_room_13.png",
+   "size": [
+    176,
+    176
+   ]
+  },
+  "lost_cave_room_14": {
+   "img": "images/maps/lost_cave_room_14.png",
+   "size": [
+    176,
+    176
+   ]
+  },
+  "one_island": {
+   "img": "images/maps/one_island.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "one_island_pokemon_center_1f": {
+   "img": "images/maps/one_island_pokemon_center_1f.png",
+   "size": [
+    304,
+    176
+   ]
+  },
+  "kindle_road_center_top": {
+   "img": "images/maps/kindle_road_center_top.png",
+   "size": [
+    384,
+    576
+   ]
+  },
+  "kindle_road_center_bottom": {
+   "img": "images/maps/kindle_road_center_bottom.png",
+   "size": [
+    384,
+    576
+   ]
+  },
+  "kindle_road_south": {
+   "img": "images/maps/kindle_road_south.png",
+   "size": [
+    384,
+    608
+   ]
+  },
+  "ember_spa": {
+   "img": "images/maps/ember_spa.png",
+   "size": [
+    432,
+    624
+   ]
+  },
+  "two_island": {
+   "img": "images/maps/two_island.png",
+   "size": [
+    768,
+    320
+   ]
+  },
+  "two_island_game_corner": {
+   "img": "images/maps/two_island_game_corner.png",
+   "size": [
+    192,
+    160
+   ]
+  },
+  "three_isle_port": {
+   "img": "images/maps/three_isle_port.png",
+   "size": [
+    768,
+    320
+   ]
+  },
+  "three_isle_path": {
+   "img": "images/maps/three_isle_path.png",
+   "size": [
+    480,
+    112
+   ]
+  },
+  "three_island": {
+   "img": "images/maps/three_island.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "bond_bridge_west": {
+   "img": "images/maps/bond_bridge_west.png",
+   "size": [
+    736,
+    320
+   ]
+  },
+  "four_island": {
+   "img": "images/maps/four_island.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "five_isle_meadow": {
+   "img": "images/maps/five_isle_meadow.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "memorial_pillar_south": {
+   "img": "images/maps/memorial_pillar_south.png",
+   "size": [
+    384,
+    400
+   ]
+  },
+  "resort_gorgeous_east": {
+   "img": "images/maps/resort_gorgeous_east.png",
+   "size": [
+    560,
+    320
+   ]
+  },
+  "water_path_north": {
+   "img": "images/maps/water_path_north.png",
+   "size": [
+    384,
+    544
+   ]
+  },
+  "water_path_south": {
+   "img": "images/maps/water_path_south.png",
+   "size": [
+    384,
+    544
+   ]
+  },
+  "ruin_valley": {
+   "img": "images/maps/ruin_valley.png",
+   "size": [
+    768,
+    640
+   ]
+  },
+  "outcast_island_north": {
+   "img": "images/maps/outcast_island_north.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "seven_island": {
+   "img": "images/maps/seven_island.png",
+   "size": [
+    384,
+    320
+   ]
+  },
+  "sevault_canyon_north": {
+   "img": "images/maps/sevault_canyon_north.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "sevault_canyon_chansey_house": {
+   "img": "images/maps/sevault_canyon_chansey_house.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "tanoby_ruins_center_right": {
+   "img": "images/maps/tanoby_ruins_center_right.png",
+   "size": [
+    448,
+    320
+   ]
+  },
+  "route_1": {
+   "img": "images/maps/route_1.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "route_2_south": {
+   "img": "images/maps/route_2_south.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "route_2_gate": {
+   "img": "images/maps/route_2_gate.png",
+   "size": [
+    240,
+    192
+   ]
+  },
+  "route_4_west": {
+   "img": "images/maps/route_4_west.png",
+   "size": [
+    896,
+    320
+   ]
+  },
+  "route_4_east": {
+   "img": "images/maps/route_4_east.png",
+   "size": [
+    832,
+    320
+   ]
+  },
+  "route_9_east": {
+   "img": "images/maps/route_9_east.png",
+   "size": [
+    576,
+    320
+   ]
+  },
+  "route_10_pokemon_center_1f": {
+   "img": "images/maps/route_10_pokemon_center_1f.png",
+   "size": [
+    240,
+    160
+   ]
+  },
+  "route_11_west": {
+   "img": "images/maps/route_11_west.png",
+   "size": [
+    592,
+    320
+   ]
+  },
+  "route_11_gate_2f": {
+   "img": "images/maps/route_11_gate_2f.png",
+   "size": [
+    208,
+    176
+   ]
+  },
+  "route_12_gate_2f": {
+   "img": "images/maps/route_12_gate_2f.png",
+   "size": [
+    208,
+    176
+   ]
+  },
+  "route_12_fishing_house": {
+   "img": "images/maps/route_12_fishing_house.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "route_15_west": {
+   "img": "images/maps/route_15_west.png",
+   "size": [
+    576,
+    320
+   ]
+  },
+  "route_15_gate_2f": {
+   "img": "images/maps/route_15_gate_2f.png",
+   "size": [
+    208,
+    176
+   ]
+  },
+  "route_16_house": {
+   "img": "images/maps/route_16_house.png",
+   "size": [
+    176,
+    144
+   ]
+  },
+  "route_16_gate_2f": {
+   "img": "images/maps/route_16_gate_2f.png",
+   "size": [
+    208,
+    176
+   ]
+  },
+  "route_20_center": {
+   "img": "images/maps/route_20_center.png",
+   "size": [
+    640,
+    320
+   ]
+  },
+  "route_23_north": {
+   "img": "images/maps/route_23_north.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "route_24": {
+   "img": "images/maps/route_24.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "route_25_west": {
+   "img": "images/maps/route_25_west.png",
+   "size": [
+    576,
+    320
+   ]
+  },
+  "route_25_east": {
+   "img": "images/maps/route_25_east.png",
+   "size": [
+    576,
+    320
+   ]
+  },
+  "sea_cottage": {
+   "img": "images/maps/sea_cottage.png",
+   "size": [
+    240,
+    176
+   ]
+  },
+  "route_12_north": {
+   "img": "images/maps/alts/route_12/route_12_north_boulders.png",
+   "size": [
+    384,
+    672
+   ]
+  },
+  "route_2_north": {
+   "img": "images/maps/alts/route_2_north_rock.png",
+   "size": [
+    384,
+    640
+   ]
+  },
+  "route_9_west": {
+   "img": "images/maps/alts/route_9_west_rock.png",
+   "size": [
+    576,
+    320
+   ]
+  },
+  "celadon_condominiums_1f": {
+   "img": "images/maps/alts/celadon_condominiums_1f_split_tea.png",
+   "size": [
+    240,
+    320
+   ]
+  },
+  "victory_road_1f": {
+   "img": "images/maps/alts/victory_road_rocks/victory_road_1f.png",
+   "size": [
+    384,
+    352
+   ]
+  },
+  "victory_road_2f": {
+   "img": "images/maps/alts/victory_road_rocks/victory_road_2f.png",
+   "size": [
+    816,
+    352
+   ]
+  },
+  "victory_road_3f": {
+   "img": "images/maps/alts/victory_road_rocks/victory_road_3f.png",
+   "size": [
+    720,
+    352
+   ]
+  }
+ },
+ "pins": [
+  {
+   "map": "celadon_city",
+   "x": 88,
+   "y": 56,
+   "label": "Northwest Item",
+   "locations": [
+    "Celadon City - Northwest Item"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 488,
+   "y": 184,
+   "label": "Celadon Condominiums (Front)",
+   "locations": [
+    "Celadon Condominiums 1F - Tea Woman Gift"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 184,
+   "y": 232,
+   "label": "Celadon Department Store",
+   "locations": [
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Fresh Water)",
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Lemonade)",
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Soda Pop)"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 248,
+   "y": 232,
+   "label": "Celadon Department Store",
+   "locations": [
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Fresh Water)",
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Lemonade)",
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Soda Pop)"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 600,
+   "y": 472,
+   "label": "Celadon Restaurant",
+   "locations": [
+    "Celadon Restaurant - Coin Case Man Gift"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 544,
+   "y": 344,
+   "label": "Celadon Game Corner",
+   "locations": [
+    "Celadon Game Corner - Fisherman Gift",
+    "Celadon Game Corner - Gentleman Gift",
+    "Celadon Game Corner - Scientist Gift"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 184,
+   "y": 488,
+   "label": "Celadon Gym",
+   "locations": [
+    "Celadon Gym - Erika TM",
+    "Celadon Gym - Prize"
+   ]
+  },
+  {
+   "map": "celadon_department_store_roof",
+   "x": 88,
+   "y": 72,
+   "label": "Thirsty Girl",
+   "locations": [
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Fresh Water)",
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Lemonade)",
+    "Celadon Department Store Roof - Thirsty Girl Gift (Give Soda Pop)"
+   ]
+  },
+  {
+   "map": "celadon_condominiums_1f",
+   "x": 40,
+   "y": 152,
+   "label": "Tea Woman",
+   "locations": [
+    "Celadon Condominiums 1F - Tea Woman Gift"
+   ]
+  },
+  {
+   "map": "celadon_game_corner",
+   "x": 72,
+   "y": 120,
+   "label": "Fisherman",
+   "locations": [
+    "Celadon Game Corner - Fisherman Gift"
+   ]
+  },
+  {
+   "map": "celadon_game_corner",
+   "x": 216,
+   "y": 120,
+   "label": "Scientist",
+   "locations": [
+    "Celadon Game Corner - Scientist Gift"
+   ]
+  },
+  {
+   "map": "celadon_game_corner",
+   "x": 264,
+   "y": 168,
+   "label": "Gentleman",
+   "locations": [
+    "Celadon Game Corner - Gentleman Gift"
+   ]
+  },
+  {
+   "map": "celadon_gym",
+   "x": 104,
+   "y": 72,
+   "label": "Erika",
+   "locations": [
+    "Celadon Gym - Erika TM",
+    "Celadon Gym - Prize"
+   ]
+  },
+  {
+   "map": "celadon_restaurant",
+   "x": 24,
+   "y": 40,
+   "label": "Coin Case Man",
+   "locations": [
+    "Celadon Restaurant - Coin Case Man Gift"
+   ]
+  },
+  {
+   "map": "cerulean_city",
+   "x": 280,
+   "y": 184,
+   "label": "Berry Powder Man's House",
+   "locations": [
+    "Berry Powder Man's House - Berry Powder Man Gift"
+   ]
+  },
+  {
+   "map": "cerulean_city",
+   "x": 376,
+   "y": 104,
+   "label": "Rival",
+   "locations": [
+    "Cerulean City - Rival Gift"
+   ]
+  },
+  {
+   "map": "cerulean_city",
+   "x": 504,
+   "y": 344,
+   "label": "Cerulean Gym",
+   "locations": [
+    "Cerulean Gym - Misty TM",
+    "Cerulean Gym - Prize"
+   ]
+  },
+  {
+   "map": "cerulean_city",
+   "x": 224,
+   "y": 456,
+   "label": "Bike Shop",
+   "locations": [
+    "Bike Shop - Bicycle Purchase"
+   ]
+  },
+  {
+   "map": "cerulean_city",
+   "x": 536,
+   "y": 104,
+   "label": "Team Rocket Grunt",
+   "locations": [
+    "Cerulean City - Recover Stolen TM"
+   ]
+  },
+  {
+   "map": "cerulean_gym",
+   "x": 136,
+   "y": 104,
+   "label": "Misty",
+   "locations": [
+    "Cerulean Gym - Misty TM",
+    "Cerulean Gym - Prize"
+   ]
+  },
+  {
+   "map": "bike_shop",
+   "x": 152,
+   "y": 56,
+   "label": "Bike Shop Owner",
+   "locations": [
+    "Bike Shop - Bicycle Purchase"
+   ]
+  },
+  {
+   "map": "berry_powder_mans_house",
+   "x": 120,
+   "y": 72,
+   "label": "Berry Powder Man",
+   "locations": [
+    "Berry Powder Man's House - Berry Powder Man Gift"
+   ]
+  },
+  {
+   "map": "cinnabar_gym",
+   "x": 88,
+   "y": 72,
+   "label": "Blaine",
+   "locations": [
+    "Cinnabar Gym - Blaine TM",
+    "Cinnabar Gym - Prize"
+   ]
+  },
+  {
+   "map": "pokemon_lab_experiment_room",
+   "x": 184,
+   "y": 88,
+   "label": "Fossil",
+   "locations": [
+    "Pokemon Lab Experiment Room - Fossil"
+   ]
+  },
+  {
+   "map": "fuchsia_gym",
+   "x": 120,
+   "y": 216,
+   "label": "Koga",
+   "locations": [
+    "Fuchsia Gym - Koga TM",
+    "Fuchsia Gym - Prize"
+   ]
+  },
+  {
+   "map": "safari_zone_wardens_house",
+   "x": 56,
+   "y": 88,
+   "label": "Safari Zone Warden",
+   "locations": [
+    "Safari Zone Warden's House - Warden Gift (Return Teeth)"
+   ]
+  },
+  {
+   "map": "safari_zone_wardens_house",
+   "x": 184,
+   "y": 88,
+   "label": "Item",
+   "locations": [
+    "Safari Zone Warden's House - Item"
+   ]
+  },
+  {
+   "map": "fuchsia_fishing_house",
+   "x": 104,
+   "y": 88,
+   "label": "Fishing Guru",
+   "locations": [
+    "Fuchsia Fishing House - Fishing Guru Gift"
+   ]
+  },
+  {
+   "map": "indigo_plateau",
+   "x": 184,
+   "y": 104,
+   "label": "Pok\u00e9mon Center",
+   "locations": [
+    "Hall of Fame - Oak Gift 1",
+    "Hall of Fame - Oak Gift 2"
+   ]
+  },
+  {
+   "map": "hall_of_fame",
+   "x": 104,
+   "y": 72,
+   "label": "Oak",
+   "locations": [
+    "Hall of Fame - Oak Gift 1",
+    "Hall of Fame - Oak Gift 2"
+   ]
+  },
+  {
+   "map": "volunteer_pokemon_house",
+   "x": 56,
+   "y": 56,
+   "label": "Mr. Fuji",
+   "locations": [
+    "Volunteer Pokemon House - Mr. Fuji Gift"
+   ]
+  },
+  {
+   "map": "players_house_2f",
+   "x": 24,
+   "y": 24,
+   "label": "PC",
+   "locations": [
+    "Player's PC - Item"
+   ]
+  },
+  {
+   "map": "rivals_house",
+   "x": 88,
+   "y": 72,
+   "label": "Daisy",
+   "locations": [
+    "Rival's House - Daisy Gift"
+   ]
+  },
+  {
+   "map": "oaks_lab",
+   "x": 104,
+   "y": 56,
+   "label": "Oak",
+   "locations": [
+    "Professor Oak's Lab - Oak Gift (Post Route 22 Rival)",
+    "Professor Oak's Lab - Oak Gift 1 (Deliver Parcel)",
+    "Professor Oak's Lab - Oak Gift 2 (Deliver Parcel)"
+   ]
+  },
+  {
+   "map": "pewter_city",
+   "x": 248,
+   "y": 264,
+   "label": "Pewter Gym",
+   "locations": [
+    "Pewter Gym - Brock TM",
+    "Pewter Gym - Prize"
+   ]
+  },
+  {
+   "map": "pewter_city",
+   "x": 408,
+   "y": 72,
+   "label": "Pewter Museum (East)",
+   "locations": [
+    "Pewter Museum 1F - Scientist Gift"
+   ]
+  },
+  {
+   "map": "pewter_city",
+   "x": 744,
+   "y": 328,
+   "label": "Oak's Aide",
+   "locations": [
+    "Pewter City - Gift from Mom"
+   ]
+  },
+  {
+   "map": "pewter_museum_1f",
+   "x": 344,
+   "y": 56,
+   "label": "Scientist",
+   "locations": [
+    "Pewter Museum 1F - Scientist Gift"
+   ]
+  },
+  {
+   "map": "pewter_gym",
+   "x": 104,
+   "y": 88,
+   "label": "Brock",
+   "locations": [
+    "Pewter Gym - Brock TM",
+    "Pewter Gym - Prize"
+   ]
+  },
+  {
+   "map": "saffron_gym",
+   "x": 232,
+   "y": 184,
+   "label": "Sabrina",
+   "locations": [
+    "Saffron Gym - Prize",
+    "Saffron Gym - Sabrina TM"
+   ]
+  },
+  {
+   "map": "mr_psychics_house",
+   "x": 120,
+   "y": 72,
+   "label": "Mr. Psychic",
+   "locations": [
+    "Mr. Psychic's House - Mr. Psychic Gift"
+   ]
+  },
+  {
+   "map": "vermilion_fishing_house",
+   "x": 72,
+   "y": 88,
+   "label": "Fishing Guru",
+   "locations": [
+    "Vermilion Fishing House - Fishing Guru Gift"
+   ]
+  },
+  {
+   "map": "vermilion_pokemon_center_1f",
+   "x": 104,
+   "y": 72,
+   "label": "Vs. Seeker Woman",
+   "locations": [
+    "Vermilion Pokemon Center 1F - Vs. Seeker Woman Gift"
+   ]
+  },
+  {
+   "map": "pokemon_fan_club",
+   "x": 88,
+   "y": 72,
+   "label": "Chairman",
+   "locations": [
+    "Pokemon Fan Club - Chairman Gift"
+   ]
+  },
+  {
+   "map": "vermilion_gym",
+   "x": 88,
+   "y": 40,
+   "label": "Lt. Surge",
+   "locations": [
+    "Vermilion Gym - Lt. Surge TM",
+    "Vermilion Gym - Prize"
+   ]
+  },
+  {
+   "map": "viridian_city",
+   "x": 584,
+   "y": 312,
+   "label": "Pok\u00e9 Mart",
+   "locations": [
+    "Viridian Poke Mart - Delivery for Oak"
+   ]
+  },
+  {
+   "map": "viridian_city",
+   "x": 280,
+   "y": 88,
+   "label": "Item Near Cuttable Tree",
+   "locations": [
+    "Viridian City - Item Near Cuttable Tree"
+   ]
+  },
+  {
+   "map": "viridian_city",
+   "x": 344,
+   "y": 104,
+   "label": "Tutorial Man",
+   "locations": [
+    "Viridian City - Tutorial Man Gift"
+   ]
+  },
+  {
+   "map": "viridian_city",
+   "x": 584,
+   "y": 168,
+   "label": "Viridian Gym",
+   "locations": [
+    "Viridian Gym - Giovanni TM",
+    "Viridian Gym - Prize"
+   ]
+  },
+  {
+   "map": "viridian_gym",
+   "x": 40,
+   "y": 40,
+   "label": "Giovanni",
+   "locations": [
+    "Viridian Gym - Giovanni TM",
+    "Viridian Gym - Prize"
+   ]
+  },
+  {
+   "map": "viridian_mart",
+   "x": 40,
+   "y": 56,
+   "label": "Pok\u00e9 Mart Clerk",
+   "locations": [
+    "Viridian Poke Mart - Delivery for Oak"
+   ]
+  },
+  {
+   "map": "berry_forest",
+   "x": 440,
+   "y": 184,
+   "label": "Item Near North Pond",
+   "locations": [
+    "Berry Forest - Item Near North Pond"
+   ]
+  },
+  {
+   "map": "berry_forest",
+   "x": 200,
+   "y": 88,
+   "label": "Northwest Item",
+   "locations": [
+    "Berry Forest - Northwest Item"
+   ]
+  },
+  {
+   "map": "berry_forest",
+   "x": 200,
+   "y": 696,
+   "label": "Item Past Southwest Pond",
+   "locations": [
+    "Berry Forest - Item Past Southwest Pond"
+   ]
+  },
+  {
+   "map": "berry_forest",
+   "x": 72,
+   "y": 136,
+   "label": "Lostelle",
+   "locations": [
+    "Berry Forest - Lostelle Gift"
+   ]
+  },
+  {
+   "map": "icefall_cave_1f",
+   "x": 184,
+   "y": 120,
+   "label": "Center Item",
+   "locations": [
+    "Icefall Cave 1F - Center Item"
+   ]
+  },
+  {
+   "map": "icefall_cave_1f",
+   "x": 200,
+   "y": 264,
+   "label": "Southeast Ledge Item",
+   "locations": [
+    "Icefall Cave 1F - Southeast Ledge Item"
+   ]
+  },
+  {
+   "map": "icefall_cave_b1f",
+   "x": 344,
+   "y": 120,
+   "label": "East Item",
+   "locations": [
+    "Icefall Cave B1F - East Item"
+   ]
+  },
+  {
+   "map": "icefall_cave_b1f",
+   "x": 168,
+   "y": 232,
+   "label": "Southwest Item",
+   "locations": [
+    "Icefall Cave B1F - Southwest Item"
+   ]
+  },
+  {
+   "map": "lost_cave_room_10",
+   "x": 88,
+   "y": 40,
+   "label": "Item",
+   "locations": [
+    "Lost Cave B1F Room 10 - Item"
+   ]
+  },
+  {
+   "map": "lost_cave_room_11",
+   "x": 88,
+   "y": 88,
+   "label": "Item",
+   "locations": [
+    "Lost Cave B1F Room 11 - Item"
+   ]
+  },
+  {
+   "map": "lost_cave_room_12",
+   "x": 88,
+   "y": 88,
+   "label": "Item",
+   "locations": [
+    "Lost Cave B1F Room 12 - Item"
+   ]
+  },
+  {
+   "map": "lost_cave_room_13",
+   "x": 88,
+   "y": 88,
+   "label": "Item",
+   "locations": [
+    "Lost Cave B1F Room 13 - Item"
+   ]
+  },
+  {
+   "map": "lost_cave_room_14",
+   "x": 88,
+   "y": 88,
+   "label": "Item",
+   "locations": [
+    "Lost Cave B1F Room 14 - Item"
+   ]
+  },
+  {
+   "map": "mt_ember_exterior",
+   "x": 776,
+   "y": 328,
+   "label": "East Item",
+   "locations": [
+    "Mt. Ember Exterior - East Item"
+   ]
+  },
+  {
+   "map": "mt_ember_exterior",
+   "x": 616,
+   "y": 168,
+   "label": "Item Near Summit",
+   "locations": [
+    "Mt. Ember Exterior - Item Near Summit"
+   ]
+  },
+  {
+   "map": "mt_ember_exterior",
+   "x": 216,
+   "y": 104,
+   "label": "Northwest Item",
+   "locations": [
+    "Mt. Ember Exterior - Northwest Item"
+   ]
+  },
+  {
+   "map": "mt_ember_exterior",
+   "x": 680,
+   "y": 632,
+   "label": "Mt. Ember Ruby Path",
+   "locations": [
+    "Mt. Ember Ruby Path B5F - Ruby"
+   ]
+  },
+  {
+   "map": "mt_ember_ruby_path_b5f",
+   "x": 120,
+   "y": 120,
+   "label": "Ruby",
+   "locations": [
+    "Mt. Ember Ruby Path B5F - Ruby"
+   ]
+  },
+  {
+   "map": "mt_moon_1f",
+   "x": 184,
+   "y": 568,
+   "label": "Southwest Item",
+   "locations": [
+    "Mt. Moon 1F - Southwest Item"
+   ]
+  },
+  {
+   "map": "mt_moon_1f",
+   "x": 40,
+   "y": 360,
+   "label": "West Item",
+   "locations": [
+    "Mt. Moon 1F - West Item"
+   ]
+  },
+  {
+   "map": "mt_moon_1f",
+   "x": 424,
+   "y": 520,
+   "label": "South Item",
+   "locations": [
+    "Mt. Moon 1F - South Item"
+   ]
+  },
+  {
+   "map": "mt_moon_1f",
+   "x": 680,
+   "y": 568,
+   "label": "Southeast Item",
+   "locations": [
+    "Mt. Moon 1F - Southeast Item"
+   ]
+  },
+  {
+   "map": "mt_moon_1f",
+   "x": 712,
+   "y": 344,
+   "label": "East Item",
+   "locations": [
+    "Mt. Moon 1F - East Item"
+   ]
+  },
+  {
+   "map": "mt_moon_1f",
+   "x": 56,
+   "y": 40,
+   "label": "Northwest Item",
+   "locations": [
+    "Mt. Moon 1F - Northwest Item"
+   ]
+  },
+  {
+   "map": "mt_moon_b2f",
+   "x": 488,
+   "y": 424,
+   "label": "Isolated Room Item",
+   "locations": [
+    "Mt. Moon B2F - Isolated Room Item"
+   ]
+  },
+  {
+   "map": "mt_moon_b2f",
+   "x": 568,
+   "y": 88,
+   "label": "Northeast Plateau Item",
+   "locations": [
+    "Mt. Moon B2F - Northeast Plateau Item"
+   ]
+  },
+  {
+   "map": "mt_moon_b2f",
+   "x": 392,
+   "y": 104,
+   "label": "North Item",
+   "locations": [
+    "Mt. Moon B2F - North Item"
+   ]
+  },
+  {
+   "map": "mt_moon_b2f",
+   "x": 224,
+   "y": 120,
+   "label": "Fossil",
+   "locations": [
+    "Mt. Moon B2F - Fossil"
+   ]
+  },
+  {
+   "map": "mt_moon_b2f",
+   "x": 56,
+   "y": 184,
+   "label": "Northwest Item",
+   "locations": [
+    "Mt. Moon B2F - Northwest Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_1f",
+   "x": 360,
+   "y": 104,
+   "label": "Item Between North Pillars",
+   "locations": [
+    "Pokemon Mansion 1F - Item Between North Pillars"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_1f",
+   "x": 440,
+   "y": 248,
+   "label": "Item Behind Gate",
+   "locations": [
+    "Pokemon Mansion 1F - Item Behind Gate"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_1f",
+   "x": 472,
+   "y": 520,
+   "label": "Item Near B1F Stairs",
+   "locations": [
+    "Pokemon Mansion 1F - Item Near B1F Stairs"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_2f",
+   "x": 568,
+   "y": 280,
+   "label": "Item Near East Balcony",
+   "locations": [
+    "Pokemon Mansion 2F - Item Near East Balcony"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_2f",
+   "x": 296,
+   "y": 376,
+   "label": "West Balcony Item",
+   "locations": [
+    "Pokemon Mansion 2F - West Balcony Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_2f",
+   "x": 584,
+   "y": 136,
+   "label": "Northeast Room Item",
+   "locations": [
+    "Pokemon Mansion 2F - Northeast Room Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_3f",
+   "x": 152,
+   "y": 312,
+   "label": "Southwest Room Item",
+   "locations": [
+    "Pokemon Mansion 3F - Southwest Room Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_3f",
+   "x": 520,
+   "y": 104,
+   "label": "Northeast Room Item",
+   "locations": [
+    "Pokemon Mansion 3F - Northeast Room Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_b1f",
+   "x": 40,
+   "y": 472,
+   "label": "Southwest Hallway Item",
+   "locations": [
+    "Pokemon Mansion B1F - Southwest Hallway Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_b1f",
+   "x": 376,
+   "y": 72,
+   "label": "North Room Item",
+   "locations": [
+    "Pokemon Mansion B1F - North Room Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_b1f",
+   "x": 88,
+   "y": 120,
+   "label": "Northwest Room Item",
+   "locations": [
+    "Pokemon Mansion B1F - Northwest Room Item"
+   ]
+  },
+  {
+   "map": "pokemon_mansion_b1f",
+   "x": 104,
+   "y": 344,
+   "label": "West Room Item",
+   "locations": [
+    "Pokemon Mansion B1F - West Room Item"
+   ]
+  },
+  {
+   "map": "pokemon_tower_3f",
+   "x": 216,
+   "y": 40,
+   "label": "North Item",
+   "locations": [
+    "Pokemon Tower 3F - North Item"
+   ]
+  },
+  {
+   "map": "pokemon_tower_4f",
+   "x": 200,
+   "y": 184,
+   "label": "Center Item (Right)",
+   "locations": [
+    "Pokemon Tower 4F - Center Item (Right)"
+   ]
+  },
+  {
+   "map": "pokemon_tower_4f",
+   "x": 136,
+   "y": 184,
+   "label": "Center Item (Left)",
+   "locations": [
+    "Pokemon Tower 4F - Center Item (Left)"
+   ]
+  },
+  {
+   "map": "pokemon_tower_4f",
+   "x": 184,
+   "y": 264,
+   "label": "South Item",
+   "locations": [
+    "Pokemon Tower 4F - South Item"
+   ]
+  },
+  {
+   "map": "pokemon_tower_5f",
+   "x": 184,
+   "y": 152,
+   "label": "Healing Area Item",
+   "locations": [
+    "Pokemon Tower 5F - Healing Area Item"
+   ]
+  },
+  {
+   "map": "pokemon_tower_5f",
+   "x": 104,
+   "y": 264,
+   "label": "Southwest Item",
+   "locations": [
+    "Pokemon Tower 5F - Southwest Item"
+   ]
+  },
+  {
+   "map": "pokemon_tower_6f",
+   "x": 248,
+   "y": 248,
+   "label": "Southeast Item",
+   "locations": [
+    "Pokemon Tower 6F - Southeast Item"
+   ]
+  },
+  {
+   "map": "pokemon_tower_6f",
+   "x": 88,
+   "y": 248,
+   "label": "Southwest Item",
+   "locations": [
+    "Pokemon Tower 6F - Southwest Item"
+   ]
+  },
+  {
+   "map": "power_plant",
+   "x": 120,
+   "y": 440,
+   "label": "Item Near Entrance",
+   "locations": [
+    "Power Plant - Item Near Entrance"
+   ]
+  },
+  {
+   "map": "power_plant",
+   "x": 648,
+   "y": 360,
+   "label": "Long Center Room Item (Right)",
+   "locations": [
+    "Power Plant - Long Center Room Item (Right)"
+   ]
+  },
+  {
+   "map": "power_plant",
+   "x": 424,
+   "y": 360,
+   "label": "Long Center Room Item (Left)",
+   "locations": [
+    "Power Plant - Long Center Room Item (Left)"
+   ]
+  },
+  {
+   "map": "power_plant",
+   "x": 744,
+   "y": 600,
+   "label": "Southeast Room Item",
+   "locations": [
+    "Power Plant - Southeast Room Item"
+   ]
+  },
+  {
+   "map": "power_plant",
+   "x": 728,
+   "y": 72,
+   "label": "Northeast Room Item (Right)",
+   "locations": [
+    "Power Plant - Northeast Room Item (Right)"
+   ]
+  },
+  {
+   "map": "rock_tunnel_1f",
+   "x": 600,
+   "y": 88,
+   "label": "Northeast Area Item",
+   "locations": [
+    "Rock Tunnel 1F - Northeast Area Item"
+   ]
+  },
+  {
+   "map": "rock_tunnel_1f",
+   "x": 360,
+   "y": 360,
+   "label": "Northwest Area Item",
+   "locations": [
+    "Rock Tunnel 1F - Northwest Area Item"
+   ]
+  },
+  {
+   "map": "rock_tunnel_1f",
+   "x": 536,
+   "y": 360,
+   "label": "South Area Item",
+   "locations": [
+    "Rock Tunnel 1F - South Area Item"
+   ]
+  },
+  {
+   "map": "rock_tunnel_b1f",
+   "x": 40,
+   "y": 600,
+   "label": "Southeast Area Item",
+   "locations": [
+    "Rock Tunnel B1F - Southeast Area Item"
+   ]
+  },
+  {
+   "map": "rock_tunnel_b1f",
+   "x": 152,
+   "y": 40,
+   "label": "Northwest Area Item",
+   "locations": [
+    "Rock Tunnel B1F - Northwest Area Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b1f",
+   "x": 88,
+   "y": 264,
+   "label": "West Room Item",
+   "locations": [
+    "Rocket Hideout B1F - West Room Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b1f",
+   "x": 24,
+   "y": 360,
+   "label": "Southwest Room Item",
+   "locations": [
+    "Rocket Hideout B1F - Southwest Room Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b2f",
+   "x": 248,
+   "y": 56,
+   "label": "Maze Northeast Item",
+   "locations": [
+    "Rocket Hideout B2F - Maze Northeast Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b2f",
+   "x": 40,
+   "y": 88,
+   "label": "Maze Northwest Item (Left)",
+   "locations": [
+    "Rocket Hideout B2F - Maze Northwest Item (Left)"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b2f",
+   "x": 88,
+   "y": 120,
+   "label": "Maze Northwest Item (Right)",
+   "locations": [
+    "Rocket Hideout B2F - Maze Northwest Item (Right)"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b2f",
+   "x": 8,
+   "y": 232,
+   "label": "Maze Southwest Item",
+   "locations": [
+    "Rocket Hideout B2F - Maze Southwest Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b3f",
+   "x": 312,
+   "y": 232,
+   "label": "East Room Item",
+   "locations": [
+    "Rocket Hideout B3F - East Room Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b3f",
+   "x": 200,
+   "y": 200,
+   "label": "Maze Item",
+   "locations": [
+    "Rocket Hideout B3F - Maze Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b3f",
+   "x": 232,
+   "y": 392,
+   "label": "Item Near B4F Stairs",
+   "locations": [
+    "Rocket Hideout B3F - Item Near B4F Stairs"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b4f",
+   "x": 72,
+   "y": 232,
+   "label": "West Room Item",
+   "locations": [
+    "Rocket Hideout B4F - West Room Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b4f",
+   "x": 24,
+   "y": 104,
+   "label": "Northwest Room Item",
+   "locations": [
+    "Rocket Hideout B4F - Northwest Room Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b4f",
+   "x": 56,
+   "y": 40,
+   "label": "Rocket Grunt's Item",
+   "locations": [
+    "Rocket Hideout B4F - Team Rocket Grunt Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b4f",
+   "x": 104,
+   "y": 376,
+   "label": "Southwest Room Item",
+   "locations": [
+    "Rocket Hideout B4F - Southwest Room Item"
+   ]
+  },
+  {
+   "map": "rocket_hideout_b4f",
+   "x": 328,
+   "y": 88,
+   "label": "Giovanni Item",
+   "locations": [
+    "Rocket Hideout B4F - Giovanni Item"
+   ]
+  },
+  {
+   "map": "rocket_warehouse",
+   "x": 136,
+   "y": 408,
+   "label": "Maze South Item",
+   "locations": [
+    "Rocket Warehouse - Maze South Item"
+   ]
+  },
+  {
+   "map": "rocket_warehouse",
+   "x": 24,
+   "y": 264,
+   "label": "Maze West Item",
+   "locations": [
+    "Rocket Warehouse - Maze West Item"
+   ]
+  },
+  {
+   "map": "rocket_warehouse",
+   "x": 72,
+   "y": 88,
+   "label": "Northwest Room Item",
+   "locations": [
+    "Rocket Warehouse - Northwest Room Item"
+   ]
+  },
+  {
+   "map": "rocket_warehouse",
+   "x": 280,
+   "y": 56,
+   "label": "North Room Item",
+   "locations": [
+    "Rocket Warehouse - North Room Item"
+   ]
+  },
+  {
+   "map": "rocket_warehouse",
+   "x": 440,
+   "y": 72,
+   "label": "Scientist Gideon",
+   "locations": [
+    "Rocket Warehouse - Recover Stolen Gem"
+   ]
+  },
+  {
+   "map": "safari_zone_center",
+   "x": 392,
+   "y": 248,
+   "label": "Island Item",
+   "locations": [
+    "Safari Zone Center Area - Island Item"
+   ]
+  },
+  {
+   "map": "safari_zone_east",
+   "x": 584,
+   "y": 280,
+   "label": "Southeast Plateau Item",
+   "locations": [
+    "Safari Zone East Area - Southeast Plateau Item"
+   ]
+  },
+  {
+   "map": "safari_zone_east",
+   "x": 504,
+   "y": 296,
+   "label": "Tall Grass Item",
+   "locations": [
+    "Safari Zone East Area - Tall Grass Item"
+   ]
+  },
+  {
+   "map": "safari_zone_east",
+   "x": 216,
+   "y": 200,
+   "label": "Item Near Bush",
+   "locations": [
+    "Safari Zone East Area - Item Near Bush"
+   ]
+  },
+  {
+   "map": "safari_zone_east",
+   "x": 600,
+   "y": 248,
+   "label": "Item Near Rest House",
+   "locations": [
+    "Safari Zone East Area - Item Near Rest House"
+   ]
+  },
+  {
+   "map": "safari_zone_north",
+   "x": 472,
+   "y": 280,
+   "label": "South Item",
+   "locations": [
+    "Safari Zone North Area - South Item"
+   ]
+  },
+  {
+   "map": "safari_zone_north",
+   "x": 456,
+   "y": 152,
+   "label": "Center Item",
+   "locations": [
+    "Safari Zone North Area - Center Item"
+   ]
+  },
+  {
+   "map": "safari_zone_north",
+   "x": 536,
+   "y": 88,
+   "label": "North Item",
+   "locations": [
+    "Safari Zone North Area - North Item"
+   ]
+  },
+  {
+   "map": "safari_zone_west",
+   "x": 440,
+   "y": 392,
+   "label": "Southeast Item",
+   "locations": [
+    "Safari Zone West Area - Southeast Item"
+   ]
+  },
+  {
+   "map": "safari_zone_west",
+   "x": 264,
+   "y": 440,
+   "label": "Southwest Item",
+   "locations": [
+    "Safari Zone West Area - Southwest Item"
+   ]
+  },
+  {
+   "map": "safari_zone_west",
+   "x": 456,
+   "y": 232,
+   "label": "Northeast Item",
+   "locations": [
+    "Safari Zone West Area - Northeast Item"
+   ]
+  },
+  {
+   "map": "safari_zone_west",
+   "x": 280,
+   "y": 216,
+   "label": "Northwest Item",
+   "locations": [
+    "Safari Zone West Area - Northwest Item"
+   ]
+  },
+  {
+   "map": "safari_zone_west",
+   "x": 200,
+   "y": 120,
+   "label": "Secret House",
+   "locations": [
+    "Safari Zone Secret House - Campaign Prize"
+   ]
+  },
+  {
+   "map": "safari_zone_secret_house",
+   "x": 104,
+   "y": 88,
+   "label": "Attendant",
+   "locations": [
+    "Safari Zone Secret House - Campaign Prize"
+   ]
+  },
+  {
+   "map": "seafoam_islands_1f",
+   "x": 184,
+   "y": 136,
+   "label": "Plateau Item",
+   "locations": [
+    "Seafoam Islands 1F - Plateau Item"
+   ]
+  },
+  {
+   "map": "seafoam_islands_b1f",
+   "x": 392,
+   "y": 232,
+   "label": "Center Plateau Item",
+   "locations": [
+    "Seafoam Islands B1F - Center Plateau Item"
+   ]
+  },
+  {
+   "map": "seafoam_islands_b1f",
+   "x": 312,
+   "y": 296,
+   "label": "South Item",
+   "locations": [
+    "Seafoam Islands B1F - South Item"
+   ]
+  },
+  {
+   "map": "seafoam_islands_b2f",
+   "x": 296,
+   "y": 248,
+   "label": "Item Below Center Plateau",
+   "locations": [
+    "Seafoam Islands B2F - Item Below Center Plateau"
+   ]
+  },
+  {
+   "map": "seafoam_islands_b4f",
+   "x": 360,
+   "y": 312,
+   "label": "South Peninsula Item",
+   "locations": [
+    "Seafoam Islands B4F - South Peninsula Item"
+   ]
+  },
+  {
+   "map": "silph_co_3f",
+   "x": 136,
+   "y": 168,
+   "label": "West Room Item",
+   "locations": [
+    "Silph Co. 3F - West Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_4f",
+   "x": 488,
+   "y": 296,
+   "label": "Southeast Room Item",
+   "locations": [
+    "Silph Co. 4F - Southeast Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_4f",
+   "x": 40,
+   "y": 216,
+   "label": "West Room Item (Left)",
+   "locations": [
+    "Silph Co. 4F - West Room Item (Left)"
+   ]
+  },
+  {
+   "map": "silph_co_4f",
+   "x": 72,
+   "y": 200,
+   "label": "West Room Item (Right)",
+   "locations": [
+    "Silph Co. 4F - West Room Item (Right)"
+   ]
+  },
+  {
+   "map": "silph_co_4f",
+   "x": 56,
+   "y": 184,
+   "label": "West Room Item (Middle)",
+   "locations": [
+    "Silph Co. 4F - West Room Item (Middle)"
+   ]
+  },
+  {
+   "map": "silph_co_5f",
+   "x": 360,
+   "y": 344,
+   "label": "South Hallway Item",
+   "locations": [
+    "Silph Co. 5F - South Hallway Item"
+   ]
+  },
+  {
+   "map": "silph_co_5f",
+   "x": 72,
+   "y": 152,
+   "label": "Northwest Room Item",
+   "locations": [
+    "Silph Co. 5F - Northwest Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_5f",
+   "x": 24,
+   "y": 296,
+   "label": "Southwest Room Item",
+   "locations": [
+    "Silph Co. 5F - Southwest Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_6f",
+   "x": 40,
+   "y": 232,
+   "label": "Southwest Room Item (Top)",
+   "locations": [
+    "Silph Co. 6F - Southwest Room Item (Top)"
+   ]
+  },
+  {
+   "map": "silph_co_6f",
+   "x": 24,
+   "y": 280,
+   "label": "Southwest Room Item (Bottom)",
+   "locations": [
+    "Silph Co. 6F - Southwest Room Item (Bottom)"
+   ]
+  },
+  {
+   "map": "silph_co_7f",
+   "x": 8,
+   "y": 200,
+   "label": "Southwest Room Item",
+   "locations": [
+    "Silph Co. 7F - Southwest Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_7f",
+   "x": 488,
+   "y": 184,
+   "label": "East Room Item",
+   "locations": [
+    "Silph Co. 7F - East Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_7f",
+   "x": 40,
+   "y": 104,
+   "label": "Rival",
+   "locations": [
+    "Silph Co. 7F - Rival Gift"
+   ]
+  },
+  {
+   "map": "silph_co_8f",
+   "x": 392,
+   "y": 136,
+   "label": "East Room Item",
+   "locations": [
+    "Silph Co. 8F - East Room Item"
+   ]
+  },
+  {
+   "map": "silph_co_10f",
+   "x": 40,
+   "y": 248,
+   "label": "Southwest Room Item (Left)",
+   "locations": [
+    "Silph Co. 10F - Southwest Room Item (Left)"
+   ]
+  },
+  {
+   "map": "silph_co_10f",
+   "x": 56,
+   "y": 280,
+   "label": "Southwest Room Item (Bottom)",
+   "locations": [
+    "Silph Co. 10F - Southwest Room Item (Bottom)"
+   ]
+  },
+  {
+   "map": "silph_co_10f",
+   "x": 88,
+   "y": 248,
+   "label": "Southwest Room Item (Right)",
+   "locations": [
+    "Silph Co. 10F - Southwest Room Item (Right)"
+   ]
+  },
+  {
+   "map": "silph_co_11f",
+   "x": 264,
+   "y": 296,
+   "label": "East Hallway Item",
+   "locations": [
+    "Silph Co. 11F - East Hallway Item"
+   ]
+  },
+  {
+   "map": "silph_co_11f",
+   "x": 152,
+   "y": 152,
+   "label": "President",
+   "locations": [
+    "Silph Co. 11F - President Gift"
+   ]
+  },
+  {
+   "map": "ss_anne_1f_corridor",
+   "x": 40,
+   "y": 312,
+   "label": "Kitchen",
+   "locations": [
+    "S.S. Anne Kitchen - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_1f_corridor",
+   "x": 136,
+   "y": 184,
+   "label": "Room 2",
+   "locations": [
+    "S.S. Anne 1F Room 2 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_kitchen",
+   "x": 24,
+   "y": 168,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne Kitchen - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_1f_room_2",
+   "x": 88,
+   "y": 120,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne 1F Room 2 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_b1f_corridor",
+   "x": 104,
+   "y": 40,
+   "label": "Room 2",
+   "locations": [
+    "S.S. Anne B1F Room 2 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_b1f_corridor",
+   "x": 168,
+   "y": 40,
+   "label": "Room 3",
+   "locations": [
+    "S.S. Anne B1F Room 3 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_b1f_corridor",
+   "x": 296,
+   "y": 40,
+   "label": "Room 5",
+   "locations": [
+    "S.S. Anne B1F Room 5 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_b1f_room_2",
+   "x": 56,
+   "y": 40,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne B1F Room 2 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_b1f_room_3",
+   "x": 24,
+   "y": 88,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne B1F Room 3 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_b1f_room_5",
+   "x": 40,
+   "y": 40,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne B1F Room 5 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_2f_corridor",
+   "x": 168,
+   "y": 168,
+   "label": "Room 2",
+   "locations": [
+    "S.S. Anne 2F Room 2 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_2f_corridor",
+   "x": 296,
+   "y": 168,
+   "label": "Room 4",
+   "locations": [
+    "S.S. Anne 2F Room 4 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_2f_room_2",
+   "x": 56,
+   "y": 56,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne 2F Room 2 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_2f_room_4",
+   "x": 40,
+   "y": 72,
+   "label": "Item",
+   "locations": [
+    "S.S. Anne 2F Room 4 - Item"
+   ]
+  },
+  {
+   "map": "ss_anne_captains_office",
+   "x": 88,
+   "y": 72,
+   "label": "Captain",
+   "locations": [
+    "S.S. Anne Captain's Office - Captain Gift"
+   ]
+  },
+  {
+   "map": "victory_road_1f",
+   "x": 232,
+   "y": 24,
+   "label": "North Item (Right)",
+   "locations": [
+    "Victory Road 1F - North Item (Right)"
+   ]
+  },
+  {
+   "map": "victory_road_1f",
+   "x": 200,
+   "y": 56,
+   "label": "North Item (Left)",
+   "locations": [
+    "Victory Road 1F - North Item (Left)"
+   ]
+  },
+  {
+   "map": "victory_road_2f",
+   "x": 232,
+   "y": 216,
+   "label": "Item Below Plateau",
+   "locations": [
+    "Victory Road 2F - Item Below Plateau"
+   ]
+  },
+  {
+   "map": "victory_road_2f",
+   "x": 408,
+   "y": 216,
+   "label": "Item Above Plateau",
+   "locations": [
+    "Victory Road 2F - Item Above Plateau"
+   ]
+  },
+  {
+   "map": "victory_road_2f",
+   "x": 648,
+   "y": 120,
+   "label": "Northeast Item",
+   "locations": [
+    "Victory Road 2F - Northeast Item"
+   ]
+  },
+  {
+   "map": "victory_road_2f",
+   "x": 280,
+   "y": 104,
+   "label": "Northwest Item",
+   "locations": [
+    "Victory Road 2F - Northwest Item"
+   ]
+  },
+  {
+   "map": "victory_road_3f",
+   "x": 616,
+   "y": 120,
+   "label": "Northeast Item",
+   "locations": [
+    "Victory Road 3F - Northeast Item"
+   ]
+  },
+  {
+   "map": "victory_road_3f",
+   "x": 200,
+   "y": 152,
+   "label": "Northwest Item",
+   "locations": [
+    "Victory Road 3F - Northwest Item"
+   ]
+  },
+  {
+   "map": "viridian_forest_south",
+   "x": 88,
+   "y": 88,
+   "label": "West Item",
+   "locations": [
+    "Viridian Forest - West Item"
+   ]
+  },
+  {
+   "map": "viridian_forest_south",
+   "x": 792,
+   "y": 392,
+   "label": "Southeast Item",
+   "locations": [
+    "Viridian Forest - Southeast Item"
+   ]
+  },
+  {
+   "map": "viridian_forest_north",
+   "x": 648,
+   "y": 344,
+   "label": "Northeast Item",
+   "locations": [
+    "Viridian Forest - Northeast Item"
+   ]
+  },
+  {
+   "map": "viridian_forest_north",
+   "x": 344,
+   "y": 552,
+   "label": "Center Item",
+   "locations": [
+    "Viridian Forest - Center Item"
+   ]
+  },
+  {
+   "map": "ember_spa",
+   "x": 168,
+   "y": 88,
+   "label": "Rock Smash Man",
+   "locations": [
+    "Ember Spa - Rock Smash Man Gift"
+   ]
+  },
+  {
+   "map": "five_isle_meadow",
+   "x": 200,
+   "y": 184,
+   "label": "Item Behind Cuttable Tree",
+   "locations": [
+    "Five Isle Meadow - Item Behind Cuttable Tree"
+   ]
+  },
+  {
+   "map": "five_isle_meadow",
+   "x": 56,
+   "y": 360,
+   "label": "Southwest Island Item",
+   "locations": [
+    "Five Isle Meadow - Southwest Island Item"
+   ]
+  },
+  {
+   "map": "four_island",
+   "x": 88,
+   "y": 104,
+   "label": "Beach Item",
+   "locations": [
+    "Four Island Town - Beach Item"
+   ]
+  },
+  {
+   "map": "four_island",
+   "x": 520,
+   "y": 312,
+   "label": "Northeast Island Item",
+   "locations": [
+    "Four Island Town - Northeast Island Item"
+   ]
+  },
+  {
+   "map": "kindle_road_south",
+   "x": 296,
+   "y": 200,
+   "label": "Plateau Item",
+   "locations": [
+    "Kindle Road - Plateau Item"
+   ]
+  },
+  {
+   "map": "kindle_road_south",
+   "x": 280,
+   "y": 24,
+   "label": "Isolated Beach Item",
+   "locations": [
+    "Kindle Road - Isolated Beach Item"
+   ]
+  },
+  {
+   "map": "kindle_road_center_bottom",
+   "x": 248,
+   "y": 72,
+   "label": "Item Behind Smashable Rock",
+   "locations": [
+    "Kindle Road - Item Behind Smashable Rock"
+   ]
+  },
+  {
+   "map": "memorial_pillar_south",
+   "x": 136,
+   "y": 152,
+   "label": "Memorial Man",
+   "locations": [
+    "Memorial Pillar - Memorial Man Gift"
+   ]
+  },
+  {
+   "map": "memorial_pillar_south",
+   "x": 72,
+   "y": 200,
+   "label": "South Island Item",
+   "locations": [
+    "Memorial Pillar - South Island Item"
+   ]
+  },
+  {
+   "map": "one_island",
+   "x": 232,
+   "y": 88,
+   "label": "Pok\u00e9mon Center",
+   "locations": [
+    "One Island Pokemon Center 1F - Celio Gift (Deliver Ruby)",
+    "One Island Pokemon Center 1F - Delivery for Lostelle's Dad",
+    "One Island Pokemon Center 1F - Meet Celio"
+   ]
+  },
+  {
+   "map": "one_island_pokemon_center_1f",
+   "x": 232,
+   "y": 104,
+   "label": "Bill",
+   "locations": [
+    "One Island Pokemon Center 1F - Delivery for Lostelle's Dad"
+   ]
+  },
+  {
+   "map": "one_island_pokemon_center_1f",
+   "x": 248,
+   "y": 104,
+   "label": "Celio",
+   "locations": [
+    "One Island Pokemon Center 1F - Celio Gift (Deliver Ruby)",
+    "One Island Pokemon Center 1F - Meet Celio"
+   ]
+  },
+  {
+   "map": "outcast_island_north",
+   "x": 184,
+   "y": 264,
+   "label": "North Beach Item",
+   "locations": [
+    "Outcast Island - North Beach Item"
+   ]
+  },
+  {
+   "map": "ruin_valley",
+   "x": 696,
+   "y": 520,
+   "label": "Southeast Item",
+   "locations": [
+    "Ruin Valley - Southeast Item"
+   ]
+  },
+  {
+   "map": "ruin_valley",
+   "x": 88,
+   "y": 536,
+   "label": "Southwest Item",
+   "locations": [
+    "Ruin Valley - Southwest Item"
+   ]
+  },
+  {
+   "map": "ruin_valley",
+   "x": 312,
+   "y": 184,
+   "label": "Plateau Item",
+   "locations": [
+    "Ruin Valley - Plateau Item"
+   ]
+  },
+  {
+   "map": "sevault_canyon_north",
+   "x": 280,
+   "y": 376,
+   "label": "North Item",
+   "locations": [
+    "Sevault Canyon - North Item"
+   ]
+  },
+  {
+   "map": "sevault_canyon_north",
+   "x": 120,
+   "y": 616,
+   "label": "Tall Grass Item",
+   "locations": [
+    "Sevault Canyon - Tall Grass Item"
+   ]
+  },
+  {
+   "map": "sevault_canyon_chansey_house",
+   "x": 104,
+   "y": 72,
+   "label": "Item",
+   "locations": [
+    "Sevault Canyon Chansey House - Item"
+   ]
+  },
+  {
+   "map": "seven_island",
+   "x": 248,
+   "y": 88,
+   "label": "Scientist",
+   "locations": [
+    "Seven Island Town - Scientist Gift 1 (Trade Scanner)",
+    "Seven Island Town - Scientist Gift 2 (Trade Scanner)"
+   ]
+  },
+  {
+   "map": "tanoby_ruins_center_right",
+   "x": 56,
+   "y": 136,
+   "label": "Island Item",
+   "locations": [
+    "Tanoby Ruins - Island Item"
+   ]
+  },
+  {
+   "map": "three_island",
+   "x": 120,
+   "y": 392,
+   "label": "Anti-Biker",
+   "locations": [
+    "Three Island Town - Anti-Biker Gift"
+   ]
+  },
+  {
+   "map": "three_island",
+   "x": 296,
+   "y": 280,
+   "label": "Item Behind East Fence",
+   "locations": [
+    "Three Island Town - Item Behind East Fence"
+   ]
+  },
+  {
+   "map": "three_isle_path",
+   "x": 376,
+   "y": 40,
+   "label": "Prospector",
+   "locations": [
+    "Three Isle Path - Prospector Gift"
+   ]
+  },
+  {
+   "map": "two_island",
+   "x": 632,
+   "y": 264,
+   "label": "Item Behind Cuttable Tree",
+   "locations": [
+    "Two Island Town - Item Behind Cuttable Tree"
+   ]
+  },
+  {
+   "map": "two_island",
+   "x": 632,
+   "y": 152,
+   "label": "Two Island Game Corner",
+   "locations": [
+    "Two Island Game Corner - Lostelle's Dad Gift (Deliver Meteorite)"
+   ]
+  },
+  {
+   "map": "two_island_game_corner",
+   "x": 88,
+   "y": 88,
+   "label": "Lostelle's Dad",
+   "locations": [
+    "Two Island Game Corner - Lostelle's Dad Gift (Deliver Meteorite)"
+   ]
+  },
+  {
+   "map": "water_path_south",
+   "x": 280,
+   "y": 344,
+   "label": "South Island Item",
+   "locations": [
+    "Water Path - South Island Item"
+   ]
+  },
+  {
+   "map": "water_path_north",
+   "x": 280,
+   "y": 312,
+   "label": "North Island Item",
+   "locations": [
+    "Water Path - North Island Item"
+   ]
+  },
+  {
+   "map": "route_2_south",
+   "x": 96,
+   "y": 184,
+   "label": "Viridian Forest",
+   "locations": [
+    "Viridian Forest - Center Item",
+    "Viridian Forest - Northeast Item",
+    "Viridian Forest - Southeast Item",
+    "Viridian Forest - West Item"
+   ]
+  },
+  {
+   "map": "route_2_north",
+   "x": 96,
+   "y": 216,
+   "label": "Viridian Forest",
+   "locations": [
+    "Viridian Forest - Center Item",
+    "Viridian Forest - Northeast Item",
+    "Viridian Forest - Southeast Item",
+    "Viridian Forest - West Item"
+   ]
+  },
+  {
+   "map": "viridian_forest_south_entrance",
+   "x": 120,
+   "y": 24,
+   "label": "Viridian Forest",
+   "locations": [
+    "Viridian Forest - Center Item",
+    "Viridian Forest - Northeast Item",
+    "Viridian Forest - Southeast Item",
+    "Viridian Forest - West Item"
+   ]
+  },
+  {
+   "map": "viridian_forest_north_entrance",
+   "x": 120,
+   "y": 168,
+   "label": "Viridian Forest",
+   "locations": [
+    "Viridian Forest - Center Item",
+    "Viridian Forest - Northeast Item",
+    "Viridian Forest - Southeast Item",
+    "Viridian Forest - West Item"
+   ]
+  },
+  {
+   "map": "route_4_west",
+   "x": 312,
+   "y": 88,
+   "label": "Mt. Moon",
+   "locations": [
+    "Mt. Moon 1F - East Item",
+    "Mt. Moon 1F - Northwest Item",
+    "Mt. Moon 1F - South Item",
+    "Mt. Moon 1F - Southeast Item",
+    "Mt. Moon 1F - Southwest Item",
+    "Mt. Moon 1F - West Item",
+    "Mt. Moon B2F - Fossil",
+    "Mt. Moon B2F - Isolated Room Item",
+    "Mt. Moon B2F - North Item",
+    "Mt. Moon B2F - Northeast Plateau Item",
+    "Mt. Moon B2F - Northwest Item"
+   ]
+  },
+  {
+   "map": "route_4_west",
+   "x": 520,
+   "y": 88,
+   "label": "Mt. Moon",
+   "locations": [
+    "Mt. Moon 1F - East Item",
+    "Mt. Moon 1F - Northwest Item",
+    "Mt. Moon 1F - South Item",
+    "Mt. Moon 1F - Southeast Item",
+    "Mt. Moon 1F - Southwest Item",
+    "Mt. Moon 1F - West Item",
+    "Mt. Moon B2F - Fossil",
+    "Mt. Moon B2F - Isolated Room Item",
+    "Mt. Moon B2F - North Item",
+    "Mt. Moon B2F - Northeast Plateau Item",
+    "Mt. Moon B2F - Northwest Item"
+   ]
+  },
+  {
+   "map": "celadon_city",
+   "x": 560,
+   "y": 344,
+   "label": "Rocket Hideout",
+   "locations": [
+    "Rocket Hideout B1F - Southwest Room Item",
+    "Rocket Hideout B1F - West Room Item",
+    "Rocket Hideout B2F - Maze Northeast Item",
+    "Rocket Hideout B2F - Maze Northwest Item (Left)",
+    "Rocket Hideout B2F - Maze Northwest Item (Right)",
+    "Rocket Hideout B2F - Maze Southwest Item",
+    "Rocket Hideout B3F - East Room Item",
+    "Rocket Hideout B3F - Item Near B4F Stairs",
+    "Rocket Hideout B3F - Maze Item",
+    "Rocket Hideout B4F - Giovanni Item",
+    "Rocket Hideout B4F - Northwest Room Item",
+    "Rocket Hideout B4F - Southwest Room Item",
+    "Rocket Hideout B4F - Team Rocket Grunt Item",
+    "Rocket Hideout B4F - West Room Item"
+   ]
+  },
+  {
+   "map": "celadon_game_corner",
+   "x": 256,
+   "y": 44,
+   "label": "Rocket Hideout",
+   "locations": [
+    "Rocket Hideout B1F - Southwest Room Item",
+    "Rocket Hideout B1F - West Room Item",
+    "Rocket Hideout B2F - Maze Northeast Item",
+    "Rocket Hideout B2F - Maze Northwest Item (Left)",
+    "Rocket Hideout B2F - Maze Northwest Item (Right)",
+    "Rocket Hideout B2F - Maze Southwest Item",
+    "Rocket Hideout B3F - East Room Item",
+    "Rocket Hideout B3F - Item Near B4F Stairs",
+    "Rocket Hideout B3F - Maze Item",
+    "Rocket Hideout B4F - Giovanni Item",
+    "Rocket Hideout B4F - Northwest Room Item",
+    "Rocket Hideout B4F - Southwest Room Item",
+    "Rocket Hideout B4F - Team Rocket Grunt Item",
+    "Rocket Hideout B4F - West Room Item"
+   ]
+  },
+  {
+   "map": "route_20_center",
+   "x": 328,
+   "y": 136,
+   "label": "Seafoam Islands",
+   "locations": [
+    "Seafoam Islands 1F - Plateau Item",
+    "Seafoam Islands B1F - Center Plateau Item",
+    "Seafoam Islands B1F - South Item",
+    "Seafoam Islands B2F - Item Below Center Plateau",
+    "Seafoam Islands B4F - South Peninsula Item"
+   ]
+  },
+  {
+   "map": "route_20_center",
+   "x": 520,
+   "y": 232,
+   "label": "Seafoam Islands",
+   "locations": [
+    "Seafoam Islands 1F - Plateau Item",
+    "Seafoam Islands B1F - Center Plateau Item",
+    "Seafoam Islands B1F - South Item",
+    "Seafoam Islands B2F - Item Below Center Plateau",
+    "Seafoam Islands B4F - South Peninsula Item"
+   ]
+  },
+  {
+   "map": "route_23_north",
+   "x": 88,
+   "y": 456,
+   "label": "Victory Road",
+   "locations": [
+    "Victory Road 1F - North Item (Left)",
+    "Victory Road 1F - North Item (Right)",
+    "Victory Road 2F - Item Above Plateau",
+    "Victory Road 2F - Item Below Plateau",
+    "Victory Road 2F - Northeast Item",
+    "Victory Road 2F - Northwest Item",
+    "Victory Road 3F - Northeast Item",
+    "Victory Road 3F - Northwest Item"
+   ]
+  },
+  {
+   "map": "route_23_north",
+   "x": 296,
+   "y": 456,
+   "label": "Victory Road",
+   "locations": [
+    "Victory Road 1F - North Item (Left)",
+    "Victory Road 1F - North Item (Right)",
+    "Victory Road 2F - Item Above Plateau",
+    "Victory Road 2F - Item Below Plateau",
+    "Victory Road 2F - Northeast Item",
+    "Victory Road 2F - Northwest Item",
+    "Victory Road 3F - Northeast Item",
+    "Victory Road 3F - Northwest Item"
+   ]
+  },
+  {
+   "map": "bond_bridge_west",
+   "x": 208,
+   "y": 104,
+   "label": "Berry Forest",
+   "locations": [
+    "Berry Forest - Item Near North Pond",
+    "Berry Forest - Item Past Southwest Pond",
+    "Berry Forest - Lostelle Gift",
+    "Berry Forest - Northwest Item"
+   ]
+  },
+  {
+   "map": "four_island",
+   "x": 616,
+   "y": 200,
+   "label": "Icefall Cave",
+   "locations": [
+    "Icefall Cave 1F - Center Item",
+    "Icefall Cave 1F - Southeast Ledge Item",
+    "Icefall Cave B1F - East Item",
+    "Icefall Cave B1F - Southwest Item"
+   ]
+  },
+  {
+   "map": "five_isle_meadow",
+   "x": 200,
+   "y": 344,
+   "label": "Rocket Warehouse",
+   "locations": [
+    "Rocket Warehouse - Maze South Item",
+    "Rocket Warehouse - Maze West Item",
+    "Rocket Warehouse - North Room Item",
+    "Rocket Warehouse - Northwest Room Item",
+    "Rocket Warehouse - Recover Stolen Gem"
+   ]
+  },
+  {
+   "map": "resort_gorgeous_east",
+   "x": 440,
+   "y": 216,
+   "label": "Lost Cave",
+   "locations": [
+    "Lost Cave B1F Room 10 - Item",
+    "Lost Cave B1F Room 11 - Item",
+    "Lost Cave B1F Room 12 - Item",
+    "Lost Cave B1F Room 13 - Item",
+    "Lost Cave B1F Room 14 - Item"
+   ]
+  },
+  {
+   "map": "kindle_road_center_top",
+   "x": 248,
+   "y": 456,
+   "label": "Ember Spa",
+   "locations": [
+    "Ember Spa - Rock Smash Man Gift"
+   ]
+  },
+  {
+   "map": "three_isle_port",
+   "x": 264,
+   "y": 72,
+   "label": "Three Isle Path",
+   "locations": [
+    "Three Isle Path - Prospector Gift"
+   ]
+  },
+  {
+   "map": "three_isle_port",
+   "x": 616,
+   "y": 88,
+   "label": "Three Isle Path",
+   "locations": [
+    "Three Isle Path - Prospector Gift"
+   ]
+  },
+  {
+   "map": "route_1",
+   "x": 104,
+   "y": 456,
+   "label": "Pok\u00e9 Mart Employee",
+   "locations": [
+    "Route 1 - Free Sample"
+   ]
+  },
+  {
+   "map": "route_10_pokemon_center_1f",
+   "x": 200,
+   "y": 88,
+   "label": "Oak's Aide",
+   "locations": [
+    "Route 10 Pokemon Center 1F - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_11_west",
+   "x": 216,
+   "y": 56,
+   "label": "Northwest Item",
+   "locations": [
+    "Route 11 - Northwest Item"
+   ]
+  },
+  {
+   "map": "route_11_gate_2f",
+   "x": 40,
+   "y": 104,
+   "label": "Oak's Aide",
+   "locations": [
+    "Route 11 Gate 2F - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_12_north",
+   "x": 232,
+   "y": 248,
+   "label": "Gate",
+   "locations": [
+    "Route 12 Gate 2F - Mourning Lass Gift"
+   ]
+  },
+  {
+   "map": "route_12_north",
+   "x": 232,
+   "y": 344,
+   "label": "Gate",
+   "locations": [
+    "Route 12 Gate 2F - Mourning Lass Gift"
+   ]
+  },
+  {
+   "map": "route_12_north",
+   "x": 296,
+   "y": 584,
+   "label": "North Island Item",
+   "locations": [
+    "Route 12 - North Island Item"
+   ]
+  },
+  {
+   "map": "route_12_gate_2f",
+   "x": 120,
+   "y": 88,
+   "label": "Mourning Lass",
+   "locations": [
+    "Route 12 Gate 2F - Mourning Lass Gift"
+   ]
+  },
+  {
+   "map": "route_12_fishing_house",
+   "x": 72,
+   "y": 72,
+   "label": "Fishing Guru",
+   "locations": [
+    "Route 12 Fishing House - Fishing Guru Gift"
+   ]
+  },
+  {
+   "map": "route_15_west",
+   "x": 328,
+   "y": 104,
+   "label": "Northwest Item",
+   "locations": [
+    "Route 15 - Northwest Item"
+   ]
+  },
+  {
+   "map": "route_15_west",
+   "x": 152,
+   "y": 184,
+   "label": "Gate",
+   "locations": [
+    "Route 15 Gate 2F - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_15_west",
+   "x": 264,
+   "y": 184,
+   "label": "Gate",
+   "locations": [
+    "Route 15 Gate 2F - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_15_gate_2f",
+   "x": 88,
+   "y": 88,
+   "label": "Oak's Aide",
+   "locations": [
+    "Route 15 Gate 2F - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_16_house",
+   "x": 72,
+   "y": 40,
+   "label": "Woman",
+   "locations": [
+    "Route 16 Fly House - Woman Gift"
+   ]
+  },
+  {
+   "map": "route_16_gate_2f",
+   "x": 168,
+   "y": 104,
+   "label": "Oak's Aide",
+   "locations": [
+    "Route 16 Gate 2F - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_2_south",
+   "x": 280,
+   "y": 232,
+   "label": "North Item",
+   "locations": [
+    "Route 2 - North Item"
+   ]
+  },
+  {
+   "map": "route_2_south",
+   "x": 280,
+   "y": 392,
+   "label": "South Item",
+   "locations": [
+    "Route 2 - South Item"
+   ]
+  },
+  {
+   "map": "route_2_south",
+   "x": 304,
+   "y": 104,
+   "label": "Gate",
+   "locations": [
+    "Route 2 Gate - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_2_south",
+   "x": 304,
+   "y": 24,
+   "label": "Gate",
+   "locations": [
+    "Route 2 Gate - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_2_gate",
+   "x": 72,
+   "y": 104,
+   "label": "Oak's Aide",
+   "locations": [
+    "Route 2 Gate - Oak's Aide Gift (Pokedex Progress)"
+   ]
+  },
+  {
+   "map": "route_24",
+   "x": 200,
+   "y": 248,
+   "label": "Team Rocket Grunt",
+   "locations": [
+    "Route 24 - Clear Nugget Bridge"
+   ]
+  },
+  {
+   "map": "route_24",
+   "x": 184,
+   "y": 72,
+   "label": "Northwest Ledge Item",
+   "locations": [
+    "Route 24 - Northwest Ledge Item"
+   ]
+  },
+  {
+   "map": "route_25_west",
+   "x": 424,
+   "y": 40,
+   "label": "Item Near Bush",
+   "locations": [
+    "Route 25 - Item Near Bush"
+   ]
+  },
+  {
+   "map": "route_25_east",
+   "x": 248,
+   "y": 72,
+   "label": "Sea Cottage",
+   "locations": [
+    "Sea Cottage - Bill Gift"
+   ]
+  },
+  {
+   "map": "sea_cottage",
+   "x": 120,
+   "y": 88,
+   "label": "Bill",
+   "locations": [
+    "Sea Cottage - Bill Gift"
+   ]
+  },
+  {
+   "map": "route_4_east",
+   "x": 184,
+   "y": 88,
+   "label": "East Ledges Item",
+   "locations": [
+    "Route 4 - East Ledges Item"
+   ]
+  },
+  {
+   "map": "route_9_west",
+   "x": 200,
+   "y": 280,
+   "label": "Southwest Item",
+   "locations": [
+    "Route 9 - Southwest Item"
+   ]
+  },
+  {
+   "map": "route_9_east",
+   "x": 472,
+   "y": 280,
+   "label": "Southeast Item",
+   "locations": [
+    "Route 9 - Southeast Item"
+   ]
+  }
+ ],
+ "rooms": {
+  "Celadon City": [
+   {
+    "map": "celadon_city",
+    "crop": [
+     0,
+     0,
+     216,
+     184
+    ]
+   }
+  ],
+  "Celadon City Condominiums": [
+   {
+    "map": "celadon_condominiums_1f",
+    "crop": null
+   }
+  ],
+  "Celadon City Department Store": [
+   {
+    "map": "celadon_department_store_roof",
+    "crop": null
+   }
+  ],
+  "Celadon City Restaurant": [
+   {
+    "map": "celadon_restaurant",
+    "crop": null
+   }
+  ],
+  "Celadon City Game Corner": [
+   {
+    "map": "celadon_game_corner",
+    "crop": null
+   }
+  ],
+  "Celadon City Gym": [
+   {
+    "map": "celadon_gym",
+    "crop": null
+   }
+  ],
+  "Cerulean City House 5": [
+   {
+    "map": "berry_powder_mans_house",
+    "crop": null
+   }
+  ],
+  "Cerulean City": [
+   {
+    "map": "cerulean_city",
+    "crop": [
+     328,
+     0,
+     584,
+     232
+    ]
+   }
+  ],
+  "Cerulean City Gym": [
+   {
+    "map": "cerulean_gym",
+    "crop": null
+   }
+  ],
+  "Cerulean City Bike Shop": [
+   {
+    "map": "bike_shop",
+    "crop": null
+   }
+  ],
+  "Cinnabar Island Pok\u00e9mon Lab Experiment Room": [
+   {
+    "map": "pokemon_lab_experiment_room",
+    "crop": null
+   }
+  ],
+  "Cinnabar Island Gym": [
+   {
+    "map": "cinnabar_gym",
+    "crop": null
+   }
+  ],
+  "Fuchsia City House 2": [
+   {
+    "map": "fuchsia_fishing_house",
+    "crop": null
+   }
+  ],
+  "Fuchsia City Wardens House": [
+   {
+    "map": "safari_zone_wardens_house",
+    "crop": null
+   }
+  ],
+  "Fuchsia City Gym": [
+   {
+    "map": "fuchsia_gym",
+    "crop": null
+   }
+  ],
+  "Pok\u00e9mon League Hall Of Fame": [
+   {
+    "map": "indigo_plateau",
+    "crop": null
+   },
+   {
+    "map": "hall_of_fame",
+    "crop": null
+   }
+  ],
+  "Lavender Town Volunteer Pok\u00e9mon House": [
+   {
+    "map": "volunteer_pokemon_house",
+    "crop": null
+   }
+  ],
+  "Pallet Town Players House": [
+   {
+    "map": "players_house_2f",
+    "crop": null
+   }
+  ],
+  "Pallet Town Professor Oaks Lab": [
+   {
+    "map": "oaks_lab",
+    "crop": null
+   }
+  ],
+  "Pallet Town Rivals House": [
+   {
+    "map": "rivals_house",
+    "crop": null
+   }
+  ],
+  "Pewter City Gym": [
+   {
+    "map": "pewter_gym",
+    "crop": null
+   }
+  ],
+  "Pewter City Museum": [
+   {
+    "map": "pewter_museum_1f",
+    "crop": null
+   }
+  ],
+  "Pewter City": [
+   {
+    "map": "pewter_city",
+    "crop": [
+     616,
+     200,
+     768,
+     456
+    ]
+   }
+  ],
+  "Saffron City Mr Psychics House": [
+   {
+    "map": "mr_psychics_house",
+    "crop": null
+   }
+  ],
+  "Saffron City Gym": [
+   {
+    "map": "saffron_gym",
+    "crop": null
+   }
+  ],
+  "Vermilion City Pok\u00e9mon Center": [
+   {
+    "map": "vermilion_pokemon_center_1f",
+    "crop": null
+   }
+  ],
+  "Vermilion City House 1": [
+   {
+    "map": "vermilion_fishing_house",
+    "crop": null
+   }
+  ],
+  "Vermilion City Pok\u00e9mon Fan Club": [
+   {
+    "map": "pokemon_fan_club",
+    "crop": null
+   }
+  ],
+  "Vermilion City Gym": [
+   {
+    "map": "vermilion_gym",
+    "crop": null
+   }
+  ],
+  "Viridian City Mart": [
+   {
+    "map": "viridian_mart",
+    "crop": null
+   }
+  ],
+  "Viridian City": [
+   {
+    "map": "viridian_city",
+    "crop": [
+     184,
+     0,
+     440,
+     224
+    ]
+   }
+  ],
+  "Viridian City Gym": [
+   {
+    "map": "viridian_gym",
+    "crop": null
+   }
+  ],
+  "Three Island Berry Forest": [
+   {
+    "map": "berry_forest",
+    "crop": null
+   },
+   {
+    "map": "bond_bridge_west",
+    "crop": null
+   }
+  ],
+  "Four Island Icefall Cave": [
+   {
+    "map": "icefall_cave_1f",
+    "crop": null
+   },
+   {
+    "map": "icefall_cave_b1f",
+    "crop": null
+   }
+  ],
+  "Five Island Lost Cave": [
+   {
+    "map": "lost_cave_room_10",
+    "crop": null
+   },
+   {
+    "map": "lost_cave_room_11",
+    "crop": null
+   },
+   {
+    "map": "lost_cave_room_12",
+    "crop": null
+   },
+   {
+    "map": "lost_cave_room_13",
+    "crop": null
+   },
+   {
+    "map": "lost_cave_room_14",
+    "crop": null
+   },
+   {
+    "map": "resort_gorgeous_east",
+    "crop": null
+   }
+  ],
+  "Mt. Ember Exterior": [
+   {
+    "map": "mt_ember_exterior",
+    "crop": [
+     168,
+     56,
+     824,
+     376
+    ]
+   }
+  ],
+  "Mt. Ember Ruby Path": [
+   {
+    "map": "mt_ember_ruby_path_b5f",
+    "crop": null
+   }
+  ],
+  "Mt. Moon": [
+   {
+    "map": "mt_moon_1f",
+    "crop": null
+   },
+   {
+    "map": "mt_moon_b2f",
+    "crop": null
+   },
+   {
+    "map": "route_4_west",
+    "crop": null
+   }
+  ],
+  "Pok\u00e9mon Mansion": [
+   {
+    "map": "pokemon_mansion_1f",
+    "crop": null
+   },
+   {
+    "map": "pokemon_mansion_2f",
+    "crop": null
+   },
+   {
+    "map": "pokemon_mansion_3f",
+    "crop": null
+   },
+   {
+    "map": "pokemon_mansion_b1f",
+    "crop": null
+   }
+  ],
+  "Pok\u00e9mon Tower": [
+   {
+    "map": "pokemon_tower_3f",
+    "crop": null
+   },
+   {
+    "map": "pokemon_tower_4f",
+    "crop": null
+   },
+   {
+    "map": "pokemon_tower_5f",
+    "crop": null
+   },
+   {
+    "map": "pokemon_tower_6f",
+    "crop": null
+   }
+  ],
+  "Power Plant": [
+   {
+    "map": "power_plant",
+    "crop": null
+   }
+  ],
+  "Rock Tunnel": [
+   {
+    "map": "rock_tunnel_1f",
+    "crop": null
+   },
+   {
+    "map": "rock_tunnel_b1f",
+    "crop": null
+   }
+  ],
+  "Rocket Hideout": [
+   {
+    "map": "rocket_hideout_b1f",
+    "crop": null
+   },
+   {
+    "map": "rocket_hideout_b2f",
+    "crop": null
+   },
+   {
+    "map": "rocket_hideout_b3f",
+    "crop": null
+   },
+   {
+    "map": "rocket_hideout_b4f",
+    "crop": null
+   }
+  ],
+  "Five Island Rocket Warehouse": [
+   {
+    "map": "rocket_warehouse",
+    "crop": null
+   }
+  ],
+  "Safari Zone Center": [
+   {
+    "map": "safari_zone_center",
+    "crop": null
+   }
+  ],
+  "Safari Zone East": [
+   {
+    "map": "safari_zone_east",
+    "crop": null
+   }
+  ],
+  "Safari Zone North": [
+   {
+    "map": "safari_zone_north",
+    "crop": null
+   }
+  ],
+  "Safari Zone West": [
+   {
+    "map": "safari_zone_west",
+    "crop": [
+     216,
+     168,
+     504,
+     488
+    ]
+   }
+  ],
+  "Safari Zone Secret House": [
+   {
+    "map": "safari_zone_secret_house",
+    "crop": null
+   }
+  ],
+  "Seafoam Islands": [
+   {
+    "map": "seafoam_islands_1f",
+    "crop": null
+   },
+   {
+    "map": "seafoam_islands_b1f",
+    "crop": null
+   },
+   {
+    "map": "seafoam_islands_b2f",
+    "crop": null
+   },
+   {
+    "map": "seafoam_islands_b4f",
+    "crop": null
+   },
+   {
+    "map": "route_20_center",
+    "crop": null
+   }
+  ],
+  "Silph Co": [
+   {
+    "map": "silph_co_3f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_4f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_5f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_6f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_7f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_8f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_10f",
+    "crop": null
+   },
+   {
+    "map": "silph_co_11f",
+    "crop": null
+   }
+  ],
+  "S.S. Anne": [
+   {
+    "map": "ss_anne_1f_corridor",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_kitchen",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_1f_room_2",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_b1f_corridor",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_b1f_room_2",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_b1f_room_3",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_b1f_room_5",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_2f_corridor",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_2f_room_2",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_2f_room_4",
+    "crop": null
+   },
+   {
+    "map": "ss_anne_captains_office",
+    "crop": null
+   }
+  ],
+  "Victory Road": [
+   {
+    "map": "route_23_north",
+    "crop": null
+   },
+   {
+    "map": "victory_road_1f",
+    "crop": null
+   },
+   {
+    "map": "victory_road_2f",
+    "crop": null
+   },
+   {
+    "map": "victory_road_3f",
+    "crop": null
+   }
+  ],
+  "Viridian Forest": [
+   {
+    "map": "viridian_forest_north",
+    "crop": null
+   },
+   {
+    "map": "viridian_forest_south",
+    "crop": null
+   },
+   {
+    "map": "viridian_forest_south_entrance",
+    "crop": null
+   },
+   {
+    "map": "viridian_forest_north_entrance",
+    "crop": null
+   },
+   {
+    "map": "route_2_north",
+    "crop": null
+   }
+  ],
+  "One Island Kindle Road Ember Spa": [
+   {
+    "map": "kindle_road_center_top",
+    "crop": null
+   },
+   {
+    "map": "ember_spa",
+    "crop": null
+   }
+  ],
+  "Five Island Meadow": [
+   {
+    "map": "five_isle_meadow",
+    "crop": [
+     0,
+     136,
+     256,
+     408
+    ]
+   }
+  ],
+  "Four Island": [
+   {
+    "map": "four_island",
+    "crop": [
+     40,
+     56,
+     568,
+     360
+    ]
+   }
+  ],
+  "One Island Kindle Road": [
+   {
+    "map": "kindle_road_center_bottom",
+    "crop": null
+   },
+   {
+    "map": "kindle_road_south",
+    "crop": null
+   }
+  ],
+  "Five Island Memorial Pillar": [
+   {
+    "map": "memorial_pillar_south",
+    "crop": null
+   }
+  ],
+  "One Island Pok\u00e9mon Center": [
+   {
+    "map": "one_island",
+    "crop": null
+   },
+   {
+    "map": "one_island_pokemon_center_1f",
+    "crop": null
+   }
+  ],
+  "Six Island Outcast Island": [
+   {
+    "map": "outcast_island_north",
+    "crop": null
+   }
+  ],
+  "Six Island Ruin Valley": [
+   {
+    "map": "ruin_valley",
+    "crop": null
+   }
+  ],
+  "Seven Island Sevault Canyon": [
+   {
+    "map": "sevault_canyon_north",
+    "crop": null
+   }
+  ],
+  "Seven Island Sevault Canyon House": [
+   {
+    "map": "sevault_canyon_chansey_house",
+    "crop": null
+   }
+  ],
+  "Seven Island": [
+   {
+    "map": "seven_island",
+    "crop": null
+   }
+  ],
+  "Seven Island Tanoby Ruins": [
+   {
+    "map": "tanoby_ruins_center_right",
+    "crop": null
+   }
+  ],
+  "Three Island": [
+   {
+    "map": "three_island",
+    "crop": null
+   }
+  ],
+  "Three Island Dunsparce Tunnel": [
+   {
+    "map": "three_isle_port",
+    "crop": null
+   },
+   {
+    "map": "three_isle_path",
+    "crop": null
+   }
+  ],
+  "Two Island": [
+   {
+    "map": "two_island",
+    "crop": [
+     504,
+     136,
+     760,
+     320
+    ]
+   }
+  ],
+  "Two Island Joyful Game Corner": [
+   {
+    "map": "two_island_game_corner",
+    "crop": null
+   }
+  ],
+  "Six Island Water Path": [
+   {
+    "map": "water_path_north",
+    "crop": null
+   },
+   {
+    "map": "water_path_south",
+    "crop": null
+   }
+  ],
+  "Route 1": [
+   {
+    "map": "route_1",
+    "crop": null
+   }
+  ],
+  "Route 2": [
+   {
+    "map": "route_2_south",
+    "crop": [
+     152,
+     184,
+     384,
+     440
+    ]
+   }
+  ],
+  "Route 2 East Building": [
+   {
+    "map": "route_2_gate",
+    "crop": null
+   }
+  ],
+  "Route 4": [
+   {
+    "map": "route_4_east",
+    "crop": null
+   }
+  ],
+  "Route 9": [
+   {
+    "map": "route_9_east",
+    "crop": null
+   },
+   {
+    "map": "route_9_west",
+    "crop": null
+   }
+  ],
+  "Route 10 Pok\u00e9mon Center": [
+   {
+    "map": "route_10_pokemon_center_1f",
+    "crop": null
+   }
+  ],
+  "Route 11": [
+   {
+    "map": "route_11_west",
+    "crop": null
+   }
+  ],
+  "Route 11 East Entrance": [
+   {
+    "map": "route_11_gate_2f",
+    "crop": null
+   }
+  ],
+  "Route 12": [
+   {
+    "map": "route_12_north",
+    "crop": [
+     168,
+     456,
+     384,
+     672
+    ]
+   }
+  ],
+  "Route 12 North Entrance": [
+   {
+    "map": "route_12_gate_2f",
+    "crop": null
+   }
+  ],
+  "Route 12 Fishing House": [
+   {
+    "map": "route_12_fishing_house",
+    "crop": null
+   }
+  ],
+  "Route 15": [
+   {
+    "map": "route_15_west",
+    "crop": [
+     200,
+     0,
+     456,
+     232
+    ]
+   }
+  ],
+  "Route 15 West Entrance": [
+   {
+    "map": "route_15_gate_2f",
+    "crop": null
+   }
+  ],
+  "Route 16 House": [
+   {
+    "map": "route_16_house",
+    "crop": null
+   }
+  ],
+  "Route 16 North Entrance": [
+   {
+    "map": "route_16_gate_2f",
+    "crop": null
+   }
+  ],
+  "Route 24": [
+   {
+    "map": "route_24",
+    "crop": null
+   }
+  ],
+  "Route 25": [
+   {
+    "map": "route_25_west",
+    "crop": null
+   }
+  ],
+  "Route 25 Sea Cottage": [
+   {
+    "map": "route_25_east",
+    "crop": null
+   },
+   {
+    "map": "sea_cottage",
+    "crop": null
+   }
+  ]
+ }
+}

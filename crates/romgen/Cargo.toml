@@ -1,0 +1,12 @@
+[package]
+name = "romgen"
+version = "0.1.0"
+edition = "2021"
+description = "Builds playable ROMs for generated runs (AP base patch + tokens + item placements)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+qbsdiff = "1"
+md-5 = "0.10"
+generator = { path = "../generator" }

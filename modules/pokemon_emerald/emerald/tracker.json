@@ -1,0 +1,4874 @@
+{
+ "format": 1,
+ "pack": "Archipelago-Emerald-AP-Tracker-v.2.1.1",
+ "maps": {
+  "littleroot": {
+   "img": "images/maps/cities/littleroot/littleroot.png",
+   "size": [
+    640,
+    575
+   ]
+  },
+  "mays_house_1f": {
+   "img": "images/maps/cities/littleroot/mays_house_1f.png",
+   "size": [
+    352,
+    286
+   ]
+  },
+  "brendans_house_1f": {
+   "img": "images/maps/cities/littleroot/brendans_house_1f.png",
+   "size": [
+    352,
+    288
+   ]
+  },
+  "petalburg": {
+   "img": "images/maps/cities/petalburg/petalburg.png",
+   "size": [
+    958,
+    958
+   ]
+  },
+  "petalburg_gym": {
+   "img": "images/maps/cities/petalburg/petalburg_gym.png",
+   "size": [
+    992,
+    1320
+   ]
+  },
+  "petalburg_wallys_house": {
+   "img": "images/maps/cities/petalburg/petalburg_wallys_house.png",
+   "size": [
+    352,
+    256
+   ]
+  },
+  "rustboro": {
+   "img": "images/maps/cities/rustboro/rustboro.png",
+   "size": [
+    1278,
+    1918
+   ]
+  },
+  "rustboro_gym": {
+   "img": "images/maps/cities/rustboro/rustboro_gym.png",
+   "size": [
+    352,
+    640
+   ]
+  },
+  "rustboro_cutters_house": {
+   "img": "images/maps/cities/rustboro/rustboro_cutters_house.png",
+   "size": [
+    352,
+    288
+   ]
+  },
+  "rustboro_devon_corp_1f": {
+   "img": "images/maps/cities/rustboro/rustboro_devon_corp_1f.png",
+   "size": [
+    608,
+    288
+   ]
+  },
+  "rustboro_devon_corp_2f": {
+   "img": "images/maps/cities/rustboro/rustboro_devon_corp_2f.png",
+   "size": [
+    608,
+    288
+   ]
+  },
+  "rustboro_devon_corp_3f": {
+   "img": "images/maps/cities/rustboro/rustboro_devon_corp_3f.png",
+   "size": [
+    608,
+    288
+   ]
+  },
+  "dewford": {
+   "img": "images/maps/cities/dewford/dewford.png",
+   "size": [
+    638,
+    638
+   ]
+  },
+  "dewford_gym": {
+   "img": "images/maps/cities/dewford/dewford_gym.png",
+   "size": [
+    574,
+    896
+   ]
+  },
+  "mauville": {
+   "img": "images/maps/cities/mauville/mauville.png",
+   "size": [
+    1278,
+    638
+   ]
+  },
+  "mauville_gym": {
+   "img": "images/maps/cities/mauville/mauville_gym.png",
+   "size": [
+    320,
+    672
+   ]
+  },
+  "mauville_house_1": {
+   "img": "images/maps/cities/mauville/mauville_house_1.png",
+   "size": [
+    352,
+    256
+   ]
+  },
+  "mauville_house_2": {
+   "img": "images/maps/cities/mauville/mauville_house_2.png",
+   "size": [
+    320,
+    288
+   ]
+  },
+  "verdanturf": {
+   "img": "images/maps/cities/verdanturf/verdanturf.png",
+   "size": [
+    638,
+    638
+   ]
+  },
+  "lavaridge": {
+   "img": "images/maps/cities/lavaridge/lavaridge.png",
+   "size": [
+    638,
+    638
+   ]
+  },
+  "lavaridge_gym_1f": {
+   "img": "images/maps/cities/lavaridge/lavaridge_gym_1f.png",
+   "size": [
+    544,
+    608
+   ]
+  },
+  "fortree": {
+   "img": "images/maps/cities/fortree/fortree.png",
+   "size": [
+    1278,
+    638
+   ]
+  },
+  "fortree_gym": {
+   "img": "images/maps/cities/fortree/fortree_gym.png",
+   "size": [
+    640,
+    800
+   ]
+  },
+  "lilycove": {
+   "img": "images/maps/cities/lilycove/lilycove.png",
+   "size": [
+    2560,
+    1280
+   ]
+  },
+  "lilycove_harbor": {
+   "img": "images/maps/cities/lilycove/lilycove_harbor.png",
+   "size": [
+    768,
+    480
+   ]
+  },
+  "lilycove_contest_lobby": {
+   "img": "images/maps/cities/lilycove/lilycove_contest_lobby.png",
+   "size": [
+    992,
+    378
+   ]
+  },
+  "aqua_hideout_1f": {
+   "img": "images/maps/cities/lilycove/aqua_hideout_1f.png",
+   "size": [
+    832,
+    988
+   ]
+  },
+  "aqua_hideout_b1f": {
+   "img": "images/maps/cities/lilycove/aqua_hideout_b1f.png",
+   "size": [
+    1450,
+    768
+   ]
+  },
+  "aqua_hideout_b2f": {
+   "img": "images/maps/cities/lilycove/aqua_hideout_b2f.png",
+   "size": [
+    1088,
+    768
+   ]
+  },
+  "mossdeep": {
+   "img": "images/maps/cities/mossdeep/mossdeep.png",
+   "size": [
+    2558,
+    1278
+   ]
+  },
+  "mossdeep_gym": {
+   "img": "images/maps/cities/mossdeep/mossdeep_gym.png",
+   "size": [
+    948,
+    618
+   ]
+  },
+  "mossdeep_stevens_house": {
+   "img": "images/maps/cities/mossdeep/mossdeep_stevens_house.png",
+   "size": [
+    352,
+    256
+   ]
+  },
+  "sootopolis": {
+   "img": "images/maps/cities/sootopolis/sootopolis.png",
+   "size": [
+    1920,
+    1920
+   ]
+  },
+  "sootopolis_gym_1f": {
+   "img": "images/maps/cities/sootopolis/sootopolis_gym_1f.png",
+   "size": [
+    544,
+    832
+   ]
+  },
+  "evergrande": {
+   "img": "images/maps/cities/evergrande/evergrande.png",
+   "size": [
+    2566,
+    1343
+   ]
+  },
+  "victory_road_1f": {
+   "img": "images/maps/cities/evergrande/victory_road_1f.png",
+   "size": [
+    1472,
+    1440
+   ]
+  },
+  "victory_road_b1f": {
+   "img": "images/maps/cities/evergrande/victory_road_b1f.png",
+   "size": [
+    1472,
+    992
+   ]
+  },
+  "victory_road_b2f": {
+   "img": "images/maps/cities/evergrande/victory_road_b2f.png",
+   "size": [
+    1472,
+    992
+   ]
+  },
+  "rt_102": {
+   "img": "images/maps/routes/rt_102/rt_102.png",
+   "size": [
+    1598,
+    638
+   ]
+  },
+  "rt_103": {
+   "img": "images/maps/routes/rt_103/rt_103.png",
+   "size": [
+    1471,
+    1414
+   ]
+  },
+  "rt_104": {
+   "img": "images/maps/routes/rt_104/rt_104.png",
+   "size": [
+    2566,
+    1465
+   ]
+  },
+  "petalburg_woods": {
+   "img": "images/maps/routes/rt_104/petalburg_woods.png",
+   "size": [
+    1600,
+    1408
+   ]
+  },
+  "flower_shop": {
+   "img": "images/maps/routes/rt_104/flower_shop.png",
+   "size": [
+    480,
+    288
+   ]
+  },
+  "rt_105": {
+   "img": "images/maps/routes/rt_105/rt_105.png",
+   "size": [
+    2567,
+    1399
+   ]
+  },
+  "rt_106": {
+   "img": "images/maps/routes/rt_106/rt_106.png",
+   "size": [
+    1293,
+    1286
+   ]
+  },
+  "granite_cave_1f": {
+   "img": "images/maps/routes/rt_106/granite_cave_1f.png",
+   "size": [
+    1344,
+    480
+   ]
+  },
+  "granite_cave_b1f": {
+   "img": "images/maps/routes/rt_106/granite_cave_b1f.png",
+   "size": [
+    1024,
+    832
+   ]
+  },
+  "granite_cave_b2f": {
+   "img": "images/maps/routes/rt_106/granite_cave_b2f.png",
+   "size": [
+    1024,
+    832
+   ]
+  },
+  "rt_108": {
+   "img": "images/maps/routes/rt_108/rt_108.png",
+   "size": [
+    1918,
+    638
+   ]
+  },
+  "abandoned_ship_deck": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_deck.png",
+   "size": [
+    736,
+    672
+   ]
+  },
+  "abandoned_ship_corridors_1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_corridors_1f.png",
+   "size": [
+    576,
+    383
+   ]
+  },
+  "abandoned_ship_rooms_1_1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_rooms_1_1f.png",
+   "size": [
+    576,
+    544
+   ]
+  },
+  "abandoned_ship_rooms_2_1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_rooms_2_1f.png",
+   "size": [
+    288,
+    543
+   ]
+  },
+  "abandoned_ship_captains_office": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_captains_office.png",
+   "size": [
+    288,
+    224
+   ]
+  },
+  "abandoned_ship_corridors_b1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_corridors_b1f.png",
+   "size": [
+    416,
+    320
+   ]
+  },
+  "abandoned_ship_rooms_1_b1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_rooms_1_b1f.png",
+   "size": [
+    864,
+    256
+   ]
+  },
+  "abandoned_ship_rooms_2_b1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_rooms_2_b1f.png",
+   "size": [
+    576,
+    255
+   ]
+  },
+  "abandoned_ship_storage_room_b1f": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_storage_room_b1f.png",
+   "size": [
+    288,
+    255
+   ]
+  },
+  "abandoned_ship_hidden_floor_corridors": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_hidden_floor_corridors.png",
+   "size": [
+    416,
+    352
+   ]
+  },
+  "abandoned_ship_hidden_floor_rooms": {
+   "img": "images/maps/routes/rt_108/abandoned_ship_hidden_floor_rooms.png",
+   "size": [
+    1408,
+    480
+   ]
+  },
+  "rt_109": {
+   "img": "images/maps/routes/rt_109/rt_109.png",
+   "size": [
+    2566,
+    1150
+   ]
+  },
+  "rt_110": {
+   "img": "images/maps/routes/rt_110/rt_110.png",
+   "size": [
+    3854,
+    1308
+   ]
+  },
+  "new_mauville_entrance": {
+   "img": "images/maps/routes/rt_110/new_mauville_entrance.png",
+   "size": [
+    288,
+    288
+   ]
+  },
+  "new_mauville": {
+   "img": "images/maps/routes/rt_110/new_mauville.png",
+   "size": [
+    1280,
+    1304
+   ]
+  },
+  "trick_house_1": {
+   "img": "images/maps/routes/rt_110/trick_house_1.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "trick_house_2": {
+   "img": "images/maps/routes/rt_110/trick_house_2.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "trick_house_3": {
+   "img": "images/maps/routes/rt_110/trick_house_3.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "trick_house_4": {
+   "img": "images/maps/routes/rt_110/trick_house_4.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "trick_house_6": {
+   "img": "images/maps/routes/rt_110/trick_house_6.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "trick_house_7": {
+   "img": "images/maps/routes/rt_110/trick_house_7.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "trick_house_8": {
+   "img": "images/maps/routes/rt_110/trick_house_8.png",
+   "size": [
+    240,
+    352
+   ]
+  },
+  "rt_111": {
+   "img": "images/maps/routes/rt_111/rt_111.png",
+   "size": [
+    3854,
+    2065
+   ]
+  },
+  "rt_112": {
+   "img": "images/maps/routes/rt_112/rt_112.png",
+   "size": [
+    2566,
+    1199
+   ]
+  },
+  "fiery_path": {
+   "img": "images/maps/routes/rt_112/fiery_path.png",
+   "size": [
+    1120,
+    1216
+   ]
+  },
+  "mt_chimney": {
+   "img": "images/maps/routes/rt_112/mt_chimney.png",
+   "size": [
+    1280,
+    1503
+   ]
+  },
+  "jagged_pass": {
+   "img": "images/maps/routes/rt_112/jagged_pass.png",
+   "size": [
+    960,
+    1472
+   ]
+  },
+  "magma_hideout_1f": {
+   "img": "images/maps/routes/rt_112/magma_hideout_1f.png",
+   "size": [
+    1183,
+    1200
+   ]
+  },
+  "magma_hideout_2f1r": {
+   "img": "images/maps/routes/rt_112/magma_hideout_2f1r.png",
+   "size": [
+    924,
+    1216
+   ]
+  },
+  "magma_hideout_2f2r": {
+   "img": "images/maps/routes/rt_112/magma_hideout_2f2r.png",
+   "size": [
+    1566,
+    896
+   ]
+  },
+  "magma_hideout_3f1r": {
+   "img": "images/maps/routes/rt_112/magma_hideout_3f1r.png",
+   "size": [
+    892,
+    736
+   ]
+  },
+  "magma_hideout_3f2r": {
+   "img": "images/maps/routes/rt_112/magma_hideout_3f2r.png",
+   "size": [
+    736,
+    544
+   ]
+  },
+  "magma_hideout_3f3r": {
+   "img": "images/maps/routes/rt_112/magma_hideout_3f3r.png",
+   "size": [
+    1056,
+    736
+   ]
+  },
+  "magma_hideout_4f": {
+   "img": "images/maps/routes/rt_112/magma_hideout_4f.png",
+   "size": [
+    1888,
+    896
+   ]
+  },
+  "rt_113": {
+   "img": "images/maps/routes/rt_113/rt_113.png",
+   "size": [
+    1603,
+    1286
+   ]
+  },
+  "rt_114": {
+   "img": "images/maps/routes/rt_114/rt_114.png",
+   "size": [
+    2566,
+    1307
+   ]
+  },
+  "meteor_falls_1f1r": {
+   "img": "images/maps/routes/rt_114/meteor_falls_1f1r.png",
+   "size": [
+    960,
+    1376
+   ]
+  },
+  "meteor_falls_1f2r": {
+   "img": "images/maps/routes/rt_114/meteor_falls_1f2r.png",
+   "size": [
+    960,
+    1024
+   ]
+  },
+  "meteor_falls_b1f1r": {
+   "img": "images/maps/routes/rt_114/meteor_falls_b1f1r.png",
+   "size": [
+    928,
+    1248
+   ]
+  },
+  "meteor_falls_b1f2r": {
+   "img": "images/maps/routes/rt_114/meteor_falls_b1f2r.png",
+   "size": [
+    352,
+    576
+   ]
+  },
+  "rt_115": {
+   "img": "images/maps/routes/rt_115/rt_115.png",
+   "size": [
+    2566,
+    1408
+   ]
+  },
+  "rt_116": {
+   "img": "images/maps/routes/rt_116/rt_116.png",
+   "size": [
+    1975,
+    1286
+   ]
+  },
+  "rt_117": {
+   "img": "images/maps/routes/rt_117/rt_117.png",
+   "size": [
+    1918,
+    638
+   ]
+  },
+  "rt_118": {
+   "img": "images/maps/routes/rt_118/rt_118.png",
+   "size": [
+    1687,
+    1286
+   ]
+  },
+  "rt_119": {
+   "img": "images/maps/routes/rt_119/rt_119.png",
+   "size": [
+    3854,
+    1630
+   ]
+  },
+  "rt_120": {
+   "img": "images/maps/routes/rt_120/rt_120.png",
+   "size": [
+    3854,
+    1291
+   ]
+  },
+  "scorched_slab": {
+   "img": "images/maps/routes/rt_120/scorched_slab.png",
+   "size": [
+    240,
+    320
+   ]
+  },
+  "rt_121": {
+   "img": "images/maps/routes/rt_121/rt_121.png",
+   "size": [
+    1423,
+    1286
+   ]
+  },
+  "safari_southwest": {
+   "img": "images/maps/routes/rt_121/safari_southwest.png",
+   "size": [
+    1278,
+    1278
+   ]
+  },
+  "safari_northwest": {
+   "img": "images/maps/routes/rt_121/safari_northwest.png",
+   "size": [
+    1278,
+    1279
+   ]
+  },
+  "safari_north": {
+   "img": "images/maps/routes/rt_121/safari_north.png",
+   "size": [
+    1277,
+    1278
+   ]
+  },
+  "safari_northeast": {
+   "img": "images/maps/routes/rt_121/safari_northeast.png",
+   "size": [
+    1278,
+    1278
+   ]
+  },
+  "safari_southeast": {
+   "img": "images/maps/routes/rt_121/safari_southeast.png",
+   "size": [
+    1278,
+    1278
+   ]
+  },
+  "mt_pyre_2f": {
+   "img": "images/maps/routes/rt_122/mt_pyre_2f.png",
+   "size": [
+    416,
+    416
+   ]
+  },
+  "mt_pyre_3f": {
+   "img": "images/maps/routes/rt_122/mt_pyre_3f.png",
+   "size": [
+    416,
+    416
+   ]
+  },
+  "mt_pyre_4f": {
+   "img": "images/maps/routes/rt_122/mt_pyre_4f.png",
+   "size": [
+    416,
+    416
+   ]
+  },
+  "mt_pyre_5f": {
+   "img": "images/maps/routes/rt_122/mt_pyre_5f.png",
+   "size": [
+    416,
+    416
+   ]
+  },
+  "mt_pyre_6f": {
+   "img": "images/maps/routes/rt_122/mt_pyre_6f.png",
+   "size": [
+    416,
+    416
+   ]
+  },
+  "mt_pyre_ext": {
+   "img": "images/maps/routes/rt_122/mt_pyre_ext.png",
+   "size": [
+    1216,
+    1632
+   ]
+  },
+  "mt_pyre_summit": {
+   "img": "images/maps/routes/rt_122/mt_pyre_summit.png",
+   "size": [
+    1600,
+    1184
+   ]
+  },
+  "rt_123": {
+   "img": "images/maps/routes/rt_123/rt_123.png",
+   "size": [
+    1497,
+    1940
+   ]
+  },
+  "rt_124": {
+   "img": "images/maps/routes/rt_124/rt_124.png",
+   "size": [
+    2560,
+    2560
+   ]
+  },
+  "rt_125": {
+   "img": "images/maps/routes/rt_125/rt_125.png",
+   "size": [
+    2558,
+    1278
+   ]
+  },
+  "shoal_cave_entrance_high": {
+   "img": "images/maps/routes/rt_125/shoal_cave_entrance_high.png",
+   "size": [
+    1120,
+    1120
+   ]
+  },
+  "shoal_cave_entrance_low": {
+   "img": "images/maps/routes/rt_125/shoal_cave_entrance_low.png",
+   "size": [
+    1120,
+    1120
+   ]
+  },
+  "shoal_cave_inner_room_high": {
+   "img": "images/maps/routes/rt_125/shoal_cave_inner_room_high.png",
+   "size": [
+    1472,
+    1216
+   ]
+  },
+  "shoal_cave_inner_room_low": {
+   "img": "images/maps/routes/rt_125/shoal_cave_inner_room_low.png",
+   "size": [
+    1472,
+    1216
+   ]
+  },
+  "shoal_cave_stairs_room": {
+   "img": "images/maps/routes/rt_125/shoal_cave_stairs_room.png",
+   "size": [
+    672,
+    480
+   ]
+  },
+  "shoal_cave_lower_room": {
+   "img": "images/maps/routes/rt_125/shoal_cave_lower_room.png",
+   "size": [
+    992,
+    448
+   ]
+  },
+  "shoal_cave_ice_room": {
+   "img": "images/maps/routes/rt_125/shoal_cave_ice_room.png",
+   "size": [
+    640,
+    960
+   ]
+  },
+  "rt_126": {
+   "img": "images/maps/routes/rt_126/rt_126.png",
+   "size": [
+    2560,
+    2561
+   ]
+  },
+  "rt_126_underwater": {
+   "img": "images/maps/routes/rt_126/rt_126_underwater.png",
+   "size": [
+    2560,
+    2561
+   ]
+  },
+  "rt_127": {
+   "img": "images/maps/routes/rt_127/rt_127.png",
+   "size": [
+    2558,
+    2561
+   ]
+  },
+  "rt_127_underwater": {
+   "img": "images/maps/routes/rt_127/rt_127_underwater.png",
+   "size": [
+    2560,
+    2561
+   ]
+  },
+  "rt_128_underwater": {
+   "img": "images/maps/routes/rt_128/rt_128_underwater.png",
+   "size": [
+    3840,
+    1280
+   ]
+  },
+  "seafloor_cavern_underwater": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_underwater.png",
+   "size": [
+    576,
+    320
+   ]
+  },
+  "seafloor_cavern_ent": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_ent.png",
+   "size": [
+    302,
+    320
+   ]
+  },
+  "seafloor_cavern_1": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_1.png",
+   "size": [
+    302,
+    317
+   ]
+  },
+  "seafloor_cavern_2": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_2.png",
+   "size": [
+    271,
+    181
+   ]
+  },
+  "seafloor_cavern_3": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_3.png",
+   "size": [
+    241,
+    256
+   ]
+  },
+  "seafloor_cavern_4": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_4.png",
+   "size": [
+    286,
+    302
+   ]
+  },
+  "seafloor_cavern_6": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_6.png",
+   "size": [
+    362,
+    347
+   ]
+  },
+  "seafloor_cavern_7": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_7.png",
+   "size": [
+    347,
+    376
+   ]
+  },
+  "seafloor_cavern_8": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_8.png",
+   "size": [
+    166,
+    212
+   ]
+  },
+  "seafloor_cavern_9": {
+   "img": "images/maps/routes/rt_128/seafloor_cavern_9.png",
+   "size": [
+    407,
+    693
+   ]
+  },
+  "rt_132": {
+   "img": "images/maps/routes/rt_132/rt_132.png",
+   "size": [
+    2560,
+    1268
+   ]
+  },
+  "rt_133": {
+   "img": "images/maps/routes/rt_133/rt_133.png",
+   "size": [
+    2560,
+    1264
+   ]
+  },
+  "rt_134": {
+   "img": "images/maps/routes/rt_134/rt_134.png",
+   "size": [
+    1936,
+    1268
+   ]
+  },
+  "artisan_cave_b1f": {
+   "img": "images/maps/other/battle_frontier/artisan_cave_b1f.png",
+   "size": [
+    1472,
+    1728
+   ]
+  },
+  "artisan_cave_1f": {
+   "img": "images/maps/other/battle_frontier/artisan_cave_1f.png",
+   "size": [
+    672,
+    704
+   ]
+  }
+ },
+ "pins": [
+  {
+   "map": "littleroot",
+   "x": 175,
+   "y": 203,
+   "label": "Littleroot Player's House",
+   "locations": [
+    "Littleroot Town - S.S. Ticket from Norman"
+   ]
+  },
+  {
+   "map": "littleroot",
+   "x": 463,
+   "y": 202,
+   "label": "Littleroot Player's House",
+   "locations": [
+    "Littleroot Town - S.S. Ticket from Norman"
+   ]
+  },
+  {
+   "map": "mays_house_1f",
+   "x": 177,
+   "y": 206,
+   "label": "",
+   "locations": [
+    "Littleroot Town - S.S. Ticket from Norman"
+   ]
+  },
+  {
+   "map": "brendans_house_1f",
+   "x": 174,
+   "y": 239,
+   "label": "",
+   "locations": [
+    "Littleroot Town - S.S. Ticket from Norman"
+   ]
+  },
+  {
+   "map": "petalburg",
+   "x": 621,
+   "y": 83,
+   "label": "",
+   "locations": [
+    "Petalburg City - Item Past Pond North"
+   ]
+  },
+  {
+   "map": "petalburg",
+   "x": 110,
+   "y": 917,
+   "label": "",
+   "locations": [
+    "Petalburg City - Item Past Pond South"
+   ]
+  },
+  {
+   "map": "petalburg",
+   "x": 494,
+   "y": 265,
+   "label": "Petalburg Gym",
+   "locations": [
+    "Petalburg Gym - Balance Badge"
+   ]
+  },
+  {
+   "map": "petalburg",
+   "x": 239,
+   "y": 173,
+   "label": "",
+   "locations": [
+    "Petalburg City - HM03 from Wally's Uncle"
+   ]
+  },
+  {
+   "map": "petalburg_wallys_house",
+   "x": 112,
+   "y": 142,
+   "label": "",
+   "locations": [
+    "Petalburg City - HM03 from Wally's Uncle"
+   ]
+  },
+  {
+   "map": "petalburg_gym",
+   "x": 498,
+   "y": 79,
+   "label": "",
+   "locations": [
+    "Petalburg Gym - Balance Badge"
+   ]
+  },
+  {
+   "map": "rustboro",
+   "x": 1166,
+   "y": 1652,
+   "label": "",
+   "locations": [
+    "Rustboro City - Item Behind Fences"
+   ]
+  },
+  {
+   "map": "rustboro",
+   "x": 302,
+   "y": 1224,
+   "label": "",
+   "locations": [
+    "Rustboro City - HM01 from Cutter's House"
+   ]
+  },
+  {
+   "map": "rustboro_cutters_house",
+   "x": 240,
+   "y": 171,
+   "label": "",
+   "locations": [
+    "Rustboro City - HM01 from Cutter's House"
+   ]
+  },
+  {
+   "map": "rustboro",
+   "x": 878,
+   "y": 618,
+   "label": "Rustboro Gym",
+   "locations": [
+    "Rustboro Gym - Stone Badge"
+   ]
+  },
+  {
+   "map": "rustboro",
+   "x": 382,
+   "y": 490,
+   "label": "Rustboro City Devon Corp",
+   "locations": [
+    "Devon Corp 3F - Letter from Mr. Stone"
+   ]
+  },
+  {
+   "map": "rustboro_devon_corp_1f",
+   "x": 464,
+   "y": 42,
+   "label": "Rustboro City Devon Corp",
+   "locations": [
+    "Devon Corp 3F - Letter from Mr. Stone"
+   ]
+  },
+  {
+   "map": "rustboro_devon_corp_2f",
+   "x": 79,
+   "y": 45,
+   "label": "Rustboro City Devon Corp",
+   "locations": [
+    "Devon Corp 3F - Letter from Mr. Stone"
+   ]
+  },
+  {
+   "map": "rustboro_gym",
+   "x": 175,
+   "y": 81,
+   "label": "",
+   "locations": [
+    "Rustboro Gym - Stone Badge"
+   ]
+  },
+  {
+   "map": "rustboro_devon_corp_3f",
+   "x": 559,
+   "y": 171,
+   "label": "",
+   "locations": [
+    "Devon Corp 3F - Letter from Mr. Stone"
+   ]
+  },
+  {
+   "map": "dewford",
+   "x": 271,
+   "y": 555,
+   "label": "Dewford Gym",
+   "locations": [
+    "Dewford Gym - Knuckle Badge"
+   ]
+  },
+  {
+   "map": "dewford_gym",
+   "x": 144,
+   "y": 112,
+   "label": "",
+   "locations": [
+    "Dewford Gym - Knuckle Badge"
+   ]
+  },
+  {
+   "map": "mauville",
+   "x": 624,
+   "y": 463,
+   "label": "",
+   "locations": [
+    "Mauville City - Coin Case from Lady in House"
+   ]
+  },
+  {
+   "map": "mauville_house_2",
+   "x": 144,
+   "y": 173,
+   "label": "",
+   "locations": [
+    "Mauville City - Coin Case from Lady in House"
+   ]
+  },
+  {
+   "map": "mauville",
+   "x": 1041,
+   "y": 463,
+   "label": "",
+   "locations": [
+    "Mauville City - HM06 from Rock Smash Guy"
+   ]
+  },
+  {
+   "map": "mauville_house_1",
+   "x": 143,
+   "y": 143,
+   "label": "",
+   "locations": [
+    "Mauville City - HM06 from Rock Smash Guy"
+   ]
+  },
+  {
+   "map": "mauville",
+   "x": 913,
+   "y": 625,
+   "label": "",
+   "locations": [
+    "Mauville City - Item"
+   ]
+  },
+  {
+   "map": "mauville",
+   "x": 943,
+   "y": 301,
+   "label": "",
+   "locations": [
+    "Mauville City - Basement Key from Wattson"
+   ]
+  },
+  {
+   "map": "mauville",
+   "x": 273,
+   "y": 168,
+   "label": "Mauville Gym",
+   "locations": [
+    "Mauville Gym - Dynamo Badge"
+   ]
+  },
+  {
+   "map": "mauville_gym",
+   "x": 176,
+   "y": 79,
+   "label": "",
+   "locations": [
+    "Mauville Gym - Dynamo Badge"
+   ]
+  },
+  {
+   "map": "lavaridge_gym_1f",
+   "x": 431,
+   "y": 306,
+   "label": "",
+   "locations": [
+    "Lavaridge Gym - Heat Badge"
+   ]
+  },
+  {
+   "map": "lavaridge",
+   "x": 175,
+   "y": 490,
+   "label": "Lavaridge Gym",
+   "locations": [
+    "Lavaridge Gym - Heat Badge"
+   ]
+  },
+  {
+   "map": "lavaridge",
+   "x": 210,
+   "y": 527,
+   "label": "",
+   "locations": [
+    "Lavaridge Town - Go Goggles from Rival"
+   ]
+  },
+  {
+   "map": "fortree_gym",
+   "x": 496,
+   "y": 78,
+   "label": "",
+   "locations": [
+    "Fortree Gym - Feather Badge"
+   ]
+  },
+  {
+   "map": "fortree",
+   "x": 718,
+   "y": 362,
+   "label": "Fortree Gym",
+   "locations": [
+    "Fortree Gym - Feather Badge"
+   ]
+  },
+  {
+   "map": "lilycove",
+   "x": 1967,
+   "y": 1174,
+   "label": "",
+   "locations": [
+    "Lilycove City - Item on Peninsula"
+   ]
+  },
+  {
+   "map": "lilycove",
+   "x": 751,
+   "y": 780,
+   "label": "",
+   "locations": [
+    "Lilycove City - Pokeblock Case from Contest Hall"
+   ]
+  },
+  {
+   "map": "lilycove_contest_lobby",
+   "x": 479,
+   "y": 92,
+   "label": "",
+   "locations": [
+    "Lilycove City - Pokeblock Case from Contest Hall"
+   ]
+  },
+  {
+   "map": "mossdeep",
+   "x": 1999,
+   "y": 1140,
+   "label": "",
+   "locations": [
+    "Mossdeep City - Item"
+   ]
+  },
+  {
+   "map": "mossdeep",
+   "x": 623,
+   "y": 333,
+   "label": "Steven's House",
+   "locations": [
+    "Mossdeep City - HM08 from Steven's House"
+   ]
+  },
+  {
+   "map": "mossdeep_stevens_house",
+   "x": 207,
+   "y": 176,
+   "label": "Steven's House",
+   "locations": [
+    "Mossdeep City - HM08 from Steven's House"
+   ]
+  },
+  {
+   "map": "mossdeep",
+   "x": 1231,
+   "y": 298,
+   "label": "Mossdeep Gym",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 884,
+   "y": 112,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 762,
+   "y": 110,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 899,
+   "y": 313,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 15,
+   "y": 519,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 79,
+   "y": 360,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 570,
+   "y": 116,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "mossdeep_gym",
+   "x": 207,
+   "y": 93,
+   "label": "",
+   "locations": [
+    "Mossdeep Gym - Mind Badge"
+   ]
+  },
+  {
+   "map": "sootopolis",
+   "x": 1039,
+   "y": 1069,
+   "label": "",
+   "locations": [
+    "Sootopolis City - HM07 from Wallace"
+   ]
+  },
+  {
+   "map": "sootopolis_gym_1f",
+   "x": 272,
+   "y": 83,
+   "label": "",
+   "locations": [
+    "Sootopolis Gym - Rain Badge"
+   ]
+  },
+  {
+   "map": "sootopolis",
+   "x": 1008,
+   "y": 1040,
+   "label": "Sootopolis City Gym",
+   "locations": [
+    "Sootopolis Gym - Rain Badge"
+   ]
+  },
+  {
+   "map": "petalburg_woods",
+   "x": 143,
+   "y": 851,
+   "label": "",
+   "locations": [
+    "Petalburg Woods - Item Southwest"
+   ]
+  },
+  {
+   "map": "petalburg_woods",
+   "x": 143,
+   "y": 275,
+   "label": "",
+   "locations": [
+    "Petalburg Woods - Item Northwest"
+   ]
+  },
+  {
+   "map": "petalburg_woods",
+   "x": 1456,
+   "y": 240,
+   "label": "",
+   "locations": [
+    "Petalburg Woods - Item Past Tree Northeast"
+   ]
+  },
+  {
+   "map": "petalburg_woods",
+   "x": 1135,
+   "y": 659,
+   "label": "",
+   "locations": [
+    "Petalburg Woods - Item Past Tree South"
+   ]
+  },
+  {
+   "map": "rt_106",
+   "x": 285,
+   "y": 1169,
+   "label": "Granite Cave",
+   "locations": [
+    "Granite Cave 1F - HM05 from Hiker",
+    "Granite Cave 1F - Item Before Ladder",
+    "Granite Cave B1F - Item in Alcove",
+    "Granite Cave B2F - Item After Crumbling Floor",
+    "Granite Cave B2F - Item After Mud Slope"
+   ]
+  },
+  {
+   "map": "granite_cave_1f",
+   "x": 1170,
+   "y": 300,
+   "label": "",
+   "locations": [
+    "Granite Cave 1F - HM05 from Hiker"
+   ]
+  },
+  {
+   "map": "granite_cave_1f",
+   "x": 560,
+   "y": 245,
+   "label": "",
+   "locations": [
+    "Granite Cave 1F - Item Before Ladder"
+   ]
+  },
+  {
+   "map": "granite_cave_b1f",
+   "x": 495,
+   "y": 692,
+   "label": "",
+   "locations": [
+    "Granite Cave B1F - Item in Alcove"
+   ]
+  },
+  {
+   "map": "granite_cave_b2f",
+   "x": 143,
+   "y": 148,
+   "label": "",
+   "locations": [
+    "Granite Cave B2F - Item After Mud Slope"
+   ]
+  },
+  {
+   "map": "granite_cave_b1f",
+   "x": 272,
+   "y": 176,
+   "label": "",
+   "locations": [
+    "Granite Cave B2F - Item After Mud Slope"
+   ]
+  },
+  {
+   "map": "granite_cave_b2f",
+   "x": 943,
+   "y": 147,
+   "label": "",
+   "locations": [
+    "Granite Cave B2F - Item After Crumbling Floor"
+   ]
+  },
+  {
+   "map": "granite_cave_b1f",
+   "x": 943,
+   "y": 79,
+   "label": "",
+   "locations": [
+    "Granite Cave B2F - Item After Crumbling Floor"
+   ]
+  },
+  {
+   "map": "abandoned_ship_rooms_1_1f",
+   "x": 144,
+   "y": 180,
+   "label": "",
+   "locations": [
+    "Abandoned Ship 1F - Item in East Side Northwest Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_1f",
+   "x": 368,
+   "y": 140,
+   "label": "",
+   "locations": [
+    "Abandoned Ship 1F - Item in East Side Northwest Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_1f",
+   "x": 561,
+   "y": 78,
+   "label": "",
+   "locations": [
+    "Abandoned Ship 1F - Item in West Side North Room",
+    "Abandoned Ship B1F - Item in North Rooms",
+    "Abandoned Ship B1F - Item in South Rooms",
+    "Abandoned Ship B1F - Item in Storage Room",
+    "Abandoned Ship HF - Item in Room 1",
+    "Abandoned Ship HF - Item in Room 3",
+    "Abandoned Ship HF - Item in Room 6",
+    "Abandoned Ship HF - Room 1 Key",
+    "Abandoned Ship HF - Room 2 Key",
+    "Abandoned Ship HF - Room 4 Key",
+    "Abandoned Ship HF - Room 6 Key",
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "abandoned_ship_storage_room_b1f",
+   "x": 143,
+   "y": 148,
+   "label": "",
+   "locations": [
+    "Abandoned Ship B1F - Item in Storage Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_b1f",
+   "x": 368,
+   "y": 82,
+   "label": "",
+   "locations": [
+    "Abandoned Ship B1F - Item in Storage Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_rooms_2_b1f",
+   "x": 432,
+   "y": 115,
+   "label": "",
+   "locations": [
+    "Abandoned Ship B1F - Item in North Rooms"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_b1f",
+   "x": 208,
+   "y": 82,
+   "label": "",
+   "locations": [
+    "Abandoned Ship B1F - Item in North Rooms"
+   ]
+  },
+  {
+   "map": "abandoned_ship_rooms_1_b1f",
+   "x": 208,
+   "y": 240,
+   "label": "",
+   "locations": [
+    "Abandoned Ship B1F - Item in South Rooms"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_b1f",
+   "x": 176,
+   "y": 268,
+   "label": "",
+   "locations": [
+    "Abandoned Ship B1F - Item in South Rooms"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_b1f",
+   "x": 48,
+   "y": 76,
+   "label": "",
+   "locations": [
+    "Abandoned Ship - Captain's Office Key",
+    "Abandoned Ship 1F - Item in West Side North Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_1f",
+   "x": 110,
+   "y": 196,
+   "label": "",
+   "locations": [
+    "Abandoned Ship 1F - Item in West Side North Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_rooms_2_1f",
+   "x": 144,
+   "y": 148,
+   "label": "",
+   "locations": [
+    "Abandoned Ship 1F - Item in West Side North Room"
+   ]
+  },
+  {
+   "map": "abandoned_ship_captains_office",
+   "x": 18,
+   "y": 206,
+   "label": "",
+   "locations": [
+    "Abandoned Ship - Captain's Office Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_1f",
+   "x": 33,
+   "y": 366,
+   "label": "",
+   "locations": [
+    "Abandoned Ship - Captain's Office Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_deck",
+   "x": 399,
+   "y": 177,
+   "label": "",
+   "locations": [
+    "Abandoned Ship - Captain's Office Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_corridors_b1f",
+   "x": 272,
+   "y": 268,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 1",
+    "Abandoned Ship HF - Item in Room 3",
+    "Abandoned Ship HF - Item in Room 6",
+    "Abandoned Ship HF - Room 1 Key",
+    "Abandoned Ship HF - Room 2 Key",
+    "Abandoned Ship HF - Room 4 Key",
+    "Abandoned Ship HF - Room 6 Key",
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "abandoned_ship_rooms_1_b1f",
+   "x": 432,
+   "y": 240,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 1",
+    "Abandoned Ship HF - Item in Room 3",
+    "Abandoned Ship HF - Item in Room 6",
+    "Abandoned Ship HF - Room 1 Key",
+    "Abandoned Ship HF - Room 2 Key",
+    "Abandoned Ship HF - Room 4 Key",
+    "Abandoned Ship HF - Room 6 Key",
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_corridors",
+   "x": 112,
+   "y": 210,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 1",
+    "Abandoned Ship HF - Room 4 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_corridors",
+   "x": 304,
+   "y": 210,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 3",
+    "Abandoned Ship HF - Room 1 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_corridors",
+   "x": 304,
+   "y": 140,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 6",
+    "Abandoned Ship HF - Room 2 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 47,
+   "y": 400,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Room 4 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 175,
+   "y": 372,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 1"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 527,
+   "y": 341,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_corridors",
+   "x": 208,
+   "y": 210,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 1359,
+   "y": 335,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Room 1 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 1008,
+   "y": 371,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 3"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 47,
+   "y": 75,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Room 6 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_corridors",
+   "x": 112,
+   "y": 140,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Room 6 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 654,
+   "y": 177,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Room 2 Key"
+   ]
+  },
+  {
+   "map": "abandoned_ship_hidden_floor_rooms",
+   "x": 1328,
+   "y": 148,
+   "label": "",
+   "locations": [
+    "Abandoned Ship HF - Item in Room 6"
+   ]
+  },
+  {
+   "map": "new_mauville",
+   "x": 511,
+   "y": 718,
+   "label": "",
+   "locations": [
+    "New Mauville - Item 1"
+   ]
+  },
+  {
+   "map": "new_mauville",
+   "x": 1023,
+   "y": 814,
+   "label": "",
+   "locations": [
+    "New Mauville - Item 5"
+   ]
+  },
+  {
+   "map": "new_mauville",
+   "x": 63,
+   "y": 366,
+   "label": "",
+   "locations": [
+    "New Mauville - Item 2"
+   ]
+  },
+  {
+   "map": "new_mauville",
+   "x": 543,
+   "y": 334,
+   "label": "",
+   "locations": [
+    "New Mauville - Item 3"
+   ]
+  },
+  {
+   "map": "new_mauville",
+   "x": 1247,
+   "y": 142,
+   "label": "",
+   "locations": [
+    "New Mauville - Item 4"
+   ]
+  },
+  {
+   "map": "rt_110",
+   "x": 1655,
+   "y": 1035,
+   "label": "Trick House",
+   "locations": [
+    "Trick House Puzzle 1 - Item",
+    "Trick House Puzzle 2 - Item 1",
+    "Trick House Puzzle 2 - Item 2",
+    "Trick House Puzzle 3 - Item 1",
+    "Trick House Puzzle 3 - Item 2",
+    "Trick House Puzzle 4 - Item",
+    "Trick House Puzzle 6 - Item",
+    "Trick House Puzzle 7 - Item",
+    "Trick House Puzzle 8 - Item"
+   ]
+  },
+  {
+   "map": "trick_house_1",
+   "x": 152,
+   "y": 72,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 1 - Item"
+   ]
+  },
+  {
+   "map": "trick_house_2",
+   "x": 56,
+   "y": 216,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 2 - Item 1"
+   ]
+  },
+  {
+   "map": "trick_house_2",
+   "x": 136,
+   "y": 280,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 2 - Item 2"
+   ]
+  },
+  {
+   "map": "trick_house_3",
+   "x": 72,
+   "y": 40,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 3 - Item 1"
+   ]
+  },
+  {
+   "map": "trick_house_3",
+   "x": 24,
+   "y": 40,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 3 - Item 2"
+   ]
+  },
+  {
+   "map": "trick_house_4",
+   "x": 40,
+   "y": 88,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 4 - Item"
+   ]
+  },
+  {
+   "map": "trick_house_6",
+   "x": 184,
+   "y": 344,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 6 - Item"
+   ]
+  },
+  {
+   "map": "trick_house_7",
+   "x": 88,
+   "y": 200,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 7 - Item"
+   ]
+  },
+  {
+   "map": "trick_house_8",
+   "x": 40,
+   "y": 40,
+   "label": "",
+   "locations": [
+    "Trick House Puzzle 8 - Item"
+   ]
+  },
+  {
+   "map": "fiery_path",
+   "x": 272,
+   "y": 112,
+   "label": "",
+   "locations": [
+    "Fiery Path - Item Behind Boulders 2"
+   ]
+  },
+  {
+   "map": "fiery_path",
+   "x": 240,
+   "y": 1040,
+   "label": "",
+   "locations": [
+    "Fiery Path - Item Behind Boulders 1"
+   ]
+  },
+  {
+   "map": "rt_112",
+   "x": 367,
+   "y": 448,
+   "label": "Fiery Path",
+   "locations": [
+    "Fiery Path - Item Behind Boulders 1",
+    "Fiery Path - Item Behind Boulders 2"
+   ]
+  },
+  {
+   "map": "rt_112",
+   "x": 2007,
+   "y": 568,
+   "label": "Fiery Path",
+   "locations": [
+    "Fiery Path - Item Behind Boulders 1",
+    "Fiery Path - Item Behind Boulders 2"
+   ]
+  },
+  {
+   "map": "jagged_pass",
+   "x": 751,
+   "y": 789,
+   "label": "",
+   "locations": [
+    "Jagged Pass - Item Below Hideout"
+   ]
+  },
+  {
+   "map": "mt_chimney",
+   "x": 468,
+   "y": 208,
+   "label": "",
+   "locations": [
+    "Mt Chimney - Meteorite from Machine"
+   ]
+  },
+  {
+   "map": "rt_114",
+   "x": 269,
+   "y": 773,
+   "label": "Meteor Falls",
+   "locations": [
+    "Meteor Falls 1F - Item Before Steven's Cave",
+    "Meteor Falls 1F - Item Below Waterfall",
+    "Meteor Falls 1F - Item Northeast",
+    "Meteor Falls 1F - Item West",
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 878,
+   "y": 43,
+   "label": "Meteor Falls",
+   "locations": [
+    "Meteor Falls 1F - Item Before Steven's Cave",
+    "Meteor Falls 1F - Item Below Waterfall",
+    "Meteor Falls 1F - Item Northeast",
+    "Meteor Falls 1F - Item West",
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f1r",
+   "x": 879,
+   "y": 214,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Northeast"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f1r",
+   "x": 79,
+   "y": 502,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item West"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f1r",
+   "x": 79,
+   "y": 150,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Before Steven's Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_b1f2r",
+   "x": 177,
+   "y": 117,
+   "label": "",
+   "locations": [
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_b1f1r",
+   "x": 559,
+   "y": 105,
+   "label": "",
+   "locations": [
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f1r",
+   "x": 847,
+   "y": 1078,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Below Waterfall"
+   ]
+  },
+  {
+   "map": "meteor_falls_b1f1r",
+   "x": 655,
+   "y": 1202,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Below Waterfall"
+   ]
+  },
+  {
+   "map": "meteor_falls_b1f1r",
+   "x": 112,
+   "y": 771,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Before Steven's Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f1r",
+   "x": 334,
+   "y": 108,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Before Steven's Cave",
+    "Meteor Falls 1F - Item Below Waterfall",
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f2r",
+   "x": 687,
+   "y": 752,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Before Steven's Cave",
+    "Meteor Falls 1F - Item Below Waterfall",
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_b1f1r",
+   "x": 175,
+   "y": 196,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Below Waterfall",
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "meteor_falls_1f2r",
+   "x": 239,
+   "y": 657,
+   "label": "",
+   "locations": [
+    "Meteor Falls 1F - Item Below Waterfall",
+    "Meteor Falls B1F - Item in North Cave"
+   ]
+  },
+  {
+   "map": "magma_hideout_2f2r",
+   "x": 466,
+   "y": 212,
+   "label": "",
+   "locations": [
+    "Magma Hideout 2F - Item on West Platform"
+   ]
+  },
+  {
+   "map": "magma_hideout_2f2r",
+   "x": 688,
+   "y": 240,
+   "label": "",
+   "locations": [
+    "Magma Hideout 2F - Item on East Platform"
+   ]
+  },
+  {
+   "map": "magma_hideout_1f",
+   "x": 112,
+   "y": 656,
+   "label": "",
+   "locations": [
+    "Magma Hideout 1F - Item on Ledge"
+   ]
+  },
+  {
+   "map": "magma_hideout_3f2r",
+   "x": 144,
+   "y": 304,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item in Drill Room"
+   ]
+  },
+  {
+   "map": "magma_hideout_3f1r",
+   "x": 303,
+   "y": 534,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item Before Last Floor"
+   ]
+  },
+  {
+   "map": "magma_hideout_4f",
+   "x": 111,
+   "y": 246,
+   "label": "",
+   "locations": [
+    "Magma Hideout 4F - Item Before Groudon"
+   ]
+  },
+  {
+   "map": "magma_hideout_3f3r",
+   "x": 303,
+   "y": 630,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item After Groudon"
+   ]
+  },
+  {
+   "map": "magma_hideout_4f",
+   "x": 656,
+   "y": 742,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item After Groudon"
+   ]
+  },
+  {
+   "map": "magma_hideout_2f2r",
+   "x": 1168,
+   "y": 254,
+   "label": "",
+   "locations": [
+    "Magma Hideout 1F - Item on Ledge"
+   ]
+  },
+  {
+   "map": "magma_hideout_2f1r",
+   "x": 304,
+   "y": 720,
+   "label": "",
+   "locations": [
+    "Magma Hideout 1F - Item on Ledge",
+    "Magma Hideout 2F - Item on East Platform",
+    "Magma Hideout 2F - Item on West Platform"
+   ]
+  },
+  {
+   "map": "magma_hideout_3f1r",
+   "x": 688,
+   "y": 301,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item in Drill Room"
+   ]
+  },
+  {
+   "map": "magma_hideout_3f1r",
+   "x": 242,
+   "y": 700,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item After Groudon",
+    "Magma Hideout 4F - Item Before Groudon"
+   ]
+  },
+  {
+   "map": "magma_hideout_2f1r",
+   "x": 498,
+   "y": 1094,
+   "label": "",
+   "locations": [
+    "Magma Hideout 3F - Item After Groudon",
+    "Magma Hideout 3F - Item Before Last Floor",
+    "Magma Hideout 3F - Item in Drill Room",
+    "Magma Hideout 4F - Item Before Groudon"
+   ]
+  },
+  {
+   "map": "magma_hideout_1f",
+   "x": 816,
+   "y": 1156,
+   "label": "",
+   "locations": [
+    "Magma Hideout 1F - Item on Ledge",
+    "Magma Hideout 2F - Item on East Platform",
+    "Magma Hideout 2F - Item on West Platform",
+    "Magma Hideout 3F - Item After Groudon",
+    "Magma Hideout 3F - Item Before Last Floor",
+    "Magma Hideout 3F - Item in Drill Room",
+    "Magma Hideout 4F - Item Before Groudon"
+   ]
+  },
+  {
+   "map": "safari_southwest",
+   "x": 14,
+   "y": 1205,
+   "label": "",
+   "locations": [
+    "Safari Zone SW - Item Behind Pond"
+   ]
+  },
+  {
+   "map": "safari_northwest",
+   "x": 1070,
+   "y": 245,
+   "label": "",
+   "locations": [
+    "Safari Zone NW - Item Behind Pond"
+   ]
+  },
+  {
+   "map": "safari_southwest",
+   "x": 271,
+   "y": 16,
+   "label": "",
+   "locations": [
+    "Safari Zone NW - Item Behind Pond"
+   ]
+  },
+  {
+   "map": "safari_north",
+   "x": 236,
+   "y": 211,
+   "label": "",
+   "locations": [
+    "Safari Zone N - Item in Grass"
+   ]
+  },
+  {
+   "map": "safari_southeast",
+   "x": 993,
+   "y": 16,
+   "label": "",
+   "locations": [
+    "Safari Zone NE - Item on Ledge"
+   ]
+  },
+  {
+   "map": "safari_southeast",
+   "x": 1006,
+   "y": 499,
+   "label": "",
+   "locations": [
+    "Safari Zone SE - Item in Grass"
+   ]
+  },
+  {
+   "map": "safari_northeast",
+   "x": 269,
+   "y": 562,
+   "label": "",
+   "locations": [
+    "Safari Zone NE - Item on Ledge"
+   ]
+  },
+  {
+   "map": "mt_pyre_2f",
+   "x": 16,
+   "y": 336,
+   "label": "",
+   "locations": [
+    "Mt Pyre 2F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_3f",
+   "x": 16,
+   "y": 240,
+   "label": "",
+   "locations": [
+    "Mt Pyre 3F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_6f",
+   "x": 207,
+   "y": 310,
+   "label": "",
+   "locations": [
+    "Mt Pyre 6F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_5f",
+   "x": 207,
+   "y": 374,
+   "label": "",
+   "locations": [
+    "Mt Pyre 5F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_4f",
+   "x": 112,
+   "y": 368,
+   "label": "",
+   "locations": [
+    "Mt Pyre 4F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_5f",
+   "x": 400,
+   "y": 400,
+   "label": "",
+   "locations": [
+    "Mt Pyre 4F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_ext",
+   "x": 624,
+   "y": 1296,
+   "label": "",
+   "locations": [
+    "Mt Pyre Exterior - Item 1"
+   ]
+  },
+  {
+   "map": "mt_pyre_ext",
+   "x": 880,
+   "y": 496,
+   "label": "",
+   "locations": [
+    "Mt Pyre Exterior - Item 2"
+   ]
+  },
+  {
+   "map": "mt_pyre_summit",
+   "x": 751,
+   "y": 175,
+   "label": "",
+   "locations": [
+    "Mt Pyre Summit - Magma Emblem from Old Lady"
+   ]
+  },
+  {
+   "map": "mt_pyre_2f",
+   "x": 335,
+   "y": 44,
+   "label": "",
+   "locations": [
+    "Mt Pyre 3F - Item",
+    "Mt Pyre 4F - Item",
+    "Mt Pyre 5F - Item",
+    "Mt Pyre 6F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_3f",
+   "x": 80,
+   "y": 44,
+   "label": "",
+   "locations": [
+    "Mt Pyre 4F - Item",
+    "Mt Pyre 5F - Item",
+    "Mt Pyre 6F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_4f",
+   "x": 336,
+   "y": 48,
+   "label": "",
+   "locations": [
+    "Mt Pyre 4F - Item",
+    "Mt Pyre 5F - Item",
+    "Mt Pyre 6F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_5f",
+   "x": 80,
+   "y": 44,
+   "label": "",
+   "locations": [
+    "Mt Pyre 4F - Item",
+    "Mt Pyre 5F - Item",
+    "Mt Pyre 6F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_6f",
+   "x": 48,
+   "y": 336,
+   "label": "",
+   "locations": [
+    "Mt Pyre 4F - Item",
+    "Mt Pyre 5F - Item"
+   ]
+  },
+  {
+   "map": "mt_pyre_ext",
+   "x": 640,
+   "y": 296,
+   "label": "",
+   "locations": [
+    "Mt Pyre Summit - Magma Emblem from Old Lady"
+   ]
+  },
+  {
+   "map": "lilycove",
+   "x": 399,
+   "y": 1039,
+   "label": "Lilycove Harbor",
+   "locations": [
+    "Artisan Cave 1F - Item",
+    "Artisan Cave B1F - Item"
+   ]
+  },
+  {
+   "map": "lilycove_harbor",
+   "x": 263,
+   "y": 223,
+   "label": "Lilycove Harbor",
+   "locations": [
+    "Artisan Cave 1F - Item",
+    "Artisan Cave B1F - Item"
+   ]
+  },
+  {
+   "map": "artisan_cave_b1f",
+   "x": 1040,
+   "y": 1237,
+   "label": "",
+   "locations": [
+    "Artisan Cave B1F - Item"
+   ]
+  },
+  {
+   "map": "artisan_cave_1f",
+   "x": 468,
+   "y": 176,
+   "label": "",
+   "locations": [
+    "Artisan Cave 1F - Item"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 1007,
+   "y": 144,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in East Room"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 943,
+   "y": 405,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in East Room"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 495,
+   "y": 309,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 1"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 495,
+   "y": 342,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 2"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b2f",
+   "x": 111,
+   "y": 437,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b2f",
+   "x": 591,
+   "y": 432,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "aqua_hideout_1f",
+   "x": 685,
+   "y": 45,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 1",
+    "Aqua Hideout B1F - Item in Center Room 2",
+    "Aqua Hideout B1F - Item in East Room",
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 879,
+   "y": 144,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 1",
+    "Aqua Hideout B1F - Item in Center Room 2",
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 112,
+   "y": 655,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 1",
+    "Aqua Hideout B1F - Item in Center Room 2"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 1177,
+   "y": 608,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 1",
+    "Aqua Hideout B1F - Item in Center Room 2"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 1039,
+   "y": 624,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "aqua_hideout_b1f",
+   "x": 592,
+   "y": 41,
+   "label": "",
+   "locations": [
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "shoal_cave_inner_room_high",
+   "x": 849,
+   "y": 470,
+   "label": "",
+   "locations": [
+    "Shoal Cave Inner Room - Item in Center"
+   ]
+  },
+  {
+   "map": "shoal_cave_entrance_high",
+   "x": 975,
+   "y": 118,
+   "label": "",
+   "locations": [
+    "Shoal Cave Entrance - Item on Ledge"
+   ]
+  },
+  {
+   "map": "shoal_cave_inner_room_high",
+   "x": 1297,
+   "y": 1091,
+   "label": "",
+   "locations": [
+    "Shoal Cave Entrance - Item on Ledge"
+   ]
+  },
+  {
+   "map": "shoal_cave_stairs_room",
+   "x": 431,
+   "y": 406,
+   "label": "",
+   "locations": [
+    "Shoal Cave Stairs Room - Item"
+   ]
+  },
+  {
+   "map": "shoal_cave_ice_room",
+   "x": 399,
+   "y": 694,
+   "label": "",
+   "locations": [
+    "Shoal Cave Ice Room - Item 1"
+   ]
+  },
+  {
+   "map": "shoal_cave_ice_room",
+   "x": 399,
+   "y": 278,
+   "label": "",
+   "locations": [
+    "Shoal Cave Ice Room - Item 2"
+   ]
+  },
+  {
+   "map": "shoal_cave_entrance_high",
+   "x": 208,
+   "y": 71,
+   "label": "",
+   "locations": [
+    "Shoal Cave Entrance - Item on Ledge",
+    "Shoal Cave Inner Room - Item in Center"
+   ]
+  },
+  {
+   "map": "shoal_cave_entrance_low",
+   "x": 624,
+   "y": 163,
+   "label": "",
+   "locations": [
+    "Shoal Cave Ice Room - Item 1",
+    "Shoal Cave Ice Room - Item 2",
+    "Shoal Cave Stairs Room - Item"
+   ]
+  },
+  {
+   "map": "shoal_cave_inner_room_low",
+   "x": 1229,
+   "y": 493,
+   "label": "",
+   "locations": [
+    "Shoal Cave Ice Room - Item 1",
+    "Shoal Cave Ice Room - Item 2",
+    "Shoal Cave Stairs Room - Item"
+   ]
+  },
+  {
+   "map": "shoal_cave_stairs_room",
+   "x": 238,
+   "y": 129,
+   "label": "",
+   "locations": [
+    "Shoal Cave Ice Room - Item 1",
+    "Shoal Cave Ice Room - Item 2"
+   ]
+  },
+  {
+   "map": "shoal_cave_lower_room",
+   "x": 912,
+   "y": 368,
+   "label": "",
+   "locations": [
+    "Shoal Cave Ice Room - Item 1",
+    "Shoal Cave Ice Room - Item 2"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_9",
+   "x": 218,
+   "y": 83,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_6",
+   "x": 68,
+   "y": 17,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_7",
+   "x": 81,
+   "y": 17,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_2",
+   "x": 174,
+   "y": 17,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_2",
+   "x": 97,
+   "y": 17,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_1",
+   "x": 99,
+   "y": 32,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_4",
+   "x": 214,
+   "y": 16,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_8",
+   "x": 83,
+   "y": 33,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_3",
+   "x": 128,
+   "y": 17,
+   "label": "",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "victory_road_1f",
+   "x": 1296,
+   "y": 854,
+   "label": "",
+   "locations": [
+    "Victory Road 1F - Item East"
+   ]
+  },
+  {
+   "map": "victory_road_1f",
+   "x": 1199,
+   "y": 1270,
+   "label": "",
+   "locations": [
+    "Victory Road 1F - Item on Southeast Ledge"
+   ]
+  },
+  {
+   "map": "victory_road_b1f",
+   "x": 1039,
+   "y": 118,
+   "label": "",
+   "locations": [
+    "Victory Road B1F - Item Behind Boulders"
+   ]
+  },
+  {
+   "map": "victory_road_b1f",
+   "x": 1359,
+   "y": 277,
+   "label": "",
+   "locations": [
+    "Victory Road B1F - Item on Northeast Ledge"
+   ]
+  },
+  {
+   "map": "victory_road_b2f",
+   "x": 1391,
+   "y": 63,
+   "label": "",
+   "locations": [
+    "Victory Road B1F - Item on Northeast Ledge"
+   ]
+  },
+  {
+   "map": "victory_road_b2f",
+   "x": 432,
+   "y": 277,
+   "label": "",
+   "locations": [
+    "Victory Road B2F - Item Above Waterfall"
+   ]
+  },
+  {
+   "map": "victory_road_1f",
+   "x": 303,
+   "y": 465,
+   "label": "",
+   "locations": [
+    "Victory Road 1F - Item on Southeast Ledge",
+    "Victory Road B1F - Item Behind Boulders",
+    "Victory Road B1F - Item on Northeast Ledge",
+    "Victory Road B2F - Item Above Waterfall"
+   ]
+  },
+  {
+   "map": "victory_road_b1f",
+   "x": 1359,
+   "y": 801,
+   "label": "",
+   "locations": [
+    "Victory Road 1F - Item on Southeast Ledge"
+   ]
+  },
+  {
+   "map": "victory_road_b1f",
+   "x": 977,
+   "y": 819,
+   "label": "",
+   "locations": [
+    "Victory Road B1F - Item on Northeast Ledge",
+    "Victory Road B2F - Item Above Waterfall"
+   ]
+  },
+  {
+   "map": "rt_102",
+   "x": 367,
+   "y": 495,
+   "label": "",
+   "locations": [
+    "Route 102 - Item"
+   ]
+  },
+  {
+   "map": "rt_103",
+   "x": 976,
+   "y": 239,
+   "label": "",
+   "locations": [
+    "Route 103 - Item in Tree Maze"
+   ]
+  },
+  {
+   "map": "rt_103",
+   "x": 528,
+   "y": 179,
+   "label": "",
+   "locations": [
+    "Route 103 - Item Near Berries"
+   ]
+  },
+  {
+   "map": "rt_104",
+   "x": 941,
+   "y": 622,
+   "label": "",
+   "locations": [
+    "Route 104 - Item Near Briney on Ledge"
+   ]
+  },
+  {
+   "map": "rt_104",
+   "x": 1463,
+   "y": 770,
+   "label": "Pretty Petal Flower Shop",
+   "locations": [
+    "Route 104 - Wailmer Pail from Flower Shop Lady"
+   ]
+  },
+  {
+   "map": "rt_104",
+   "x": 1463,
+   "y": 453,
+   "label": "",
+   "locations": [
+    "Route 104 - Item Behind Flower Shop"
+   ]
+  },
+  {
+   "map": "rt_104",
+   "x": 2487,
+   "y": 906,
+   "label": "",
+   "locations": [
+    "Route 104 - Item Behind Tree"
+   ]
+  },
+  {
+   "map": "rt_104",
+   "x": 2551,
+   "y": 677,
+   "label": "",
+   "locations": [
+    "Route 104 - Item East Past Pond"
+   ]
+  },
+  {
+   "map": "flower_shop",
+   "x": 272,
+   "y": 112,
+   "label": "",
+   "locations": [
+    "Route 104 - Wailmer Pail from Flower Shop Lady"
+   ]
+  },
+  {
+   "map": "rt_105",
+   "x": 1559,
+   "y": 1088,
+   "label": "",
+   "locations": [
+    "Route 105 - Item on Island"
+   ]
+  },
+  {
+   "map": "rt_106",
+   "x": 957,
+   "y": 468,
+   "label": "",
+   "locations": [
+    "Route 106 - Item on West Beach"
+   ]
+  },
+  {
+   "map": "rt_108",
+   "x": 1359,
+   "y": 143,
+   "label": "",
+   "locations": [
+    "Route 108 - Item Between Trainers"
+   ]
+  },
+  {
+   "map": "rt_109",
+   "x": 2105,
+   "y": 354,
+   "label": "",
+   "locations": [
+    "Route 109 - Item on Beach"
+   ]
+  },
+  {
+   "map": "rt_109",
+   "x": 868,
+   "y": 638,
+   "label": "",
+   "locations": [
+    "Route 109 - Item on Island"
+   ]
+  },
+  {
+   "map": "rt_110",
+   "x": 2133,
+   "y": 431,
+   "label": "",
+   "locations": [
+    "Route 110 - Item on Island"
+   ]
+  },
+  {
+   "map": "rt_110",
+   "x": 2263,
+   "y": 1138,
+   "label": "",
+   "locations": [
+    "Route 110 - Item South of Rival"
+   ]
+  },
+  {
+   "map": "rt_110",
+   "x": 2390,
+   "y": 653,
+   "label": "",
+   "locations": [
+    "Route 110 - Itemfinder from Rival"
+   ]
+  },
+  {
+   "map": "rt_110",
+   "x": 1492,
+   "y": 149,
+   "label": "",
+   "locations": [
+    "Route 110 - Item South of Berries"
+   ]
+  },
+  {
+   "map": "rt_111",
+   "x": 623,
+   "y": 1017,
+   "label": "",
+   "locations": [
+    "Route 111 - Item Near Winstrates"
+   ]
+  },
+  {
+   "map": "rt_111",
+   "x": 111,
+   "y": 893,
+   "label": "",
+   "locations": [
+    "Route 111 - Item West of Pond Near Winstrates"
+   ]
+  },
+  {
+   "map": "rt_111",
+   "x": 1687,
+   "y": 678,
+   "label": "",
+   "locations": [
+    "Route 111 - Item Desert Near Tower"
+   ]
+  },
+  {
+   "map": "rt_111",
+   "x": 1070,
+   "y": 573,
+   "label": "",
+   "locations": [
+    "Route 111 - Item Desert South"
+   ]
+  },
+  {
+   "map": "rt_112",
+   "x": 463,
+   "y": 672,
+   "label": "",
+   "locations": [
+    "Route 112 - Item on Ledges"
+   ]
+  },
+  {
+   "map": "rt_113",
+   "x": 947,
+   "y": 828,
+   "label": "",
+   "locations": [
+    "Route 113 - Item Past Three Trainers"
+   ]
+  },
+  {
+   "map": "rt_113",
+   "x": 123,
+   "y": 879,
+   "label": "",
+   "locations": [
+    "Route 113 - Item on Ledge"
+   ]
+  },
+  {
+   "map": "rt_113",
+   "x": 496,
+   "y": 499,
+   "label": "",
+   "locations": [
+    "Route 113 - Item Near Fallarbor South"
+   ]
+  },
+  {
+   "map": "rt_114",
+   "x": 1526,
+   "y": 236,
+   "label": "",
+   "locations": [
+    "Route 114 - Item Above Waterfall"
+   ]
+  },
+  {
+   "map": "rt_114",
+   "x": 2294,
+   "y": 652,
+   "label": "",
+   "locations": [
+    "Route 114 - Item Between Trainers"
+   ]
+  },
+  {
+   "map": "rt_114",
+   "x": 1654,
+   "y": 1229,
+   "label": "",
+   "locations": [
+    "Route 114 - Item Behind Smashable Rock"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 1006,
+   "y": 663,
+   "label": "",
+   "locations": [
+    "Route 115 - Item Behind Smashable Rock"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 845,
+   "y": 1015,
+   "label": "",
+   "locations": [
+    "Route 115 - Item on Ledge"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 655,
+   "y": 785,
+   "label": "",
+   "locations": [
+    "Route 115 - Item on Beach"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 1687,
+   "y": 593,
+   "label": "",
+   "locations": [
+    "Route 115 - Item North Near Trainers"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 1879,
+   "y": 369,
+   "label": "",
+   "locations": [
+    "Route 115 - Item Near Mud Slope"
+   ]
+  },
+  {
+   "map": "rt_115",
+   "x": 2038,
+   "y": 1079,
+   "label": "",
+   "locations": [
+    "Route 115 - Item Past Mud Slope"
+   ]
+  },
+  {
+   "map": "rt_116",
+   "x": 335,
+   "y": 559,
+   "label": "",
+   "locations": [
+    "Route 116 - Item in Grass"
+   ]
+  },
+  {
+   "map": "rt_116",
+   "x": 1774,
+   "y": 404,
+   "label": "",
+   "locations": [
+    "Route 116 - Item Near Tunnel"
+   ]
+  },
+  {
+   "map": "rt_116",
+   "x": 1102,
+   "y": 244,
+   "label": "",
+   "locations": [
+    "Route 116 - Item in Tree Maze 1"
+   ]
+  },
+  {
+   "map": "rt_116",
+   "x": 622,
+   "y": 212,
+   "label": "",
+   "locations": [
+    "Route 116 - Item in Tree Maze 2"
+   ]
+  },
+  {
+   "map": "rt_116",
+   "x": 978,
+   "y": 925,
+   "label": "",
+   "locations": [
+    "Route 116 - Item in East"
+   ]
+  },
+  {
+   "map": "rt_117",
+   "x": 304,
+   "y": 47,
+   "label": "",
+   "locations": [
+    "Route 117 - Item Behind Tree"
+   ]
+  },
+  {
+   "map": "rt_117",
+   "x": 527,
+   "y": 591,
+   "label": "",
+   "locations": [
+    "Route 117 - Item Behind Flower Patch"
+   ]
+  },
+  {
+   "map": "rt_118",
+   "x": 1350,
+   "y": 245,
+   "label": "",
+   "locations": [
+    "Route 118 - Item"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 397,
+   "y": 940,
+   "label": "",
+   "locations": [
+    "Route 119 - Item in South Tall Grass 1"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 1068,
+   "y": 812,
+   "label": "",
+   "locations": [
+    "Route 119 - Item in South Tall Grass 2"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 140,
+   "y": 140,
+   "label": "",
+   "locations": [
+    "Route 119 - Item Across River South"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 1397,
+   "y": 387,
+   "label": "",
+   "locations": [
+    "Route 119 - Item Near Mud Slope"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 2231,
+   "y": 287,
+   "label": "",
+   "locations": [
+    "Route 119 - Item East of Mud Slope"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 3356,
+   "y": 1465,
+   "label": "",
+   "locations": [
+    "Route 119 - Item on River Bank"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 2101,
+   "y": 1027,
+   "label": "",
+   "locations": [
+    "Route 119 - Item Near South Waterfall"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 3196,
+   "y": 282,
+   "label": "",
+   "locations": [
+    "Route 119 - Item Above North Waterfall 1"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 2844,
+   "y": 698,
+   "label": "",
+   "locations": [
+    "Route 119 - Item Above North Waterfall 2"
+   ]
+  },
+  {
+   "map": "rt_119",
+   "x": 3393,
+   "y": 1141,
+   "label": "",
+   "locations": [
+    "Route 119 - HM02 from Rival Battle"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 716,
+   "y": 435,
+   "label": "",
+   "locations": [
+    "Route 120 - Item Near North Pond"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 622,
+   "y": 747,
+   "label": "",
+   "locations": [
+    "Scorched Slab - Item"
+   ]
+  },
+  {
+   "map": "scorched_slab",
+   "x": 120,
+   "y": 91,
+   "label": "",
+   "locations": [
+    "Scorched Slab - Item"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 431,
+   "y": 492,
+   "label": "",
+   "locations": [
+    "Route 120 - Devon Scope from Steven"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 781,
+   "y": 1074,
+   "label": "",
+   "locations": [
+    "Route 120 - Item in North Puddles"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 1941,
+   "y": 658,
+   "label": "",
+   "locations": [
+    "Route 120 - Item in Tall Grass Maze"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 3326,
+   "y": 572,
+   "label": "",
+   "locations": [
+    "Route 120 - Item in Tall Grass South"
+   ]
+  },
+  {
+   "map": "rt_120",
+   "x": 2812,
+   "y": 794,
+   "label": "",
+   "locations": [
+    "Route 120 - Item Behind Southwest Pool"
+   ]
+  },
+  {
+   "map": "rt_121",
+   "x": 1231,
+   "y": 431,
+   "label": "",
+   "locations": [
+    "Route 121 - Item Near Safari Zone"
+   ]
+  },
+  {
+   "map": "rt_121",
+   "x": 655,
+   "y": 983,
+   "label": "",
+   "locations": [
+    "Route 121 - Item in Maze 1"
+   ]
+  },
+  {
+   "map": "rt_121",
+   "x": 495,
+   "y": 983,
+   "label": "",
+   "locations": [
+    "Route 121 - Item in Maze 2"
+   ]
+  },
+  {
+   "map": "rt_123",
+   "x": 889,
+   "y": 1896,
+   "label": "",
+   "locations": [
+    "Route 123 - Item Below Ledges"
+   ]
+  },
+  {
+   "map": "rt_123",
+   "x": 928,
+   "y": 958,
+   "label": "",
+   "locations": [
+    "Route 123 - Item on Ledges 1"
+   ]
+  },
+  {
+   "map": "rt_123",
+   "x": 352,
+   "y": 1181,
+   "label": "",
+   "locations": [
+    "Route 123 - Item on Ledges 2"
+   ]
+  },
+  {
+   "map": "rt_123",
+   "x": 1401,
+   "y": 1800,
+   "label": "",
+   "locations": [
+    "Route 123 - Item on Ledges 3"
+   ]
+  },
+  {
+   "map": "rt_123",
+   "x": 1017,
+   "y": 1576,
+   "label": "",
+   "locations": [
+    "Route 123 - Item on Ledges 4"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 1011,
+   "y": 1715,
+   "label": "",
+   "locations": [
+    "Route 124 - Item in Southwest Area"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 909,
+   "y": 402,
+   "label": "",
+   "locations": [
+    "Route 124 - Item in Northwest Area"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 2113,
+   "y": 675,
+   "label": "",
+   "locations": [
+    "Route 124 - Item in Northeast Area"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 1885,
+   "y": 374,
+   "label": "",
+   "locations": [
+    "Route 124 - Item in Northeast Area"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 992,
+   "y": 1023,
+   "label": "",
+   "locations": [
+    "Route 124 - Item in Southwest Area"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 1440,
+   "y": 1185,
+   "label": "",
+   "locations": [
+    "Route 124 - Item in Northwest Area"
+   ]
+  },
+  {
+   "map": "rt_125",
+   "x": 1487,
+   "y": 565,
+   "label": "",
+   "locations": [
+    "Route 125 - Item Between Trainers"
+   ]
+  },
+  {
+   "map": "rt_126",
+   "x": 465,
+   "y": 44,
+   "label": "",
+   "locations": [
+    "Route 126 - Item in Separated Area"
+   ]
+  },
+  {
+   "map": "rt_126_underwater",
+   "x": 352,
+   "y": 127,
+   "label": "",
+   "locations": [
+    "Route 126 - Item in Separated Area"
+   ]
+  },
+  {
+   "map": "rt_126",
+   "x": 865,
+   "y": 99,
+   "label": "",
+   "locations": [
+    "Route 126 - Item in Separated Area"
+   ]
+  },
+  {
+   "map": "rt_124",
+   "x": 1789,
+   "y": 1891,
+   "label": "",
+   "locations": [
+    "Route 126 - Item in Separated Area"
+   ]
+  },
+  {
+   "map": "rt_127",
+   "x": 455,
+   "y": 220,
+   "label": "",
+   "locations": [
+    "Route 127 - Item North"
+   ]
+  },
+  {
+   "map": "rt_127",
+   "x": 434,
+   "y": 661,
+   "label": "",
+   "locations": [
+    "Route 127 - Item Between Trainers"
+   ]
+  },
+  {
+   "map": "rt_127",
+   "x": 2067,
+   "y": 1262,
+   "label": "",
+   "locations": [
+    "Route 127 - Item East"
+   ]
+  },
+  {
+   "map": "rt_127_underwater",
+   "x": 2336,
+   "y": 1600,
+   "label": "",
+   "locations": [
+    "Route 127 - Item East"
+   ]
+  },
+  {
+   "map": "rt_127",
+   "x": 2209,
+   "y": 1794,
+   "label": "",
+   "locations": [
+    "Route 127 - Item East"
+   ]
+  },
+  {
+   "map": "rt_132",
+   "x": 16,
+   "y": 400,
+   "label": "",
+   "locations": [
+    "Route 133 - Item 3",
+    "Route 134 - Item 1"
+   ]
+  },
+  {
+   "map": "rt_132",
+   "x": 16,
+   "y": 559,
+   "label": "",
+   "locations": [
+    "Route 133 - Item 1"
+   ]
+  },
+  {
+   "map": "rt_132",
+   "x": 16,
+   "y": 1102,
+   "label": "",
+   "locations": [
+    "Route 133 - Item 2",
+    "Route 134 - Item 2"
+   ]
+  },
+  {
+   "map": "rt_132",
+   "x": 643,
+   "y": 868,
+   "label": "",
+   "locations": [
+    "Route 132 - Item 1"
+   ]
+  },
+  {
+   "map": "rt_132",
+   "x": 329,
+   "y": 369,
+   "label": "",
+   "locations": [
+    "Route 132 - Item 2"
+   ]
+  },
+  {
+   "map": "rt_133",
+   "x": 16,
+   "y": 237,
+   "label": "",
+   "locations": [
+    "Route 134 - Item 1"
+   ]
+  },
+  {
+   "map": "rt_133",
+   "x": 16,
+   "y": 988,
+   "label": "",
+   "locations": [
+    "Route 134 - Item 2"
+   ]
+  },
+  {
+   "map": "rt_133",
+   "x": 1695,
+   "y": 384,
+   "label": "",
+   "locations": [
+    "Route 133 - Item 1"
+   ]
+  },
+  {
+   "map": "rt_133",
+   "x": 1537,
+   "y": 940,
+   "label": "",
+   "locations": [
+    "Route 133 - Item 2"
+   ]
+  },
+  {
+   "map": "rt_133",
+   "x": 283,
+   "y": 337,
+   "label": "",
+   "locations": [
+    "Route 133 - Item 3"
+   ]
+  },
+  {
+   "map": "rt_134",
+   "x": 1009,
+   "y": 565,
+   "label": "",
+   "locations": [
+    "Route 134 - Item 1"
+   ]
+  },
+  {
+   "map": "rt_134",
+   "x": 81,
+   "y": 860,
+   "label": "",
+   "locations": [
+    "Route 134 - Item 2"
+   ]
+  },
+  {
+   "map": "rt_116",
+   "x": 1519,
+   "y": 271,
+   "label": "Rusturf Tunnel",
+   "locations": [
+    "Rusturf Tunnel - HM04 from Tunneler",
+    "Rusturf Tunnel - Item East",
+    "Rusturf Tunnel - Item West",
+    "Rusturf Tunnel - Recover Devon Goods"
+   ]
+  },
+  {
+   "map": "verdanturf",
+   "x": 271,
+   "y": 47,
+   "label": "Rusturf Tunnel",
+   "locations": [
+    "Rusturf Tunnel - HM04 from Tunneler",
+    "Rusturf Tunnel - Item East",
+    "Rusturf Tunnel - Item West",
+    "Rusturf Tunnel - Recover Devon Goods"
+   ]
+  },
+  {
+   "map": "new_mauville_entrance",
+   "x": 144,
+   "y": 42,
+   "label": "New Mauville",
+   "locations": [
+    "New Mauville - Item 1",
+    "New Mauville - Item 2",
+    "New Mauville - Item 3",
+    "New Mauville - Item 4",
+    "New Mauville - Item 5"
+   ]
+  },
+  {
+   "map": "rt_110",
+   "x": 3711,
+   "y": 896,
+   "label": "New Mauville",
+   "locations": [
+    "New Mauville - Item 1",
+    "New Mauville - Item 2",
+    "New Mauville - Item 3",
+    "New Mauville - Item 4",
+    "New Mauville - Item 5"
+   ]
+  },
+  {
+   "map": "abandoned_ship_deck",
+   "x": 431,
+   "y": 305,
+   "label": "Abandoned Ship",
+   "locations": [
+    "Abandoned Ship - Captain's Office Key",
+    "Abandoned Ship 1F - Item in East Side Northwest Room",
+    "Abandoned Ship 1F - Item in West Side North Room",
+    "Abandoned Ship B1F - Item in North Rooms",
+    "Abandoned Ship B1F - Item in South Rooms",
+    "Abandoned Ship B1F - Item in Storage Room",
+    "Abandoned Ship HF - Item in Room 1",
+    "Abandoned Ship HF - Item in Room 3",
+    "Abandoned Ship HF - Item in Room 6",
+    "Abandoned Ship HF - Room 1 Key",
+    "Abandoned Ship HF - Room 2 Key",
+    "Abandoned Ship HF - Room 4 Key",
+    "Abandoned Ship HF - Room 6 Key",
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "rt_108",
+   "x": 943,
+   "y": 207,
+   "label": "Abandoned Ship",
+   "locations": [
+    "Abandoned Ship - Captain's Office Key",
+    "Abandoned Ship 1F - Item in East Side Northwest Room",
+    "Abandoned Ship 1F - Item in West Side North Room",
+    "Abandoned Ship B1F - Item in North Rooms",
+    "Abandoned Ship B1F - Item in South Rooms",
+    "Abandoned Ship B1F - Item in Storage Room",
+    "Abandoned Ship HF - Item in Room 1",
+    "Abandoned Ship HF - Item in Room 3",
+    "Abandoned Ship HF - Item in Room 6",
+    "Abandoned Ship HF - Room 1 Key",
+    "Abandoned Ship HF - Room 2 Key",
+    "Abandoned Ship HF - Room 4 Key",
+    "Abandoned Ship HF - Room 6 Key",
+    "Abandoned Ship HF - Scanner"
+   ]
+  },
+  {
+   "map": "rt_121",
+   "x": 1198,
+   "y": 175,
+   "label": "Safari Zone",
+   "locations": [
+    "Safari Zone N - Item in Grass",
+    "Safari Zone NE - Item on Ledge",
+    "Safari Zone NW - Item Behind Pond",
+    "Safari Zone SE - Item in Grass",
+    "Safari Zone SW - Item Behind Pond"
+   ]
+  },
+  {
+   "map": "jagged_pass",
+   "x": 527,
+   "y": 587,
+   "label": "Team Magma Hideout",
+   "locations": [
+    "Magma Hideout 1F - Item on Ledge",
+    "Magma Hideout 2F - Item on East Platform",
+    "Magma Hideout 2F - Item on West Platform",
+    "Magma Hideout 3F - Item After Groudon",
+    "Magma Hideout 3F - Item Before Last Floor",
+    "Magma Hideout 3F - Item in Drill Room",
+    "Magma Hideout 4F - Item Before Groudon"
+   ]
+  },
+  {
+   "map": "lilycove",
+   "x": 2256,
+   "y": 175,
+   "label": "Team Aqua Hideout",
+   "locations": [
+    "Aqua Hideout B1F - Item in Center Room 1",
+    "Aqua Hideout B1F - Item in Center Room 2",
+    "Aqua Hideout B1F - Item in East Room",
+    "Aqua Hideout B2F - Item in Long Hallway"
+   ]
+  },
+  {
+   "map": "rt_125",
+   "x": 720,
+   "y": 623,
+   "label": "Shoal Cave",
+   "locations": [
+    "Shoal Cave Entrance - Item on Ledge",
+    "Shoal Cave Ice Room - Item 1",
+    "Shoal Cave Ice Room - Item 2",
+    "Shoal Cave Inner Room - Item in Center",
+    "Shoal Cave Stairs Room - Item"
+   ]
+  },
+  {
+   "map": "rt_128_underwater",
+   "x": 1254,
+   "y": 841,
+   "label": "Seafloor Cavern",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_ent",
+   "x": 152,
+   "y": 26,
+   "label": "Seafloor Cavern",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "seafloor_cavern_underwater",
+   "x": 271,
+   "y": 172,
+   "label": "Seafloor Cavern",
+   "locations": [
+    "Seafloor Cavern Room 9 - Item Before Kyogre"
+   ]
+  },
+  {
+   "map": "evergrande",
+   "x": 591,
+   "y": 105,
+   "label": "Victory Road",
+   "locations": [
+    "Victory Road 1F - Item East",
+    "Victory Road 1F - Item on Southeast Ledge",
+    "Victory Road B1F - Item Behind Boulders",
+    "Victory Road B1F - Item on Northeast Ledge",
+    "Victory Road B2F - Item Above Waterfall"
+   ]
+  },
+  {
+   "map": "rt_112",
+   "x": 927,
+   "y": 161,
+   "label": "Mt. Chimney",
+   "locations": [
+    "Mt Chimney - Meteorite from Machine"
+   ]
+  }
+ ],
+ "rooms": {
+  "Littleroot Town Brendans House": [
+   {
+    "map": "littleroot",
+    "crop": null
+   },
+   {
+    "map": "mays_house_1f",
+    "crop": null
+   },
+   {
+    "map": "brendans_house_1f",
+    "crop": null
+   }
+  ],
+  "Petalburg City": [
+   {
+    "map": "petalburg",
+    "crop": null
+   }
+  ],
+  "Petalburg City Gym": [
+   {
+    "map": "petalburg_gym",
+    "crop": null
+   }
+  ],
+  "Petalburg City Wallys House": [
+   {
+    "map": "petalburg_wallys_house",
+    "crop": null
+   }
+  ],
+  "Rustboro City": [
+   {
+    "map": "rustboro",
+    "crop": [
+     1038,
+     1524,
+     1278,
+     1780
+    ]
+   }
+  ],
+  "Rustboro City Cutters House": [
+   {
+    "map": "rustboro_cutters_house",
+    "crop": null
+   }
+  ],
+  "Rustboro City Gym": [
+   {
+    "map": "rustboro_gym",
+    "crop": null
+   }
+  ],
+  "Rustboro City Devon Corp": [
+   {
+    "map": "rustboro_devon_corp_1f",
+    "crop": null
+   },
+   {
+    "map": "rustboro_devon_corp_2f",
+    "crop": null
+   },
+   {
+    "map": "rustboro_devon_corp_3f",
+    "crop": null
+   }
+  ],
+  "Dewford Town Gym": [
+   {
+    "map": "dewford",
+    "crop": null
+   },
+   {
+    "map": "dewford_gym",
+    "crop": null
+   }
+  ],
+  "Mauville City House 2": [
+   {
+    "map": "mauville_house_2",
+    "crop": null
+   }
+  ],
+  "Mauville City House 1": [
+   {
+    "map": "mauville_house_1",
+    "crop": null
+   }
+  ],
+  "Mauville City": [
+   {
+    "map": "mauville",
+    "crop": [
+     800,
+     253,
+     1056,
+     638
+    ]
+   }
+  ],
+  "Mauville City Gym": [
+   {
+    "map": "mauville_gym",
+    "crop": null
+   }
+  ],
+  "Lavaridge Town Gym": [
+   {
+    "map": "lavaridge_gym_1f",
+    "crop": null
+   }
+  ],
+  "Lavaridge Town": [
+   {
+    "map": "lavaridge",
+    "crop": [
+     82,
+     399,
+     338,
+     638
+    ]
+   }
+  ],
+  "Fortree City Gym": [
+   {
+    "map": "fortree",
+    "crop": null
+   },
+   {
+    "map": "fortree_gym",
+    "crop": null
+   }
+  ],
+  "Lilycove City": [
+   {
+    "map": "lilycove",
+    "crop": [
+     1839,
+     1046,
+     2095,
+     1280
+    ]
+   }
+  ],
+  "Lilycove City Contest": [
+   {
+    "map": "lilycove_contest_lobby",
+    "crop": null
+   }
+  ],
+  "Mossdeep City": [
+   {
+    "map": "mossdeep",
+    "crop": [
+     1871,
+     1012,
+     2127,
+     1268
+    ]
+   }
+  ],
+  "Mossdeep City Stevens House": [
+   {
+    "map": "mossdeep_stevens_house",
+    "crop": null
+   }
+  ],
+  "Mossdeep City Gym": [
+   {
+    "map": "mossdeep_gym",
+    "crop": null
+   }
+  ],
+  "Sootopolis City": [
+   {
+    "map": "sootopolis",
+    "crop": [
+     911,
+     941,
+     1167,
+     1197
+    ]
+   }
+  ],
+  "Sootopolis City Gym": [
+   {
+    "map": "sootopolis_gym_1f",
+    "crop": null
+   }
+  ],
+  "Petalburg Woods": [
+   {
+    "map": "petalburg_woods",
+    "crop": null
+   }
+  ],
+  "Rusturf Tunnel": [
+   {
+    "map": "verdanturf",
+    "crop": null
+   }
+  ],
+  "Granite Cave": [
+   {
+    "map": "granite_cave_1f",
+    "crop": null
+   },
+   {
+    "map": "granite_cave_b1f",
+    "crop": null
+   },
+   {
+    "map": "granite_cave_b2f",
+    "crop": null
+   }
+  ],
+  "Abandoned Ship": [
+   {
+    "map": "abandoned_ship_deck",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_corridors_1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_rooms_1_1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_rooms_2_1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_captains_office",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_corridors_b1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_rooms_1_b1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_rooms_2_b1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_storage_room_b1f",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_hidden_floor_corridors",
+    "crop": null
+   },
+   {
+    "map": "abandoned_ship_hidden_floor_rooms",
+    "crop": null
+   }
+  ],
+  "New Mauville Inside": [
+   {
+    "map": "new_mauville_entrance",
+    "crop": null
+   },
+   {
+    "map": "new_mauville",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 1": [
+   {
+    "map": "trick_house_1",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 2": [
+   {
+    "map": "trick_house_2",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 3": [
+   {
+    "map": "trick_house_3",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 4": [
+   {
+    "map": "trick_house_4",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 6": [
+   {
+    "map": "trick_house_6",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 7": [
+   {
+    "map": "trick_house_7",
+    "crop": null
+   }
+  ],
+  "Route 110 Trick House Puzzle 8": [
+   {
+    "map": "trick_house_8",
+    "crop": null
+   }
+  ],
+  "Fiery Path": [
+   {
+    "map": "fiery_path",
+    "crop": null
+   }
+  ],
+  "Jagged Pass": [
+   {
+    "map": "jagged_pass",
+    "crop": [
+     623,
+     661,
+     879,
+     917
+    ]
+   }
+  ],
+  "Mt. Chimney": [
+   {
+    "map": "mt_chimney",
+    "crop": null
+   }
+  ],
+  "Meteor Falls": [
+   {
+    "map": "meteor_falls_1f1r",
+    "crop": null
+   },
+   {
+    "map": "meteor_falls_1f2r",
+    "crop": null
+   },
+   {
+    "map": "meteor_falls_b1f1r",
+    "crop": null
+   },
+   {
+    "map": "meteor_falls_b1f2r",
+    "crop": null
+   }
+  ],
+  "Magma Hideout": [
+   {
+    "map": "magma_hideout_1f",
+    "crop": null
+   },
+   {
+    "map": "magma_hideout_2f1r",
+    "crop": null
+   },
+   {
+    "map": "magma_hideout_2f2r",
+    "crop": null
+   },
+   {
+    "map": "magma_hideout_3f1r",
+    "crop": null
+   },
+   {
+    "map": "magma_hideout_3f2r",
+    "crop": null
+   },
+   {
+    "map": "magma_hideout_3f3r",
+    "crop": null
+   },
+   {
+    "map": "magma_hideout_4f",
+    "crop": null
+   }
+  ],
+  "Safari Zone Northwest": [
+   {
+    "map": "safari_northwest",
+    "crop": null
+   }
+  ],
+  "Safari Zone Southwest": [
+   {
+    "map": "safari_southwest",
+    "crop": [
+     0,
+     1077,
+     142,
+     1278
+    ]
+   }
+  ],
+  "Safari Zone North": [
+   {
+    "map": "safari_north",
+    "crop": null
+   }
+  ],
+  "Safari Zone Northeast": [
+   {
+    "map": "safari_northeast",
+    "crop": null
+   }
+  ],
+  "Safari Zone Southeast": [
+   {
+    "map": "safari_southeast",
+    "crop": [
+     878,
+     371,
+     1134,
+     627
+    ]
+   }
+  ],
+  "Mt. Pyre": [
+   {
+    "map": "mt_pyre_2f",
+    "crop": null
+   },
+   {
+    "map": "mt_pyre_3f",
+    "crop": null
+   },
+   {
+    "map": "mt_pyre_4f",
+    "crop": null
+   },
+   {
+    "map": "mt_pyre_5f",
+    "crop": null
+   },
+   {
+    "map": "mt_pyre_6f",
+    "crop": null
+   }
+  ],
+  "Mt. Pyre Exterior": [
+   {
+    "map": "mt_pyre_ext",
+    "crop": [
+     576,
+     448,
+     928,
+     1344
+    ]
+   }
+  ],
+  "Mt. Pyre Summit": [
+   {
+    "map": "mt_pyre_summit",
+    "crop": null
+   }
+  ],
+  "Artisan Cave": [
+   {
+    "map": "lilycove_harbor",
+    "crop": null
+   },
+   {
+    "map": "artisan_cave_b1f",
+    "crop": null
+   },
+   {
+    "map": "artisan_cave_1f",
+    "crop": null
+   }
+  ],
+  "Aqua Hideout": [
+   {
+    "map": "aqua_hideout_1f",
+    "crop": null
+   },
+   {
+    "map": "aqua_hideout_b1f",
+    "crop": null
+   },
+   {
+    "map": "aqua_hideout_b2f",
+    "crop": null
+   }
+  ],
+  "Shoal Cave": [
+   {
+    "map": "shoal_cave_entrance_high",
+    "crop": null
+   },
+   {
+    "map": "shoal_cave_entrance_low",
+    "crop": null
+   },
+   {
+    "map": "shoal_cave_inner_room_high",
+    "crop": null
+   },
+   {
+    "map": "shoal_cave_inner_room_low",
+    "crop": null
+   },
+   {
+    "map": "shoal_cave_stairs_room",
+    "crop": null
+   },
+   {
+    "map": "shoal_cave_lower_room",
+    "crop": null
+   },
+   {
+    "map": "shoal_cave_ice_room",
+    "crop": null
+   }
+  ],
+  "Seafloor Cavern": [
+   {
+    "map": "rt_128_underwater",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_underwater",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_ent",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_1",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_2",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_3",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_4",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_6",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_7",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_8",
+    "crop": null
+   },
+   {
+    "map": "seafloor_cavern_9",
+    "crop": null
+   }
+  ],
+  "Victory Road": [
+   {
+    "map": "evergrande",
+    "crop": null
+   },
+   {
+    "map": "victory_road_1f",
+    "crop": null
+   },
+   {
+    "map": "victory_road_b1f",
+    "crop": null
+   },
+   {
+    "map": "victory_road_b2f",
+    "crop": null
+   }
+  ],
+  "Route 102": [
+   {
+    "map": "rt_102",
+    "crop": null
+   }
+  ],
+  "Route 103": [
+   {
+    "map": "rt_103",
+    "crop": null
+   }
+  ],
+  "Route 104": [
+   {
+    "map": "rt_104",
+    "crop": [
+     893,
+     405,
+     2566,
+     954
+    ]
+   }
+  ],
+  "Route 104 Pretty Petal Flower Shop": [
+   {
+    "map": "flower_shop",
+    "crop": null
+   }
+  ],
+  "Route 105": [
+   {
+    "map": "rt_105",
+    "crop": null
+   }
+  ],
+  "Route 106": [
+   {
+    "map": "rt_106",
+    "crop": [
+     829,
+     340,
+     1085,
+     596
+    ]
+   }
+  ],
+  "Route 108": [
+   {
+    "map": "rt_108",
+    "crop": [
+     1231,
+     15,
+     1487,
+     271
+    ]
+   }
+  ],
+  "Route 109": [
+   {
+    "map": "rt_109",
+    "crop": null
+   }
+  ],
+  "Route 110": [
+   {
+    "map": "rt_110",
+    "crop": [
+     1444,
+     101,
+     2438,
+     1186
+    ]
+   }
+  ],
+  "Route 111": [
+   {
+    "map": "rt_111",
+    "crop": null
+   }
+  ],
+  "Route 112": [
+   {
+    "map": "rt_112",
+    "crop": [
+     335,
+     544,
+     591,
+     800
+    ]
+   }
+  ],
+  "Route 113": [
+   {
+    "map": "rt_113",
+    "crop": null
+   }
+  ],
+  "Route 114": [
+   {
+    "map": "rt_114",
+    "crop": [
+     1478,
+     188,
+     2342,
+     1277
+    ]
+   }
+  ],
+  "Route 115": [
+   {
+    "map": "rt_115",
+    "crop": [
+     607,
+     321,
+     2086,
+     1127
+    ]
+   }
+  ],
+  "Route 116": [
+   {
+    "map": "rt_116",
+    "crop": [
+     287,
+     164,
+     1822,
+     973
+    ]
+   }
+  ],
+  "Route 117": [
+   {
+    "map": "rt_117",
+    "crop": null
+   }
+  ],
+  "Route 118": [
+   {
+    "map": "rt_118",
+    "crop": null
+   }
+  ],
+  "Route 119": [
+   {
+    "map": "rt_119",
+    "crop": null
+   }
+  ],
+  "Route 120": [
+   {
+    "map": "rt_120",
+    "crop": [
+     383,
+     387,
+     3374,
+     1122
+    ]
+   }
+  ],
+  "Scorched Slab": [
+   {
+    "map": "scorched_slab",
+    "crop": null
+   }
+  ],
+  "Route 121": [
+   {
+    "map": "rt_121",
+    "crop": [
+     447,
+     383,
+     1279,
+     1031
+    ]
+   }
+  ],
+  "Route 123": [
+   {
+    "map": "rt_123",
+    "crop": null
+   }
+  ],
+  "Route 124": [
+   {
+    "map": "rt_124",
+    "crop": [
+     861,
+     326,
+     2161,
+     1763
+    ]
+   }
+  ],
+  "Route 125": [
+   {
+    "map": "rt_125",
+    "crop": [
+     1359,
+     437,
+     1615,
+     693
+    ]
+   }
+  ],
+  "Route 126": [
+   {
+    "map": "rt_126",
+    "crop": null
+   },
+   {
+    "map": "rt_126_underwater",
+    "crop": null
+   }
+  ],
+  "Route 127": [
+   {
+    "map": "rt_127",
+    "crop": null
+   },
+   {
+    "map": "rt_127_underwater",
+    "crop": null
+   }
+  ],
+  "Route 133": [
+   {
+    "map": "rt_133",
+    "crop": [
+     235,
+     289,
+     1743,
+     988
+    ]
+   }
+  ],
+  "Route 134": [
+   {
+    "map": "rt_134",
+    "crop": null
+   }
+  ],
+  "Route 132": [
+   {
+    "map": "rt_132",
+    "crop": [
+     281,
+     321,
+     691,
+     916
+    ]
+   }
+  ]
+ }
+}

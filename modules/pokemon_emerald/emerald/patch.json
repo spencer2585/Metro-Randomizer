@@ -1,0 +1,2048 @@
+{
+ "format": 1,
+ "game": "Pokemon Emerald",
+ "game_version": "emerald",
+ "source_md5": {
+  "rev0": "605b89b67018abcea91e693a4dd25be3"
+ },
+ "options": {
+  "enable_wonder_trading": 0
+ },
+ "addresses": {
+  "rev0": {
+   "player_names": 5895607,
+   "item_names": 5896457,
+   "name_table": 5905457,
+   "exp_multiplier": 5895565
+  }
+ },
+ "name_tables": {
+  "entry_size": 5,
+  "max_players": 50,
+  "item_names_bytes": 9000,
+  "own_items": false,
+  "own_name": false
+ },
+ "charmap": {
+  " ": 0,
+  "À": 1,
+  "Á": 2,
+  "Â": 3,
+  "Ç": 4,
+  "È": 5,
+  "É": 6,
+  "Ê": 7,
+  "Ë": 8,
+  "Ì": 9,
+  "Î": 11,
+  "Ï": 12,
+  "Ò": 13,
+  "Ó": 14,
+  "Ô": 15,
+  "Œ": 16,
+  "Ù": 17,
+  "Ú": 18,
+  "Û": 19,
+  "Ñ": 20,
+  "ß": 21,
+  "à": 22,
+  "á": 23,
+  "ç": 25,
+  "è": 26,
+  "é": 27,
+  "ê": 28,
+  "ë": 29,
+  "ì": 30,
+  "î": 32,
+  "ï": 33,
+  "ò": 34,
+  "ó": 35,
+  "ô": 36,
+  "œ": 37,
+  "ù": 38,
+  "ú": 39,
+  "û": 40,
+  "ñ": 41,
+  "°": 42,
+  "ª": 43,
+  "&": 45,
+  "+": 46,
+  "=": 53,
+  ";": 54,
+  "▯": 80,
+  "¿": 81,
+  "¡": 82,
+  "Í": 90,
+  "%": 91,
+  "(": 92,
+  ")": 93,
+  "â": 104,
+  "í": 111,
+  "⬆": 121,
+  "⬇": 122,
+  "⬅": 123,
+  "➡": 124,
+  "*": 125,
+  "ᵉ": 132,
+  "<": 133,
+  ">": 134,
+  "0": 161,
+  "1": 162,
+  "2": 163,
+  "3": 164,
+  "4": 165,
+  "5": 166,
+  "6": 167,
+  "7": 168,
+  "8": 169,
+  "9": 170,
+  "!": 171,
+  "?": 172,
+  ".": 173,
+  "-": 174,
+  "…": 176,
+  "“": 177,
+  "”": 178,
+  "‘": 179,
+  "’": 180,
+  "♂": 181,
+  "♀": 182,
+  ",": 184,
+  "×": 185,
+  "/": 186,
+  "A": 187,
+  "B": 188,
+  "C": 189,
+  "D": 190,
+  "E": 191,
+  "F": 192,
+  "G": 193,
+  "H": 194,
+  "I": 195,
+  "J": 196,
+  "K": 197,
+  "L": 198,
+  "M": 199,
+  "N": 200,
+  "O": 201,
+  "P": 202,
+  "Q": 203,
+  "R": 204,
+  "S": 205,
+  "T": 206,
+  "U": 207,
+  "V": 208,
+  "W": 209,
+  "X": 210,
+  "Y": 211,
+  "Z": 212,
+  "a": 213,
+  "b": 214,
+  "c": 215,
+  "d": 216,
+  "e": 217,
+  "f": 218,
+  "g": 219,
+  "h": 220,
+  "i": 221,
+  "j": 222,
+  "k": 223,
+  "l": 224,
+  "m": 225,
+  "n": 226,
+  "o": 227,
+  "p": 228,
+  "q": 229,
+  "r": 230,
+  "s": 231,
+  "t": 232,
+  "u": 233,
+  "v": 234,
+  "w": 235,
+  "x": 236,
+  "y": 237,
+  "z": 238,
+  "▶": 239,
+  ":": 240,
+  "'": 180,
+  "\"": 178,
+  "_": 0
+ },
+ "locations": {
+  "Littleroot Town - S.S. Ticket from Norman": {
+   "flag": 291,
+   "item_address": {
+    "rev0": [
+     2716506
+    ]
+   }
+  },
+  "Petalburg City - Item Past Pond North": {
+   "flag": 1039,
+   "item_address": {
+    "rev0": [
+     2709363
+    ]
+   }
+  },
+  "Petalburg City - Item Past Pond South": {
+   "flag": 1040,
+   "item_address": {
+    "rev0": [
+     2709376
+    ]
+   }
+  },
+  "Petalburg City - HM03 from Wally's Uncle": {
+   "flag": 122,
+   "item_address": {
+    "rev0": [
+     2126671
+    ]
+   }
+  },
+  "Petalburg Gym - Balance Badge": {
+   "flag": 1186,
+   "item_address": {
+    "rev0": [
+     2129781
+    ]
+   }
+  },
+  "Rustboro City - Item Behind Fences": {
+   "flag": 1041,
+   "item_address": {
+    "rev0": [
+     2709402
+    ]
+   }
+  },
+  "Rustboro Gym - Stone Badge": {
+   "flag": 1182,
+   "item_address": {
+    "rev0": [
+     2188036
+    ]
+   }
+  },
+  "Devon Corp 3F - Letter from Mr. Stone": {
+   "flag": 1174,
+   "item_address": {
+    "rev0": [
+     2185301
+    ]
+   }
+  },
+  "Rustboro City - HM01 from Cutter's House": {
+   "flag": 137,
+   "item_address": {
+    "rev0": [
+     2199532
+    ]
+   }
+  },
+  "Dewford Gym - Knuckle Badge": {
+   "flag": 1183,
+   "item_address": {
+    "rev0": [
+     2095131
+    ]
+   }
+  },
+  "Mauville City - Item": {
+   "flag": 1116,
+   "item_address": {
+    "rev0": [
+     2709389
+    ]
+   }
+  },
+  "Mauville City - Basement Key from Wattson": {
+   "flag": 208,
+   "item_address": {
+    "rev0": [
+     1971718
+    ]
+   }
+  },
+  "Mauville Gym - Dynamo Badge": {
+   "flag": 1184,
+   "item_address": {
+    "rev0": [
+     2167252
+    ]
+   }
+  },
+  "Mauville City - HM06 from Rock Smash Guy": {
+   "flag": 107,
+   "item_address": {
+    "rev0": [
+     2174128
+    ]
+   }
+  },
+  "Mauville City - Coin Case from Lady in House": {
+   "flag": 258,
+   "item_address": {
+    "rev0": [
+     2179054
+    ]
+   }
+  },
+  "Lavaridge Town - Go Goggles from Rival": {
+   "flag": 221,
+   "item_address": {
+    "rev0": [
+     2017746
+    ]
+   }
+  },
+  "Lavaridge Gym - Heat Badge": {
+   "flag": 1185,
+   "item_address": {
+    "rev0": [
+     2103246
+    ]
+   }
+  },
+  "Fortree Gym - Feather Badge": {
+   "flag": 1187,
+   "item_address": {
+    "rev0": [
+     2202122
+    ]
+   }
+  },
+  "Lilycove City - Item on Peninsula": {
+   "flag": 1042,
+   "item_address": {
+    "rev0": [
+     2709415
+    ]
+   }
+  },
+  "Lilycove City - Pokeblock Case from Contest Hall": {
+   "flag": 95,
+   "item_address": {
+    "rev0": [
+     2614193
+    ]
+   }
+  },
+  "Mossdeep City - Item": {
+   "flag": 1043,
+   "item_address": {
+    "rev0": [
+     2709428
+    ]
+   }
+  },
+  "Mossdeep Gym - Mind Badge": {
+   "flag": 1188,
+   "item_address": {
+    "rev0": [
+     2243964
+    ]
+   }
+  },
+  "Mossdeep City - HM08 from Steven's House": {
+   "flag": 123,
+   "item_address": {
+    "rev0": [
+     2252095
+    ]
+   }
+  },
+  "Sootopolis City - HM07 from Wallace": {
+   "flag": 312,
+   "item_address": {
+    "rev0": [
+     1999854
+    ]
+   }
+  },
+  "Sootopolis Gym - Rain Badge": {
+   "flag": 1189,
+   "item_address": {
+    "rev0": [
+     2262314
+    ]
+   }
+  },
+  "Petalburg Woods - Item Northwest": {
+   "flag": 1058,
+   "item_address": {
+    "rev0": [
+     2709467
+    ]
+   }
+  },
+  "Petalburg Woods - Item Southwest": {
+   "flag": 1117,
+   "item_address": {
+    "rev0": [
+     2709480
+    ]
+   }
+  },
+  "Petalburg Woods - Item Past Tree Northeast": {
+   "flag": 1056,
+   "item_address": {
+    "rev0": [
+     2709454
+    ]
+   }
+  },
+  "Petalburg Woods - Item Past Tree South": {
+   "flag": 1055,
+   "item_address": {
+    "rev0": [
+     2709441
+    ]
+   }
+  },
+  "Rusturf Tunnel - Item West": {
+   "flag": 1048,
+   "item_address": {
+    "rev0": [
+     2709493
+    ]
+   }
+  },
+  "Rusturf Tunnel - Recover Devon Goods": {
+   "flag": 1172,
+   "item_address": {
+    "rev0": [
+     2295814
+    ]
+   }
+  },
+  "Rusturf Tunnel - Item East": {
+   "flag": 1049,
+   "item_address": {
+    "rev0": [
+     2709506
+    ]
+   }
+  },
+  "Rusturf Tunnel - HM04 from Tunneler": {
+   "flag": 106,
+   "item_address": {
+    "rev0": [
+     2295305
+    ]
+   }
+  },
+  "Granite Cave 1F - Item Before Ladder": {
+   "flag": 1050,
+   "item_address": {
+    "rev0": [
+     2709519
+    ]
+   }
+  },
+  "Granite Cave 1F - HM05 from Hiker": {
+   "flag": 109,
+   "item_address": {
+    "rev0": [
+     2298287
+    ]
+   }
+  },
+  "Granite Cave B1F - Item in Alcove": {
+   "flag": 1051,
+   "item_address": {
+    "rev0": [
+     2709532
+    ]
+   }
+  },
+  "Granite Cave B2F - Item After Mud Slope": {
+   "flag": 1053,
+   "item_address": {
+    "rev0": [
+     2709545
+    ]
+   }
+  },
+  "Granite Cave B2F - Item After Crumbling Floor": {
+   "flag": 1054,
+   "item_address": {
+    "rev0": [
+     2709558
+    ]
+   }
+  },
+  "Fiery Path - Item Behind Boulders 1": {
+   "flag": 1111,
+   "item_address": {
+    "rev0": [
+     2709584
+    ]
+   }
+  },
+  "Fiery Path - Item Behind Boulders 2": {
+   "flag": 1091,
+   "item_address": {
+    "rev0": [
+     2709597
+    ]
+   }
+  },
+  "Magma Hideout 1F - Item on Ledge": {
+   "flag": 1151,
+   "item_address": {
+    "rev0": [
+     2710429
+    ]
+   }
+  },
+  "Magma Hideout 2F - Item on West Platform": {
+   "flag": 1165,
+   "item_address": {
+    "rev0": [
+     2710455
+    ]
+   }
+  },
+  "Magma Hideout 2F - Item on East Platform": {
+   "flag": 1164,
+   "item_address": {
+    "rev0": [
+     2710442
+    ]
+   }
+  },
+  "Magma Hideout 3F - Item Before Last Floor": {
+   "flag": 1166,
+   "item_address": {
+    "rev0": [
+     2710468
+    ]
+   }
+  },
+  "Magma Hideout 3F - Item in Drill Room": {
+   "flag": 1167,
+   "item_address": {
+    "rev0": [
+     2710481
+    ]
+   }
+  },
+  "Magma Hideout 3F - Item After Groudon": {
+   "flag": 1059,
+   "item_address": {
+    "rev0": [
+     2710507
+    ]
+   }
+  },
+  "Magma Hideout 4F - Item Before Groudon": {
+   "flag": 1168,
+   "item_address": {
+    "rev0": [
+     2710494
+    ]
+   }
+  },
+  "Meteor Falls 1F - Item Northeast": {
+   "flag": 1045,
+   "item_address": {
+    "rev0": [
+     2709623
+    ]
+   }
+  },
+  "Meteor Falls 1F - Item West": {
+   "flag": 1046,
+   "item_address": {
+    "rev0": [
+     2709636
+    ]
+   }
+  },
+  "Meteor Falls 1F - Item Before Steven's Cave": {
+   "flag": 1044,
+   "item_address": {
+    "rev0": [
+     2709610
+    ]
+   }
+  },
+  "Meteor Falls 1F - Item Below Waterfall": {
+   "flag": 1047,
+   "item_address": {
+    "rev0": [
+     2709649
+    ]
+   }
+  },
+  "Meteor Falls B1F - Item in North Cave": {
+   "flag": 1080,
+   "item_address": {
+    "rev0": [
+     2709662
+    ]
+   }
+  },
+  "Abandoned Ship - Captain's Office Key": {
+   "flag": 1100,
+   "item_address": {
+    "rev0": [
+     2709805
+    ]
+   }
+  },
+  "Abandoned Ship 1F - Item in East Side Northwest Room": {
+   "flag": 1095,
+   "item_address": {
+    "rev0": [
+     2709740
+    ]
+   }
+  },
+  "Abandoned Ship 1F - Item in West Side North Room": {
+   "flag": 1099,
+   "item_address": {
+    "rev0": [
+     2709792
+    ]
+   }
+  },
+  "Abandoned Ship B1F - Item in South Rooms": {
+   "flag": 1096,
+   "item_address": {
+    "rev0": [
+     2709753
+    ]
+   }
+  },
+  "Abandoned Ship B1F - Item in North Rooms": {
+   "flag": 1097,
+   "item_address": {
+    "rev0": [
+     2709766
+    ]
+   }
+  },
+  "Abandoned Ship B1F - Item in Storage Room": {
+   "flag": 1098,
+   "item_address": {
+    "rev0": [
+     2709779
+    ]
+   }
+  },
+  "Abandoned Ship HF - Room 6 Key": {
+   "flag": 534,
+   "item_address": {
+    "rev0": [
+     5497236
+    ]
+   }
+  },
+  "Abandoned Ship HF - Room 2 Key": {
+   "flag": 532,
+   "item_address": {
+    "rev0": [
+     5497212
+    ]
+   }
+  },
+  "Abandoned Ship HF - Item in Room 6": {
+   "flag": 1077,
+   "item_address": {
+    "rev0": [
+     2709818
+    ]
+   }
+  },
+  "Abandoned Ship HF - Room 4 Key": {
+   "flag": 533,
+   "item_address": {
+    "rev0": [
+     5497224
+    ]
+   }
+  },
+  "Abandoned Ship HF - Item in Room 1": {
+   "flag": 1102,
+   "item_address": {
+    "rev0": [
+     2709857
+    ]
+   }
+  },
+  "Abandoned Ship HF - Scanner": {
+   "flag": 1078,
+   "item_address": {
+    "rev0": [
+     2709831
+    ]
+   }
+  },
+  "Abandoned Ship HF - Room 1 Key": {
+   "flag": 531,
+   "item_address": {
+    "rev0": [
+     5497200
+    ]
+   }
+  },
+  "Abandoned Ship HF - Item in Room 3": {
+   "flag": 1101,
+   "item_address": {
+    "rev0": [
+     2709844
+    ]
+   }
+  },
+  "New Mauville - Item 1": {
+   "flag": 1076,
+   "item_address": {
+    "rev0": [
+     2709688
+    ]
+   }
+  },
+  "New Mauville - Item 3": {
+   "flag": 1122,
+   "item_address": {
+    "rev0": [
+     2709714
+    ]
+   }
+  },
+  "New Mauville - Item 2": {
+   "flag": 1123,
+   "item_address": {
+    "rev0": [
+     2709727
+    ]
+   }
+  },
+  "New Mauville - Item 4": {
+   "flag": 1110,
+   "item_address": {
+    "rev0": [
+     2709701
+    ]
+   }
+  },
+  "New Mauville - Item 5": {
+   "flag": 1075,
+   "item_address": {
+    "rev0": [
+     2709675
+    ]
+   }
+  },
+  "Scorched Slab - Item": {
+   "flag": 1079,
+   "item_address": {
+    "rev0": [
+     2709870
+    ]
+   }
+  },
+  "Mt Pyre 2F - Item": {
+   "flag": 1129,
+   "item_address": {
+    "rev0": [
+     2709948
+    ]
+   }
+  },
+  "Mt Pyre 3F - Item": {
+   "flag": 1120,
+   "item_address": {
+    "rev0": [
+     2709961
+    ]
+   }
+  },
+  "Mt Pyre 4F - Item": {
+   "flag": 1130,
+   "item_address": {
+    "rev0": [
+     2709974
+    ]
+   }
+  },
+  "Mt Pyre 5F - Item": {
+   "flag": 1052,
+   "item_address": {
+    "rev0": [
+     2709987
+    ]
+   }
+  },
+  "Mt Pyre 6F - Item": {
+   "flag": 1089,
+   "item_address": {
+    "rev0": [
+     2710000
+    ]
+   }
+  },
+  "Mt Pyre Exterior - Item 2": {
+   "flag": 1073,
+   "item_address": {
+    "rev0": [
+     2710013
+    ]
+   }
+  },
+  "Mt Pyre Exterior - Item 1": {
+   "flag": 1074,
+   "item_address": {
+    "rev0": [
+     2710026
+    ]
+   }
+  },
+  "Mt Pyre Summit - Magma Emblem from Old Lady": {
+   "flag": 1177,
+   "item_address": {
+    "rev0": [
+     2316671
+    ]
+   }
+  },
+  "Aqua Hideout B1F - Item in East Room": {
+   "flag": 1071,
+   "item_address": {
+    "rev0": [
+     2710065
+    ]
+   }
+  },
+  "Aqua Hideout B1F - Item in Center Room 1": {
+   "flag": 1124,
+   "item_address": {
+    "rev0": [
+     2710039
+    ]
+   }
+  },
+  "Aqua Hideout B1F - Item in Center Room 2": {
+   "flag": 1132,
+   "item_address": {
+    "rev0": [
+     2710052
+    ]
+   }
+  },
+  "Aqua Hideout B2F - Item in Long Hallway": {
+   "flag": 1072,
+   "item_address": {
+    "rev0": [
+     2710078
+    ]
+   }
+  },
+  "Shoal Cave Entrance - Item on Ledge": {
+   "flag": 1081,
+   "item_address": {
+    "rev0": [
+     2710143
+    ]
+   }
+  },
+  "Shoal Cave Inner Room - Item in Center": {
+   "flag": 1082,
+   "item_address": {
+    "rev0": [
+     2710156
+    ]
+   }
+  },
+  "Shoal Cave Stairs Room - Item": {
+   "flag": 1083,
+   "item_address": {
+    "rev0": [
+     2710169
+    ]
+   }
+  },
+  "Shoal Cave Ice Room - Item 1": {
+   "flag": 1113,
+   "item_address": {
+    "rev0": [
+     2710195
+    ]
+   }
+  },
+  "Shoal Cave Ice Room - Item 2": {
+   "flag": 1112,
+   "item_address": {
+    "rev0": [
+     2710182
+    ]
+   }
+  },
+  "Seafloor Cavern Room 9 - Item Before Kyogre": {
+   "flag": 1090,
+   "item_address": {
+    "rev0": [
+     2710208
+    ]
+   }
+  },
+  "Victory Road 1F - Item East": {
+   "flag": 1084,
+   "item_address": {
+    "rev0": [
+     2710338
+    ]
+   }
+  },
+  "Victory Road 1F - Item on Southeast Ledge": {
+   "flag": 1085,
+   "item_address": {
+    "rev0": [
+     2710351
+    ]
+   }
+  },
+  "Victory Road B1F - Item on Northeast Ledge": {
+   "flag": 1086,
+   "item_address": {
+    "rev0": [
+     2710364
+    ]
+   }
+  },
+  "Victory Road B1F - Item Behind Boulders": {
+   "flag": 1087,
+   "item_address": {
+    "rev0": [
+     2710377
+    ]
+   }
+  },
+  "Victory Road B2F - Item Above Waterfall": {
+   "flag": 1088,
+   "item_address": {
+    "rev0": [
+     2710390
+    ]
+   }
+  },
+  "Route 102 - Item": {
+   "flag": 1000,
+   "item_address": {
+    "rev0": [
+     2708375
+    ]
+   }
+  },
+  "Route 103 - Item Near Berries": {
+   "flag": 1114,
+   "item_address": {
+    "rev0": [
+     2708388
+    ]
+   }
+  },
+  "Route 103 - Item in Tree Maze": {
+   "flag": 1137,
+   "item_address": {
+    "rev0": [
+     2708401
+    ]
+   }
+  },
+  "Route 104 - Item Near Briney on Ledge": {
+   "flag": 1057,
+   "item_address": {
+    "rev0": [
+     2708427
+    ]
+   }
+  },
+  "Route 104 - Item Behind Flower Shop": {
+   "flag": 1135,
+   "item_address": {
+    "rev0": [
+     2708453
+    ]
+   }
+  },
+  "Route 104 - Item East Past Pond": {
+   "flag": 1002,
+   "item_address": {
+    "rev0": [
+     2708414
+    ]
+   }
+  },
+  "Route 104 - Item Behind Tree": {
+   "flag": 1115,
+   "item_address": {
+    "rev0": [
+     2708440
+    ]
+   }
+  },
+  "Route 104 - Wailmer Pail from Flower Shop Lady": {
+   "flag": 94,
+   "item_address": {
+    "rev0": [
+     2284320
+    ]
+   }
+  },
+  "Route 105 - Item on Island": {
+   "flag": 1003,
+   "item_address": {
+    "rev0": [
+     2708466
+    ]
+   }
+  },
+  "Route 106 - Item on West Beach": {
+   "flag": 1004,
+   "item_address": {
+    "rev0": [
+     2708479
+    ]
+   }
+  },
+  "Route 108 - Item Between Trainers": {
+   "flag": 1139,
+   "item_address": {
+    "rev0": [
+     2708492
+    ]
+   }
+  },
+  "Route 109 - Item on Island": {
+   "flag": 1005,
+   "item_address": {
+    "rev0": [
+     2708505
+    ]
+   }
+  },
+  "Route 109 - Item on Beach": {
+   "flag": 1140,
+   "item_address": {
+    "rev0": [
+     2708518
+    ]
+   }
+  },
+  "Route 110 - Item South of Rival": {
+   "flag": 1007,
+   "item_address": {
+    "rev0": [
+     2708544
+    ]
+   }
+  },
+  "Route 110 - Item South of Berries": {
+   "flag": 1141,
+   "item_address": {
+    "rev0": [
+     2708557
+    ]
+   }
+  },
+  "Route 110 - Itemfinder from Rival": {
+   "flag": 1176,
+   "item_address": {
+    "rev0": [
+     2039874
+    ]
+   }
+  },
+  "Route 110 - Item on Island": {
+   "flag": 1006,
+   "item_address": {
+    "rev0": [
+     2708531
+    ]
+   }
+  },
+  "Trick House Puzzle 1 - Item": {
+   "flag": 1060,
+   "item_address": {
+    "rev0": [
+     2710221,
+     2551006
+    ]
+   }
+  },
+  "Trick House Puzzle 2 - Item 1": {
+   "flag": 1061,
+   "item_address": {
+    "rev0": [
+     2710234,
+     2551032
+    ]
+   }
+  },
+  "Trick House Puzzle 2 - Item 2": {
+   "flag": 1062,
+   "item_address": {
+    "rev0": [
+     2710247,
+     2551058
+    ]
+   }
+  },
+  "Trick House Puzzle 3 - Item 1": {
+   "flag": 1063,
+   "item_address": {
+    "rev0": [
+     2710260,
+     2551084
+    ]
+   }
+  },
+  "Trick House Puzzle 3 - Item 2": {
+   "flag": 1064,
+   "item_address": {
+    "rev0": [
+     2710273,
+     2551110
+    ]
+   }
+  },
+  "Trick House Puzzle 4 - Item": {
+   "flag": 1065,
+   "item_address": {
+    "rev0": [
+     2710286,
+     2551136
+    ]
+   }
+  },
+  "Trick House Puzzle 6 - Item": {
+   "flag": 1067,
+   "item_address": {
+    "rev0": [
+     2710299,
+     2551162
+    ]
+   }
+  },
+  "Trick House Puzzle 7 - Item": {
+   "flag": 1068,
+   "item_address": {
+    "rev0": [
+     2710312,
+     2551188
+    ]
+   }
+  },
+  "Trick House Puzzle 8 - Item": {
+   "flag": 1069,
+   "item_address": {
+    "rev0": [
+     2710325,
+     2551214
+    ]
+   }
+  },
+  "Route 111 - Item Near Winstrates": {
+   "flag": 1142,
+   "item_address": {
+    "rev0": [
+     2708609
+    ]
+   }
+  },
+  "Route 111 - Item West of Pond Near Winstrates": {
+   "flag": 1010,
+   "item_address": {
+    "rev0": [
+     2708596
+    ]
+   }
+  },
+  "Route 111 - Item Desert Near Tower": {
+   "flag": 1009,
+   "item_address": {
+    "rev0": [
+     2708583
+    ]
+   }
+  },
+  "Route 111 - Item Desert South": {
+   "flag": 1008,
+   "item_address": {
+    "rev0": [
+     2708570
+    ]
+   }
+  },
+  "Route 112 - Item on Ledges": {
+   "flag": 1011,
+   "item_address": {
+    "rev0": [
+     2708622
+    ]
+   }
+  },
+  "Mt Chimney - Meteorite from Machine": {
+   "flag": 115,
+   "item_address": {
+    "rev0": [
+     2304222
+    ]
+   }
+  },
+  "Jagged Pass - Item Below Hideout": {
+   "flag": 1070,
+   "item_address": {
+    "rev0": [
+     2709571
+    ]
+   }
+  },
+  "Route 113 - Item Near Fallarbor South": {
+   "flag": 1143,
+   "item_address": {
+    "rev0": [
+     2708661
+    ]
+   }
+  },
+  "Route 113 - Item on Ledge": {
+   "flag": 1012,
+   "item_address": {
+    "rev0": [
+     2708635
+    ]
+   }
+  },
+  "Route 113 - Item Past Three Trainers": {
+   "flag": 1013,
+   "item_address": {
+    "rev0": [
+     2708648
+    ]
+   }
+  },
+  "Route 114 - Item Between Trainers": {
+   "flag": 1160,
+   "item_address": {
+    "rev0": [
+     2708700
+    ]
+   }
+  },
+  "Route 114 - Item Behind Smashable Rock": {
+   "flag": 1015,
+   "item_address": {
+    "rev0": [
+     2708687
+    ]
+   }
+  },
+  "Route 114 - Item Above Waterfall": {
+   "flag": 1014,
+   "item_address": {
+    "rev0": [
+     2708674
+    ]
+   }
+  },
+  "Route 115 - Item on Beach": {
+   "flag": 1016,
+   "item_address": {
+    "rev0": [
+     2708713
+    ]
+   }
+  },
+  "Route 115 - Item on Ledge": {
+   "flag": 1161,
+   "item_address": {
+    "rev0": [
+     2708778
+    ]
+   }
+  },
+  "Route 115 - Item Behind Smashable Rock": {
+   "flag": 1118,
+   "item_address": {
+    "rev0": [
+     2708752
+    ]
+   }
+  },
+  "Route 115 - Item North Near Trainers": {
+   "flag": 1144,
+   "item_address": {
+    "rev0": [
+     2708765
+    ]
+   }
+  },
+  "Route 115 - Item Near Mud Slope": {
+   "flag": 1017,
+   "item_address": {
+    "rev0": [
+     2708726
+    ]
+   }
+  },
+  "Route 115 - Item Past Mud Slope": {
+   "flag": 1018,
+   "item_address": {
+    "rev0": [
+     2708739
+    ]
+   }
+  },
+  "Route 116 - Item in Grass": {
+   "flag": 1020,
+   "item_address": {
+    "rev0": [
+     2708817
+    ]
+   }
+  },
+  "Route 116 - Item Near Tunnel": {
+   "flag": 1001,
+   "item_address": {
+    "rev0": [
+     2708791
+    ]
+   }
+  },
+  "Route 116 - Item in Tree Maze 2": {
+   "flag": 1019,
+   "item_address": {
+    "rev0": [
+     2708804
+    ]
+   }
+  },
+  "Route 116 - Item in Tree Maze 1": {
+   "flag": 1146,
+   "item_address": {
+    "rev0": [
+     2708843
+    ]
+   }
+  },
+  "Route 116 - Item in East": {
+   "flag": 1021,
+   "item_address": {
+    "rev0": [
+     2708830
+    ]
+   }
+  },
+  "Route 117 - Item Behind Flower Patch": {
+   "flag": 1022,
+   "item_address": {
+    "rev0": [
+     2708856
+    ]
+   }
+  },
+  "Route 117 - Item Behind Tree": {
+   "flag": 1023,
+   "item_address": {
+    "rev0": [
+     2708869
+    ]
+   }
+  },
+  "Route 118 - Item": {
+   "flag": 1121,
+   "item_address": {
+    "rev0": [
+     2708882
+    ]
+   }
+  },
+  "Route 119 - Item in South Tall Grass 2": {
+   "flag": 1029,
+   "item_address": {
+    "rev0": [
+     2708960
+    ]
+   }
+  },
+  "Route 119 - Item in South Tall Grass 1": {
+   "flag": 1024,
+   "item_address": {
+    "rev0": [
+     2708895
+    ]
+   }
+  },
+  "Route 119 - Item Across River South": {
+   "flag": 1025,
+   "item_address": {
+    "rev0": [
+     2708908
+    ]
+   }
+  },
+  "Route 119 - Item East of Mud Slope": {
+   "flag": 1026,
+   "item_address": {
+    "rev0": [
+     2708921
+    ]
+   }
+  },
+  "Route 119 - Item Near Mud Slope": {
+   "flag": 1106,
+   "item_address": {
+    "rev0": [
+     2708973
+    ]
+   }
+  },
+  "Route 119 - Item on River Bank": {
+   "flag": 1147,
+   "item_address": {
+    "rev0": [
+     2708986
+    ]
+   }
+  },
+  "Route 119 - HM02 from Rival Battle": {
+   "flag": 110,
+   "item_address": {
+    "rev0": [
+     2060636
+    ]
+   }
+  },
+  "Route 119 - Item Near South Waterfall": {
+   "flag": 1027,
+   "item_address": {
+    "rev0": [
+     2708934
+    ]
+   }
+  },
+  "Route 119 - Item Above North Waterfall 1": {
+   "flag": 1134,
+   "item_address": {
+    "rev0": [
+     2710104
+    ]
+   }
+  },
+  "Route 119 - Item Above North Waterfall 2": {
+   "flag": 1028,
+   "item_address": {
+    "rev0": [
+     2708947
+    ]
+   }
+  },
+  "Route 120 - Devon Scope from Steven": {
+   "flag": 285,
+   "item_address": {
+    "rev0": [
+     2065146
+    ]
+   }
+  },
+  "Route 120 - Item Near North Pond": {
+   "flag": 1108,
+   "item_address": {
+    "rev0": [
+     2709038
+    ]
+   }
+  },
+  "Route 120 - Item in Tall Grass South": {
+   "flag": 1107,
+   "item_address": {
+    "rev0": [
+     2709025
+    ]
+   }
+  },
+  "Route 120 - Item in Tall Grass Maze": {
+   "flag": 1030,
+   "item_address": {
+    "rev0": [
+     2708999
+    ]
+   }
+  },
+  "Route 120 - Item in North Puddles": {
+   "flag": 1148,
+   "item_address": {
+    "rev0": [
+     2709051
+    ]
+   }
+  },
+  "Route 120 - Item Behind Southwest Pool": {
+   "flag": 1031,
+   "item_address": {
+    "rev0": [
+     2709012
+    ]
+   }
+  },
+  "Route 121 - Item in Maze 2": {
+   "flag": 1103,
+   "item_address": {
+    "rev0": [
+     2709064
+    ]
+   }
+  },
+  "Route 121 - Item in Maze 1": {
+   "flag": 1149,
+   "item_address": {
+    "rev0": [
+     2709077
+    ]
+   }
+  },
+  "Route 121 - Item Near Safari Zone": {
+   "flag": 1150,
+   "item_address": {
+    "rev0": [
+     2709090
+    ]
+   }
+  },
+  "Safari Zone N - Item in Grass": {
+   "flag": 1119,
+   "item_address": {
+    "rev0": [
+     2709896
+    ]
+   }
+  },
+  "Safari Zone NW - Item Behind Pond": {
+   "flag": 1094,
+   "item_address": {
+    "rev0": [
+     2709883
+    ]
+   }
+  },
+  "Safari Zone NE - Item on Ledge": {
+   "flag": 1169,
+   "item_address": {
+    "rev0": [
+     2709922
+    ]
+   }
+  },
+  "Safari Zone SW - Item Behind Pond": {
+   "flag": 1131,
+   "item_address": {
+    "rev0": [
+     2709909
+    ]
+   }
+  },
+  "Safari Zone SE - Item in Grass": {
+   "flag": 1170,
+   "item_address": {
+    "rev0": [
+     2709935
+    ]
+   }
+  },
+  "Route 123 - Item Below Ledges": {
+   "flag": 1104,
+   "item_address": {
+    "rev0": [
+     2709116
+    ]
+   }
+  },
+  "Route 123 - Item on Ledges 4": {
+   "flag": 1032,
+   "item_address": {
+    "rev0": [
+     2709103
+    ]
+   }
+  },
+  "Route 123 - Item on Ledges 1": {
+   "flag": 1109,
+   "item_address": {
+    "rev0": [
+     2709129
+    ]
+   }
+  },
+  "Route 123 - Item on Ledges 3": {
+   "flag": 1152,
+   "item_address": {
+    "rev0": [
+     2709142
+    ]
+   }
+  },
+  "Route 123 - Item on Ledges 2": {
+   "flag": 1153,
+   "item_address": {
+    "rev0": [
+     2709155
+    ]
+   }
+  },
+  "Route 124 - Item in Northwest Area": {
+   "flag": 1092,
+   "item_address": {
+    "rev0": [
+     2709168
+    ]
+   }
+  },
+  "Route 124 - Item in Northeast Area": {
+   "flag": 1066,
+   "item_address": {
+    "rev0": [
+     2709194
+    ]
+   }
+  },
+  "Route 124 - Item in Southwest Area": {
+   "flag": 1093,
+   "item_address": {
+    "rev0": [
+     2709181
+    ]
+   }
+  },
+  "Route 125 - Item Between Trainers": {
+   "flag": 1154,
+   "item_address": {
+    "rev0": [
+     2709207
+    ]
+   }
+  },
+  "Route 126 - Item in Separated Area": {
+   "flag": 1105,
+   "item_address": {
+    "rev0": [
+     2709220
+    ]
+   }
+  },
+  "Route 127 - Item Between Trainers": {
+   "flag": 1155,
+   "item_address": {
+    "rev0": [
+     2709259
+    ]
+   }
+  },
+  "Route 127 - Item North": {
+   "flag": 1034,
+   "item_address": {
+    "rev0": [
+     2709233
+    ]
+   }
+  },
+  "Route 127 - Item East": {
+   "flag": 1035,
+   "item_address": {
+    "rev0": [
+     2709246
+    ]
+   }
+  },
+  "Route 132 - Item 1": {
+   "flag": 1156,
+   "item_address": {
+    "rev0": [
+     2709285
+    ]
+   }
+  },
+  "Route 132 - Item 2": {
+   "flag": 1036,
+   "item_address": {
+    "rev0": [
+     2709272
+    ]
+   }
+  },
+  "Route 133 - Item 1": {
+   "flag": 1037,
+   "item_address": {
+    "rev0": [
+     2709298
+    ]
+   }
+  },
+  "Route 133 - Item 2": {
+   "flag": 1157,
+   "item_address": {
+    "rev0": [
+     2709324
+    ]
+   }
+  },
+  "Route 133 - Item 3": {
+   "flag": 1038,
+   "item_address": {
+    "rev0": [
+     2709311
+    ]
+   }
+  },
+  "Route 134 - Item 1": {
+   "flag": 1158,
+   "item_address": {
+    "rev0": [
+     2709337
+    ]
+   }
+  },
+  "Route 134 - Item 2": {
+   "flag": 1159,
+   "item_address": {
+    "rev0": [
+     2709350
+    ]
+   }
+  },
+  "Artisan Cave 1F - Item": {
+   "flag": 1163,
+   "item_address": {
+    "rev0": [
+     2710416
+    ]
+   }
+  },
+  "Artisan Cave B1F - Item": {
+   "flag": 1162,
+   "item_address": {
+    "rev0": [
+     2710403
+    ]
+   }
+  }
+ },
+ "item_codes": {
+  "Stone Badge": 226,
+  "Knuckle Badge": 227,
+  "Dynamo Badge": 228,
+  "Heat Badge": 229,
+  "Balance Badge": 230,
+  "Feather Badge": 231,
+  "Mind Badge": 232,
+  "Rain Badge": 233,
+  "HM01 Cut": 339,
+  "HM02 Fly": 340,
+  "HM03 Surf": 341,
+  "HM04 Strength": 342,
+  "HM05 Flash": 343,
+  "HM06 Rock Smash": 344,
+  "HM07 Waterfall": 345,
+  "HM08 Dive": 346,
+  "Mach Bike": 259,
+  "Acro Bike": 272,
+  "Devon Goods": 269,
+  "Letter": 274,
+  "Itemfinder": 261,
+  "Meteorite": 280,
+  "Go Goggles": 279,
+  "Room 1 Key": 281,
+  "Room 2 Key": 282,
+  "Room 4 Key": 283,
+  "Room 6 Key": 284,
+  "Storage Key": 285,
+  "Scanner": 278,
+  "Basement Key": 271,
+  "Devon Scope": 288,
+  "Magma Emblem": 375,
+  "Pokeblock Case": 273,
+  "S.S. Ticket": 265,
+  "Wailmer Pail": 268,
+  "Powder Jar": 372,
+  "Coin Case": 260,
+  "Contest Pass": 266,
+  "Soot Sack": 270,
+  "Root Fossil": 286,
+  "Claw Fossil": 287,
+  "Eon Ticket": 275,
+  "Old Sea Map": 376,
+  "Mystic Ticket": 370,
+  "Aurora Ticket": 371,
+  "Old Rod": 262,
+  "Good Rod": 263,
+  "Super Rod": 264,
+  "Master Ball": 1,
+  "Ultra Ball": 2,
+  "Great Ball": 3,
+  "Poke Ball": 4,
+  "Safari Ball": 5,
+  "Net Ball": 6,
+  "Dive Ball": 7,
+  "Nest Ball": 8,
+  "Repeat Ball": 9,
+  "Timer Ball": 10,
+  "Luxury Ball": 11,
+  "Premier Ball": 12,
+  "Potion": 13,
+  "Antidote": 14,
+  "Burn Heal": 15,
+  "Ice Heal": 16,
+  "Awakening": 17,
+  "Paralyze Heal": 18,
+  "Full Restore": 19,
+  "Max Potion": 20,
+  "Hyper Potion": 21,
+  "Super Potion": 22,
+  "Full Heal": 23,
+  "Revive": 24,
+  "Max Revive": 25,
+  "Fresh Water": 26,
+  "Soda Pop": 27,
+  "Lemonade": 28,
+  "Moomoo Milk": 29,
+  "Energy Powder": 30,
+  "Energy Root": 31,
+  "Heal Powder": 32,
+  "Revival Herb": 33,
+  "Ether": 34,
+  "Max Ether": 35,
+  "Elixir": 36,
+  "Max Elixir": 37,
+  "Lava Cookie": 38,
+  "Berry Juice": 44,
+  "Sacred Ash": 45,
+  "Shoal Salt": 46,
+  "Shoal Shell": 47,
+  "Red Shard": 48,
+  "Blue Shard": 49,
+  "Yellow Shard": 50,
+  "Green Shard": 51,
+  "HP Up": 63,
+  "Protein": 64,
+  "Iron": 65,
+  "Carbos": 66,
+  "Calcium": 67,
+  "Zinc": 70,
+  "PP Up": 69,
+  "PP Max": 71,
+  "Rare Candy": 68,
+  "Guard Spec": 73,
+  "Dire Hit": 74,
+  "X Attack": 75,
+  "X Defend": 76,
+  "X Speed": 77,
+  "X Accuracy": 78,
+  "X Special": 79,
+  "Repel": 86,
+  "Super Repel": 83,
+  "Max Repel": 84,
+  "Poke Doll": 80,
+  "Fluffy Tail": 81,
+  "Escape Rope": 85,
+  "Blue Flute": 39,
+  "Yellow Flute": 40,
+  "Red Flute": 41,
+  "Black Flute": 42,
+  "White Flute": 43,
+  "Heart Scale": 111,
+  "Sun Stone": 93,
+  "Moon Stone": 94,
+  "Fire Stone": 95,
+  "Thunder Stone": 96,
+  "Water Stone": 97,
+  "Leaf Stone": 98,
+  "Tiny Mushroom": 103,
+  "Big Mushroom": 104,
+  "Pearl": 106,
+  "Big Pearl": 107,
+  "Stardust": 108,
+  "Star Piece": 109,
+  "Nugget": 110,
+  "Orange Mail": 121,
+  "Harbor Mail": 122,
+  "Glitter Mail": 123,
+  "Mech Mail": 124,
+  "Wood Mail": 125,
+  "Wave Mail": 126,
+  "Bead Mail": 127,
+  "Shadow Mail": 128,
+  "Tropic Mail": 129,
+  "Dream Mail": 130,
+  "Fab Mail": 131,
+  "Retro Mail": 132,
+  "Cheri Berry": 133,
+  "Chesto Berry": 134,
+  "Pecha Berry": 135,
+  "Rawst Berry": 136,
+  "Aspear Berry": 137,
+  "Leppa Berry": 138,
+  "Oran Berry": 139,
+  "Persim Berry": 140,
+  "Lum Berry": 141,
+  "Sitrus Berry": 142,
+  "Figy Berry": 143,
+  "Wiki Berry": 144,
+  "Mago Berry": 145,
+  "Aguav Berry": 146,
+  "Iapapa Berry": 147,
+  "Razz Berry": 148,
+  "Bluk Berry": 149,
+  "Nanab Berry": 150,
+  "Wepear Berry": 151,
+  "Pinap Berry": 152,
+  "Pomeg Berry": 153,
+  "Kelpsy Berry": 154,
+  "Qualot Berry": 155,
+  "Hondew Berry": 156,
+  "Grepa Berry": 157,
+  "Tamato Berry": 158,
+  "Cornn Berry": 159,
+  "Magost Berry": 160,
+  "Rabuta Berry": 161,
+  "Nomel Berry": 162,
+  "Spelon Berry": 163,
+  "Pamtre Berry": 164,
+  "Watmel Berry": 165,
+  "Durin Berry": 166,
+  "Belue Berry": 167,
+  "Liechi Berry": 168,
+  "Ganlon Berry": 169,
+  "Salac Berry": 170,
+  "Petaya Berry": 171,
+  "Apicot Berry": 172,
+  "Lansat Berry": 173,
+  "Starf Berry": 174,
+  "Bright Powder": 179,
+  "White Herb": 180,
+  "Macho Brace": 181,
+  "Exp. Share": 182,
+  "Quick Claw": 183,
+  "Soothe Bell": 184,
+  "Mental Herb": 185,
+  "Choice Band": 186,
+  "King's Rock": 187,
+  "Silver Powder": 188,
+  "Amulet Coin": 189,
+  "Cleanse Tag": 190,
+  "Soul Dew": 191,
+  "Deep Sea Tooth": 192,
+  "Deep Sea Scale": 193,
+  "Smoke Ball": 194,
+  "Everstone": 195,
+  "Focus Band": 196,
+  "Lucky Egg": 197,
+  "Scope Lens": 198,
+  "Metal Coat": 199,
+  "Leftovers": 200,
+  "Dragon Scale": 201,
+  "Light Ball": 202,
+  "Soft Sand": 203,
+  "Hard Stone": 204,
+  "Miracle Seed": 205,
+  "Black Glasses": 206,
+  "Black Belt": 207,
+  "Magnet": 208,
+  "Mystic Water": 209,
+  "Sharp Beak": 210,
+  "Poison Barb": 211,
+  "Never-Melt Ice": 212,
+  "Spell Tag": 213,
+  "Twisted Spoon": 214,
+  "Charcoal": 215,
+  "Dragon Fang": 216,
+  "Silk Scarf": 217,
+  "Up-Grade": 218,
+  "Shell Bell": 219,
+  "Sea Incense": 220,
+  "Lax Incense": 221,
+  "Lucky Punch": 222,
+  "Metal Powder": 223,
+  "Thick Club": 224,
+  "Stick": 225,
+  "Red Scarf": 254,
+  "Blue Scarf": 255,
+  "Pink Scarf": 256,
+  "Green Scarf": 257,
+  "Yellow Scarf": 258,
+  "TM01": 289,
+  "TM02": 290,
+  "TM03": 291,
+  "TM04": 292,
+  "TM05": 293,
+  "TM06": 294,
+  "TM07": 295,
+  "TM08": 296,
+  "TM09": 297,
+  "TM10": 298,
+  "TM11": 299,
+  "TM12": 300,
+  "TM13": 301,
+  "TM14": 302,
+  "TM15": 303,
+  "TM16": 304,
+  "TM17": 305,
+  "TM18": 306,
+  "TM19": 307,
+  "TM20": 308,
+  "TM21": 309,
+  "TM22": 310,
+  "TM23": 311,
+  "TM24": 312,
+  "TM25": 313,
+  "TM26": 314,
+  "TM27": 315,
+  "TM28": 316,
+  "TM29": 317,
+  "TM30": 318,
+  "TM31": 319,
+  "TM32": 320,
+  "TM33": 321,
+  "TM34": 322,
+  "TM35": 323,
+  "TM36": 324,
+  "TM37": 325,
+  "TM38": 326,
+  "TM39": 327,
+  "TM40": 328,
+  "TM41": 329,
+  "TM42": 330,
+  "TM43": 331,
+  "TM44": 332,
+  "TM45": 333,
+  "TM46": 334,
+  "TM47": 335,
+  "TM48": 336,
+  "TM49": 337,
+  "TM50": 338
+ },
+ "foreign_item_code": 112,
+ "client": {
+  "ram": {
+   "rev0": {
+    "gMain": 50340544,
+    "gSaveBlock1Ptr": 50355596,
+    "gSaveBlock2Ptr": 50355600,
+    "gArchipelagoReceivedItem": 33804776,
+    "gPlayerParty": 33703196,
+    "sGlobalScriptContext": 50335296
+   }
+  },
+  "in_overworld_offset": 4,
+  "in_overworld_value": 134768625,
+  "flags_offset": 5200,
+  "flags_len": 300,
+  "received_count_offset": 14200,
+  "item_id_offset": 3860000,
+  "goal_flag": 1615,
+  "warp_destination": 33760616
+ }
+}

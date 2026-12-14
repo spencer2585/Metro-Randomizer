@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "soh",
+  "name": "Ocarina of Time (Ship of Harkinian)",
+  "data_version": 1,
+  "colors": ["#3b7fc4", "#13304d"],
+  "runs": {
+    "kind": "external", "platform": "PC", "runner": "soh",
+    "requires": "Ship of Harkinian 9.3.2 (Dewey Charlie), the app's Metro build",
+    "min_version": 2,
+    "release": { "repo": "spencer2585/Shipwright-Metro", "tag": "alpha-0.1.0", "asset": "soh-metro-windows.zip" }
+  },
+  "rom": { "exts": ["exe"] },
+  "art": {
+    "system": "Nintendo - Nintendo 64",
+    "titles": [["", "Legend of Zelda, The - Ocarina of Time (USA)"]]
+  },
+  "code": { "adapter": "soh", "builder": "soh" },
+  "presets": [
+    { "id": "default", "name": "Ship apworld defaults · SoH 9.3.2", "slot_name": "OoT" }
+  ],
+  "spawns": [
+    {"id": "links_house", "name": "Link's House", "place": "KF Link's House", "target": {"entrance": 626}},
+    {"id": "temple_of_time", "name": "Temple of Time", "place": "Temple of Time", "target": {"entrance": 83}}
+  ]
+}

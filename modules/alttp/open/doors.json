@@ -1,0 +1,1716 @@
+{
+ "format": 1,
+ "game": "A Link to the Past",
+ "doors": [
+  {
+   "name": "Desert Palace Entrance (South)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Desert Palace Entrance (South)",
+    "region": "Desert Palace Stairs",
+    "to": "Desert Palace Main (Inner)"
+   },
+   "inside": {
+    "exit": "Desert Palace Exit (South)",
+    "region": "Desert Palace Main (Inner)",
+    "to": "Desert Palace Stairs"
+   },
+   "entrance_id": 9,
+   "exit_room": 132,
+   "outside_spot": [
+    48,
+    3240,
+    296
+   ],
+   "world": "light",
+   "outside_place": "Desert of Mystery",
+   "outside_area": 48,
+   "inside_place": "Desert Palace"
+  },
+  {
+   "name": "Desert Palace Entrance (West)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Desert Palace Entrance (West)",
+    "region": "Desert Ledge",
+    "to": "Desert Palace Main (Outer)"
+   },
+   "inside": {
+    "exit": "Desert Palace Exit (West)",
+    "region": "Desert Palace Main (Outer)",
+    "to": "Desert Ledge"
+   },
+   "entrance_id": 11,
+   "exit_room": 131,
+   "outside_spot": [
+    48,
+    3224,
+    136
+   ],
+   "world": "light",
+   "outside_place": "Desert of Mystery",
+   "outside_area": 48,
+   "inside_place": "Desert Palace"
+  },
+  {
+   "name": "Desert Palace Entrance (North)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Desert Palace Entrance (North)",
+    "region": "Desert Palace Entrance (North) Spot",
+    "to": "Desert Palace North"
+   },
+   "inside": {
+    "exit": "Desert Palace Exit (North)",
+    "region": "Desert Palace North",
+    "to": "Desert Palace Entrance (North) Spot"
+   },
+   "entrance_id": 12,
+   "exit_room": 99,
+   "outside_spot": [
+    48,
+    3112,
+    296
+   ],
+   "world": "light",
+   "outside_place": "Desert of Mystery",
+   "outside_area": 48,
+   "inside_place": "Desert Palace"
+  },
+  {
+   "name": "Desert Palace Entrance (East)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Desert Palace Entrance (East)",
+    "region": "Desert Palace Lone Stairs",
+    "to": "Desert Palace Main (Outer)"
+   },
+   "inside": {
+    "exit": "Desert Palace Exit (East)",
+    "region": "Desert Palace Main (Outer)",
+    "to": "Desert Palace Lone Stairs"
+   },
+   "entrance_id": 10,
+   "exit_room": 133,
+   "outside_spot": [
+    48,
+    3224,
+    456
+   ],
+   "world": "light",
+   "outside_place": "Desert of Mystery",
+   "outside_area": 48,
+   "inside_place": "Desert Palace"
+  },
+  {
+   "name": "Eastern Palace",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Eastern Palace",
+    "region": "Light World",
+    "to": "Eastern Palace"
+   },
+   "inside": {
+    "exit": "Eastern Palace Exit",
+    "region": "Eastern Palace",
+    "to": "Light World"
+   },
+   "entrance_id": 8,
+   "exit_room": 201,
+   "outside_spot": [
+    30,
+    1560,
+    3920
+   ],
+   "world": "light",
+   "outside_place": "Eastern Palace grounds",
+   "outside_area": 30,
+   "inside_place": "Eastern Palace"
+  },
+  {
+   "name": "Tower of Hera",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Tower of Hera",
+    "region": "Death Mountain (Top)",
+    "to": "Tower of Hera (Bottom)"
+   },
+   "inside": {
+    "exit": "Tower of Hera Exit",
+    "region": "Tower of Hera (Bottom)",
+    "to": "Death Mountain (Top)"
+   },
+   "entrance_id": 51,
+   "exit_room": 119,
+   "outside_spot": [
+    3,
+    104,
+    2288
+   ],
+   "world": "light",
+   "outside_place": "West Death Mountain",
+   "outside_area": 3,
+   "inside_place": "Tower of Hera"
+  },
+  {
+   "name": "Hyrule Castle Entrance (West)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Hyrule Castle Entrance (West)",
+    "region": "Hyrule Castle Ledge",
+    "to": "Hyrule Castle"
+   },
+   "inside": {
+    "exit": "Hyrule Castle Exit (West)",
+    "region": "Hyrule Castle",
+    "to": "Hyrule Castle Ledge"
+   },
+   "entrance_id": 3,
+   "exit_room": 96,
+   "outside_spot": [
+    27,
+    1540,
+    1832
+   ],
+   "world": "light",
+   "outside_place": "Hyrule Castle grounds",
+   "outside_area": 27,
+   "inside_place": "Hyrule Castle"
+  },
+  {
+   "name": "Hyrule Castle Entrance (East)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Hyrule Castle Entrance (East)",
+    "region": "Hyrule Castle Ledge",
+    "to": "Hyrule Castle"
+   },
+   "inside": {
+    "exit": "Hyrule Castle Exit (East)",
+    "region": "Hyrule Castle",
+    "to": "Hyrule Castle Ledge"
+   },
+   "entrance_id": 5,
+   "exit_room": 98,
+   "outside_spot": [
+    27,
+    1540,
+    2248
+   ],
+   "world": "light",
+   "outside_place": "Hyrule Castle grounds",
+   "outside_area": 27,
+   "inside_place": "Hyrule Castle"
+  },
+  {
+   "name": "Thieves Town",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Thieves Town",
+    "region": "West Dark World",
+    "to": "Thieves Town (Entrance)"
+   },
+   "inside": {
+    "exit": "Thieves Town Exit",
+    "region": "Thieves Town (Entrance)",
+    "to": "West Dark World"
+   },
+   "entrance_id": 52,
+   "exit_room": 219,
+   "outside_spot": [
+    88,
+    1960,
+    504
+   ],
+   "world": "dark",
+   "outside_place": "Village of Outcasts",
+   "outside_area": 88,
+   "inside_place": "Thieves Town"
+  },
+  {
+   "name": "Skull Woods First Section Door",
+   "type": "building",
+   "outside": {
+    "exit": "Skull Woods First Section Door",
+    "region": "Skull Woods Forest",
+    "to": "Skull Woods First Section"
+   },
+   "inside": {
+    "exit": "Skull Woods First Section Exit",
+    "region": "Skull Woods First Section",
+    "to": "Skull Woods Forest"
+   },
+   "entrance_id": 42,
+   "exit_room": 88,
+   "outside_spot": [
+    64,
+    584,
+    744
+   ],
+   "world": "dark",
+   "outside_place": "Skull Woods forest",
+   "outside_area": 64,
+   "inside_place": "Skull Woods"
+  },
+  {
+   "name": "Skull Woods Second Section Door (East)",
+   "type": "building",
+   "outside": {
+    "exit": "Skull Woods Second Section Door (East)",
+    "region": "Skull Woods Forest",
+    "to": "Skull Woods Second Section"
+   },
+   "inside": {
+    "exit": "Skull Woods Second Section Exit (East)",
+    "region": "Skull Woods Second Section",
+    "to": "Skull Woods Forest"
+   },
+   "entrance_id": 41,
+   "exit_room": 87,
+   "outside_spot": [
+    64,
+    568,
+    584
+   ],
+   "world": "dark",
+   "outside_place": "Skull Woods forest",
+   "outside_area": 64,
+   "inside_place": "Skull Woods"
+  },
+  {
+   "name": "Skull Woods Second Section Door (West)",
+   "type": "building",
+   "outside": {
+    "exit": "Skull Woods Second Section Door (West)",
+    "region": "Skull Woods Forest (West)",
+    "to": "Skull Woods Second Section"
+   },
+   "inside": {
+    "exit": "Skull Woods Second Section Exit (West)",
+    "region": "Skull Woods Second Section",
+    "to": "Skull Woods Forest (West)"
+   },
+   "entrance_id": 40,
+   "exit_room": 86,
+   "outside_spot": [
+    64,
+    504,
+    232
+   ],
+   "world": "dark",
+   "outside_place": "Skull Woods forest",
+   "outside_area": 64,
+   "inside_place": "Skull Woods"
+  },
+  {
+   "name": "Skull Woods Final Section",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Skull Woods Final Section",
+    "region": "Skull Woods Forest (West)",
+    "to": "Skull Woods Final Section (Entrance)"
+   },
+   "inside": {
+    "exit": "Skull Woods Final Section Exit",
+    "region": "Skull Woods Final Section (Entrance)",
+    "to": "Skull Woods Forest (West)"
+   },
+   "entrance_id": 43,
+   "exit_room": 89,
+   "outside_spot": [
+    64,
+    184,
+    152
+   ],
+   "world": "dark",
+   "outside_place": "Skull Woods forest",
+   "outside_area": 64,
+   "inside_place": "Skull Woods"
+  },
+  {
+   "name": "Ice Palace",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Ice Palace",
+    "region": "Dark Lake Hylia Central Island",
+    "to": "Ice Palace (Entrance)"
+   },
+   "inside": {
+    "exit": "Ice Palace Exit",
+    "region": "Ice Palace (Entrance)",
+    "to": "Dark Lake Hylia Central Island"
+   },
+   "entrance_id": 45,
+   "exit_room": 14,
+   "outside_spot": [
+    117,
+    3512,
+    3256
+   ],
+   "world": "dark",
+   "outside_place": "Dark Lake Hylia",
+   "outside_area": 117,
+   "inside_place": "Ice Palace"
+  },
+  {
+   "name": "Misery Mire",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Misery Mire",
+    "region": "Dark Desert",
+    "to": "Misery Mire (Entrance)"
+   },
+   "inside": {
+    "exit": "Misery Mire Exit",
+    "region": "Misery Mire (Entrance)",
+    "to": "Dark Desert"
+   },
+   "entrance_id": 39,
+   "exit_room": 152,
+   "outside_spot": [
+    112,
+    3271,
+    296
+   ],
+   "world": "dark",
+   "outside_place": "Mire swamp",
+   "outside_area": 112,
+   "inside_place": "Misery Mire"
+  },
+  {
+   "name": "Palace of Darkness",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Palace of Darkness",
+    "region": "East Dark World",
+    "to": "Palace of Darkness (Entrance)"
+   },
+   "inside": {
+    "exit": "Palace of Darkness Exit",
+    "region": "Palace of Darkness (Entrance)",
+    "to": "East Dark World"
+   },
+   "entrance_id": 38,
+   "exit_room": 74,
+   "outside_spot": [
+    94,
+    1576,
+    3920
+   ],
+   "world": "dark",
+   "outside_place": "Palace of Darkness grounds",
+   "outside_area": 94,
+   "inside_place": "Palace of Darkness"
+  },
+  {
+   "name": "Swamp Palace",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Swamp Palace",
+    "region": "South Dark World",
+    "to": "Swamp Palace (Entrance)"
+   },
+   "inside": {
+    "exit": "Swamp Palace Exit",
+    "region": "Swamp Palace (Entrance)",
+    "to": "South Dark World"
+   },
+   "entrance_id": 37,
+   "exit_room": 40,
+   "outside_spot": [
+    123,
+    3800,
+    1912
+   ],
+   "world": "dark",
+   "outside_place": "Swamp",
+   "outside_area": 123,
+   "inside_place": "Swamp Palace"
+  },
+  {
+   "name": "Turtle Rock",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Turtle Rock",
+    "region": "Dark Death Mountain (Top)",
+    "to": "Turtle Rock (Entrance)"
+   },
+   "inside": {
+    "exit": "Turtle Rock Exit (Front)",
+    "region": "Turtle Rock (Entrance)",
+    "to": "Dark Death Mountain (Top)"
+   },
+   "entrance_id": 53,
+   "exit_room": 214,
+   "outside_spot": [
+    71,
+    296,
+    3848
+   ],
+   "world": "dark",
+   "outside_place": "Turtle Rock peak",
+   "outside_area": 71,
+   "inside_place": "Turtle Rock"
+  },
+  {
+   "name": "Dark Death Mountain Ledge (West)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Dark Death Mountain Ledge (West)",
+    "region": "Dark Death Mountain Ledge",
+    "to": "Turtle Rock (Second Section)"
+   },
+   "inside": {
+    "exit": "Turtle Rock Ledge Exit (West)",
+    "region": "Turtle Rock (Second Section Bomb Wall)",
+    "to": "Dark Death Mountain Ledge"
+   },
+   "entrance_id": 21,
+   "exit_room": 35,
+   "outside_spot": [
+    69,
+    343,
+    3256
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Turtle Rock"
+  },
+  {
+   "name": "Dark Death Mountain Ledge (East)",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Dark Death Mountain Ledge (East)",
+    "region": "Dark Death Mountain Ledge",
+    "to": "Turtle Rock (Big Chest)"
+   },
+   "inside": {
+    "exit": "Turtle Rock Ledge Exit (East)",
+    "region": "Turtle Rock (Big Chest)",
+    "to": "Dark Death Mountain Ledge"
+   },
+   "entrance_id": 25,
+   "exit_room": 36,
+   "outside_spot": [
+    69,
+    343,
+    3448
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Turtle Rock"
+  },
+  {
+   "name": "Turtle Rock Isolated Ledge Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Turtle Rock Isolated Ledge Entrance",
+    "region": "Dark Death Mountain Isolated Ledge",
+    "to": "Turtle Rock (Eye Bridge)"
+   },
+   "inside": {
+    "exit": "Turtle Rock Isolated Ledge Exit",
+    "region": "Turtle Rock (Eye Bridge Bomb Wall)",
+    "to": "Dark Death Mountain Isolated Ledge"
+   },
+   "entrance_id": 24,
+   "exit_room": 213,
+   "outside_spot": [
+    69,
+    440,
+    3352
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Turtle Rock"
+  },
+  {
+   "name": "Hyrule Castle Secret Entrance Stairs",
+   "type": "building",
+   "outside": {
+    "exit": "Hyrule Castle Secret Entrance Stairs",
+    "region": "Hyrule Castle Courtyard",
+    "to": "Hyrule Castle Secret Entrance"
+   },
+   "inside": {
+    "exit": "Hyrule Castle Secret Entrance Exit",
+    "region": "Hyrule Castle Secret Entrance",
+    "to": "Hyrule Castle Courtyard"
+   },
+   "entrance_id": 50,
+   "exit_room": 85,
+   "outside_spot": [
+    27,
+    1736,
+    2248
+   ],
+   "world": "light",
+   "outside_place": "Hyrule Castle grounds",
+   "outside_area": 27,
+   "inside_place": "Secret Passage"
+  },
+  {
+   "name": "Kakariko Well Cave",
+   "type": "building",
+   "outside": {
+    "exit": "Kakariko Well Cave",
+    "region": "Light World",
+    "to": "Kakariko Well (bottom)"
+   },
+   "inside": {
+    "exit": "Kakariko Well Exit",
+    "region": "Kakariko Well (bottom)",
+    "to": "Light World"
+   },
+   "entrance_id": 57,
+   "exit_room": 47,
+   "outside_spot": [
+    24,
+    1719,
+    184
+   ],
+   "world": "light",
+   "outside_place": "Kakariko Village",
+   "outside_area": 24,
+   "inside_place": "Kakariko Well"
+  },
+  {
+   "name": "Bat Cave Cave",
+   "type": "building",
+   "outside": {
+    "exit": "Bat Cave Cave",
+    "region": "Light World",
+    "to": "Bat Cave (left)"
+   },
+   "inside": {
+    "exit": "Bat Cave Exit",
+    "region": "Bat Cave (left)",
+    "to": "Light World"
+   },
+   "entrance_id": 17,
+   "exit_room": 227,
+   "outside_spot": [
+    34,
+    2248,
+    1288
+   ],
+   "world": "light",
+   "outside_place": "Blacksmith's yard",
+   "outside_area": 34,
+   "inside_place": "Bat Cave"
+  },
+  {
+   "name": "Elder House (East)",
+   "type": "building",
+   "outside": {
+    "exit": "Elder House (East)",
+    "region": "Light World",
+    "to": "Elder House"
+   },
+   "inside": {
+    "exit": "Elder House Exit (East)",
+    "region": "Elder House",
+    "to": "Light World"
+   },
+   "entrance_id": 14,
+   "exit_room": 243,
+   "outside_spot": [
+    24,
+    1688,
+    680
+   ],
+   "world": "light",
+   "outside_place": "Kakariko Village",
+   "outside_area": 24,
+   "inside_place": "Elder House"
+  },
+  {
+   "name": "Elder House (West)",
+   "type": "building",
+   "outside": {
+    "exit": "Elder House (West)",
+    "region": "Light World",
+    "to": "Elder House"
+   },
+   "inside": {
+    "exit": "Elder House Exit (West)",
+    "region": "Elder House",
+    "to": "Light World"
+   },
+   "entrance_id": 13,
+   "exit_room": 242,
+   "outside_spot": [
+    24,
+    1688,
+    616
+   ],
+   "world": "light",
+   "outside_place": "Kakariko Village",
+   "outside_area": 24,
+   "inside_place": "Elder House"
+  },
+  {
+   "name": "North Fairy Cave",
+   "type": "building",
+   "outside": {
+    "exit": "North Fairy Cave",
+    "region": "Light World",
+    "to": "North Fairy Cave"
+   },
+   "inside": {
+    "exit": "North Fairy Cave Exit",
+    "region": "North Fairy Cave",
+    "to": "Light World"
+   },
+   "entrance_id": 56,
+   "exit_room": 8,
+   "outside_spot": [
+    21,
+    1096,
+    2728
+   ],
+   "world": "light",
+   "outside_place": "North river",
+   "outside_area": 21,
+   "inside_place": "North Fairy Cave"
+  },
+  {
+   "name": "Lost Woods Hideout Stump",
+   "type": "building",
+   "outside": {
+    "exit": "Lost Woods Hideout Stump",
+    "region": "Light World",
+    "to": "Lost Woods Hideout (bottom)"
+   },
+   "inside": {
+    "exit": "Lost Woods Hideout Exit",
+    "region": "Lost Woods Hideout (bottom)",
+    "to": "Light World"
+   },
+   "entrance_id": 44,
+   "exit_room": 225,
+   "outside_spot": [
+    0,
+    584,
+    744
+   ],
+   "world": "light",
+   "outside_place": "Lost Woods",
+   "outside_area": 0,
+   "inside_place": "Lost Woods Hideout"
+  },
+  {
+   "name": "Lumberjack Tree Cave",
+   "type": "building",
+   "outside": {
+    "exit": "Lumberjack Tree Cave",
+    "region": "Light World",
+    "to": "Lumberjack Tree (bottom)"
+   },
+   "inside": {
+    "exit": "Lumberjack Tree Exit",
+    "region": "Lumberjack Tree (bottom)",
+    "to": "Light World"
+   },
+   "entrance_id": 18,
+   "exit_room": 226,
+   "outside_spot": [
+    2,
+    103,
+    1352
+   ],
+   "world": "light",
+   "outside_place": "Lumberjacks",
+   "outside_area": 2,
+   "inside_place": "Lumberjack Tree"
+  },
+  {
+   "name": "Two Brothers House (East)",
+   "type": "building",
+   "outside": {
+    "exit": "Two Brothers House (East)",
+    "region": "Light World",
+    "to": "Two Brothers House"
+   },
+   "inside": {
+    "exit": "Two Brothers House Exit (East)",
+    "region": "Two Brothers House",
+    "to": "Light World"
+   },
+   "entrance_id": 16,
+   "exit_room": 245,
+   "outside_spot": [
+    41,
+    2904,
+    568
+   ],
+   "world": "light",
+   "outside_place": "Library street",
+   "outside_area": 41,
+   "inside_place": "Two Brothers House"
+  },
+  {
+   "name": "Two Brothers House (West)",
+   "type": "building",
+   "outside": {
+    "exit": "Two Brothers House (West)",
+    "region": "Maze Race Ledge",
+    "to": "Two Brothers House"
+   },
+   "inside": {
+    "exit": "Two Brothers House Exit (West)",
+    "region": "Two Brothers House",
+    "to": "Maze Race Ledge"
+   },
+   "entrance_id": 15,
+   "exit_room": 244,
+   "outside_spot": [
+    40,
+    2904,
+    440
+   ],
+   "world": "light",
+   "outside_place": "Maze Race",
+   "outside_area": 40,
+   "inside_place": "Two Brothers House"
+  },
+  {
+   "name": "Spectacle Rock Cave Peak",
+   "type": "building",
+   "outside": {
+    "exit": "Spectacle Rock Cave Peak",
+    "region": "Death Mountain",
+    "to": "Spectacle Rock Cave (Peak)"
+   },
+   "inside": {
+    "exit": "Spectacle Rock Cave Exit (Peak)",
+    "region": "Spectacle Rock Cave (Peak)",
+    "to": "Death Mountain"
+   },
+   "entrance_id": 35,
+   "exit_room": 234,
+   "outside_spot": [
+    3,
+    391,
+    1992
+   ],
+   "world": "light",
+   "outside_place": "West Death Mountain",
+   "outside_area": 3,
+   "inside_place": "Spectacle Rock Cave"
+  },
+  {
+   "name": "Spectacle Rock Cave",
+   "type": "building",
+   "outside": {
+    "exit": "Spectacle Rock Cave",
+    "region": "Death Mountain",
+    "to": "Spectacle Rock Cave (Top)"
+   },
+   "inside": {
+    "exit": "Spectacle Rock Cave Exit (Top)",
+    "region": "Spectacle Rock Cave (Top)",
+    "to": "Death Mountain"
+   },
+   "entrance_id": 34,
+   "exit_room": 250,
+   "outside_spot": [
+    3,
+    567,
+    1992
+   ],
+   "world": "light",
+   "outside_place": "West Death Mountain",
+   "outside_area": 3,
+   "inside_place": "Spectacle Rock Cave"
+  },
+  {
+   "name": "Spectacle Rock Cave (Bottom)",
+   "type": "building",
+   "outside": {
+    "exit": "Spectacle Rock Cave (Bottom)",
+    "region": "Death Mountain",
+    "to": "Spectacle Rock Cave (Bottom)"
+   },
+   "inside": {
+    "exit": "Spectacle Rock Cave Exit",
+    "region": "Spectacle Rock Cave (Bottom)",
+    "to": "Death Mountain"
+   },
+   "entrance_id": 33,
+   "exit_room": 249,
+   "outside_spot": [
+    3,
+    535,
+    1864
+   ],
+   "world": "light",
+   "outside_place": "West Death Mountain",
+   "outside_area": 3,
+   "inside_place": "Spectacle Rock Cave"
+  },
+  {
+   "name": "Paradox Cave (Bottom)",
+   "type": "building",
+   "outside": {
+    "exit": "Paradox Cave (Bottom)",
+    "region": "East Death Mountain (Bottom)",
+    "to": "Paradox Cave Front"
+   },
+   "inside": {
+    "exit": "Paradox Cave Exit (Bottom)",
+    "region": "Paradox Cave Front",
+    "to": "East Death Mountain (Bottom)"
+   },
+   "entrance_id": 30,
+   "exit_room": 255,
+   "outside_spot": [
+    5,
+    567,
+    3496
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Paradox Cave"
+  },
+  {
+   "name": "Paradox Cave (Middle)",
+   "type": "building",
+   "outside": {
+    "exit": "Paradox Cave (Middle)",
+    "region": "East Death Mountain (Bottom)",
+    "to": "Paradox Cave"
+   },
+   "inside": {
+    "exit": "Paradox Cave Exit (Middle)",
+    "region": "Paradox Cave",
+    "to": "East Death Mountain (Bottom)"
+   },
+   "entrance_id": 31,
+   "exit_room": 239,
+   "outside_spot": [
+    5,
+    856,
+    3528
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Paradox Cave"
+  },
+  {
+   "name": "Paradox Cave (Top)",
+   "type": "building",
+   "outside": {
+    "exit": "Paradox Cave (Top)",
+    "region": "East Death Mountain (Top)",
+    "to": "Paradox Cave"
+   },
+   "inside": {
+    "exit": "Paradox Cave Exit (Top)",
+    "region": "Paradox Cave",
+    "to": "East Death Mountain (Top)"
+   },
+   "entrance_id": 32,
+   "exit_room": 223,
+   "outside_spot": [
+    5,
+    231,
+    3512
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Paradox Cave"
+  },
+  {
+   "name": "Fairy Ascension Cave (Bottom)",
+   "type": "building",
+   "outside": {
+    "exit": "Fairy Ascension Cave (Bottom)",
+    "region": "Fairy Ascension Plateau",
+    "to": "Fairy Ascension Cave (Bottom)"
+   },
+   "inside": {
+    "exit": "Fairy Ascension Cave Exit (Bottom)",
+    "region": "Fairy Ascension Cave (Bottom)",
+    "to": "Fairy Ascension Plateau"
+   },
+   "entrance_id": 26,
+   "exit_room": 253,
+   "outside_spot": [
+    5,
+    536,
+    3352
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Fairy Ascension Cave"
+  },
+  {
+   "name": "Fairy Ascension Cave (Top)",
+   "type": "building",
+   "outside": {
+    "exit": "Fairy Ascension Cave (Top)",
+    "region": "Fairy Ascension Ledge",
+    "to": "Fairy Ascension Cave (Top)"
+   },
+   "inside": {
+    "exit": "Fairy Ascension Cave Exit (Top)",
+    "region": "Fairy Ascension Cave (Top)",
+    "to": "Fairy Ascension Ledge"
+   },
+   "entrance_id": 27,
+   "exit_room": 237,
+   "outside_spot": [
+    5,
+    439,
+    3352
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Fairy Ascension Cave"
+  },
+  {
+   "name": "Spiral Cave",
+   "type": "building",
+   "outside": {
+    "exit": "Spiral Cave",
+    "region": "Spiral Cave Ledge",
+    "to": "Spiral Cave (Top)"
+   },
+   "inside": {
+    "exit": "Spiral Cave Exit (Top)",
+    "region": "Spiral Cave (Top)",
+    "to": "Spiral Cave Ledge"
+   },
+   "entrance_id": 29,
+   "exit_room": 238,
+   "outside_spot": [
+    5,
+    344,
+    3256
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Spiral Cave"
+  },
+  {
+   "name": "Spiral Cave (Bottom)",
+   "type": "building",
+   "outside": {
+    "exit": "Spiral Cave (Bottom)",
+    "region": "East Death Mountain (Bottom)",
+    "to": "Spiral Cave (Bottom)"
+   },
+   "inside": {
+    "exit": "Spiral Cave Exit",
+    "region": "Spiral Cave (Bottom)",
+    "to": "East Death Mountain (Bottom)"
+   },
+   "entrance_id": 28,
+   "exit_room": 254,
+   "outside_spot": [
+    5,
+    503,
+    3272
+   ],
+   "world": "light",
+   "outside_place": "East Death Mountain",
+   "outside_area": 5,
+   "inside_place": "Spiral Cave"
+  },
+  {
+   "name": "Bumper Cave (Bottom)",
+   "type": "building",
+   "outside": {
+    "exit": "Bumper Cave (Bottom)",
+    "region": "Bumper Cave Entrance",
+    "to": "Bumper Cave"
+   },
+   "inside": {
+    "exit": "Bumper Cave Exit (Bottom)",
+    "region": "Bumper Cave",
+    "to": "West Dark World"
+   },
+   "entrance_id": 22,
+   "exit_room": 251,
+   "outside_spot": [
+    74,
+    695,
+    1448
+   ],
+   "world": "dark",
+   "outside_place": "Bumper Cave ridge",
+   "outside_area": 74,
+   "inside_place": "Bumper Cave"
+  },
+  {
+   "name": "Bumper Cave (Top)",
+   "type": "building",
+   "outside": {
+    "exit": "Bumper Cave (Top)",
+    "region": "Bumper Cave Ledge",
+    "to": "Bumper Cave"
+   },
+   "inside": {
+    "exit": "Bumper Cave Exit (Top)",
+    "region": "Bumper Cave",
+    "to": "Bumper Cave Ledge"
+   },
+   "entrance_id": 23,
+   "exit_room": 235,
+   "outside_spot": [
+    74,
+    600,
+    1464
+   ],
+   "world": "dark",
+   "outside_place": "Bumper Cave ridge",
+   "outside_area": 74,
+   "inside_place": "Bumper Cave"
+  },
+  {
+   "name": "Superbunny Cave (Top)",
+   "type": "building",
+   "outside": {
+    "exit": "Superbunny Cave (Top)",
+    "region": "Dark Death Mountain (Top)",
+    "to": "Superbunny Cave (Top)"
+   },
+   "inside": {
+    "exit": "Superbunny Cave Exit (Top)",
+    "region": "Superbunny Cave (Top)",
+    "to": "Dark Death Mountain (Top)"
+   },
+   "entrance_id": 20,
+   "exit_room": 232,
+   "outside_spot": [
+    69,
+    231,
+    3512
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Superbunny Cave"
+  },
+  {
+   "name": "Superbunny Cave (Bottom)",
+   "type": "building",
+   "outside": {
+    "exit": "Superbunny Cave (Bottom)",
+    "region": "Dark Death Mountain (East Bottom)",
+    "to": "Superbunny Cave (Bottom)"
+   },
+   "inside": {
+    "exit": "Superbunny Cave Exit (Bottom)",
+    "region": "Superbunny Cave (Bottom)",
+    "to": "Dark Death Mountain (East Bottom)"
+   },
+   "entrance_id": 19,
+   "exit_room": 248,
+   "outside_spot": [
+    69,
+    568,
+    3448
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Superbunny Cave"
+  },
+  {
+   "name": "Hookshot Cave",
+   "type": "building",
+   "outside": {
+    "exit": "Hookshot Cave",
+    "region": "Dark Death Mountain (Top)",
+    "to": "Hookshot Cave"
+   },
+   "inside": {
+    "exit": "Hookshot Cave Exit (South)",
+    "region": "Hookshot Cave",
+    "to": "Dark Death Mountain (Top)"
+   },
+   "entrance_id": 58,
+   "exit_room": 60,
+   "outside_spot": [
+    69,
+    263,
+    3400
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Hookshot Cave"
+  },
+  {
+   "name": "Hookshot Cave Back Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Hookshot Cave Back Entrance",
+    "region": "Death Mountain Floating Island (Dark World)",
+    "to": "Hookshot Cave (Upper)"
+   },
+   "inside": {
+    "exit": "Hookshot Cave Exit (North)",
+    "region": "Hookshot Cave (Upper)",
+    "to": "Death Mountain Floating Island (Dark World)"
+   },
+   "entrance_id": 59,
+   "exit_room": 44,
+   "outside_spot": [
+    69,
+    56,
+    3272
+   ],
+   "world": "dark",
+   "outside_place": "East Dark Death Mountain",
+   "outside_area": 69,
+   "inside_place": "Hookshot Cave"
+  }
+ ],
+ "places": {
+  "areas": {
+   "0": "Lost Woods",
+   "2": "Lumberjacks",
+   "3": "West Death Mountain",
+   "5": "East Death Mountain",
+   "10": "Death Mountain foothills",
+   "15": "Zora's Waterfall",
+   "17": "Fortune Teller grove",
+   "19": "Sanctuary grounds",
+   "20": "Graveyard",
+   "21": "North river",
+   "22": "Witch's Hut riverside",
+   "24": "Kakariko Village",
+   "27": "Hyrule Castle grounds",
+   "30": "Eastern Palace grounds",
+   "34": "Blacksmith's yard",
+   "40": "Maze Race",
+   "41": "Library street",
+   "43": "Central fields",
+   "44": "Link's House grounds",
+   "46": "Tree line",
+   "47": "Eastern shore",
+   "48": "Desert of Mystery",
+   "50": "Flute Boy's Meadow",
+   "52": "Hylia south fields",
+   "53": "Lake Hylia",
+   "55": "Ice Rod Cave shore",
+   "58": "Desert pass",
+   "59": "Dam riverbank",
+   "64": "Skull Woods forest",
+   "66": "Dark Lumberjacks",
+   "67": "West Dark Death Mountain",
+   "69": "East Dark Death Mountain",
+   "71": "Turtle Rock peak",
+   "74": "Bumper Cave ridge",
+   "81": "Dark Fortune Teller grove",
+   "83": "Dark Chapel grounds",
+   "86": "Dark Witch's Hut riverside",
+   "88": "Village of Outcasts",
+   "90": "Red Shield Shop yard",
+   "91": "Pyramid of Power",
+   "94": "Palace of Darkness grounds",
+   "98": "Hammer Pegs",
+   "105": "Archery Game street",
+   "107": "Dark central fields",
+   "108": "Bomb Shop grounds",
+   "110": "Dark tree line",
+   "111": "Dark eastern shore",
+   "112": "Mire swamp",
+   "116": "Hype Cave fields",
+   "117": "Dark Lake Hylia",
+   "119": "Dark Lake Hylia ledge",
+   "123": "Swamp",
+   "7": "Zora's Domain",
+   "42": "Haunted Grove",
+   "45": "Hyrule Bridge",
+   "79": "Catfish's lake",
+   "104": "Digging Game",
+   "106": "Stumpy's grove"
+  },
+  "rooms": {
+   "260": "Link's House",
+   "132": "Desert Palace",
+   "131": "Desert Palace",
+   "99": "Desert Palace",
+   "133": "Desert Palace",
+   "201": "Eastern Palace",
+   "119": "Tower of Hera",
+   "97": "Hyrule Castle",
+   "96": "Hyrule Castle",
+   "98": "Hyrule Castle",
+   "224": "Agahnim's Tower",
+   "219": "Thieves Town",
+   "88": "Skull Woods",
+   "87": "Skull Woods",
+   "86": "Skull Woods",
+   "89": "Skull Woods",
+   "14": "Ice Palace",
+   "152": "Misery Mire",
+   "74": "Palace of Darkness",
+   "40": "Swamp Palace",
+   "214": "Turtle Rock",
+   "35": "Turtle Rock",
+   "36": "Turtle Rock",
+   "213": "Turtle Rock",
+   "85": "Secret Passage",
+   "47": "Kakariko Well",
+   "227": "Bat Cave",
+   "243": "Elder House",
+   "242": "Elder House",
+   "8": "North Fairy Cave",
+   "225": "Lost Woods Hideout",
+   "226": "Lumberjack Tree",
+   "245": "Two Brothers House",
+   "244": "Two Brothers House",
+   "18": "Sanctuary",
+   "240": "Old Man Cave",
+   "241": "Old Man Cave",
+   "228": "Old Man House",
+   "229": "Old Man House",
+   "231": "Death Mountain Return Cave",
+   "230": "Death Mountain Return Cave",
+   "234": "Spectacle Rock Cave",
+   "250": "Spectacle Rock Cave",
+   "249": "Spectacle Rock Cave",
+   "255": "Paradox Cave",
+   "239": "Paradox Cave",
+   "223": "Paradox Cave",
+   "253": "Fairy Ascension Cave",
+   "237": "Fairy Ascension Cave",
+   "238": "Spiral Cave",
+   "254": "Spiral Cave",
+   "251": "Bumper Cave",
+   "235": "Bumper Cave",
+   "232": "Superbunny Cave",
+   "248": "Superbunny Cave",
+   "60": "Hookshot Cave",
+   "44": "Hookshot Cave",
+   "12": "Ganon's Tower",
+   "16": "Pyramid",
+   "267": "Dam",
+   "281": "Blind's Hideout",
+   "275": "King's Grave",
+   "264": "Chicken House",
+   "266": "Aginah's Cave",
+   "261": "Sahasrahla's Hut",
+   "289": "Blacksmith's Hut",
+   "258": "Sick Kids House",
+   "256": "Lost Woods Gamble",
+   "257": "Snitch Lady",
+   "291": "Mini Moldorm Cave",
+   "265": "Potion Shop",
+   "278": "Pyramid Fairy",
+   "282": "Palace of Darkness Hint",
+   "295": "Dark World Hammer Peg Cave",
+   "272": "Red Shield Shop",
+   "273": "Archery Game",
+   "269": "Mire Shed",
+   "279": "Spike Cave",
+   "280": "Kakariko Gamble Game"
+  },
+  "entrances": {
+   "1": "Link's House",
+   "9": "Desert Palace",
+   "11": "Desert Palace",
+   "12": "Desert Palace",
+   "10": "Desert Palace",
+   "8": "Eastern Palace",
+   "51": "Tower of Hera",
+   "4": "Hyrule Castle",
+   "3": "Hyrule Castle",
+   "5": "Hyrule Castle",
+   "36": "Agahnim's Tower",
+   "52": "Thieves Town",
+   "42": "Skull Woods",
+   "41": "Skull Woods",
+   "40": "Skull Woods",
+   "43": "Skull Woods",
+   "45": "Ice Palace",
+   "39": "Misery Mire",
+   "38": "Palace of Darkness",
+   "37": "Swamp Palace",
+   "53": "Turtle Rock",
+   "21": "Turtle Rock",
+   "25": "Turtle Rock",
+   "24": "Turtle Rock",
+   "50": "Secret Passage",
+   "57": "Kakariko Well",
+   "17": "Bat Cave",
+   "14": "Elder House",
+   "13": "Elder House",
+   "56": "North Fairy Cave",
+   "44": "Lost Woods Hideout",
+   "18": "Lumberjack Tree",
+   "16": "Two Brothers House",
+   "15": "Two Brothers House",
+   "2": "Sanctuary",
+   "6": "Old Man Cave",
+   "7": "Old Man Cave",
+   "48": "Old Man House",
+   "49": "Old Man House",
+   "47": "Death Mountain Return Cave",
+   "46": "Death Mountain Return Cave",
+   "35": "Spectacle Rock Cave",
+   "34": "Spectacle Rock Cave",
+   "33": "Spectacle Rock Cave",
+   "30": "Paradox Cave",
+   "31": "Paradox Cave",
+   "32": "Paradox Cave",
+   "26": "Fairy Ascension Cave",
+   "27": "Fairy Ascension Cave",
+   "29": "Spiral Cave",
+   "28": "Spiral Cave",
+   "22": "Bumper Cave",
+   "23": "Bumper Cave",
+   "20": "Superbunny Cave",
+   "19": "Superbunny Cave",
+   "58": "Hookshot Cave",
+   "59": "Hookshot Cave",
+   "55": "Ganon's Tower",
+   "54": "Pyramid",
+   "92": "Waterfall of Wishing",
+   "78": "Dam",
+   "97": "Blind's Hideout",
+   "119": "Bonk Fairy (Light)",
+   "94": "Lake Hylia Fairy",
+   "108": "Light Hype Fairy",
+   "114": "Desert Fairy",
+   "91": "King's Grave",
+   "67": "Tavern North",
+   "75": "Chicken House",
+   "113": "Aginah's Cave",
+   "69": "Sahasrahla's Hut",
+   "88": "Cave Shop (Lake Hylia)",
+   "93": "Capacity Upgrade",
+   "100": "Blacksmith's Hut",
+   "64": "Sick Kids House",
+   "60": "Lost Woods Gamble",
+   "101": "Fortune Teller (Light)",
+   "62": "Snitch Lady",
+   "63": "Snitch Lady",
+   "68": "Bush Covered House",
+   "66": "Tavern (Front)",
+   "74": "Light World Bomb Hut",
+   "70": "Kakariko Shop",
+   "81": "Cave 45",
+   "82": "Graveyard Cave",
+   "126": "Checkerboard Cave",
+   "125": "Mini Moldorm Cave",
+   "85": "Long Fairy Cave",
+   "107": "Good Bee Cave",
+   "123": "20 Rupee Cave",
+   "121": "50 Rupee Cave",
+   "128": "Ice Rod Cave",
+   "122": "Bonk Rock Cave",
+   "73": "Library",
+   "76": "Potion Shop",
+   "80": "Hookshot Fairy",
+   "99": "Pyramid Fairy",
+   "105": "East Dark World Hint",
+   "104": "Palace of Darkness Hint",
+   "109": "Dark Lake Hylia Fairy",
+   "129": "Dark Lake Hylia Ledge Fairy",
+   "124": "Dark Lake Hylia Ledge Spike Cave",
+   "106": "Dark Lake Hylia Ledge Hint",
+   "61": "Hype Cave",
+   "120": "Bonk Fairy (Dark)",
+   "72": "Brewery",
+   "84": "C-Shaped House",
+   "71": "Chest Game",
+   "127": "Dark World Hammer Peg Cave",
+   "117": "Red Shield Shop",
+   "90": "Dark Sanctuary Hint",
+   "102": "Fortune Teller (Dark)",
+   "96": "Village of Outcasts Shop",
+   "87": "Dark World Lumberjack Shop",
+   "111": "Dark World Potion Shop",
+   "89": "Archery Game",
+   "95": "Mire Shed",
+   "98": "Dark Desert Hint",
+   "86": "Dark Desert Fairy",
+   "65": "Spike Cave",
+   "110": "Cave Shop (Dark Death Mountain)",
+   "112": "Dark Death Mountain Fairy",
+   "79": "Mimic Cave",
+   "83": "Big Bomb Shop",
+   "116": "Dark Lake Hylia Shop",
+   "118": "Lumberjack House",
+   "115": "Lake Hylia Fortune Teller",
+   "103": "Kakariko Gamble Game"
+  },
+  "locations": {
+   "Blind's Hideout - Top": "Blind's Hideout",
+   "Blind's Hideout - Left": "Blind's Hideout",
+   "Blind's Hideout - Right": "Blind's Hideout",
+   "Blind's Hideout - Far Left": "Blind's Hideout",
+   "Blind's Hideout - Far Right": "Blind's Hideout",
+   "Link's Uncle": "Secret Passage",
+   "Secret Passage": "Secret Passage",
+   "Waterfall Fairy - Left": "Waterfall of Wishing",
+   "Waterfall Fairy - Right": "Waterfall of Wishing",
+   "King's Tomb": "King's Grave",
+   "Floodgate Chest": "Dam",
+   "Link's House": "Link's House",
+   "Kakariko Tavern": "Tavern North",
+   "Chicken House": "Chicken House",
+   "Aginah's Cave": "Aginah's Cave",
+   "Sahasrahla's Hut - Left": "Sahasrahla's Hut",
+   "Sahasrahla's Hut - Middle": "Sahasrahla's Hut",
+   "Sahasrahla's Hut - Right": "Sahasrahla's Hut",
+   "Sahasrahla": "Sahasrahla's Hut",
+   "Kakariko Well - Top": "Kakariko Well",
+   "Kakariko Well - Left": "Kakariko Well",
+   "Kakariko Well - Middle": "Kakariko Well",
+   "Kakariko Well - Right": "Kakariko Well",
+   "Kakariko Well - Bottom": "Kakariko Well",
+   "Blacksmith": "Blacksmith's Hut",
+   "Magic Bat": "Bat Cave",
+   "Sick Kid": "Sick Kids House",
+   "Lost Woods Hideout": "Lost Woods Hideout",
+   "Lumberjack Tree": "Lumberjack Tree",
+   "Cave 45": "Cave 45",
+   "Graveyard Cave": "Graveyard Cave",
+   "Checkerboard Cave": "Checkerboard Cave",
+   "Mini Moldorm Cave - Far Left": "Mini Moldorm Cave",
+   "Mini Moldorm Cave - Left": "Mini Moldorm Cave",
+   "Mini Moldorm Cave - Right": "Mini Moldorm Cave",
+   "Mini Moldorm Cave - Far Right": "Mini Moldorm Cave",
+   "Mini Moldorm Cave - Generous Guy": "Mini Moldorm Cave",
+   "Ice Rod Cave": "Ice Rod Cave",
+   "Bonk Rock Cave": "Bonk Rock Cave",
+   "Library": "Library",
+   "Potion Shop": "Potion Shop",
+   "Desert Palace - Big Chest": "Desert Palace",
+   "Desert Palace - Torch": "Desert Palace",
+   "Desert Palace - Map Chest": "Desert Palace",
+   "Desert Palace - Compass Chest": "Desert Palace",
+   "Desert Palace - Big Key Chest": "Desert Palace",
+   "Desert Palace - Desert Tiles 1 Pot Key": "Desert Palace",
+   "Desert Palace - Beamos Hall Pot Key": "Desert Palace",
+   "Desert Palace - Desert Tiles 2 Pot Key": "Desert Palace",
+   "Desert Palace - Boss": "Desert Palace",
+   "Desert Palace - Prize": "Desert Palace",
+   "Eastern Palace - Compass Chest": "Eastern Palace",
+   "Eastern Palace - Big Chest": "Eastern Palace",
+   "Eastern Palace - Cannonball Chest": "Eastern Palace",
+   "Eastern Palace - Dark Square Pot Key": "Eastern Palace",
+   "Eastern Palace - Dark Eyegore Key Drop": "Eastern Palace",
+   "Eastern Palace - Big Key Chest": "Eastern Palace",
+   "Eastern Palace - Map Chest": "Eastern Palace",
+   "Eastern Palace - Boss": "Eastern Palace",
+   "Eastern Palace - Prize": "Eastern Palace",
+   "Hyrule Castle - Boomerang Chest": "Hyrule Castle",
+   "Hyrule Castle - Map Chest": "Hyrule Castle",
+   "Hyrule Castle - Zelda's Chest": "Hyrule Castle",
+   "Hyrule Castle - Map Guard Key Drop": "Hyrule Castle",
+   "Hyrule Castle - Boomerang Guard Key Drop": "Hyrule Castle",
+   "Hyrule Castle - Big Key Drop": "Hyrule Castle",
+   "Sewers - Dark Cross": "Hyrule Castle",
+   "Sewers - Key Rat Key Drop": "Hyrule Castle",
+   "Sewers - Secret Room - Left": "Hyrule Castle",
+   "Sewers - Secret Room - Middle": "Hyrule Castle",
+   "Sewers - Secret Room - Right": "Hyrule Castle",
+   "Sanctuary": "Sanctuary",
+   "Castle Tower - Room 03": "Agahnim's Tower",
+   "Castle Tower - Dark Maze": "Agahnim's Tower",
+   "Castle Tower - Dark Archer Key Drop": "Agahnim's Tower",
+   "Castle Tower - Circle of Pots Key Drop": "Agahnim's Tower",
+   "Old Man": "Old Man Cave",
+   "Spectacle Rock Cave": "Spectacle Rock Cave",
+   "Paradox Cave Lower - Far Left": "Paradox Cave",
+   "Paradox Cave Lower - Left": "Paradox Cave",
+   "Paradox Cave Lower - Right": "Paradox Cave",
+   "Paradox Cave Lower - Far Right": "Paradox Cave",
+   "Paradox Cave Lower - Middle": "Paradox Cave",
+   "Paradox Cave Upper - Left": "Paradox Cave",
+   "Paradox Cave Upper - Right": "Paradox Cave",
+   "Spiral Cave": "Spiral Cave",
+   "Tower of Hera - Basement Cage": "Tower of Hera",
+   "Tower of Hera - Map Chest": "Tower of Hera",
+   "Tower of Hera - Big Key Chest": "Tower of Hera",
+   "Tower of Hera - Compass Chest": "Tower of Hera",
+   "Tower of Hera - Big Chest": "Tower of Hera",
+   "Tower of Hera - Boss": "Tower of Hera",
+   "Tower of Hera - Prize": "Tower of Hera",
+   "Hype Cave - Top": "Hype Cave",
+   "Hype Cave - Middle Right": "Hype Cave",
+   "Hype Cave - Middle Left": "Hype Cave",
+   "Hype Cave - Bottom": "Hype Cave",
+   "Hype Cave - Generous Guy": "Hype Cave",
+   "Peg Cave": "Dark World Hammer Peg Cave",
+   "Pyramid Fairy - Left": "Pyramid Fairy",
+   "Pyramid Fairy - Right": "Pyramid Fairy",
+   "Brewery": "Brewery",
+   "C-Shaped House": "C-Shaped House",
+   "Chest Game": "Chest Game",
+   "Mire Shed - Left": "Mire Shed",
+   "Mire Shed - Right": "Mire Shed",
+   "Superbunny Cave - Top": "Superbunny Cave",
+   "Superbunny Cave - Bottom": "Superbunny Cave",
+   "Spike Cave": "Spike Cave",
+   "Hookshot Cave - Top Right": "Hookshot Cave",
+   "Hookshot Cave - Top Left": "Hookshot Cave",
+   "Hookshot Cave - Bottom Right": "Hookshot Cave",
+   "Hookshot Cave - Bottom Left": "Hookshot Cave",
+   "Mimic Cave": "Mimic Cave",
+   "Swamp Palace - Entrance": "Swamp Palace",
+   "Swamp Palace - Map Chest": "Swamp Palace",
+   "Swamp Palace - Pot Row Pot Key": "Swamp Palace",
+   "Swamp Palace - Trench 1 Pot Key": "Swamp Palace",
+   "Swamp Palace - Big Chest": "Swamp Palace",
+   "Swamp Palace - Compass Chest": "Swamp Palace",
+   "Swamp Palace - Hookshot Pot Key": "Swamp Palace",
+   "Swamp Palace - Trench 2 Pot Key": "Swamp Palace",
+   "Swamp Palace - Big Key Chest": "Swamp Palace",
+   "Swamp Palace - West Chest": "Swamp Palace",
+   "Swamp Palace - Flooded Room - Left": "Swamp Palace",
+   "Swamp Palace - Flooded Room - Right": "Swamp Palace",
+   "Swamp Palace - Waterway Pot Key": "Swamp Palace",
+   "Swamp Palace - Waterfall Room": "Swamp Palace",
+   "Swamp Palace - Boss": "Swamp Palace",
+   "Swamp Palace - Prize": "Swamp Palace",
+   "Thieves' Town - Big Key Chest": "Thieves Town",
+   "Thieves' Town - Map Chest": "Thieves Town",
+   "Thieves' Town - Compass Chest": "Thieves Town",
+   "Thieves' Town - Ambush Chest": "Thieves Town",
+   "Thieves' Town - Attic": "Thieves Town",
+   "Thieves' Town - Big Chest": "Thieves Town",
+   "Thieves' Town - Hallway Pot Key": "Thieves Town",
+   "Thieves' Town - Spike Switch Pot Key": "Thieves Town",
+   "Thieves' Town - Blind's Cell": "Thieves Town",
+   "Thieves' Town - Boss": "Thieves Town",
+   "Thieves' Town - Prize": "Thieves Town",
+   "Skull Woods - Map Chest": "Skull Woods",
+   "Skull Woods - Pinball Room": "Skull Woods",
+   "Skull Woods - Compass Chest": "Skull Woods",
+   "Skull Woods - Pot Prison": "Skull Woods",
+   "Skull Woods - Big Chest": "Skull Woods",
+   "Skull Woods - Big Key Chest": "Skull Woods",
+   "Skull Woods - West Lobby Pot Key": "Skull Woods",
+   "Skull Woods - Bridge Room": "Skull Woods",
+   "Skull Woods - Spike Corner Key Drop": "Skull Woods",
+   "Skull Woods - Boss": "Skull Woods",
+   "Skull Woods - Prize": "Skull Woods",
+   "Ice Palace - Jelly Key Drop": "Ice Palace",
+   "Ice Palace - Compass Chest": "Ice Palace",
+   "Ice Palace - Conveyor Key Drop": "Ice Palace",
+   "Ice Palace - Freezor Chest": "Ice Palace",
+   "Ice Palace - Many Pots Pot Key": "Ice Palace",
+   "Ice Palace - Big Chest": "Ice Palace",
+   "Ice Palace - Iced T Room": "Ice Palace",
+   "Ice Palace - Spike Room": "Ice Palace",
+   "Ice Palace - Big Key Chest": "Ice Palace",
+   "Ice Palace - Map Chest": "Ice Palace",
+   "Ice Palace - Hammer Block Key Drop": "Ice Palace",
+   "Ice Palace - Boss": "Ice Palace",
+   "Ice Palace - Prize": "Ice Palace",
+   "Misery Mire - Big Chest": "Misery Mire",
+   "Misery Mire - Map Chest": "Misery Mire",
+   "Misery Mire - Main Lobby": "Misery Mire",
+   "Misery Mire - Bridge Chest": "Misery Mire",
+   "Misery Mire - Spike Chest": "Misery Mire",
+   "Misery Mire - Spikes Pot Key": "Misery Mire",
+   "Misery Mire - Fishbone Pot Key": "Misery Mire",
+   "Misery Mire - Conveyor Crystal Key Drop": "Misery Mire",
+   "Misery Mire - Compass Chest": "Misery Mire",
+   "Misery Mire - Big Key Chest": "Misery Mire",
+   "Misery Mire - Boss": "Misery Mire",
+   "Misery Mire - Prize": "Misery Mire",
+   "Turtle Rock - Compass Chest": "Turtle Rock",
+   "Turtle Rock - Roller Room - Left": "Turtle Rock",
+   "Turtle Rock - Roller Room - Right": "Turtle Rock",
+   "Turtle Rock - Pokey 1 Key Drop": "Turtle Rock",
+   "Turtle Rock - Chain Chomps": "Turtle Rock",
+   "Turtle Rock - Big Key Chest": "Turtle Rock",
+   "Turtle Rock - Pokey 2 Key Drop": "Turtle Rock",
+   "Turtle Rock - Big Chest": "Turtle Rock",
+   "Turtle Rock - Crystaroller Room": "Turtle Rock",
+   "Turtle Rock - Eye Bridge - Bottom Left": "Turtle Rock",
+   "Turtle Rock - Eye Bridge - Bottom Right": "Turtle Rock",
+   "Turtle Rock - Eye Bridge - Top Left": "Turtle Rock",
+   "Turtle Rock - Eye Bridge - Top Right": "Turtle Rock",
+   "Turtle Rock - Boss": "Turtle Rock",
+   "Turtle Rock - Prize": "Turtle Rock",
+   "Palace of Darkness - Shooter Room": "Palace of Darkness",
+   "Palace of Darkness - The Arena - Bridge": "Palace of Darkness",
+   "Palace of Darkness - Stalfos Basement": "Palace of Darkness",
+   "Palace of Darkness - Big Key Chest": "Palace of Darkness",
+   "Palace of Darkness - The Arena - Ledge": "Palace of Darkness",
+   "Palace of Darkness - Map Chest": "Palace of Darkness",
+   "Palace of Darkness - Compass Chest": "Palace of Darkness",
+   "Palace of Darkness - Dark Basement - Left": "Palace of Darkness",
+   "Palace of Darkness - Dark Basement - Right": "Palace of Darkness",
+   "Palace of Darkness - Dark Maze - Top": "Palace of Darkness",
+   "Palace of Darkness - Dark Maze - Bottom": "Palace of Darkness",
+   "Palace of Darkness - Big Chest": "Palace of Darkness",
+   "Palace of Darkness - Harmless Hellway": "Palace of Darkness",
+   "Palace of Darkness - Boss": "Palace of Darkness",
+   "Palace of Darkness - Prize": "Palace of Darkness",
+   "Ganons Tower - Bob's Torch": "Ganon's Tower",
+   "Ganons Tower - Hope Room - Left": "Ganon's Tower",
+   "Ganons Tower - Hope Room - Right": "Ganon's Tower",
+   "Ganons Tower - Conveyor Cross Pot Key": "Ganon's Tower",
+   "Ganons Tower - Tile Room": "Ganon's Tower",
+   "Ganons Tower - Compass Room - Top Left": "Ganon's Tower",
+   "Ganons Tower - Compass Room - Top Right": "Ganon's Tower",
+   "Ganons Tower - Compass Room - Bottom Left": "Ganon's Tower",
+   "Ganons Tower - Compass Room - Bottom Right": "Ganon's Tower",
+   "Ganons Tower - Conveyor Star Pits Pot Key": "Ganon's Tower",
+   "Ganons Tower - DMs Room - Top Left": "Ganon's Tower",
+   "Ganons Tower - DMs Room - Top Right": "Ganon's Tower",
+   "Ganons Tower - DMs Room - Bottom Left": "Ganon's Tower",
+   "Ganons Tower - DMs Room - Bottom Right": "Ganon's Tower",
+   "Ganons Tower - Double Switch Pot Key": "Ganon's Tower",
+   "Ganons Tower - Map Chest": "Ganon's Tower",
+   "Ganons Tower - Firesnake Room": "Ganon's Tower",
+   "Ganons Tower - Randomizer Room - Top Left": "Ganon's Tower",
+   "Ganons Tower - Randomizer Room - Top Right": "Ganon's Tower",
+   "Ganons Tower - Randomizer Room - Bottom Left": "Ganon's Tower",
+   "Ganons Tower - Randomizer Room - Bottom Right": "Ganon's Tower",
+   "Ganons Tower - Bob's Chest": "Ganon's Tower",
+   "Ganons Tower - Big Chest": "Ganon's Tower",
+   "Ganons Tower - Big Key Room - Left": "Ganon's Tower",
+   "Ganons Tower - Big Key Room - Right": "Ganon's Tower",
+   "Ganons Tower - Big Key Chest": "Ganon's Tower",
+   "Ganons Tower - Mini Helmasaur Room - Left": "Ganon's Tower",
+   "Ganons Tower - Mini Helmasaur Room - Right": "Ganon's Tower",
+   "Ganons Tower - Pre-Moldorm Chest": "Ganon's Tower",
+   "Ganons Tower - Mini Helmasaur Key Drop": "Ganon's Tower",
+   "Ganons Tower - Validation Chest": "Ganon's Tower",
+   "Mushroom": "Lost Woods",
+   "Bottle Merchant": "Kakariko Village",
+   "Flute Spot": "Haunted Grove",
+   "Sunken Treasure": "Dam riverbank",
+   "Purple Chest": "Desert pass",
+   "King Zora": "Zora's Domain",
+   "Zora's Ledge": "Zora's Domain",
+   "Hobo": "Hyrule Bridge",
+   "Lake Hylia Island": "Lake Hylia",
+   "Maze Race": "Maze Race",
+   "Desert Ledge": "Desert of Mystery",
+   "Master Sword Pedestal": "Lost Woods",
+   "Ether Tablet": "West Death Mountain",
+   "Spectacle Rock": "West Death Mountain",
+   "Pyramid": "Pyramid of Power",
+   "Catfish": "Catfish's lake",
+   "Stumpy": "Stumpy's grove",
+   "Digging Game": "Digging Game",
+   "Bombos Tablet": "Desert of Mystery",
+   "Bumper Cave Ledge": "Bumper Cave ridge",
+   "Floating Island": "East Death Mountain"
+  }
+ },
+ "drop_start_exits": []
+}

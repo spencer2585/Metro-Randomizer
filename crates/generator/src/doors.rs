@@ -1,0 +1,460 @@
+//! Cross-game door shuffle (entrance randomization across games).
+//!
+//! A door is a pair of exits from a game's logic (made by tools/export_doors.py):
+//! `outside` goes from the overworld side into a building/dungeon, `inside` comes
+//! back out. Shuffling is coupled and type-matched: door A's outside is linked to
+//! door B's inside, so
+//!   * taking A's outside door puts you where B's outside door would (inside B),
+//!   * taking B's way out puts you where A's way out would (outside A).
+//! Every door of the pool is shuffled; A and B can be in different games.
+//!
+//! "Doors only" (decided Dec 2026): the run starts in one game and you can only
+//! reach another game through doors. A game you haven't visited plays its opening
+//! when you first arrive, and its first door (the session handles that) takes you
+//! to where you were going. In logic that means: the starting game's start region
+//! is reachable from the root as usual; any other game's start region is only
+//! reachable from places inside that game (once you're there, its global stuff -
+//! ALttP's save & quit, FRLG's menus - works), and exits listed in
+//! `drop_start_exits` (FRLG's "Start Game" into Pallet Town) don't exist for it.
+
+use crate::logic::{Exit, GameIdx, Logic, Region, RegionId, Rule};
+use rand::seq::SliceRandom;
+use rand::Rng;
+use serde::{Deserialize, Serialize};
+use std::collections::HashMap;
+
+#[derive(Deserialize, Clone, Debug)]
+pub struct DoorSide {
+    pub exit: String,
+    pub region: String,
+    pub to: String,
+}
+
+#[derive(Deserialize, Clone, Debug)]
+struct RawDoor {
+    name: String,
+    #[serde(rename = "type")]
+    kind: String,
+    outside: DoorSide,
+    inside: DoorSide,
+    /// The game's logic is split by Link's age (OoT): region and exit names get " [child]"
+    /// or " [adult]", and `ages` says which ages can take each side.
+    #[serde(default)]
+    aged: bool,
+    #[serde(default)]
+    ages: Option<SideAges>,
+}
+
+#[derive(Deserialize, Clone, Debug, Default)]
+struct SideAges {
+    outside: Vec<String>,
+    inside: Vec<String>,
+}
+
+/// The two ages (OoT): index 0 = child, 1 = adult. In a run with an aged game, every
+/// other game's region has an adult copy too (see `split_by_age`).
+pub const AGES: [&str; 2] = ["child", "adult"];
+/// Name suffix of a region's adult copy.
+pub const ADULT_COPY: &str = " @adult";
+
+#[derive(Deserialize)]
+struct RawFile {
+    format: u32,
+    doors: Vec<RawDoor>,
+    #[serde(default)]
+    drop_start_exits: Vec<String>,
+}
+
+#[derive(Clone, Debug)]
+pub struct Door {
+    pub game: GameIdx,
+    pub name: String,
+    pub kind: String,
+    pub outside: DoorSide,
+    pub inside: DoorSide,
+    pub aged: bool,
+    /// Aged doors: which ages can take the outside / inside exit.
+    pub out_ages: [bool; 2],
+    pub in_ages: [bool; 2],
+}
+
+/// Every game's doors, in game order.
+#[derive(Clone, Debug, Default)]
+pub struct Doors {
+    pub doors: Vec<Door>,
+    drop_start_exits: HashMap<GameIdx, Vec<String>>,
+}
+
+/// In the spoiler: taking `from`'s outside door (in `from_game`) leads inside `to`.
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq, Eq)]
+pub struct DoorLink {
+    pub from_game: String,
+    pub from: String,
+    pub to_game: String,
+    pub to: String,
+}
+
+impl Doors {
+    /// Add one game's doors.json (game index as in the Logic).
+    pub fn add(&mut self, game: GameIdx, text: &str) -> Result<(), String> {
+        let raw: RawFile = serde_json::from_str(text).map_err(|e| format!("doors.json: {e}"))?;
+        if raw.format != 1 {
+            return Err(format!("doors.json: unsupported format {}", raw.format));
+        }
+        for d in raw.doors {
+            let ages = d.ages.unwrap_or_default();
+            let has = |list: &[String]| [list.iter().any(|a| a == "child"), list.iter().any(|a| a == "adult")];
+            let (out_ages, in_ages) = if d.aged { (has(&ages.outside), has(&ages.inside)) } else { ([true, false], [true, false]) };
+            self.doors.push(Door {
+                game,
+                name: d.name,
+                kind: d.kind,
+                outside: d.outside,
+                inside: d.inside,
+                aged: d.aged,
+                out_ages,
+                in_ages,
+            });
+        }
+        self.drop_start_exits.insert(game, raw.drop_start_exits);
+        Ok(())
+    }
+
+    /// A random coupled, type-matched pairing: result[a] = b means a's outside leads into b.
+    pub fn shuffle(&self, rng: &mut impl Rng) -> Vec<usize> {
+        let mut result = vec![0; self.doors.len()];
+        let mut kinds: Vec<&str> = self.doors.iter().map(|d| d.kind.as_str()).collect();
+        kinds.sort();
+        kinds.dedup();
+        for kind in kinds {
+            let idx: Vec<usize> = (0..self.doors.len()).filter(|&i| self.doors[i].kind == kind).collect();
+            let mut targets = idx.clone();
+            targets.shuffle(rng);
+            for (a, b) in idx.into_iter().zip(targets) {
+                result[a] = b;
+            }
+        }
+        result
+    }
+
+    /// Can doors `a` and `b` be linked? Same type, and two doors of the same aged game
+    /// (OoT) only if the same ages can use their outside: then an OoT-to-OoT link
+    /// behaves like vanilla for Link's age (child-only Deku Tree entrance leads into a
+    /// place meant for a child, ...). Doors of other games fit any OoT door; the age you
+    /// pass through them with carries over (see `split_by_age`).
+    pub fn fits(&self, a: usize, b: usize) -> bool {
+        let (da, db) = (&self.doors[a], &self.doors[b]);
+        da.kind == db.kind && !(da.aged && db.aged && da.game == db.game && da.out_ages != db.out_ages)
+    }
+
+    pub fn links(&self, logic: &Logic, pairing: &[usize]) -> Vec<DoorLink> {
+        pairing
+            .iter()
+            .enumerate()
+            .map(|(a, &b)| DoorLink {
+                from_game: logic.games[self.doors[a].game as usize].id.clone(),
+                from: self.doors[a].name.clone(),
+                to_game: logic.games[self.doors[b].game as usize].id.clone(),
+                to: self.doors[b].name.clone(),
+            })
+            .collect()
+    }
+
+    /// Build a door layout step by step, keeping the world connected (assuming
+    /// every item): always extend from a door end you can already reach, prefer
+    /// links that open up somewhere new, and never close the last open end while
+    /// unreached doors remain. Returns the rewired logic and the pairing.
+    pub fn connect(&self, logic: &Logic, start: GameIdx, everything: &crate::state::State, rng: &mut impl Rng) -> Result<(Logic, Vec<usize>), String> {
+        let n = self.doors.len();
+        // Start from the doors-only logic with every door exit disconnected.
+        let identity: Vec<usize> = (0..n).collect();
+        let mut l = self.apply(logic, &identity, start)?;
+        let ids = self.resolve(&l)?;
+        for r in &ids {
+            r.out.clear(&mut l);
+            r.inside.clear(&mut l);
+        }
+        let mut out_free = vec![true; n]; // a's outside end not linked yet
+        let mut in_free = vec![true; n]; // b's inside end not linked yet
+        let mut pairing = vec![usize::MAX; n];
+
+        let reach = |l: &Logic| -> Vec<bool> {
+            let mut st = everything.clone();
+            st.regions = vec![false; l.regions.len()];
+            let contents = crate::state::fixed_contents(l);
+            let mut collected = vec![false; l.locations.len()];
+            crate::state::sweep(l, &mut st, &contents, &mut collected);
+            st.regions
+        };
+        let link = |l: &mut Logic, a: usize, b: usize| {
+            ids[a].out.point(l, &ids[b].out);
+            ids[b].inside.point(l, &ids[a].inside);
+        };
+        let unlink = |l: &mut Logic, a: usize, b: usize| {
+            ids[a].out.clear(l);
+            ids[b].inside.clear(l);
+        };
+
+        for _ in 0..n {
+            let r = reach(&l);
+            // Ends we can stand at: (door, true = outside end / false = inside end).
+            let mut ends: Vec<(usize, bool)> = Vec::new();
+            for i in 0..n {
+                if out_free[i] && ids[i].out.can_take(&r) {
+                    ends.push((i, true));
+                }
+                if in_free[i] && ids[i].inside.can_take(&r) {
+                    ends.push((i, false));
+                }
+            }
+            if ends.is_empty() {
+                return Err("door layout closed off before every door was linked".into());
+            }
+            let &(e, outside) = ends.choose(rng).unwrap();
+            // Candidate partners: free opposite ends that fit, ones that open somewhere new first.
+            let mut cands: Vec<usize> = (0..n)
+                .filter(|&j| self.fits(e, j) && if outside { in_free[j] } else { out_free[j] })
+                .collect();
+            cands.shuffle(rng);
+            let reached = |j: usize| if outside { ids[j].out.landed(&r) } else { ids[j].inside.landed(&r) };
+            cands.sort_by_key(|&j| reached(j)); // false (new) first
+            let free_left = out_free.iter().filter(|&&f| f).count() - 1;
+            let mut done = false;
+            for j in cands {
+                let (a, b) = if outside { (e, j) } else { (j, e) };
+                link(&mut l, a, b);
+                let r2 = reach(&l);
+                let open = (0..n)
+                    .any(|i| (out_free[i] && i != a && ids[i].out.can_take(&r2)) || (in_free[i] && i != b && ids[i].inside.can_take(&r2)));
+                if free_left == 0 || open {
+                    out_free[a] = false;
+                    in_free[b] = false;
+                    pairing[a] = b;
+                    done = true;
+                    break;
+                }
+                unlink(&mut l, a, b);
+            }
+            if !done {
+                return Err(format!("no safe link for {}", self.doors[e].name));
+            }
+        }
+        Ok((l, pairing))
+    }
+
+    /// Where each door's ends are in `l`, per age. A game without ages uses the
+    /// region itself for "child" and its adult copy (if the logic has them) for "adult".
+    fn resolve(&self, l: &Logic) -> Result<Vec<Resolved>, String> {
+        let mut index: HashMap<(GameIdx, &str), RegionId> = HashMap::new();
+        for (i, r) in l.regions.iter().enumerate() {
+            index.insert((r.game, r.name.as_str()), i as RegionId);
+        }
+        let find = |game: GameIdx, name: &str| index.get(&(game, name)).copied();
+        let need = |game: GameIdx, name: &str| find(game, name).ok_or_else(|| format!("door region {name} not in logic"));
+        let end = |d: &Door, side: &DoorSide, ages: [bool; 2]| -> Result<End, String> {
+            let mut e = End::default();
+            for t in 0..2 {
+                if d.aged {
+                    let sfx = format!(" [{}]", AGES[t]);
+                    e.to[t] = Some(need(d.game, &format!("{}{sfx}", side.to))?);
+                    e.exit[t] = format!("{}{sfx}", side.exit);
+                    if ages[t] {
+                        e.from[t] = Some(need(d.game, &format!("{}{sfx}", side.region))?);
+                    }
+                } else if t == 0 {
+                    e.from[0] = Some(need(d.game, &side.region)?);
+                    e.to[0] = Some(need(d.game, &side.to)?);
+                    e.exit[0] = side.exit.clone();
+                } else {
+                    e.from[1] = find(d.game, &format!("{}{ADULT_COPY}", side.region));
+                    e.to[1] = find(d.game, &format!("{}{ADULT_COPY}", side.to));
+                    e.exit[1] = side.exit.clone();
+                }
+            }
+            Ok(e)
+        };
+        self.doors
+            .iter()
+            .map(|d| Ok(Resolved { out: end(d, &d.outside, d.out_ages)?, inside: end(d, &d.inside, d.in_ages)? }))
+            .collect()
+    }
+
+    /// The logic with doors rewired by `pairing` and the doors-only start rules
+    /// (`start` = index of the game the run begins in).
+    pub fn apply(&self, logic: &Logic, pairing: &[usize], start: GameIdx) -> Result<Logic, String> {
+        let mut l = logic.clone();
+        let aged: Vec<GameIdx> = {
+            let mut g: Vec<GameIdx> = self.doors.iter().filter(|d| d.aged).map(|d| d.game).collect();
+            g.sort();
+            g.dedup();
+            g
+        };
+        if !aged.is_empty() {
+            split_by_age(&mut l, &aged);
+        }
+        let res = self.resolve(&l)?;
+        for (a, &b) in pairing.iter().enumerate() {
+            // a's outside door now lands where b's outside door did (at the age you're at)...
+            res[a].out.point(&mut l, &res[b].out);
+            // ...and b's way out lands where a's way out did.
+            res[b].inside.point(&mut l, &res[a].inside);
+        }
+
+        // Doors only: the root leads into the starting game alone.
+        let start_region = l.games[start as usize].start;
+        l.regions[0].exits.retain(|e| e.to == Some(start_region));
+        for gi in 0..l.games.len() as GameIdx {
+            if gi == start {
+                continue;
+            }
+            let g_start = l.games[gi as usize].start;
+            // An aged game's start (OoT's "Start") leads to both ages itself; other games
+            // are visited in the copy for the age you arrive with.
+            let starts = if aged.contains(&gi) {
+                [Some(g_start), Some(g_start)]
+            } else {
+                let copy = format!("{}{ADULT_COPY}", l.regions[g_start as usize].name);
+                [Some(g_start), l.regions.iter().position(|r| r.game == gi && r.name == copy).map(|i| i as RegionId)]
+            };
+            if let Some(drop) = self.drop_start_exits.get(&gi) {
+                for s in starts.iter().flatten() {
+                    l.regions[*s as usize].exits.retain(|e| !drop.contains(&e.name));
+                }
+            }
+            // Being anywhere a door lands you in this game counts as having visited it.
+            let mut landings: Vec<(RegionId, RegionId)> = Vec::new();
+            for (d, r) in self.doors.iter().zip(&res) {
+                if d.game == gi {
+                    for t in 0..2 {
+                        for to in [r.out.to[t], r.inside.to[t]].into_iter().flatten() {
+                            if let Some(s) = starts[t] {
+                                landings.push((to, s));
+                            }
+                        }
+                    }
+                }
+            }
+            landings.sort();
+            landings.dedup();
+            for (r, s) in landings {
+                l.regions[r as usize].exits.push(Exit { name: format!("Visit {}", l.games[gi as usize].id), to: Some(s), rule: Rule::True });
+            }
+        }
+        Ok(l)
+    }
+}
+
+/// One end of a door, per age (index as in `AGES`).
+#[derive(Default, Clone)]
+struct End {
+    /// Where you take it from (None: can't be taken at that age, or no such copy).
+    from: [Option<RegionId>; 2],
+    /// Where it originally leads (where a door linked to it lands you).
+    to: [Option<RegionId>; 2],
+    exit: [String; 2],
+}
+
+impl End {
+    /// Make this exit lead where `other` originally led, age for age.
+    fn point(&self, l: &mut Logic, other: &End) {
+        for t in 0..2 {
+            if let Some(f) = self.from[t] {
+                set_exit(l, f, &self.exit[t], other.to[t]);
+            }
+        }
+    }
+    fn clear(&self, l: &mut Logic) {
+        for t in 0..2 {
+            if let Some(f) = self.from[t] {
+                set_exit(l, f, &self.exit[t], None);
+            }
+        }
+    }
+    fn can_take(&self, reached: &[bool]) -> bool {
+        self.from.iter().flatten().any(|&r| reached[r as usize])
+    }
+    fn landed(&self, reached: &[bool]) -> bool {
+        self.to.iter().flatten().any(|&r| reached[r as usize])
+    }
+}
+
+struct Resolved {
+    out: End,
+    inside: End,
+}
+
+/// For a run with an aged game (OoT) in its doors: give every region of the other
+/// games an adult copy. Link's age doesn't change outside OoT, so the original means
+/// "here, having left OoT as a child" and the copy "...as an adult"; exits stay
+/// within their copy, so the age carries through any chain of doors. Locations move to
+/// a region of their own that both copies reach, and "can reach region" rules accept
+/// either copy.
+fn split_by_age(l: &mut Logic, aged: &[GameIdx]) {
+    let n = l.regions.len();
+    let mut copy: Vec<Option<RegionId>> = vec![None; n];
+    for ri in 0..n {
+        if ri == l.start as usize || aged.contains(&l.regions[ri].game) {
+            continue;
+        }
+        let r = &l.regions[ri];
+        let c = Region { name: format!("{}{ADULT_COPY}", r.name), game: r.game, exits: r.exits.clone(), locations: Vec::new() };
+        copy[ri] = Some(l.regions.len() as RegionId);
+        l.regions.push(c);
+    }
+    for ri in 0..n {
+        let Some(c) = copy[ri] else { continue };
+        for e in l.regions[c as usize].exits.iter_mut() {
+            if let Some(to) = e.to {
+                if let Some(tc) = copy.get(to as usize).copied().flatten() {
+                    e.to = Some(tc);
+                }
+            }
+        }
+        if !l.regions[ri].locations.is_empty() {
+            let here = l.regions.len() as RegionId;
+            let locs = std::mem::take(&mut l.regions[ri].locations);
+            for &li in &locs {
+                l.locations[li].region = here;
+            }
+            let name = l.regions[ri].name.clone();
+            let game = l.regions[ri].game;
+            l.regions.push(Region { name: format!("{name} @any age"), game, exits: Vec::new(), locations: locs });
+            for from in [ri as RegionId, c] {
+                l.regions[from as usize].exits.push(Exit { name: format!("{name} locations"), to: Some(here), rule: Rule::True });
+            }
+        }
+    }
+    fn widen(rule: &mut Rule, copy: &[Option<RegionId>]) {
+        match rule {
+            Rule::Region(r) => {
+                if let Some(c) = copy.get(*r as usize).copied().flatten() {
+                    *rule = Rule::Any(vec![Rule::Region(*r), Rule::Region(c)]);
+                }
+            }
+            Rule::All(v) | Rule::Any(v) | Rule::AtLeast(_, v) => v.iter_mut().for_each(|r| widen(r, copy)),
+            Rule::Not(r) => widen(r, copy),
+            _ => {}
+        }
+    }
+    for r in l.regions.iter_mut() {
+        for e in r.exits.iter_mut() {
+            widen(&mut e.rule, &copy);
+        }
+    }
+    for loc in l.locations.iter_mut() {
+        widen(&mut loc.rule, &copy);
+    }
+    for g in l.games.iter_mut() {
+        widen(&mut g.completion, &copy);
+    }
+    widen(&mut l.completion, &copy);
+}
+
+fn set_exit(l: &mut Logic, from: RegionId, name: &str, to: Option<RegionId>) {
+    let region = &mut l.regions[from as usize];
+    match region.exits.iter_mut().find(|e| e.name == name) {
+        Some(e) => e.to = to,
+        // A door whose inside isn't an exit in AP's logic (none right now) gets one.
+        None => region.exits.push(Exit { name: name.to_string(), to, rule: Rule::True }),
+    }
+}

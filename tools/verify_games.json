@@ -1,0 +1,22 @@
+[
+ {
+  "id": "frlg",
+  "ap_name": "Pokemon FireRed and LeafGreen",
+  "options": "../modules/pokemon_frlg/firered/options.json"
+ },
+ {
+  "id": "emerald",
+  "ap_name": "Pokemon Emerald",
+  "options": "../modules/pokemon_emerald/emerald/options.json"
+ },
+ {
+  "id": "alttp",
+  "ap_name": "A Link to the Past",
+  "options": "../modules/alttp/open/options.json"
+ },
+ {
+  "id": "soh",
+  "ap_name": "Ship of Harkinian",
+  "options": "../modules/oot_soh/default/options.json"
+ }
+]

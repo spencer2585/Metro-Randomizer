@@ -1,0 +1,7987 @@
+{
+ "format": 1,
+ "game": "Pokemon FireRed and LeafGreen",
+ "doors": [
+  {
+   "name": "Viridian Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian Pokemon Center Entrance",
+    "region": "Viridian City (South)",
+    "to": "Viridian Pokemon Center 1F",
+    "dest": [
+     5,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Pokemon Center 1F Exit",
+    "region": "Viridian Pokemon Center 1F",
+    "to": "Viridian City (South)",
+    "dest": [
+     3,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      1,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Viridian City",
+   "inside_place": "Viridian City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Pewter Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Pokemon Center Entrance",
+    "region": "Pewter City",
+    "to": "Pewter Pokemon Center 1F",
+    "dest": [
+     6,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Pokemon Center 1F Exit",
+    "region": "Pewter Pokemon Center 1F",
+    "to": "Pewter City",
+    "dest": [
+     3,
+     2,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Route 4 Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 4 Pokemon Center Entrance",
+    "region": "Route 4 (West)",
+    "to": "Route 4 Pokemon Center 1F",
+    "dest": [
+     16,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      16,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 4 Pokemon Center 1F Exit",
+    "region": "Route 4 Pokemon Center 1F",
+    "to": "Route 4 (West)",
+    "dest": [
+     3,
+     22,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      22,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 4",
+   "inside_place": "Route 4 Pok\u00e9mon Center"
+  },
+  {
+   "name": "Cerulean Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cerulean Pokemon Center Entrance",
+    "region": "Cerulean City",
+    "to": "Cerulean Pokemon Center 1F",
+    "dest": [
+     7,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cerulean Pokemon Center 1F Exit",
+    "region": "Cerulean Pokemon Center 1F",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Vermilion Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Vermilion Pokemon Center Entrance",
+    "region": "Vermilion City",
+    "to": "Vermilion Pokemon Center 1F",
+    "dest": [
+     9,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Vermilion Pokemon Center 1F Exit",
+    "region": "Vermilion Pokemon Center 1F",
+    "to": "Vermilion City",
+    "dest": [
+     3,
+     5,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Route 10 Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 10 Pokemon Center Entrance",
+    "region": "Route 10 (North)",
+    "to": "Route 10 Pokemon Center 1F",
+    "dest": [
+     21,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      21,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 10 Pokemon Center 1F Exit",
+    "region": "Route 10 Pokemon Center 1F",
+    "to": "Route 10 (North)",
+    "dest": [
+     3,
+     28,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      28,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Route 10",
+   "inside_place": "Route 10 Pok\u00e9mon Center"
+  },
+  {
+   "name": "Lavender Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Lavender Pokemon Center Entrance",
+    "region": "Lavender Town",
+    "to": "Lavender Pokemon Center 1F",
+    "dest": [
+     8,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lavender Pokemon Center 1F Exit",
+    "region": "Lavender Pokemon Center 1F",
+    "to": "Lavender Town",
+    "dest": [
+     3,
+     4,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Lavender Town",
+   "inside_place": "Lavender Town Pok\u00e9mon Center"
+  },
+  {
+   "name": "Celadon Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Pokemon Center Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Pokemon Center 1F",
+    "dest": [
+     10,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Pokemon Center 1F Exit",
+    "region": "Celadon Pokemon Center 1F",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Fuchsia Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Fuchsia Pokemon Center Entrance",
+    "region": "Fuchsia City",
+    "to": "Fuchsia Pokemon Center 1F",
+    "dest": [
+     11,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Fuchsia Pokemon Center 1F Exit",
+    "region": "Fuchsia Pokemon Center 1F",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Saffron Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Saffron Pokemon Center Entrance",
+    "region": "Saffron City",
+    "to": "Saffron Pokemon Center 1F",
+    "dest": [
+     14,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Saffron Pokemon Center 1F Exit",
+    "region": "Saffron Pokemon Center 1F",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Pok\u00e9mon Center"
+  },
+  {
+   "name": "Cinnabar Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cinnabar Pokemon Center Entrance",
+    "region": "Cinnabar Island",
+    "to": "Cinnabar Pokemon Center 1F",
+    "dest": [
+     12,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cinnabar Pokemon Center 1F Exit",
+    "region": "Cinnabar Pokemon Center 1F",
+    "to": "Cinnabar Island",
+    "dest": [
+     3,
+     8,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      8,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Cinnabar Island",
+   "inside_place": "Cinnabar Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Indigo Plateau Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Indigo Plateau Pokemon Center Entrance",
+    "region": "Indigo Plateau",
+    "to": "Indigo Plateau Pokemon Center 1F",
+    "dest": [
+     13,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      13,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Indigo Plateau Pokemon Center 1F Exit",
+    "region": "Indigo Plateau Pokemon Center 1F",
+    "to": "Indigo Plateau",
+    "dest": [
+     3,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      9,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Indigo Plateau Exterior",
+   "inside_place": "Indigo Plateau Pok\u00e9mon Center"
+  },
+  {
+   "name": "One Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "One Island Pokemon Center Entrance",
+    "region": "One Island Town",
+    "to": "One Island Pokemon Center 1F",
+    "dest": [
+     32,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      32,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "One Island Pokemon Center 1F Exit",
+    "region": "One Island Pokemon Center 1F",
+    "to": "One Island Town",
+    "dest": [
+     3,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      12,
+      0
+     ]
+    ]
+   },
+   "outside_place": "One Island",
+   "inside_place": "One Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Two Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Two Island Pokemon Center Entrance",
+    "region": "Two Island Town",
+    "to": "Two Island Pokemon Center 1F",
+    "dest": [
+     33,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      33,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Two Island Pokemon Center 1F Exit",
+    "region": "Two Island Pokemon Center 1F",
+    "to": "Two Island Town",
+    "dest": [
+     3,
+     13,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      13,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Two Island",
+   "inside_place": "Two Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Three Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Three Island Pokemon Center Entrance",
+    "region": "Three Island Town (South)",
+    "to": "Three Island Pokemon Center 1F",
+    "dest": [
+     34,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Three Island Pokemon Center 1F Exit",
+    "region": "Three Island Pokemon Center 1F",
+    "to": "Three Island Town (South)",
+    "dest": [
+     3,
+     14,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Four Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Four Island Pokemon Center Entrance",
+    "region": "Four Island Town",
+    "to": "Four Island Pokemon Center 1F",
+    "dest": [
+     35,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      35,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Four Island Pokemon Center 1F Exit",
+    "region": "Four Island Pokemon Center 1F",
+    "to": "Four Island Town",
+    "dest": [
+     3,
+     15,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Five Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Five Island Pokemon Center Entrance",
+    "region": "Five Island Town",
+    "to": "Five Island Pokemon Center 1F",
+    "dest": [
+     36,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      36,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Five Island Pokemon Center 1F Exit",
+    "region": "Five Island Pokemon Center 1F",
+    "to": "Five Island Town",
+    "dest": [
+     3,
+     16,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      16,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Five Island",
+   "inside_place": "Five Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Six Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Six Island Pokemon Center Entrance",
+    "region": "Six Island Town",
+    "to": "Six Island Pokemon Center 1F",
+    "dest": [
+     37,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      37,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Six Island Pokemon Center 1F Exit",
+    "region": "Six Island Pokemon Center 1F",
+    "to": "Six Island Town",
+    "dest": [
+     3,
+     18,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      18,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Six Island",
+   "inside_place": "Six Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Seven Island Pokemon Center Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Seven Island Pokemon Center Entrance",
+    "region": "Seven Island Town",
+    "to": "Seven Island Pokemon Center 1F",
+    "dest": [
+     31,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      31,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Seven Island Pokemon Center 1F Exit",
+    "region": "Seven Island Pokemon Center 1F",
+    "to": "Seven Island Town",
+    "dest": [
+     3,
+     17,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      17,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Seven Island",
+   "inside_place": "Seven Island Pok\u00e9mon Center"
+  },
+  {
+   "name": "Viridian Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian Gym Entrance",
+    "region": "Viridian City (North)",
+    "to": "Viridian Gym",
+    "dest": [
+     5,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Gym Exit",
+    "region": "Viridian Gym",
+    "to": "Viridian City (North)",
+    "dest": [
+     3,
+     1,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      1,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Viridian City",
+   "inside_place": "Viridian City Gym"
+  },
+  {
+   "name": "Pewter Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Gym Entrance",
+    "region": "Pewter City",
+    "to": "Pewter Gym",
+    "dest": [
+     6,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Gym Exit",
+    "region": "Pewter Gym",
+    "to": "Pewter City",
+    "dest": [
+     3,
+     2,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City Gym"
+  },
+  {
+   "name": "Cerulean Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cerulean Gym Entrance",
+    "region": "Cerulean City",
+    "to": "Cerulean Gym",
+    "dest": [
+     7,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cerulean Gym Exit",
+    "region": "Cerulean Gym",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City Gym"
+  },
+  {
+   "name": "Vermilion Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Vermilion Gym Entrance",
+    "region": "Vermilion City (Near Gym)",
+    "to": "Vermilion Gym",
+    "dest": [
+     9,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Vermilion Gym Exit",
+    "region": "Vermilion Gym",
+    "to": "Vermilion City (Near Gym)",
+    "dest": [
+     3,
+     5,
+     7
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City Gym"
+  },
+  {
+   "name": "Celadon Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Gym Entrance",
+    "region": "Celadon City (Near Gym)",
+    "to": "Celadon Gym",
+    "dest": [
+     10,
+     16,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      16,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Gym Exit",
+    "region": "Celadon Gym",
+    "to": "Celadon City (Near Gym)",
+    "dest": [
+     3,
+     6,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Gym"
+  },
+  {
+   "name": "Fuchsia Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Fuchsia Gym Entrance",
+    "region": "Fuchsia City",
+    "to": "Fuchsia Gym",
+    "dest": [
+     11,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Fuchsia Gym Exit",
+    "region": "Fuchsia Gym",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City Gym"
+  },
+  {
+   "name": "Saffron Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Saffron Gym Entrance",
+    "region": "Saffron City",
+    "to": "Saffron Gym (South)",
+    "dest": [
+     14,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Saffron Gym Exit",
+    "region": "Saffron Gym (South)",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Gym"
+  },
+  {
+   "name": "Cinnabar Gym Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cinnabar Gym Entrance",
+    "region": "Cinnabar Island",
+    "to": "Cinnabar Gym",
+    "dest": [
+     12,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cinnabar Gym Exit",
+    "region": "Cinnabar Gym",
+    "to": "Cinnabar Island",
+    "dest": [
+     3,
+     8,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      8,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Cinnabar Island",
+   "inside_place": "Cinnabar Island Gym"
+  },
+  {
+   "name": "Viridian Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian Poke Mart Entrance",
+    "region": "Viridian City (South)",
+    "to": "Viridian Poke Mart",
+    "dest": [
+     5,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Poke Mart Exit",
+    "region": "Viridian Poke Mart",
+    "to": "Viridian City (South)",
+    "dest": [
+     3,
+     1,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      1,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Viridian City",
+   "inside_place": "Viridian City Mart"
+  },
+  {
+   "name": "Pewter Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Poke Mart Entrance",
+    "region": "Pewter City",
+    "to": "Pewter Poke Mart",
+    "dest": [
+     6,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Poke Mart Exit",
+    "region": "Pewter Poke Mart",
+    "to": "Pewter City",
+    "dest": [
+     3,
+     2,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City Mart"
+  },
+  {
+   "name": "Cerulean Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cerulean Poke Mart Entrance",
+    "region": "Cerulean City",
+    "to": "Cerulean Poke Mart",
+    "dest": [
+     7,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cerulean Poke Mart Exit",
+    "region": "Cerulean Poke Mart",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     7
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City Mart"
+  },
+  {
+   "name": "Vermilion Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Vermilion Poke Mart Entrance",
+    "region": "Vermilion City",
+    "to": "Vermilion Poke Mart",
+    "dest": [
+     9,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Vermilion Poke Mart Exit",
+    "region": "Vermilion Poke Mart",
+    "to": "Vermilion City",
+    "dest": [
+     3,
+     5,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City Mart"
+  },
+  {
+   "name": "Lavender Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Lavender Poke Mart Entrance",
+    "region": "Lavender Town",
+    "to": "Lavender Poke Mart",
+    "dest": [
+     8,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lavender Poke Mart Exit",
+    "region": "Lavender Poke Mart",
+    "to": "Lavender Town",
+    "dest": [
+     3,
+     4,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Lavender Town",
+   "inside_place": "Lavender Town Mart"
+  },
+  {
+   "name": "Fuchsia Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Fuchsia Poke Mart Entrance",
+    "region": "Fuchsia City",
+    "to": "Fuchsia Poke Mart",
+    "dest": [
+     11,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Fuchsia Poke Mart Exit",
+    "region": "Fuchsia Poke Mart",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City Mart"
+  },
+  {
+   "name": "Saffron Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Saffron Poke Mart Entrance",
+    "region": "Saffron City",
+    "to": "Saffron Poke Mart",
+    "dest": [
+     14,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Saffron Poke Mart Exit",
+    "region": "Saffron Poke Mart",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Mart"
+  },
+  {
+   "name": "Cinnabar Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cinnabar Poke Mart Entrance",
+    "region": "Cinnabar Island",
+    "to": "Cinnabar Poke Mart",
+    "dest": [
+     12,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cinnabar Poke Mart Exit",
+    "region": "Cinnabar Poke Mart",
+    "to": "Cinnabar Island",
+    "dest": [
+     3,
+     8,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      8,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Cinnabar Island",
+   "inside_place": "Cinnabar Island Mart"
+  },
+  {
+   "name": "Three Island Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Three Island Poke Mart Entrance",
+    "region": "Three Island Town (North)",
+    "to": "Three Island Poke Mart",
+    "dest": [
+     34,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Three Island Poke Mart Exit",
+    "region": "Three Island Poke Mart",
+    "to": "Three Island Town (North)",
+    "dest": [
+     3,
+     14,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island Mart"
+  },
+  {
+   "name": "Four Island Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Four Island Poke Mart Entrance",
+    "region": "Four Island Town",
+    "to": "Four Island Poke Mart",
+    "dest": [
+     35,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      35,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Four Island Poke Mart Exit",
+    "region": "Four Island Poke Mart",
+    "to": "Four Island Town",
+    "dest": [
+     3,
+     15,
+     7
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island Mart"
+  },
+  {
+   "name": "Six Island Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Six Island Poke Mart Entrance",
+    "region": "Six Island Town",
+    "to": "Six Island Poke Mart",
+    "dest": [
+     37,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      37,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Six Island Poke Mart Exit",
+    "region": "Six Island Poke Mart",
+    "to": "Six Island Town",
+    "dest": [
+     3,
+     18,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      18,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Six Island",
+   "inside_place": "Six Island Mart"
+  },
+  {
+   "name": "Seven Island Poke Mart Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Seven Island Poke Mart Entrance",
+    "region": "Seven Island Town",
+    "to": "Seven Island Poke Mart",
+    "dest": [
+     31,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      31,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Seven Island Poke Mart Exit",
+    "region": "Seven Island Poke Mart",
+    "to": "Seven Island Town",
+    "dest": [
+     3,
+     17,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      17,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Seven Island",
+   "inside_place": "Seven Island Mart"
+  },
+  {
+   "name": "Rival's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Rival's House Entrance",
+    "region": "Pallet Town",
+    "to": "Rival's House",
+    "dest": [
+     4,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Rival's House Exit",
+    "region": "Rival's House",
+    "to": "Pallet Town",
+    "dest": [
+     3,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      0,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Pallet Town",
+   "inside_place": "Pallet Town Rivals House"
+  },
+  {
+   "name": "Professor Oak's Lab Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Professor Oak's Lab Entrance",
+    "region": "Pallet Town",
+    "to": "Professor Oak's Lab",
+    "dest": [
+     4,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      4,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Professor Oak's Lab Exit",
+    "region": "Professor Oak's Lab",
+    "to": "Pallet Town",
+    "dest": [
+     3,
+     0,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      0,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Pallet Town",
+   "inside_place": "Pallet Town Professor Oaks Lab"
+  },
+  {
+   "name": "Viridian Nickname House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian Nickname House Entrance",
+    "region": "Viridian City (South)",
+    "to": "Viridian Nickname House",
+    "dest": [
+     5,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Nickname House Exit",
+    "region": "Viridian Nickname House",
+    "to": "Viridian City (South)",
+    "dest": [
+     3,
+     1,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      1,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Viridian City",
+   "inside_place": "Viridian City House"
+  },
+  {
+   "name": "Viridian School Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian School Entrance",
+    "region": "Viridian City (South)",
+    "to": "Viridian School",
+    "dest": [
+     5,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      5,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian School Exit",
+    "region": "Viridian School",
+    "to": "Viridian City (South)",
+    "dest": [
+     3,
+     1,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      1,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Viridian City",
+   "inside_place": "Viridian City School"
+  },
+  {
+   "name": "Route 2 Trade House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 2 Trade House Entrance",
+    "region": "Route 2 (Northeast)",
+    "to": "Route 2 Trade House",
+    "dest": [
+     15,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 2 Trade House Exit",
+    "region": "Route 2 Trade House",
+    "to": "Route 2 (Northeast)",
+    "dest": [
+     3,
+     20,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      20,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Route 2",
+   "inside_place": "Route 2 House"
+  },
+  {
+   "name": "Pewter Museum West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Museum West Entrance",
+    "region": "Pewter City",
+    "to": "Pewter Museum 1F (West)",
+    "dest": [
+     6,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Museum 1F West Exit",
+    "region": "Pewter Museum 1F (West)",
+    "to": "Pewter City",
+    "dest": [
+     3,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City Museum"
+  },
+  {
+   "name": "Pewter Museum East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Museum East Entrance",
+    "region": "Pewter City (Near Museum)",
+    "to": "Pewter Museum 1F (East)",
+    "dest": [
+     6,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      6,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Museum 1F East Exit",
+    "region": "Pewter Museum 1F (East)",
+    "to": "Pewter City (Near Museum)",
+    "dest": [
+     3,
+     2,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City Museum"
+  },
+  {
+   "name": "Pewter Nidoran House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Nidoran House Entrance",
+    "region": "Pewter City",
+    "to": "Pewter Nidoran House",
+    "dest": [
+     6,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Nidoran House Exit",
+    "region": "Pewter Nidoran House",
+    "to": "Pewter City",
+    "dest": [
+     3,
+     2,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City House 1"
+  },
+  {
+   "name": "Pewter Info House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pewter Info House Entrance",
+    "region": "Pewter City",
+    "to": "Pewter Info House",
+    "dest": [
+     6,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      6,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pewter Info House Exit",
+    "region": "Pewter Info House",
+    "to": "Pewter City",
+    "dest": [
+     3,
+     2,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      2,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Pewter City",
+   "inside_place": "Pewter City House 2"
+  },
+  {
+   "name": "Cerulean Trade House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Cerulean Trade House Entrance",
+    "region": "Cerulean City",
+    "to": "Cerulean Trade House",
+    "dest": [
+     7,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Cerulean Trade House Exit",
+    "region": "Cerulean Trade House",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 3"
+  },
+  {
+   "name": "Bike Shop Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Bike Shop Entrance",
+    "region": "Cerulean City",
+    "to": "Bike Shop",
+    "dest": [
+     7,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Bike Shop Exit",
+    "region": "Bike Shop",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City Bike Shop"
+  },
+  {
+   "name": "Wonder News House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Wonder News House Entrance",
+    "region": "Cerulean City",
+    "to": "Wonder News House",
+    "dest": [
+     7,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Wonder News House Exit",
+    "region": "Wonder News House",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     11
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      11
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 4"
+  },
+  {
+   "name": "Berry Powder Man's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Berry Powder Man's House Entrance",
+    "region": "Cerulean City",
+    "to": "Berry Powder Man's House",
+    "dest": [
+     7,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Berry Powder Man's House Exit",
+    "region": "Berry Powder Man's House",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     12
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      12
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 5"
+  },
+  {
+   "name": "Sea Cottage Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Sea Cottage Entrance",
+    "region": "Route 25",
+    "to": "Sea Cottage",
+    "dest": [
+     30,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      30,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Sea Cottage Exit",
+    "region": "Sea Cottage",
+    "to": "Route 25",
+    "dest": [
+     3,
+     44,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      44,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 25",
+   "inside_place": "Route 25 Sea Cottage"
+  },
+  {
+   "name": "Route 5 Pokemon Day Care Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 5 Pokemon Day Care Entrance",
+    "region": "Route 5 (Near Daycare)",
+    "to": "Route 5 Pokemon Day Care",
+    "dest": [
+     17,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      17,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 5 Pokemon Day Care Exit",
+    "region": "Route 5 Pokemon Day Care",
+    "to": "Route 5 (Near Daycare)",
+    "dest": [
+     3,
+     23,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      23,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 5",
+   "inside_place": "Route 5 Pok\u00e9mon Day Care"
+  },
+  {
+   "name": "Vermilion Fishing House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Vermilion Fishing House Entrance",
+    "region": "Vermilion City",
+    "to": "Vermilion Fishing House",
+    "dest": [
+     9,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Vermilion Fishing House Exit",
+    "region": "Vermilion Fishing House",
+    "to": "Vermilion City",
+    "dest": [
+     3,
+     5,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City House 1"
+  },
+  {
+   "name": "Pokemon Fan Club Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pokemon Fan Club Entrance",
+    "region": "Vermilion City",
+    "to": "Pokemon Fan Club",
+    "dest": [
+     9,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pokemon Fan Club Exit",
+    "region": "Pokemon Fan Club",
+    "to": "Vermilion City",
+    "dest": [
+     3,
+     5,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City Pok\u00e9mon Fan Club"
+  },
+  {
+   "name": "Vermilion Trade House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Vermilion Trade House Entrance",
+    "region": "Vermilion City",
+    "to": "Vermilion Trade House",
+    "dest": [
+     9,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Vermilion Trade House Exit",
+    "region": "Vermilion Trade House",
+    "to": "Vermilion City",
+    "dest": [
+     3,
+     5,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City House 2"
+  },
+  {
+   "name": "Vermilion Pidgey House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Vermilion Pidgey House Entrance",
+    "region": "Vermilion City",
+    "to": "Vermilion Pidgey House",
+    "dest": [
+     9,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      9,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Vermilion Pidgey House Exit",
+    "region": "Vermilion Pidgey House",
+    "to": "Vermilion City",
+    "dest": [
+     3,
+     5,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "Vermilion City House 3"
+  },
+  {
+   "name": "Volunteer Pokemon House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Volunteer Pokemon House Entrance",
+    "region": "Lavender Town",
+    "to": "Volunteer Pokemon House",
+    "dest": [
+     8,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Volunteer Pokemon House Exit",
+    "region": "Volunteer Pokemon House",
+    "to": "Lavender Town",
+    "dest": [
+     3,
+     4,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Lavender Town",
+   "inside_place": "Lavender Town Volunteer Pok\u00e9mon House"
+  },
+  {
+   "name": "Lavender Cubone House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Lavender Cubone House Entrance",
+    "region": "Lavender Town",
+    "to": "Lavender Cubone House",
+    "dest": [
+     8,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lavender Cubone House Exit",
+    "region": "Lavender Cubone House",
+    "to": "Lavender Town",
+    "dest": [
+     3,
+     4,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Lavender Town",
+   "inside_place": "Lavender Town House 1"
+  },
+  {
+   "name": "Name Rater's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Name Rater's House Entrance",
+    "region": "Lavender Town",
+    "to": "Name Rater's House",
+    "dest": [
+     8,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      8,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Name Rater's House Exit",
+    "region": "Name Rater's House",
+    "to": "Lavender Town",
+    "dest": [
+     3,
+     4,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Lavender Town",
+   "inside_place": "Lavender Town House 2"
+  },
+  {
+   "name": "Celadon Game Corner Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Game Corner Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Game Corner",
+    "dest": [
+     10,
+     14,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      14,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Game Corner Exit",
+    "region": "Celadon Game Corner",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Game Corner"
+  },
+  {
+   "name": "Celadon Condominiums Front Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Condominiums Front Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Condominiums 1F (Front)",
+    "dest": [
+     10,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Condominiums 1F Front Exit",
+    "region": "Celadon Condominiums 1F (Front)",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Condominiums"
+  },
+  {
+   "name": "Celadon Condominiums Back Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Condominiums Back Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Condominiums 1F (Back)",
+    "dest": [
+     10,
+     7,
+     3
+    ],
+    "dests": [
+     [
+      10,
+      7,
+      3
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Condominiums 1F Back Exit",
+    "region": "Celadon Condominiums 1F (Back)",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     10
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      10
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Condominiums"
+  },
+  {
+   "name": "Celadon Game Corner Prize Room Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Game Corner Prize Room Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Game Corner Prize Room",
+    "dest": [
+     10,
+     15,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      15,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Game Corner Prize Room Exit",
+    "region": "Celadon Game Corner Prize Room",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Game Corner Prize Room"
+  },
+  {
+   "name": "Celadon Restaurant Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Restaurant Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Restaurant",
+    "dest": [
+     10,
+     17,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      17,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Restaurant Exit",
+    "region": "Celadon Restaurant",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     7
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Restaurant"
+  },
+  {
+   "name": "Celadon Rocket House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Rocket House Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Rocket House",
+    "dest": [
+     10,
+     18,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      18,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Rocket House Exit",
+    "region": "Celadon Rocket House",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     8
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City House 1"
+  },
+  {
+   "name": "Celadon Hotel Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Hotel Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Hotel",
+    "dest": [
+     10,
+     19,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      19,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Hotel Exit",
+    "region": "Celadon Hotel",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     9
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Hotel"
+  },
+  {
+   "name": "Route 12 Fishing House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 12 Fishing House Entrance",
+    "region": "Route 12 (South)",
+    "to": "Route 12 Fishing House",
+    "dest": [
+     23,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      23,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 12 Fishing House Exit",
+    "region": "Route 12 Fishing House",
+    "to": "Route 12 (South)",
+    "dest": [
+     3,
+     30,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      30,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 12",
+   "inside_place": "Route 12 Fishing House"
+  },
+  {
+   "name": "Route 16 Fly House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 16 Fly House Entrance",
+    "region": "Route 16 (Northwest)",
+    "to": "Route 16 Fly House",
+    "dest": [
+     25,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      25,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 16 Fly House Exit",
+    "region": "Route 16 Fly House",
+    "to": "Route 16 (Northwest)",
+    "dest": [
+     3,
+     34,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      34,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 16",
+   "inside_place": "Route 16 House"
+  },
+  {
+   "name": "Safari Zone Warden's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Safari Zone Warden's House Entrance",
+    "region": "Fuchsia City",
+    "to": "Safari Zone Warden's House",
+    "dest": [
+     11,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Safari Zone Warden's House Exit",
+    "region": "Safari Zone Warden's House",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City Wardens House"
+  },
+  {
+   "name": "Safari Zone Office Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Safari Zone Office Entrance",
+    "region": "Fuchsia City",
+    "to": "Safari Zone Office",
+    "dest": [
+     11,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Safari Zone Office Exit",
+    "region": "Safari Zone Office",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City Safari Zone Office"
+  },
+  {
+   "name": "Bill's Grandpa's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Bill's Grandpa's House Entrance",
+    "region": "Fuchsia City",
+    "to": "Bill's Grandpa's House",
+    "dest": [
+     11,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Bill's Grandpa's House Exit",
+    "region": "Bill's Grandpa's House",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City House 1"
+  },
+  {
+   "name": "Move Deleter's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Move Deleter's House Entrance",
+    "region": "Fuchsia City",
+    "to": "Move Deleter's House",
+    "dest": [
+     11,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Move Deleter's House Exit",
+    "region": "Move Deleter's House",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     9
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City House 3"
+  },
+  {
+   "name": "Copycat's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Copycat's House Entrance",
+    "region": "Saffron City",
+    "to": "Copycat's House 1F",
+    "dest": [
+     14,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Copycat's House 1F Exit",
+    "region": "Copycat's House 1F",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Copycats House"
+  },
+  {
+   "name": "Saffron Dojo Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Saffron Dojo Entrance",
+    "region": "Saffron City",
+    "to": "Saffron Dojo",
+    "dest": [
+     14,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Saffron Dojo Exit",
+    "region": "Saffron Dojo",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Dojo"
+  },
+  {
+   "name": "Saffron Pidgey House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Saffron Pidgey House Entrance",
+    "region": "Saffron City",
+    "to": "Saffron Pidgey House",
+    "dest": [
+     14,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Saffron Pidgey House Exit",
+    "region": "Saffron Pidgey House",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City House"
+  },
+  {
+   "name": "Mr. Psychic's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Mr. Psychic's House Entrance",
+    "region": "Saffron City",
+    "to": "Mr. Psychic's House",
+    "dest": [
+     14,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Mr. Psychic's House Exit",
+    "region": "Mr. Psychic's House",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     7
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Mr Psychics House"
+  },
+  {
+   "name": "Pokemon Trainer Fan Club Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pokemon Trainer Fan Club Entrance",
+    "region": "Saffron City",
+    "to": "Pokemon Trainer Fan Club",
+    "dest": [
+     14,
+     9,
+     0
+    ],
+    "dests": [
+     [
+      14,
+      9,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pokemon Trainer Fan Club Exit",
+    "region": "Pokemon Trainer Fan Club",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     14
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      14
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Saffron City Pok\u00e9mon Trainer Fan Club"
+  },
+  {
+   "name": "Pokemon Lab Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Pokemon Lab Entrance",
+    "region": "Cinnabar Island",
+    "to": "Pokemon Lab",
+    "dest": [
+     12,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      12,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pokemon Lab Exit",
+    "region": "Pokemon Lab",
+    "to": "Cinnabar Island",
+    "dest": [
+     3,
+     8,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      8,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Cinnabar Island",
+   "inside_place": "Cinnabar Island Pok\u00e9mon Lab Entrance"
+  },
+  {
+   "name": "One Island Old Couple's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "One Island Old Couple's House Entrance",
+    "region": "One Island Town",
+    "to": "One Island Old Couple's House",
+    "dest": [
+     32,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      32,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "One Island Old Couple's House Exit",
+    "region": "One Island Old Couple's House",
+    "to": "One Island Town",
+    "dest": [
+     3,
+     12,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      12,
+      1
+     ]
+    ]
+   },
+   "outside_place": "One Island",
+   "inside_place": "One Island House 1"
+  },
+  {
+   "name": "One Island Lass' House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "One Island Lass' House Entrance",
+    "region": "One Island Town",
+    "to": "One Island Lass' House",
+    "dest": [
+     32,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      32,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "One Island Lass' House Exit",
+    "region": "One Island Lass' House",
+    "to": "One Island Town",
+    "dest": [
+     3,
+     12,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      12,
+      2
+     ]
+    ]
+   },
+   "outside_place": "One Island",
+   "inside_place": "One Island House 2"
+  },
+  {
+   "name": "Ember Spa Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Ember Spa Entrance",
+    "region": "Kindle Road (Center)",
+    "to": "Ember Spa",
+    "dest": [
+     2,
+     57,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      57,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Ember Spa Exit",
+    "region": "Ember Spa",
+    "to": "Kindle Road (Center)",
+    "dest": [
+     3,
+     45,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      45,
+      2
+     ]
+    ]
+   },
+   "outside_place": "One Island Kindle Road",
+   "inside_place": "One Island Kindle Road Ember Spa"
+  },
+  {
+   "name": "Two Island Game Corner Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Two Island Game Corner Entrance",
+    "region": "Two Island Town",
+    "to": "Two Island Game Corner",
+    "dest": [
+     33,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      33,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Two Island Game Corner Exit",
+    "region": "Two Island Game Corner",
+    "to": "Two Island Town",
+    "dest": [
+     3,
+     13,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      13,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Two Island",
+   "inside_place": "Two Island Joyful Game Corner"
+  },
+  {
+   "name": "Move Maniac's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Move Maniac's House Entrance",
+    "region": "Two Island Town",
+    "to": "Move Maniac's House",
+    "dest": [
+     33,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      33,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Move Maniac's House Exit",
+    "region": "Move Maniac's House",
+    "to": "Two Island Town",
+    "dest": [
+     3,
+     13,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      13,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Two Island",
+   "inside_place": "Two Island House"
+  },
+  {
+   "name": "Starter Tutor's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Starter Tutor's House Entrance",
+    "region": "Cape Brink",
+    "to": "Starter Tutor's House",
+    "dest": [
+     40,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      40,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Starter Tutor's House Exit",
+    "region": "Starter Tutor's House",
+    "to": "Cape Brink",
+    "dest": [
+     3,
+     47,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      47,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Two Island Cape Brink",
+   "inside_place": "Two Island Cape Brink House"
+  },
+  {
+   "name": "Lostelle's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Lostelle's House Entrance",
+    "region": "Three Island Town (South)",
+    "to": "Lostelle's House",
+    "dest": [
+     34,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lostelle's House Exit",
+    "region": "Lostelle's House",
+    "to": "Three Island Town (South)",
+    "dest": [
+     3,
+     14,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island House 1"
+  },
+  {
+   "name": "Sabrina Fan's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Sabrina Fan's House Entrance",
+    "region": "Three Island Town (North)",
+    "to": "Sabrina Fan's House",
+    "dest": [
+     34,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Sabrina Fan's House Exit",
+    "region": "Sabrina Fan's House",
+    "to": "Three Island Town (North)",
+    "dest": [
+     3,
+     14,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island House 2"
+  },
+  {
+   "name": "Three Island Beauty's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Three Island Beauty's House Entrance",
+    "region": "Three Island Town (North)",
+    "to": "Three Island Beauty's House",
+    "dest": [
+     34,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      5,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Three Island Beauty's House Exit",
+    "region": "Three Island Beauty's House",
+    "to": "Three Island Town (North)",
+    "dest": [
+     3,
+     14,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island House 3"
+  },
+  {
+   "name": "Three Island Worried Father's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Three Island Worried Father's House Entrance",
+    "region": "Three Island Town (North)",
+    "to": "Three Island Worried Father's House",
+    "dest": [
+     34,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Three Island Worried Father's House Exit",
+    "region": "Three Island Worried Father's House",
+    "to": "Three Island Town (North)",
+    "dest": [
+     3,
+     14,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island House 4"
+  },
+  {
+   "name": "Lostelle's Friend's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Lostelle's Friend's House Entrance",
+    "region": "Three Island Town (North)",
+    "to": "Lostelle's Friend's House",
+    "dest": [
+     34,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      34,
+      7,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lostelle's Friend's House Exit",
+    "region": "Lostelle's Friend's House",
+    "to": "Three Island Town (North)",
+    "dest": [
+     3,
+     14,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      14,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Three Island",
+   "inside_place": "Three Island House 5"
+  },
+  {
+   "name": "Four Island Pokemon Day Care Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Four Island Pokemon Day Care Entrance",
+    "region": "Four Island Town",
+    "to": "Four Island Pokemon Day Care",
+    "dest": [
+     35,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      35,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Four Island Pokemon Day Care Exit",
+    "region": "Four Island Pokemon Day Care",
+    "to": "Four Island Town",
+    "dest": [
+     3,
+     15,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island Pok\u00e9mon Day Care"
+  },
+  {
+   "name": "Move Tutor's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Move Tutor's House Entrance",
+    "region": "Four Island Town",
+    "to": "Move Tutor's House",
+    "dest": [
+     35,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      35,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Move Tutor's House Exit",
+    "region": "Move Tutor's House",
+    "to": "Four Island Town",
+    "dest": [
+     3,
+     15,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island House 1"
+  },
+  {
+   "name": "Lorelei's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Lorelei's House Entrance",
+    "region": "Four Island Town",
+    "to": "Lorelei's House",
+    "dest": [
+     35,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      35,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lorelei's House Exit",
+    "region": "Lorelei's House",
+    "to": "Four Island Town",
+    "dest": [
+     3,
+     15,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island Loreleis House"
+  },
+  {
+   "name": "Sticker Man's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Sticker Man's House Entrance",
+    "region": "Four Island Town",
+    "to": "Sticker Man's House",
+    "dest": [
+     35,
+     6,
+     0
+    ],
+    "dests": [
+     [
+      35,
+      6,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Sticker Man's House Exit",
+    "region": "Sticker Man's House",
+    "to": "Four Island Town",
+    "dest": [
+     3,
+     15,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island House 2"
+  },
+  {
+   "name": "Five Island Couple's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Five Island Couple's House Entrance",
+    "region": "Five Island Town",
+    "to": "Five Island Couple's House",
+    "dest": [
+     36,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      36,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Five Island Couple's House Exit",
+    "region": "Five Island Couple's House",
+    "to": "Five Island Town",
+    "dest": [
+     3,
+     16,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      16,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Five Island",
+   "inside_place": "Five Island House 1"
+  },
+  {
+   "name": "Five Island Old Man's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Five Island Old Man's House Entrance",
+    "region": "Five Island Town",
+    "to": "Five Island Old Man's House",
+    "dest": [
+     36,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      36,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Five Island Old Man's House Exit",
+    "region": "Five Island Old Man's House",
+    "to": "Five Island Town",
+    "dest": [
+     3,
+     16,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      16,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Five Island",
+   "inside_place": "Five Island House 2"
+  },
+  {
+   "name": "Selphy's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Selphy's House Entrance",
+    "region": "Resort Gorgeous (Near Resort)",
+    "to": "Selphy's House",
+    "dest": [
+     39,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      39,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Selphy's House Exit",
+    "region": "Selphy's House",
+    "to": "Resort Gorgeous (Near Resort)",
+    "dest": [
+     3,
+     54,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      54,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Five Island Resort Gorgeous",
+   "inside_place": "Five Island Resort Gorgeous House"
+  },
+  {
+   "name": "Six Island Old Man's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Six Island Old Man's House Entrance",
+    "region": "Six Island Town",
+    "to": "Six Island Old Man's House",
+    "dest": [
+     37,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      37,
+      3,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Six Island Old Man's House Exit",
+    "region": "Six Island Old Man's House",
+    "to": "Six Island Town",
+    "dest": [
+     3,
+     18,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      18,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Six Island",
+   "inside_place": "Six Island House"
+  },
+  {
+   "name": "Water Path Heracross Woman's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Water Path Heracross Woman's House Entrance",
+    "region": "Water Path (North)",
+    "to": "Water Path Heracross Woman's House",
+    "dest": [
+     41,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      41,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Water Path Heracross Woman's House Exit",
+    "region": "Water Path Heracross Woman's House",
+    "to": "Water Path (North)",
+    "dest": [
+     3,
+     60,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      60,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Six Island Water Path",
+   "inside_place": "Six Island Water Path House 1"
+  },
+  {
+   "name": "Water Path Man's House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Water Path Man's House Entrance",
+    "region": "Water Path (North)",
+    "to": "Water Path Man's House",
+    "dest": [
+     41,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      41,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Water Path Man's House Exit",
+    "region": "Water Path Man's House",
+    "to": "Water Path (North)",
+    "dest": [
+     3,
+     60,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      60,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Six Island Water Path",
+   "inside_place": "Six Island Water Path House 2"
+  },
+  {
+   "name": "Seven Island Trainer Battle House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Seven Island Trainer Battle House Entrance",
+    "region": "Seven Island Town",
+    "to": "Seven Island Trainer Battle House",
+    "dest": [
+     31,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      31,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Seven Island Trainer Battle House Exit",
+    "region": "Seven Island Trainer Battle House",
+    "to": "Seven Island Town",
+    "dest": [
+     3,
+     17,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      17,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Seven Island",
+   "inside_place": "Seven Island House"
+  },
+  {
+   "name": "Tanoby Key Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Tanoby Key Entrance",
+    "region": "Sevault Canyon",
+    "to": "Tanoby Key",
+    "dest": [
+     2,
+     35,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      35,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Tanoby Key Exit",
+    "region": "Tanoby Key",
+    "to": "Sevault Canyon",
+    "dest": [
+     3,
+     64,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      64,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Sevault Canyon",
+   "inside_place": "Seven Island Sevault Canyon Tanoby Key"
+  },
+  {
+   "name": "Sevault Canyon Chansey House Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Sevault Canyon Chansey House Entrance",
+    "region": "Sevault Canyon",
+    "to": "Sevault Canyon Chansey House",
+    "dest": [
+     42,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      42,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Sevault Canyon Chansey House Exit",
+    "region": "Sevault Canyon Chansey House",
+    "to": "Sevault Canyon",
+    "dest": [
+     3,
+     64,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      64,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Sevault Canyon",
+   "inside_place": "Seven Island Sevault Canyon House"
+  },
+  {
+   "name": "Trainer Tower Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Trainer Tower Entrance",
+    "region": "Trainer Tower Exterior (North)",
+    "to": "Trainer Tower Lobby",
+    "dest": [
+     2,
+     10,
+     1
+    ],
+    "dests": [
+     [
+      2,
+      10,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Trainer Tower Lobby Exit",
+    "region": "Trainer Tower Lobby",
+    "to": "Trainer Tower Exterior (North)",
+    "dest": [
+     3,
+     62,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      62,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Trainer Tower",
+   "inside_place": "Trainer Tower Lobby"
+  },
+  {
+   "name": "Route 22 Gate South Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 22 Gate South Entrance",
+    "region": "Route 22 (West)",
+    "to": "Route 22 Gate",
+    "dest": [
+     28,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      28,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 22 Gate South Exit",
+    "region": "Route 22 Gate",
+    "to": "Route 22 (West)",
+    "dest": [
+     3,
+     41,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      41,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 22",
+   "inside_place": "Route 22 North Entrance"
+  },
+  {
+   "name": "Route 22 Gate North Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 22 Gate North Entrance",
+    "region": "Route 23 (South)",
+    "to": "Route 22 Gate",
+    "dest": [
+     28,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      28,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 22 Gate North Exit",
+    "region": "Route 22 Gate",
+    "to": "Route 23 (South)",
+    "dest": [
+     3,
+     42,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      42,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 23",
+   "inside_place": "Route 22 North Entrance"
+  },
+  {
+   "name": "Viridian Forest South Gate Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian Forest South Gate Entrance",
+    "region": "Route 2 (Southwest)",
+    "to": "Viridian Forest South Gate",
+    "dest": [
+     15,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Forest South Gate South Exit",
+    "region": "Viridian Forest South Gate",
+    "to": "Route 2 (Southwest)",
+    "dest": [
+     3,
+     20,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      20,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 2",
+   "inside_place": "Route 2 Viridian Forest South Entrance"
+  },
+  {
+   "name": "Viridian Forest North Gate Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Viridian Forest North Gate Entrance",
+    "region": "Route 2 (Northwest)",
+    "to": "Viridian Forest North Gate",
+    "dest": [
+     15,
+     3,
+     1
+    ],
+    "dests": [
+     [
+      15,
+      3,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Forest North Gate North Exit",
+    "region": "Viridian Forest North Gate",
+    "to": "Route 2 (Northwest)",
+    "dest": [
+     3,
+     20,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      20,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 2",
+   "inside_place": "Route 2 Viridian Forest North Entrance"
+  },
+  {
+   "name": "Route 2 Gate North Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 2 Gate North Entrance",
+    "region": "Route 2 (East)",
+    "to": "Route 2 Gate",
+    "dest": [
+     15,
+     2,
+     1
+    ],
+    "dests": [
+     [
+      15,
+      2,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 2 Gate North Exit",
+    "region": "Route 2 Gate",
+    "to": "Route 2 (East)",
+    "dest": [
+     3,
+     20,
+     8
+    ],
+    "dests": [
+     [
+      3,
+      20,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Route 2",
+   "inside_place": "Route 2 East Building"
+  },
+  {
+   "name": "Route 2 Gate South Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 2 Gate South Entrance",
+    "region": "Route 2 (Southeast)",
+    "to": "Route 2 Gate",
+    "dest": [
+     15,
+     2,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      2,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 2 Gate South Exit",
+    "region": "Route 2 Gate",
+    "to": "Route 2 (Southeast)",
+    "dest": [
+     3,
+     20,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      20,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Route 2",
+   "inside_place": "Route 2 East Building"
+  },
+  {
+   "name": "Badge Guy's House Front Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Badge Guy's House Front Entrance",
+    "region": "Cerulean City",
+    "to": "Badge Guy's House",
+    "dest": [
+     7,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Badge Guy's House Front Exit",
+    "region": "Badge Guy's House",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 1"
+  },
+  {
+   "name": "Badge Guy's House Back Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Badge Guy's House Back Entrance",
+    "region": "Cerulean City (Backyard)",
+    "to": "Badge Guy's House",
+    "dest": [
+     7,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      7,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Badge Guy's House Back Exit",
+    "region": "Badge Guy's House",
+    "to": "Cerulean City (Backyard)",
+    "dest": [
+     3,
+     3,
+     9
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 1"
+  },
+  {
+   "name": "Robbed House Front Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Robbed House Front Entrance",
+    "region": "Cerulean City",
+    "to": "Robbed House",
+    "dest": [
+     7,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      7,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Robbed House Front Exit",
+    "region": "Robbed House",
+    "to": "Cerulean City",
+    "dest": [
+     3,
+     3,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 2"
+  },
+  {
+   "name": "Robbed House Back Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Robbed House Back Entrance",
+    "region": "Cerulean City (Outskirts)",
+    "to": "Robbed House",
+    "dest": [
+     7,
+     1,
+     1
+    ],
+    "dests": [
+     [
+      7,
+      1,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Robbed House Back Exit",
+    "region": "Robbed House",
+    "to": "Cerulean City (Outskirts)",
+    "dest": [
+     3,
+     3,
+     10
+    ],
+    "dests": [
+     [
+      3,
+      3,
+      10
+     ]
+    ]
+   },
+   "outside_place": "Cerulean City",
+   "inside_place": "Cerulean City House 2"
+  },
+  {
+   "name": "Route 5 Gate North Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 5 Gate North Entrance",
+    "region": "Route 5",
+    "to": "Route 5 Gate (North)",
+    "dest": [
+     17,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      17,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 5 Gate North Exit",
+    "region": "Route 5 Gate (North)",
+    "to": "Route 5",
+    "dest": [
+     3,
+     23,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      23,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 5",
+   "inside_place": "Route 5 South Entrance"
+  },
+  {
+   "name": "Route 5 Gate South Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 5 Gate South Entrance",
+    "region": "Saffron City",
+    "to": "Route 5 Gate (South)",
+    "dest": [
+     17,
+     1,
+     1
+    ],
+    "dests": [
+     [
+      17,
+      1,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 5 Gate South Exit",
+    "region": "Route 5 Gate (South)",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     9
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      9
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Route 5 South Entrance"
+  },
+  {
+   "name": "Underground Path North Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Underground Path North Entrance",
+    "region": "Route 5 (Near Underground)",
+    "to": "Underground Path 1F (North)",
+    "dest": [
+     1,
+     30,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      30,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Underground Path 1F North Exit",
+    "region": "Underground Path 1F (North)",
+    "to": "Route 5 (Near Underground)",
+    "dest": [
+     3,
+     23,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      23,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 5",
+   "inside_place": "Underground Path North Entrance"
+  },
+  {
+   "name": "Underground Path South Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Underground Path South Entrance",
+    "region": "Route 6 (Near Underground)",
+    "to": "Underground Path 1F (South)",
+    "dest": [
+     1,
+     32,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      32,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Underground Path 1F South Exit",
+    "region": "Underground Path 1F (South)",
+    "to": "Route 6 (Near Underground)",
+    "dest": [
+     3,
+     24,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      24,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 6",
+   "inside_place": "Underground Path South Entrance"
+  },
+  {
+   "name": "Route 6 Gate South Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 6 Gate South Entrance",
+    "region": "Route 6",
+    "to": "Route 6 Gate (South)",
+    "dest": [
+     18,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      18,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 6 Gate South Exit",
+    "region": "Route 6 Gate (South)",
+    "to": "Route 6",
+    "dest": [
+     3,
+     24,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      24,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 6",
+   "inside_place": "Route 6 North Entrance"
+  },
+  {
+   "name": "Route 6 Gate North Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 6 Gate North Entrance",
+    "region": "Saffron City",
+    "to": "Route 6 Gate (North)",
+    "dest": [
+     18,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      18,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 6 Gate North Exit",
+    "region": "Route 6 Gate (North)",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     12
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      12
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Route 6 North Entrance"
+  },
+  {
+   "name": "Route 11 Gate West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 11 Gate West Entrance",
+    "region": "Route 11 (West)",
+    "to": "Route 11 Gate 1F",
+    "dest": [
+     22,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      22,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 11 Gate 1F West Exit",
+    "region": "Route 11 Gate 1F",
+    "to": "Route 11 (West)",
+    "dest": [
+     3,
+     29,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      29,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 11",
+   "inside_place": "Route 11 East Entrance"
+  },
+  {
+   "name": "Route 11 Gate East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 11 Gate East Entrance",
+    "region": "Route 11 (East)",
+    "to": "Route 11 Gate 1F",
+    "dest": [
+     22,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      22,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 11 Gate 1F East Exit",
+    "region": "Route 11 Gate 1F",
+    "to": "Route 11 (East)",
+    "dest": [
+     3,
+     29,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      29,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 11",
+   "inside_place": "Route 11 East Entrance"
+  },
+  {
+   "name": "Route 8 Gate East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 8 Gate East Entrance",
+    "region": "Route 8",
+    "to": "Route 8 Gate (East)",
+    "dest": [
+     20,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      20,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 8 Gate East Exit",
+    "region": "Route 8 Gate (East)",
+    "to": "Route 8",
+    "dest": [
+     3,
+     26,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      26,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 8",
+   "inside_place": "Route 8 West Entrance"
+  },
+  {
+   "name": "Route 8 Gate West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 8 Gate West Entrance",
+    "region": "Saffron City",
+    "to": "Route 8 Gate (West)",
+    "dest": [
+     20,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      20,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 8 Gate West Exit",
+    "region": "Route 8 Gate (West)",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     11
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      11
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Route 8 West Entrance"
+  },
+  {
+   "name": "Underground Path East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Underground Path East Entrance",
+    "region": "Route 8 (Near Underground)",
+    "to": "Underground Path 1F (East)",
+    "dest": [
+     1,
+     35,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      35,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Underground Path 1F East Exit",
+    "region": "Underground Path 1F (East)",
+    "to": "Route 8 (Near Underground)",
+    "dest": [
+     3,
+     26,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      26,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 8",
+   "inside_place": "Underground Path East Entrance"
+  },
+  {
+   "name": "Underground Path West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Underground Path West Entrance",
+    "region": "Route 7 (Near Underground)",
+    "to": "Underground Path 1F (West)",
+    "dest": [
+     1,
+     33,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      33,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Underground Path 1F West Exit",
+    "region": "Underground Path 1F (West)",
+    "to": "Route 7 (Near Underground)",
+    "dest": [
+     3,
+     25,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      25,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 7",
+   "inside_place": "Underground Path West Entrance"
+  },
+  {
+   "name": "Route 7 Gate West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 7 Gate West Entrance",
+    "region": "Route 7",
+    "to": "Route 7 Gate (West)",
+    "dest": [
+     19,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      19,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 7 Gate West Exit",
+    "region": "Route 7 Gate (West)",
+    "to": "Route 7",
+    "dest": [
+     3,
+     25,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      25,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 7",
+   "inside_place": "Route 7 East Entrance"
+  },
+  {
+   "name": "Route 7 Gate East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 7 Gate East Entrance",
+    "region": "Saffron City",
+    "to": "Route 7 Gate (East)",
+    "dest": [
+     19,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      19,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 7 Gate East Exit",
+    "region": "Route 7 Gate (East)",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     8
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Route 7 East Entrance"
+  },
+  {
+   "name": "Celadon Department Store West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Department Store West Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Department Store 1F",
+    "dest": [
+     10,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      10,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Department Store 1F West Exit",
+    "region": "Celadon Department Store 1F",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Department Store"
+  },
+  {
+   "name": "Celadon Department Store East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Celadon Department Store East Entrance",
+    "region": "Celadon City",
+    "to": "Celadon Department Store 1F",
+    "dest": [
+     10,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      10,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Celadon Department Store 1F East Exit",
+    "region": "Celadon Department Store 1F",
+    "to": "Celadon City",
+    "dest": [
+     3,
+     6,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      6,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Celadon City",
+   "inside_place": "Celadon City Department Store"
+  },
+  {
+   "name": "Route 12 Gate North Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 12 Gate North Entrance",
+    "region": "Route 12 (North)",
+    "to": "Route 12 Gate 1F",
+    "dest": [
+     23,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      23,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 12 Gate 1F North Exit",
+    "region": "Route 12 Gate 1F",
+    "to": "Route 12 (North)",
+    "dest": [
+     3,
+     30,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      30,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 12",
+   "inside_place": "Route 12 North Entrance"
+  },
+  {
+   "name": "Route 12 Gate South Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 12 Gate South Entrance",
+    "region": "Route 12 (Center)",
+    "to": "Route 12 Gate 1F",
+    "dest": [
+     23,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      23,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 12 Gate 1F South Exit",
+    "region": "Route 12 Gate 1F",
+    "to": "Route 12 (Center)",
+    "dest": [
+     3,
+     30,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      30,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 12",
+   "inside_place": "Route 12 North Entrance"
+  },
+  {
+   "name": "Route 15 Gate East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 15 Gate East Entrance",
+    "region": "Route 15 (South)",
+    "to": "Route 15 Gate 1F",
+    "dest": [
+     24,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      24,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 15 Gate 1F East Exit",
+    "region": "Route 15 Gate 1F",
+    "to": "Route 15 (South)",
+    "dest": [
+     3,
+     33,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      33,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 15",
+   "inside_place": "Route 15 West Entrance"
+  },
+  {
+   "name": "Route 15 Gate West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 15 Gate West Entrance",
+    "region": "Route 15 (Southwest)",
+    "to": "Route 15 Gate 1F",
+    "dest": [
+     24,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      24,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 15 Gate 1F West Exit",
+    "region": "Route 15 Gate 1F",
+    "to": "Route 15 (Southwest)",
+    "dest": [
+     3,
+     33,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      33,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 15",
+   "inside_place": "Route 15 West Entrance"
+  },
+  {
+   "name": "Route 16 Gate Northeast Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 16 Gate Northeast Entrance",
+    "region": "Route 16 (Northeast)",
+    "to": "Route 16 Gate 1F (North)",
+    "dest": [
+     25,
+     1,
+     1
+    ],
+    "dests": [
+     [
+      25,
+      1,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 16 Gate 1F Northeast Exit",
+    "region": "Route 16 Gate 1F (North)",
+    "to": "Route 16 (Northeast)",
+    "dest": [
+     3,
+     34,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      34,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 16",
+   "inside_place": "Route 16 North Entrance"
+  },
+  {
+   "name": "Route 16 Gate Northwest Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 16 Gate Northwest Entrance",
+    "region": "Route 16 (Northwest)",
+    "to": "Route 16 Gate 1F (North)",
+    "dest": [
+     25,
+     1,
+     0
+    ],
+    "dests": [
+     [
+      25,
+      1,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 16 Gate 1F Northwest Exit",
+    "region": "Route 16 Gate 1F (North)",
+    "to": "Route 16 (Northwest)",
+    "dest": [
+     3,
+     34,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      34,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 16",
+   "inside_place": "Route 16 North Entrance"
+  },
+  {
+   "name": "Route 16 Gate Southeast Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 16 Gate Southeast Entrance",
+    "region": "Route 16 (Center)",
+    "to": "Route 16 Gate 1F (South)",
+    "dest": [
+     25,
+     1,
+     3
+    ],
+    "dests": [
+     [
+      25,
+      1,
+      3
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 16 Gate 1F Southeast Exit",
+    "region": "Route 16 Gate 1F (South)",
+    "to": "Route 16 (Center)",
+    "dest": [
+     3,
+     34,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      34,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Route 16",
+   "inside_place": "Route 16 North Entrance"
+  },
+  {
+   "name": "Route 16 Gate Southwest Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 16 Gate Southwest Entrance",
+    "region": "Route 16 (Southwest)",
+    "to": "Route 16 Gate 1F (South)",
+    "dest": [
+     25,
+     1,
+     2
+    ],
+    "dests": [
+     [
+      25,
+      1,
+      2
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 16 Gate 1F Southwest Exit",
+    "region": "Route 16 Gate 1F (South)",
+    "to": "Route 16 (Southwest)",
+    "dest": [
+     3,
+     34,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      34,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Route 16",
+   "inside_place": "Route 16 North Entrance"
+  },
+  {
+   "name": "Route 18 Gate West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 18 Gate West Entrance",
+    "region": "Route 18 (West)",
+    "to": "Route 18 Gate 1F",
+    "dest": [
+     26,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      26,
+      0,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 18 Gate 1F West Exit",
+    "region": "Route 18 Gate 1F",
+    "to": "Route 18 (West)",
+    "dest": [
+     3,
+     36,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      36,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 18",
+   "inside_place": "Route 18 East Entrance"
+  },
+  {
+   "name": "Route 18 Gate East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Route 18 Gate East Entrance",
+    "region": "Route 18 (East)",
+    "to": "Route 18 Gate 1F",
+    "dest": [
+     26,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      26,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Route 18 Gate 1F East Exit",
+    "region": "Route 18 Gate 1F",
+    "to": "Route 18 (East)",
+    "dest": [
+     3,
+     36,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      36,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 18",
+   "inside_place": "Route 18 East Entrance"
+  },
+  {
+   "name": "Fuchsia Fishing House Front Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Fuchsia Fishing House Front Entrance",
+    "region": "Fuchsia City",
+    "to": "Fuchsia Fishing House",
+    "dest": [
+     11,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      11,
+      8,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Fuchsia Fishing House Front Exit",
+    "region": "Fuchsia Fishing House",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     7
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      7
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City House 2"
+  },
+  {
+   "name": "Fuchsia Fishing House Back Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Fuchsia Fishing House Back Entrance",
+    "region": "Fuchsia City (Backyard)",
+    "to": "Fuchsia Fishing House",
+    "dest": [
+     11,
+     8,
+     1
+    ],
+    "dests": [
+     [
+      11,
+      8,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Fuchsia Fishing House Back Exit",
+    "region": "Fuchsia Fishing House",
+    "to": "Fuchsia City (Backyard)",
+    "dest": [
+     3,
+     7,
+     8
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      8
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City House 2"
+  },
+  {
+   "name": "Three Isle Path West Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Three Isle Path West Entrance",
+    "region": "Three Isle Port (West)",
+    "to": "Three Isle Path",
+    "dest": [
+     2,
+     34,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      34,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Three Isle Path West Exit",
+    "region": "Three Isle Path",
+    "to": "Three Isle Port (West)",
+    "dest": [
+     3,
+     49,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      49,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Three Island Port",
+   "inside_place": "Three Island Dunsparce Tunnel"
+  },
+  {
+   "name": "Three Isle Path East Entrance",
+   "type": "building",
+   "outside": {
+    "exit": "Three Isle Path East Entrance",
+    "region": "Three Isle Port (East)",
+    "to": "Three Isle Path",
+    "dest": [
+     2,
+     34,
+     1
+    ],
+    "dests": [
+     [
+      2,
+      34,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Three Isle Path East Exit",
+    "region": "Three Isle Path",
+    "to": "Three Isle Port (East)",
+    "dest": [
+     3,
+     49,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      49,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Three Island Port",
+   "inside_place": "Three Island Dunsparce Tunnel"
+  },
+  {
+   "name": "Vermilion Harbor Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Vermilion Harbor Entrance",
+    "region": "Vermilion City (Near Harbor)",
+    "to": "S.S. Anne Exterior",
+    "dest": [
+     1,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      4,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "S.S. Anne Exterior Exit",
+    "region": "S.S. Anne Exterior",
+    "to": "Vermilion City (Near Harbor)",
+    "dest": [
+     3,
+     5,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      5,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Vermilion City",
+   "inside_place": "S.S. Anne"
+  },
+  {
+   "name": "Pokemon Tower Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Pokemon Tower Entrance",
+    "region": "Lavender Town",
+    "to": "Pokemon Tower 1F",
+    "dest": [
+     1,
+     88,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      88,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pokemon Tower 1F Exit",
+    "region": "Pokemon Tower 1F",
+    "to": "Lavender Town",
+    "dest": [
+     3,
+     4,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      4,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Lavender Town",
+   "inside_place": "Pok\u00e9mon Tower"
+  },
+  {
+   "name": "Rocket Hideout Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Rocket Hideout Entrance",
+    "region": "Celadon Game Corner",
+    "to": "Rocket Hideout B1F (North)",
+    "dest": [
+     1,
+     42,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      42,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Rocket Hideout B1F Northwest Stairs",
+    "region": "Rocket Hideout B1F (North)",
+    "to": "Celadon Game Corner",
+    "dest": [
+     10,
+     14,
+     1
+    ],
+    "dests": [
+     [
+      10,
+      14,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Celadon City Game Corner",
+   "inside_place": "Rocket Hideout"
+  },
+  {
+   "name": "Safari Zone Lobby Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Safari Zone Lobby Entrance",
+    "region": "Fuchsia City",
+    "to": "Safari Zone Lobby",
+    "dest": [
+     11,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      11,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Safari Zone Lobby Exit",
+    "region": "Safari Zone Lobby",
+    "to": "Fuchsia City",
+    "dest": [
+     3,
+     7,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      7,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Fuchsia City",
+   "inside_place": "Fuchsia City Safari Zone Entrance"
+  },
+  {
+   "name": "Silph Co. Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Silph Co. Entrance",
+    "region": "Saffron City",
+    "to": "Silph Co. 1F",
+    "dest": [
+     1,
+     47,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      47,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Silph Co. 1F Exit",
+    "region": "Silph Co. 1F",
+    "to": "Saffron City",
+    "dest": [
+     3,
+     10,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      10,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Saffron City",
+   "inside_place": "Silph Co"
+  },
+  {
+   "name": "Pokemon Mansion Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Pokemon Mansion Entrance",
+    "region": "Cinnabar Island",
+    "to": "Pokemon Mansion 1F",
+    "dest": [
+     1,
+     59,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      59,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pokemon Mansion 1F West Exit",
+    "region": "Pokemon Mansion 1F",
+    "to": "Cinnabar Island",
+    "dest": [
+     3,
+     8,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      8,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Cinnabar Island",
+   "inside_place": "Pok\u00e9mon Mansion"
+  },
+  {
+   "name": "Navel Rock Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Navel Rock Entrance",
+    "region": "Navel Rock Exterior",
+    "to": "Navel Rock 1F",
+    "dest": [
+     2,
+     36,
+     1
+    ],
+    "dests": [
+     [
+      2,
+      36,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Navel Rock 1F Exit",
+    "region": "Navel Rock 1F",
+    "to": "Navel Rock Exterior",
+    "dest": [
+     2,
+     0,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      0,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Navel Rock Exterior",
+   "inside_place": "Navel Rock"
+  },
+  {
+   "name": "Mt. Ember Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Mt. Ember Entrance",
+    "region": "Kindle Road (North)",
+    "to": "Mt. Ember Exterior (South)",
+    "dest": [
+     1,
+     97,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      97,
+      0
+     ],
+     [
+      1,
+      97,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Mt. Ember Exterior Exit",
+    "region": "Mt. Ember Exterior (South)",
+    "to": "Kindle Road (North)",
+    "dest": [
+     3,
+     45,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      45,
+      0
+     ],
+     [
+      3,
+      45,
+      1
+     ]
+    ]
+   },
+   "outside_place": "One Island Kindle Road",
+   "inside_place": "Mt. Ember Exterior"
+  },
+  {
+   "name": "Berry Forest Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Berry Forest Entrance",
+    "region": "Bond Bridge",
+    "to": "Berry Forest",
+    "dest": [
+     1,
+     109,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      109,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Berry Forest Exit",
+    "region": "Berry Forest",
+    "to": "Bond Bridge",
+    "dest": [
+     3,
+     48,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      48,
+      0
+     ],
+     [
+      3,
+      48,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Three Island Bond Bridge",
+   "inside_place": "Three Island Berry Forest"
+  },
+  {
+   "name": "Icefall Cave Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Icefall Cave Entrance",
+    "region": "Four Island Town (Near Cave)",
+    "to": "Icefall Cave Front (South)",
+    "dest": [
+     1,
+     110,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      110,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Icefall Cave Front South Exit",
+    "region": "Icefall Cave Front (South)",
+    "to": "Four Island Town (Near Cave)",
+    "dest": [
+     3,
+     15,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      15,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Four Island",
+   "inside_place": "Four Island Icefall Cave Entrance"
+  },
+  {
+   "name": "Rocket Warehouse Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Rocket Warehouse Entrance",
+    "region": "Five Isle Meadow",
+    "to": "Rocket Warehouse",
+    "dest": [
+     1,
+     114,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      114,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Rocket Warehouse Exit",
+    "region": "Rocket Warehouse",
+    "to": "Five Isle Meadow",
+    "dest": [
+     3,
+     56,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      56,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Five Island Meadow",
+   "inside_place": "Five Island Rocket Warehouse"
+  },
+  {
+   "name": "Lost Cave Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Lost Cave Entrance",
+    "region": "Resort Gorgeous (Near Cave)",
+    "to": "Lost Cave 1F",
+    "dest": [
+     2,
+     12,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      12,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Lost Cave 1F Exit",
+    "region": "Lost Cave 1F",
+    "to": "Resort Gorgeous (Near Cave)",
+    "dest": [
+     3,
+     54,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      54,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Five Island Resort Gorgeous",
+   "inside_place": "Five Island Lost Cave Entrance"
+  },
+  {
+   "name": "Dotted Hole Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Dotted Hole Entrance",
+    "region": "Ruin Valley",
+    "to": "Dotted Hole 1F",
+    "dest": [
+     1,
+     115,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      115,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Dotted Hole 1F Exit",
+    "region": "Dotted Hole 1F",
+    "to": "Ruin Valley",
+    "dest": [
+     3,
+     61,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      61,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Six Island Ruin Valley",
+   "inside_place": "Six Island Dotted Hole"
+  },
+  {
+   "name": "Altering Cave Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Altering Cave Entrance",
+    "region": "Outcast Island",
+    "to": "Altering Cave",
+    "dest": [
+     1,
+     122,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      122,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Altering Cave Exit",
+    "region": "Altering Cave",
+    "to": "Outcast Island",
+    "dest": [
+     3,
+     58,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      58,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Six Island Outcast Island",
+   "inside_place": "Six Island Altering Cave"
+  },
+  {
+   "name": "Viapois Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Viapois Chamber Entrance",
+    "region": "Tanoby Ruins (Viapois Island)",
+    "to": "Viapois Chamber",
+    "dest": [
+     2,
+     33,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      33,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viapois Chamber Exit",
+    "region": "Viapois Chamber",
+    "to": "Tanoby Ruins (Viapois Island)",
+    "dest": [
+     3,
+     65,
+     6
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      6
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Viapois Chamber"
+  },
+  {
+   "name": "Rixy Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Rixy Chamber Entrance",
+    "region": "Tanoby Ruins (Rixy Island)",
+    "to": "Rixy Chamber",
+    "dest": [
+     2,
+     32,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      32,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Rixy Chamber Exit",
+    "region": "Rixy Chamber",
+    "to": "Tanoby Ruins (Rixy Island)",
+    "dest": [
+     3,
+     65,
+     5
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      5
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Rixy Chamber"
+  },
+  {
+   "name": "Scufib Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Scufib Chamber Entrance",
+    "region": "Tanoby Ruins (Scufib Island)",
+    "to": "Scufib Chamber",
+    "dest": [
+     2,
+     31,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      31,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Scufib Chamber Exit",
+    "region": "Scufib Chamber",
+    "to": "Tanoby Ruins (Scufib Island)",
+    "dest": [
+     3,
+     65,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Scufib Chamber"
+  },
+  {
+   "name": "Dilford Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Dilford Chamber Entrance",
+    "region": "Tanoby Ruins (Dilford Island)",
+    "to": "Dilford Chamber",
+    "dest": [
+     2,
+     30,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      30,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Dilford Chamber Exit",
+    "region": "Dilford Chamber",
+    "to": "Tanoby Ruins (Dilford Island)",
+    "dest": [
+     3,
+     65,
+     3
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Dilford Chamber"
+  },
+  {
+   "name": "Weepth Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Weepth Chamber Entrance",
+    "region": "Tanoby Ruins (Weepth Island)",
+    "to": "Weepth Chamber",
+    "dest": [
+     2,
+     29,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      29,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Weepth Chamber Exit",
+    "region": "Weepth Chamber",
+    "to": "Tanoby Ruins (Weepth Island)",
+    "dest": [
+     3,
+     65,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Weepth Chamber"
+  },
+  {
+   "name": "Liptoo Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Liptoo Chamber Entrance",
+    "region": "Tanoby Ruins (Liptoo Island)",
+    "to": "Liptoo Chamber",
+    "dest": [
+     2,
+     28,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      28,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Liptoo Chamber Exit",
+    "region": "Liptoo Chamber",
+    "to": "Tanoby Ruins (Liptoo Island)",
+    "dest": [
+     3,
+     65,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Liptoo Chamber"
+  },
+  {
+   "name": "Monean Chamber Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Monean Chamber Entrance",
+    "region": "Tanoby Ruins (Monean Island)",
+    "to": "Monean Chamber",
+    "dest": [
+     2,
+     27,
+     0
+    ],
+    "dests": [
+     [
+      2,
+      27,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Monean Chamber Exit",
+    "region": "Monean Chamber",
+    "to": "Tanoby Ruins (Monean Island)",
+    "dest": [
+     3,
+     65,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      65,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Seven Island Tanoby Ruins",
+   "inside_place": "Seven Island Tanoby Ruins Monean Chamber"
+  },
+  {
+   "name": "Viridian Forest South Gate North Exit",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Viridian Forest South Gate North Exit",
+    "region": "Viridian Forest South Gate",
+    "to": "Viridian Forest",
+    "dest": [
+     1,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      1,
+      0,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Forest South Exit",
+    "region": "Viridian Forest",
+    "to": "Viridian Forest South Gate",
+    "dest": [
+     15,
+     0,
+     1
+    ],
+    "dests": [
+     [
+      15,
+      0,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 2 Viridian Forest South Entrance",
+   "inside_place": "Viridian Forest"
+  },
+  {
+   "name": "Viridian Forest North Gate South Exit",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Viridian Forest North Gate South Exit",
+    "region": "Viridian Forest North Gate",
+    "to": "Viridian Forest",
+    "dest": [
+     1,
+     0,
+     4
+    ],
+    "dests": [
+     [
+      1,
+      0,
+      4
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Viridian Forest North Exit",
+    "region": "Viridian Forest",
+    "to": "Viridian Forest North Gate",
+    "dest": [
+     15,
+     3,
+     0
+    ],
+    "dests": [
+     [
+      15,
+      3,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 2 Viridian Forest North Entrance",
+   "inside_place": "Viridian Forest"
+  },
+  {
+   "name": "Mt. Moon West Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Mt. Moon West Entrance",
+    "region": "Route 4 (West)",
+    "to": "Mt. Moon 1F",
+    "dest": [
+     1,
+     1,
+     3
+    ],
+    "dests": [
+     [
+      1,
+      1,
+      3
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Mt. Moon 1F Exit",
+    "region": "Mt. Moon 1F",
+    "to": "Route 4 (West)",
+    "dest": [
+     3,
+     22,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      22,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 4",
+   "inside_place": "Mt. Moon"
+  },
+  {
+   "name": "Mt. Moon East Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Mt. Moon East Entrance",
+    "region": "Route 4 (East)",
+    "to": "Mt. Moon B1F (Fourth Tunnel)",
+    "dest": [
+     1,
+     2,
+     7
+    ],
+    "dests": [
+     [
+      1,
+      2,
+      7
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Mt. Moon B1F East Ladder (Fourth Tunnel)",
+    "region": "Mt. Moon B1F (Fourth Tunnel)",
+    "to": "Route 4 (East)",
+    "dest": [
+     3,
+     22,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      22,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 4",
+   "inside_place": "Mt. Moon"
+  },
+  {
+   "name": "Diglett's Cave North Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Diglett's Cave North Entrance",
+    "region": "Route 2 (Northeast)",
+    "to": "Diglett's Cave 1F (North)",
+    "dest": [
+     1,
+     36,
+     1
+    ],
+    "dests": [
+     [
+      1,
+      36,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Diglett's Cave 1F North Exit",
+    "region": "Diglett's Cave 1F (North)",
+    "to": "Route 2 (Northeast)",
+    "dest": [
+     3,
+     20,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      20,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Route 2",
+   "inside_place": "Digletts Cave North Entrance"
+  },
+  {
+   "name": "Diglett's Cave South Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Diglett's Cave South Entrance",
+    "region": "Route 11 (West)",
+    "to": "Diglett's Cave 1F (South)",
+    "dest": [
+     1,
+     38,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      38,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Diglett's Cave 1F South Exit",
+    "region": "Diglett's Cave 1F (South)",
+    "to": "Route 11 (West)",
+    "dest": [
+     3,
+     29,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      29,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 11",
+   "inside_place": "Digletts Cave South Entrance"
+  },
+  {
+   "name": "Rock Tunnel North Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Rock Tunnel North Entrance",
+    "region": "Route 10 (North)",
+    "to": "Rock Tunnel 1F (Northeast)",
+    "dest": [
+     1,
+     81,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      81,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Rock Tunnel 1F North Ladder",
+    "region": "Rock Tunnel 1F (Northeast)",
+    "to": "Route 10 (North)",
+    "dest": [
+     3,
+     28,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      28,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 10",
+   "inside_place": "Rock Tunnel"
+  },
+  {
+   "name": "Rock Tunnel South Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Rock Tunnel South Entrance",
+    "region": "Route 10 (South)",
+    "to": "Rock Tunnel 1F (South)",
+    "dest": [
+     1,
+     81,
+     5
+    ],
+    "dests": [
+     [
+      1,
+      81,
+      5
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Rock Tunnel 1F Exit",
+    "region": "Rock Tunnel 1F (South)",
+    "to": "Route 10 (South)",
+    "dest": [
+     3,
+     28,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      28,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 10",
+   "inside_place": "Rock Tunnel"
+  },
+  {
+   "name": "Power Plant Front Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Power Plant Front Entrance",
+    "region": "Route 10 (Near Power Plant)",
+    "to": "Power Plant",
+    "dest": [
+     1,
+     95,
+     0
+    ],
+    "dests": [
+     [
+      1,
+      95,
+      0
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Power Plant Front Exit",
+    "region": "Power Plant",
+    "to": "Route 10 (Near Power Plant)",
+    "dest": [
+     3,
+     28,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      28,
+      2
+     ]
+    ]
+   },
+   "outside_place": "Route 10",
+   "inside_place": "Power Plant"
+  },
+  {
+   "name": "Power Plant Back Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Power Plant Back Entrance",
+    "region": "Route 10 (Near Power Plant Back)",
+    "to": "Power Plant",
+    "dest": [
+     1,
+     95,
+     1
+    ],
+    "dests": [
+     [
+      1,
+      95,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Power Plant Back Exit",
+    "region": "Power Plant",
+    "to": "Route 10 (Near Power Plant Back)",
+    "dest": [
+     3,
+     28,
+     4
+    ],
+    "dests": [
+     [
+      3,
+      28,
+      4
+     ]
+    ]
+   },
+   "outside_place": "Route 10",
+   "inside_place": "Power Plant"
+  },
+  {
+   "name": "Seafoam Islands North Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Seafoam Islands North Entrance",
+    "region": "Route 20 (Near North Cave)",
+    "to": "Seafoam Islands 1F",
+    "dest": [
+     1,
+     83,
+     3
+    ],
+    "dests": [
+     [
+      1,
+      83,
+      3
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Seafoam Islands 1F West Exit",
+    "region": "Seafoam Islands 1F",
+    "to": "Route 20 (Near North Cave)",
+    "dest": [
+     3,
+     38,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      38,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 20",
+   "inside_place": "Seafoam Islands"
+  },
+  {
+   "name": "Seafoam Islands South Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Seafoam Islands South Entrance",
+    "region": "Route 20 (Near South Cave)",
+    "to": "Seafoam Islands 1F (Southeast)",
+    "dest": [
+     1,
+     83,
+     4
+    ],
+    "dests": [
+     [
+      1,
+      83,
+      4
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Seafoam Islands 1F East Exit",
+    "region": "Seafoam Islands 1F (Southeast)",
+    "to": "Route 20 (Near South Cave)",
+    "dest": [
+     3,
+     38,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      38,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 20",
+   "inside_place": "Seafoam Islands"
+  },
+  {
+   "name": "Victory Road West Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Victory Road West Entrance",
+    "region": "Route 23 (Near Cave)",
+    "to": "Victory Road 1F (South)",
+    "dest": [
+     1,
+     39,
+     1
+    ],
+    "dests": [
+     [
+      1,
+      39,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Victory Road 1F Exit",
+    "region": "Victory Road 1F (South)",
+    "to": "Route 23 (Near Cave)",
+    "dest": [
+     3,
+     42,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      42,
+      0
+     ]
+    ]
+   },
+   "outside_place": "Route 23",
+   "inside_place": "Victory Road"
+  },
+  {
+   "name": "Victory Road East Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Victory Road East Entrance",
+    "region": "Route 23 (North)",
+    "to": "Victory Road 2F (East)",
+    "dest": [
+     1,
+     40,
+     5
+    ],
+    "dests": [
+     [
+      1,
+      40,
+      5
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Victory Road 2F Exit",
+    "region": "Victory Road 2F (East)",
+    "to": "Route 23 (North)",
+    "dest": [
+     3,
+     42,
+     1
+    ],
+    "dests": [
+     [
+      3,
+      42,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Route 23",
+   "inside_place": "Victory Road"
+  },
+  {
+   "name": "Pattern Bush West Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Pattern Bush West Entrance",
+    "region": "Green Path (West)",
+    "to": "Pattern Bush",
+    "dest": [
+     1,
+     121,
+     4
+    ],
+    "dests": [
+     [
+      1,
+      121,
+      4
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pattern Bush West Exit",
+    "region": "Pattern Bush",
+    "to": "Green Path (West)",
+    "dest": [
+     3,
+     59,
+     2
+    ],
+    "dests": [
+     [
+      3,
+      59,
+      2
+     ],
+     [
+      3,
+      59,
+      3
+     ]
+    ]
+   },
+   "outside_place": "Six Island Green Path",
+   "inside_place": "Six Island Pattern Bush"
+  },
+  {
+   "name": "Pattern Bush East Entrance",
+   "type": "dungeon",
+   "outside": {
+    "exit": "Pattern Bush East Entrance",
+    "region": "Green Path (East)",
+    "to": "Pattern Bush",
+    "dest": [
+     1,
+     121,
+     1
+    ],
+    "dests": [
+     [
+      1,
+      121,
+      1
+     ]
+    ]
+   },
+   "inside": {
+    "exit": "Pattern Bush East Exit",
+    "region": "Pattern Bush",
+    "to": "Green Path (East)",
+    "dest": [
+     3,
+     59,
+     0
+    ],
+    "dests": [
+     [
+      3,
+      59,
+      0
+     ],
+     [
+      3,
+      59,
+      1
+     ]
+    ]
+   },
+   "outside_place": "Six Island Green Path",
+   "inside_place": "Six Island Pattern Bush"
+  }
+ ],
+ "places": {
+  "maps": {
+   "0.0": "Battle Colosseum 2P",
+   "0.3": "Battle Colosseum 4P",
+   "2.56": "Birth Island Exterior",
+   "2.58": "Birth Island Harbor",
+   "3.6": "Celadon City",
+   "10.7": "Celadon City Condominiums",
+   "10.8": "Celadon City Condominiums",
+   "10.9": "Celadon City Condominiums",
+   "10.10": "Celadon City Condominiums",
+   "10.11": "Celadon City Condominiums",
+   "10.0": "Celadon City Department Store",
+   "10.1": "Celadon City Department Store",
+   "10.2": "Celadon City Department Store",
+   "10.3": "Celadon City Department Store",
+   "10.4": "Celadon City Department Store",
+   "10.6": "Celadon City Department Store",
+   "10.5": "Celadon City Department Store",
+   "10.14": "Celadon City Game Corner",
+   "10.15": "Celadon City Game Corner Prize Room",
+   "10.16": "Celadon City Gym",
+   "10.19": "Celadon City Hotel",
+   "10.18": "Celadon City House 1",
+   "10.12": "Celadon City Pok\u00e9mon Center",
+   "10.13": "Celadon City Pok\u00e9mon Center",
+   "10.17": "Celadon City Restaurant",
+   "1.72": "Cerulean Cave",
+   "1.73": "Cerulean Cave",
+   "1.74": "Cerulean Cave",
+   "3.3": "Cerulean City",
+   "7.6": "Cerulean City Bike Shop",
+   "7.5": "Cerulean City Gym",
+   "7.0": "Cerulean City House 1",
+   "7.1": "Cerulean City House 2",
+   "7.2": "Cerulean City House 3",
+   "7.8": "Cerulean City House 4",
+   "7.9": "Cerulean City House 5",
+   "7.7": "Cerulean City Mart",
+   "7.3": "Cerulean City Pok\u00e9mon Center",
+   "7.4": "Cerulean City Pok\u00e9mon Center",
+   "3.8": "Cinnabar Island",
+   "12.0": "Cinnabar Island Gym",
+   "12.7": "Cinnabar Island Mart",
+   "12.5": "Cinnabar Island Pok\u00e9mon Center",
+   "12.6": "Cinnabar Island Pok\u00e9mon Center",
+   "12.1": "Cinnabar Island Pok\u00e9mon Lab Entrance",
+   "12.4": "Cinnabar Island Pok\u00e9mon Lab Experiment Room",
+   "12.2": "Cinnabar Island Pok\u00e9mon Lab Lounge",
+   "12.3": "Cinnabar Island Pok\u00e9mon Lab Research Room",
+   "1.37": "Digletts Cave",
+   "1.36": "Digletts Cave North Entrance",
+   "1.38": "Digletts Cave South Entrance",
+   "3.16": "Five Island",
+   "36.2": "Five Island Harbor",
+   "36.3": "Five Island House 1",
+   "36.4": "Five Island House 2",
+   "2.12": "Five Island Lost Cave Entrance",
+   "2.13": "Five Island Lost Cave",
+   "2.22": "Five Island Lost Cave",
+   "2.23": "Five Island Lost Cave",
+   "2.24": "Five Island Lost Cave",
+   "2.25": "Five Island Lost Cave",
+   "2.26": "Five Island Lost Cave",
+   "2.14": "Five Island Lost Cave",
+   "2.15": "Five Island Lost Cave",
+   "2.16": "Five Island Lost Cave",
+   "2.17": "Five Island Lost Cave",
+   "2.18": "Five Island Lost Cave",
+   "2.19": "Five Island Lost Cave",
+   "2.20": "Five Island Lost Cave",
+   "2.21": "Five Island Lost Cave",
+   "3.56": "Five Island Meadow",
+   "3.57": "Five Island Memorial Pillar",
+   "36.0": "Five Island Pok\u00e9mon Center",
+   "36.1": "Five Island Pok\u00e9mon Center",
+   "3.54": "Five Island Resort Gorgeous",
+   "39.0": "Five Island Resort Gorgeous House",
+   "1.114": "Five Island Rocket Warehouse",
+   "3.55": "Five Island Water Labyrinth",
+   "3.15": "Four Island",
+   "35.5": "Four Island Harbor",
+   "35.3": "Four Island House 1",
+   "35.6": "Four Island House 2",
+   "1.111": "Four Island Icefall Cave",
+   "1.112": "Four Island Icefall Cave",
+   "1.113": "Four Island Icefall Cave Back",
+   "1.110": "Four Island Icefall Cave Entrance",
+   "35.4": "Four Island Loreleis House",
+   "35.7": "Four Island Mart",
+   "35.1": "Four Island Pok\u00e9mon Center",
+   "35.2": "Four Island Pok\u00e9mon Center",
+   "35.0": "Four Island Pok\u00e9mon Day Care",
+   "3.7": "Fuchsia City",
+   "11.3": "Fuchsia City Gym",
+   "11.4": "Fuchsia City House 1",
+   "11.8": "Fuchsia City House 2",
+   "11.9": "Fuchsia City House 3",
+   "11.1": "Fuchsia City Mart",
+   "11.5": "Fuchsia City Pok\u00e9mon Center",
+   "11.6": "Fuchsia City Pok\u00e9mon Center",
+   "11.0": "Fuchsia City Safari Zone Entrance",
+   "11.2": "Fuchsia City Safari Zone Office",
+   "11.7": "Fuchsia City Wardens House",
+   "3.9": "Indigo Plateau Exterior",
+   "13.0": "Indigo Plateau Pok\u00e9mon Center",
+   "13.1": "Indigo Plateau Pok\u00e9mon Center",
+   "3.4": "Lavender Town",
+   "8.3": "Lavender Town House 1",
+   "8.4": "Lavender Town House 2",
+   "8.5": "Lavender Town Mart",
+   "8.0": "Lavender Town Pok\u00e9mon Center",
+   "8.1": "Lavender Town Pok\u00e9mon Center",
+   "8.2": "Lavender Town Volunteer Pok\u00e9mon House",
+   "1.97": "Mt. Ember Exterior",
+   "1.103": "Mt. Ember Ruby Path",
+   "1.104": "Mt. Ember Ruby Path",
+   "1.108": "Mt. Ember Ruby Path",
+   "1.105": "Mt. Ember Ruby Path",
+   "1.107": "Mt. Ember Ruby Path",
+   "1.106": "Mt. Ember Ruby Path",
+   "1.96": "Mt. Ember Ruby Path",
+   "1.102": "Mt. Ember Ruby Path",
+   "1.101": "Mt. Ember Summit",
+   "1.98": "Mt. Ember Summit Path",
+   "1.99": "Mt. Ember Summit Path",
+   "1.100": "Mt. Ember Summit Path",
+   "1.1": "Mt. Moon",
+   "1.2": "Mt. Moon",
+   "1.3": "Mt. Moon",
+   "2.36": "Navel Rock",
+   "2.54": "Navel Rock",
+   "2.38": "Navel Rock Base",
+   "2.52": "Navel Rock Base Path",
+   "2.53": "Navel Rock Base Path",
+   "2.43": "Navel Rock Base Path",
+   "2.44": "Navel Rock Base Path",
+   "2.45": "Navel Rock Base Path",
+   "2.46": "Navel Rock Base Path",
+   "2.47": "Navel Rock Base Path",
+   "2.48": "Navel Rock Base Path",
+   "2.49": "Navel Rock Base Path",
+   "2.50": "Navel Rock Base Path",
+   "2.51": "Navel Rock Base Path",
+   "2.0": "Navel Rock Exterior",
+   "2.55": "Navel Rock Fork",
+   "2.59": "Navel Rock Harbor",
+   "2.37": "Navel Rock Summit",
+   "2.39": "Navel Rock Summit Path",
+   "2.40": "Navel Rock Summit Path",
+   "2.41": "Navel Rock Summit Path",
+   "2.42": "Navel Rock Summit Path",
+   "3.12": "One Island",
+   "32.4": "One Island Harbor",
+   "32.2": "One Island House 1",
+   "32.3": "One Island House 2",
+   "3.45": "One Island Kindle Road",
+   "2.57": "One Island Kindle Road Ember Spa",
+   "32.0": "One Island Pok\u00e9mon Center",
+   "32.1": "One Island Pok\u00e9mon Center",
+   "3.46": "One Island Treasure Beach",
+   "3.0": "Pallet Town",
+   "4.0": "Pallet Town Players House",
+   "4.1": "Pallet Town Players House",
+   "4.3": "Pallet Town Professor Oaks Lab",
+   "4.2": "Pallet Town Rivals House",
+   "3.2": "Pewter City",
+   "6.2": "Pewter City Gym",
+   "6.4": "Pewter City House 1",
+   "6.7": "Pewter City House 2",
+   "6.3": "Pewter City Mart",
+   "6.0": "Pewter City Museum",
+   "6.1": "Pewter City Museum",
+   "6.5": "Pewter City Pok\u00e9mon Center",
+   "6.6": "Pewter City Pok\u00e9mon Center",
+   "1.77": "Pok\u00e9mon League Agathas Room",
+   "1.76": "Pok\u00e9mon League Brunos Room",
+   "1.79": "Pok\u00e9mon League Champions Room",
+   "1.80": "Pok\u00e9mon League Hall Of Fame",
+   "1.78": "Pok\u00e9mon League Lances Room",
+   "1.75": "Pok\u00e9mon League Loreleis Room",
+   "1.59": "Pok\u00e9mon Mansion",
+   "1.60": "Pok\u00e9mon Mansion",
+   "1.61": "Pok\u00e9mon Mansion",
+   "1.62": "Pok\u00e9mon Mansion",
+   "1.88": "Pok\u00e9mon Tower",
+   "1.89": "Pok\u00e9mon Tower",
+   "1.90": "Pok\u00e9mon Tower",
+   "1.91": "Pok\u00e9mon Tower",
+   "1.92": "Pok\u00e9mon Tower",
+   "1.93": "Pok\u00e9mon Tower",
+   "1.94": "Pok\u00e9mon Tower",
+   "1.95": "Power Plant",
+   "3.50": "Prototype Sevii Isle 6",
+   "3.51": "Prototype Sevii Isle 7",
+   "3.52": "Prototype Sevii Isle 8",
+   "3.53": "Prototype Sevii Isle 9",
+   "0.2": "Record Corner",
+   "1.42": "Rocket Hideout",
+   "1.43": "Rocket Hideout",
+   "1.44": "Rocket Hideout",
+   "1.45": "Rocket Hideout",
+   "1.46": "Rocket Hideout",
+   "1.81": "Rock Tunnel",
+   "1.82": "Rock Tunnel",
+   "3.19": "Route 1",
+   "3.28": "Route 10",
+   "21.0": "Route 10 Pok\u00e9mon Center",
+   "21.1": "Route 10 Pok\u00e9mon Center",
+   "3.29": "Route 11",
+   "22.0": "Route 11 East Entrance",
+   "22.1": "Route 11 East Entrance",
+   "3.30": "Route 12",
+   "23.2": "Route 12 Fishing House",
+   "23.0": "Route 12 North Entrance",
+   "23.1": "Route 12 North Entrance",
+   "3.31": "Route 13",
+   "3.32": "Route 14",
+   "3.33": "Route 15",
+   "24.0": "Route 15 West Entrance",
+   "24.1": "Route 15 West Entrance",
+   "3.34": "Route 16",
+   "25.0": "Route 16 House",
+   "25.1": "Route 16 North Entrance",
+   "25.2": "Route 16 North Entrance",
+   "3.35": "Route 17",
+   "3.36": "Route 18",
+   "26.0": "Route 18 East Entrance",
+   "26.1": "Route 18 East Entrance",
+   "3.37": "Route 19",
+   "27.0": "Route 19 Unused House",
+   "3.20": "Route 2",
+   "3.38": "Route 20",
+   "3.39": "Route 21 North",
+   "3.40": "Route 21 South",
+   "3.41": "Route 22",
+   "28.0": "Route 22 North Entrance",
+   "3.42": "Route 23",
+   "29.0": "Route 23 Unused House",
+   "3.43": "Route 24",
+   "3.44": "Route 25",
+   "30.0": "Route 25 Sea Cottage",
+   "15.2": "Route 2 East Building",
+   "15.1": "Route 2 House",
+   "15.3": "Route 2 Viridian Forest North Entrance",
+   "15.0": "Route 2 Viridian Forest South Entrance",
+   "3.21": "Route 3",
+   "3.22": "Route 4",
+   "16.0": "Route 4 Pok\u00e9mon Center",
+   "16.1": "Route 4 Pok\u00e9mon Center",
+   "3.23": "Route 5",
+   "17.0": "Route 5 Pok\u00e9mon Day Care",
+   "17.1": "Route 5 South Entrance",
+   "3.24": "Route 6",
+   "18.0": "Route 6 North Entrance",
+   "18.1": "Route 6 Unused House",
+   "3.25": "Route 7",
+   "19.0": "Route 7 East Entrance",
+   "3.26": "Route 8",
+   "20.0": "Route 8 West Entrance",
+   "3.27": "Route 9",
+   "1.63": "Safari Zone Center",
+   "1.67": "Safari Zone Center Rest House",
+   "1.64": "Safari Zone East",
+   "1.68": "Safari Zone East Rest House",
+   "1.65": "Safari Zone North",
+   "1.69": "Safari Zone North Rest House",
+   "1.71": "Safari Zone Secret House",
+   "1.66": "Safari Zone West",
+   "1.70": "Safari Zone West Rest House",
+   "3.10": "Saffron City",
+   "3.11": "Saffron City Connection",
+   "14.0": "Saffron City Copycats House",
+   "14.1": "Saffron City Copycats House",
+   "14.2": "Saffron City Dojo",
+   "14.3": "Saffron City Gym",
+   "14.4": "Saffron City House",
+   "14.5": "Saffron City Mart",
+   "14.8": "Saffron City Mr Psychics House",
+   "14.6": "Saffron City Pok\u00e9mon Center",
+   "14.7": "Saffron City Pok\u00e9mon Center",
+   "14.9": "Saffron City Pok\u00e9mon Trainer Fan Club",
+   "1.83": "Seafoam Islands",
+   "1.84": "Seafoam Islands",
+   "1.85": "Seafoam Islands",
+   "1.86": "Seafoam Islands",
+   "1.87": "Seafoam Islands",
+   "3.17": "Seven Island",
+   "31.6": "Seven Island Harbor",
+   "31.0": "Seven Island House",
+   "31.1": "Seven Island House",
+   "31.2": "Seven Island Mart",
+   "31.3": "Seven Island Pok\u00e9mon Center",
+   "31.4": "Seven Island Pok\u00e9mon Center",
+   "3.64": "Seven Island Sevault Canyon",
+   "3.63": "Seven Island Sevault Canyon Entrance",
+   "42.0": "Seven Island Sevault Canyon House",
+   "2.35": "Seven Island Sevault Canyon Tanoby Key",
+   "3.65": "Seven Island Tanoby Ruins",
+   "2.30": "Seven Island Tanoby Ruins Dilford Chamber",
+   "2.28": "Seven Island Tanoby Ruins Liptoo Chamber",
+   "2.27": "Seven Island Tanoby Ruins Monean Chamber",
+   "2.32": "Seven Island Tanoby Ruins Rixy Chamber",
+   "2.31": "Seven Island Tanoby Ruins Scufib Chamber",
+   "2.33": "Seven Island Tanoby Ruins Viapois Chamber",
+   "2.29": "Seven Island Tanoby Ruins Weepth Chamber",
+   "3.62": "Seven Island Trainer Tower",
+   "31.5": "Seven Island Unused House",
+   "1.56": "Silph Co",
+   "1.57": "Silph Co",
+   "1.47": "Silph Co",
+   "1.48": "Silph Co",
+   "1.49": "Silph Co",
+   "1.50": "Silph Co",
+   "1.51": "Silph Co",
+   "1.52": "Silph Co",
+   "1.53": "Silph Co",
+   "1.54": "Silph Co",
+   "1.55": "Silph Co",
+   "1.58": "Silph Co",
+   "3.18": "Six Island",
+   "1.122": "Six Island Altering Cave",
+   "1.115": "Six Island Dotted Hole",
+   "1.116": "Six Island Dotted Hole",
+   "1.117": "Six Island Dotted Hole",
+   "1.118": "Six Island Dotted Hole",
+   "1.119": "Six Island Dotted Hole",
+   "1.120": "Six Island Dotted Hole Sapphire Room",
+   "3.59": "Six Island Green Path",
+   "37.2": "Six Island Harbor",
+   "37.3": "Six Island House",
+   "37.4": "Six Island Mart",
+   "3.58": "Six Island Outcast Island",
+   "1.121": "Six Island Pattern Bush",
+   "37.0": "Six Island Pok\u00e9mon Center",
+   "37.1": "Six Island Pok\u00e9mon Center",
+   "3.61": "Six Island Ruin Valley",
+   "3.60": "Six Island Water Path",
+   "41.0": "Six Island Water Path House 1",
+   "41.1": "Six Island Water Path House 2",
+   "1.5": "S.S. Anne",
+   "1.12": "S.S. Anne",
+   "1.13": "S.S. Anne",
+   "1.14": "S.S. Anne",
+   "1.15": "S.S. Anne",
+   "1.16": "S.S. Anne",
+   "1.29": "S.S. Anne",
+   "1.17": "S.S. Anne",
+   "1.6": "S.S. Anne",
+   "1.18": "S.S. Anne",
+   "1.19": "S.S. Anne",
+   "1.20": "S.S. Anne",
+   "1.21": "S.S. Anne",
+   "1.22": "S.S. Anne",
+   "1.23": "S.S. Anne",
+   "1.7": "S.S. Anne",
+   "1.8": "S.S. Anne",
+   "1.24": "S.S. Anne",
+   "1.25": "S.S. Anne",
+   "1.26": "S.S. Anne",
+   "1.27": "S.S. Anne",
+   "1.28": "S.S. Anne",
+   "1.11": "S.S. Anne",
+   "1.9": "S.S. Anne",
+   "1.4": "S.S. Anne",
+   "1.10": "S.S. Anne",
+   "3.14": "Three Island",
+   "1.109": "Three Island Berry Forest",
+   "3.48": "Three Island Bond Bridge",
+   "2.34": "Three Island Dunsparce Tunnel",
+   "38.0": "Three Island Harbor",
+   "34.0": "Three Island House 1",
+   "34.4": "Three Island House 2",
+   "34.5": "Three Island House 3",
+   "34.6": "Three Island House 4",
+   "34.7": "Three Island House 5",
+   "34.3": "Three Island Mart",
+   "34.1": "Three Island Pok\u00e9mon Center",
+   "34.2": "Three Island Pok\u00e9mon Center",
+   "3.49": "Three Island Port",
+   "0.1": "Trade Center",
+   "2.1": "Trainer Tower",
+   "2.2": "Trainer Tower",
+   "2.3": "Trainer Tower",
+   "2.4": "Trainer Tower",
+   "2.5": "Trainer Tower",
+   "2.6": "Trainer Tower",
+   "2.7": "Trainer Tower",
+   "2.8": "Trainer Tower",
+   "2.11": "Trainer Tower",
+   "2.10": "Trainer Tower Lobby",
+   "2.9": "Trainer Tower",
+   "3.13": "Two Island",
+   "3.47": "Two Island Cape Brink",
+   "40.0": "Two Island Cape Brink House",
+   "33.4": "Two Island Harbor",
+   "33.1": "Two Island House",
+   "33.0": "Two Island Joyful Game Corner",
+   "33.2": "Two Island Pok\u00e9mon Center",
+   "33.3": "Two Island Pok\u00e9mon Center",
+   "1.35": "Underground Path East Entrance",
+   "1.34": "Underground Path East West Tunnel",
+   "1.30": "Underground Path North Entrance",
+   "1.31": "Underground Path North South Tunnel",
+   "1.32": "Underground Path South Entrance",
+   "1.33": "Underground Path West Entrance",
+   "0.4": "Union Room",
+   "3.5": "Vermilion City",
+   "9.6": "Vermilion City Gym",
+   "9.0": "Vermilion City House 1",
+   "9.4": "Vermilion City House 2",
+   "9.7": "Vermilion City House 3",
+   "9.5": "Vermilion City Mart",
+   "9.1": "Vermilion City Pok\u00e9mon Center",
+   "9.2": "Vermilion City Pok\u00e9mon Center",
+   "9.3": "Vermilion City Pok\u00e9mon Fan Club",
+   "1.39": "Victory Road",
+   "1.40": "Victory Road",
+   "1.41": "Victory Road",
+   "3.1": "Viridian City",
+   "5.1": "Viridian City Gym",
+   "5.0": "Viridian City House",
+   "5.3": "Viridian City Mart",
+   "5.4": "Viridian City Pok\u00e9mon Center",
+   "5.5": "Viridian City Pok\u00e9mon Center",
+   "5.2": "Viridian City School",
+   "1.0": "Viridian Forest"
+  },
+  "locations": {
+   "Rival's House - Daisy Gift": "Pallet Town Rivals House",
+   "Professor Oak's Lab - Oak Gift 1 (Deliver Parcel)": "Pallet Town Professor Oaks Lab",
+   "Professor Oak's Lab - Oak Gift 2 (Deliver Parcel)": "Pallet Town Professor Oaks Lab",
+   "Professor Oak's Lab - Oak Gift (Post Route 22 Rival)": "Pallet Town Professor Oaks Lab",
+   "Viridian City - Tutorial Man Gift": "Viridian City",
+   "Viridian City - Item Near Cuttable Tree": "Viridian City",
+   "Viridian Gym - Prize": "Viridian City Gym",
+   "Viridian Gym - Giovanni TM": "Viridian City Gym",
+   "Viridian Poke Mart - Delivery for Oak": "Viridian City Mart",
+   "Pewter City - Gift from Mom": "Pewter City",
+   "Pewter Museum 1F - Scientist Gift": "Pewter City Museum",
+   "Pewter Gym - Prize": "Pewter City Gym",
+   "Pewter Gym - Brock TM": "Pewter City Gym",
+   "Cerulean City - Rival Gift": "Cerulean City",
+   "Cerulean City - Recover Stolen TM": "Cerulean City",
+   "Cerulean Gym - Prize": "Cerulean City Gym",
+   "Cerulean Gym - Misty TM": "Cerulean City Gym",
+   "Bike Shop - Bicycle Purchase": "Cerulean City Bike Shop",
+   "Berry Powder Man's House - Berry Powder Man Gift": "Cerulean City House 5",
+   "Vermilion Fishing House - Fishing Guru Gift": "Vermilion City House 1",
+   "Vermilion Pokemon Center 1F - Vs. Seeker Woman Gift": "Vermilion City Pok\u00e9mon Center",
+   "Pokemon Fan Club - Chairman Gift": "Vermilion City Pok\u00e9mon Fan Club",
+   "Vermilion Gym - Prize": "Vermilion City Gym",
+   "Vermilion Gym - Lt. Surge TM": "Vermilion City Gym",
+   "Volunteer Pokemon House - Mr. Fuji Gift": "Lavender Town Volunteer Pok\u00e9mon House",
+   "Celadon City - Northwest Item": "Celadon City",
+   "Celadon Game Corner - Fisherman Gift": "Celadon City Game Corner",
+   "Celadon Game Corner - Scientist Gift": "Celadon City Game Corner",
+   "Celadon Game Corner - Gentleman Gift": "Celadon City Game Corner",
+   "Celadon Department Store Roof - Thirsty Girl Gift (Give Fresh Water)": "Celadon City Department Store",
+   "Celadon Department Store Roof - Thirsty Girl Gift (Give Soda Pop)": "Celadon City Department Store",
+   "Celadon Department Store Roof - Thirsty Girl Gift (Give Lemonade)": "Celadon City Department Store",
+   "Celadon Condominiums 1F - Tea Woman Gift": "Celadon City Condominiums",
+   "Celadon Gym - Prize": "Celadon City Gym",
+   "Celadon Gym - Erika TM": "Celadon City Gym",
+   "Celadon Restaurant - Coin Case Man Gift": "Celadon City Restaurant",
+   "Safari Zone Warden's House - Warden Gift (Return Teeth)": "Fuchsia City Wardens House",
+   "Safari Zone Warden's House - Item": "Fuchsia City Wardens House",
+   "Fuchsia Gym - Prize": "Fuchsia City Gym",
+   "Fuchsia Gym - Koga TM": "Fuchsia City Gym",
+   "Fuchsia Fishing House - Fishing Guru Gift": "Fuchsia City House 2",
+   "Saffron Gym - Prize": "Saffron City Gym",
+   "Saffron Gym - Sabrina TM": "Saffron City Gym",
+   "Mr. Psychic's House - Mr. Psychic Gift": "Saffron City Mr Psychics House",
+   "Cinnabar Gym - Prize": "Cinnabar Island Gym",
+   "Cinnabar Gym - Blaine TM": "Cinnabar Island Gym",
+   "Pokemon Lab Experiment Room - Fossil": "Cinnabar Island Pok\u00e9mon Lab Experiment Room",
+   "Hall of Fame - Oak Gift 1": "Pok\u00e9mon League Hall Of Fame",
+   "Hall of Fame - Oak Gift 2": "Pok\u00e9mon League Hall Of Fame",
+   "Viridian Forest - West Item": "Viridian Forest",
+   "Viridian Forest - Southeast Item": "Viridian Forest",
+   "Viridian Forest - Northeast Item": "Viridian Forest",
+   "Viridian Forest - Center Item": "Viridian Forest",
+   "Mt. Moon 1F - Southwest Item": "Mt. Moon",
+   "Mt. Moon 1F - West Item": "Mt. Moon",
+   "Mt. Moon 1F - South Item": "Mt. Moon",
+   "Mt. Moon 1F - Southeast Item": "Mt. Moon",
+   "Mt. Moon 1F - East Item": "Mt. Moon",
+   "Mt. Moon 1F - Northwest Item": "Mt. Moon",
+   "Mt. Moon B2F - Isolated Room Item": "Mt. Moon",
+   "Mt. Moon B2F - Northeast Plateau Item": "Mt. Moon",
+   "Mt. Moon B2F - North Item": "Mt. Moon",
+   "Mt. Moon B2F - Fossil": "Mt. Moon",
+   "Mt. Moon B2F - Northwest Item": "Mt. Moon",
+   "S.S. Anne Kitchen - Item": "S.S. Anne",
+   "S.S. Anne 1F Room 2 - Item": "S.S. Anne",
+   "S.S. Anne B1F Room 2 - Item": "S.S. Anne",
+   "S.S. Anne B1F Room 3 - Item": "S.S. Anne",
+   "S.S. Anne B1F Room 5 - Item": "S.S. Anne",
+   "S.S. Anne 2F Room 2 - Item": "S.S. Anne",
+   "S.S. Anne 2F Room 4 - Item": "S.S. Anne",
+   "S.S. Anne Captain's Office - Captain Gift": "S.S. Anne",
+   "Rock Tunnel 1F - Northeast Area Item": "Rock Tunnel",
+   "Rock Tunnel 1F - Northwest Area Item": "Rock Tunnel",
+   "Rock Tunnel 1F - South Area Item": "Rock Tunnel",
+   "Rock Tunnel B1F - Southeast Area Item": "Rock Tunnel",
+   "Rock Tunnel B1F - Northwest Area Item": "Rock Tunnel",
+   "Power Plant - Item Near Entrance": "Power Plant",
+   "Power Plant - Long Center Room Item (Right)": "Power Plant",
+   "Power Plant - Long Center Room Item (Left)": "Power Plant",
+   "Power Plant - Southeast Room Item": "Power Plant",
+   "Power Plant - Northeast Room Item (Right)": "Power Plant",
+   "Pokemon Tower 3F - North Item": "Pok\u00e9mon Tower",
+   "Pokemon Tower 4F - Center Item (Right)": "Pok\u00e9mon Tower",
+   "Pokemon Tower 4F - Center Item (Left)": "Pok\u00e9mon Tower",
+   "Pokemon Tower 4F - South Item": "Pok\u00e9mon Tower",
+   "Pokemon Tower 5F - Healing Area Item": "Pok\u00e9mon Tower",
+   "Pokemon Tower 5F - Southwest Item": "Pok\u00e9mon Tower",
+   "Pokemon Tower 6F - Southeast Item": "Pok\u00e9mon Tower",
+   "Pokemon Tower 6F - Southwest Item": "Pok\u00e9mon Tower",
+   "Rocket Hideout B1F - West Room Item": "Rocket Hideout",
+   "Rocket Hideout B1F - Southwest Room Item": "Rocket Hideout",
+   "Rocket Hideout B2F - Maze Northeast Item": "Rocket Hideout",
+   "Rocket Hideout B2F - Maze Northwest Item (Left)": "Rocket Hideout",
+   "Rocket Hideout B2F - Maze Northwest Item (Right)": "Rocket Hideout",
+   "Rocket Hideout B2F - Maze Southwest Item": "Rocket Hideout",
+   "Rocket Hideout B3F - East Room Item": "Rocket Hideout",
+   "Rocket Hideout B3F - Maze Item": "Rocket Hideout",
+   "Rocket Hideout B3F - Item Near B4F Stairs": "Rocket Hideout",
+   "Rocket Hideout B4F - West Room Item": "Rocket Hideout",
+   "Rocket Hideout B4F - Northwest Room Item": "Rocket Hideout",
+   "Rocket Hideout B4F - Team Rocket Grunt Item": "Rocket Hideout",
+   "Rocket Hideout B4F - Southwest Room Item": "Rocket Hideout",
+   "Rocket Hideout B4F - Giovanni Item": "Rocket Hideout",
+   "Safari Zone Center Area - Island Item": "Safari Zone Center",
+   "Safari Zone East Area - Southeast Plateau Item": "Safari Zone East",
+   "Safari Zone East Area - Item Near Bush": "Safari Zone East",
+   "Safari Zone East Area - Tall Grass Item": "Safari Zone East",
+   "Safari Zone East Area - Item Near Rest House": "Safari Zone East",
+   "Safari Zone North Area - South Item": "Safari Zone North",
+   "Safari Zone North Area - Center Item": "Safari Zone North",
+   "Safari Zone North Area - North Item": "Safari Zone North",
+   "Safari Zone West Area - Southeast Item": "Safari Zone West",
+   "Safari Zone West Area - Southwest Item": "Safari Zone West",
+   "Safari Zone West Area - Northeast Item": "Safari Zone West",
+   "Safari Zone West Area - Northwest Item": "Safari Zone West",
+   "Safari Zone Secret House - Campaign Prize": "Safari Zone Secret House",
+   "Silph Co. 3F - West Room Item": "Silph Co",
+   "Silph Co. 4F - Southeast Room Item": "Silph Co",
+   "Silph Co. 4F - West Room Item (Left)": "Silph Co",
+   "Silph Co. 4F - West Room Item (Right)": "Silph Co",
+   "Silph Co. 4F - West Room Item (Middle)": "Silph Co",
+   "Silph Co. 5F - South Hallway Item": "Silph Co",
+   "Silph Co. 5F - Northwest Room Item": "Silph Co",
+   "Silph Co. 5F - Southwest Room Item": "Silph Co",
+   "Silph Co. 6F - Southwest Room Item (Top)": "Silph Co",
+   "Silph Co. 6F - Southwest Room Item (Bottom)": "Silph Co",
+   "Silph Co. 7F - Southwest Room Item": "Silph Co",
+   "Silph Co. 7F - East Room Item": "Silph Co",
+   "Silph Co. 7F - Rival Gift": "Silph Co",
+   "Silph Co. 8F - East Room Item": "Silph Co",
+   "Silph Co. 10F - Southwest Room Item (Left)": "Silph Co",
+   "Silph Co. 10F - Southwest Room Item (Bottom)": "Silph Co",
+   "Silph Co. 10F - Southwest Room Item (Right)": "Silph Co",
+   "Silph Co. 11F - East Hallway Item": "Silph Co",
+   "Silph Co. 11F - President Gift": "Silph Co",
+   "Seafoam Islands 1F - Plateau Item": "Seafoam Islands",
+   "Seafoam Islands B1F - Center Plateau Item": "Seafoam Islands",
+   "Seafoam Islands B1F - South Item": "Seafoam Islands",
+   "Seafoam Islands B2F - Item Below Center Plateau": "Seafoam Islands",
+   "Seafoam Islands B4F - South Peninsula Item": "Seafoam Islands",
+   "Pokemon Mansion 1F - Item Between North Pillars": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 1F - Item Behind Gate": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 1F - Item Near B1F Stairs": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 2F - West Balcony Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 2F - Northeast Room Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 2F - Item Near East Balcony": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 3F - Southwest Room Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion 3F - Northeast Room Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion B1F - Southwest Hallway Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion B1F - North Room Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion B1F - Northwest Room Item": "Pok\u00e9mon Mansion",
+   "Pokemon Mansion B1F - West Room Item": "Pok\u00e9mon Mansion",
+   "Victory Road 1F - North Item (Right)": "Victory Road",
+   "Victory Road 1F - North Item (Left)": "Victory Road",
+   "Victory Road 2F - Item Below Plateau": "Victory Road",
+   "Victory Road 2F - Item Above Plateau": "Victory Road",
+   "Victory Road 2F - Northeast Item": "Victory Road",
+   "Victory Road 2F - Northwest Item": "Victory Road",
+   "Victory Road 3F - Northeast Item": "Victory Road",
+   "Victory Road 3F - Northwest Item": "Victory Road",
+   "Mt. Ember Exterior - East Item": "Mt. Ember Exterior",
+   "Mt. Ember Exterior - Item Near Summit": "Mt. Ember Exterior",
+   "Mt. Ember Exterior - Northwest Item": "Mt. Ember Exterior",
+   "Mt. Ember Ruby Path B5F - Ruby": "Mt. Ember Ruby Path",
+   "Berry Forest - Item Near North Pond": "Three Island Berry Forest",
+   "Berry Forest - Northwest Item": "Three Island Berry Forest",
+   "Berry Forest - Lostelle Gift": "Three Island Berry Forest",
+   "Berry Forest - Item Past Southwest Pond": "Three Island Berry Forest",
+   "Icefall Cave 1F - Center Item": "Four Island Icefall Cave",
+   "Icefall Cave 1F - Southeast Ledge Item": "Four Island Icefall Cave",
+   "Icefall Cave B1F - East Item": "Four Island Icefall Cave",
+   "Icefall Cave B1F - Southwest Item": "Four Island Icefall Cave",
+   "Rocket Warehouse - Maze South Item": "Five Island Rocket Warehouse",
+   "Rocket Warehouse - Maze West Item": "Five Island Rocket Warehouse",
+   "Rocket Warehouse - Northwest Room Item": "Five Island Rocket Warehouse",
+   "Rocket Warehouse - North Room Item": "Five Island Rocket Warehouse",
+   "Rocket Warehouse - Recover Stolen Gem": "Five Island Rocket Warehouse",
+   "Lost Cave B1F Room 10 - Item": "Five Island Lost Cave",
+   "Lost Cave B1F Room 11 - Item": "Five Island Lost Cave",
+   "Lost Cave B1F Room 12 - Item": "Five Island Lost Cave",
+   "Lost Cave B1F Room 13 - Item": "Five Island Lost Cave",
+   "Lost Cave B1F Room 14 - Item": "Five Island Lost Cave",
+   "One Island Pokemon Center 1F - Delivery for Lostelle's Dad": "One Island Pok\u00e9mon Center",
+   "One Island Pokemon Center 1F - Meet Celio": "One Island Pok\u00e9mon Center",
+   "One Island Pokemon Center 1F - Celio Gift (Deliver Ruby)": "One Island Pok\u00e9mon Center",
+   "Kindle Road - Isolated Beach Item": "One Island Kindle Road",
+   "Kindle Road - Plateau Item": "One Island Kindle Road",
+   "Kindle Road - Item Behind Smashable Rock": "One Island Kindle Road",
+   "Ember Spa - Rock Smash Man Gift": "One Island Kindle Road Ember Spa",
+   "Two Island Town - Item Behind Cuttable Tree": "Two Island",
+   "Two Island Game Corner - Lostelle's Dad Gift (Deliver Meteorite)": "Two Island Joyful Game Corner",
+   "Three Isle Path - Prospector Gift": "Three Island Dunsparce Tunnel",
+   "Three Island Town - Anti-Biker Gift": "Three Island",
+   "Three Island Town - Item Behind East Fence": "Three Island",
+   "Four Island Town - Beach Item": "Four Island",
+   "Four Island Town - Northeast Island Item": "Four Island",
+   "Five Isle Meadow - Item Behind Cuttable Tree": "Five Island Meadow",
+   "Five Isle Meadow - Southwest Island Item": "Five Island Meadow",
+   "Memorial Pillar - Memorial Man Gift": "Five Island Memorial Pillar",
+   "Memorial Pillar - South Island Item": "Five Island Memorial Pillar",
+   "Water Path - South Island Item": "Six Island Water Path",
+   "Water Path - North Island Item": "Six Island Water Path",
+   "Ruin Valley - Southeast Item": "Six Island Ruin Valley",
+   "Ruin Valley - Southwest Item": "Six Island Ruin Valley",
+   "Ruin Valley - Plateau Item": "Six Island Ruin Valley",
+   "Outcast Island - North Beach Item": "Six Island Outcast Island",
+   "Seven Island Town - Scientist Gift 1 (Trade Scanner)": "Seven Island",
+   "Seven Island Town - Scientist Gift 2 (Trade Scanner)": "Seven Island",
+   "Sevault Canyon - North Item": "Seven Island Sevault Canyon",
+   "Sevault Canyon - Tall Grass Item": "Seven Island Sevault Canyon",
+   "Sevault Canyon - Item Behind Smashable Rocks": "Seven Island Sevault Canyon",
+   "Sevault Canyon Chansey House - Item": "Seven Island Sevault Canyon House",
+   "Tanoby Ruins - Island Item": "Seven Island Tanoby Ruins",
+   "Route 1 - Free Sample": "Route 1",
+   "Route 2 - North Item": "Route 2",
+   "Route 2 - South Item": "Route 2",
+   "Route 2 Gate - Oak's Aide Gift (Pokedex Progress)": "Route 2 East Building",
+   "Route 4 - East Ledges Item": "Route 4",
+   "Route 9 - Southwest Item": "Route 9",
+   "Route 9 - Southeast Item": "Route 9",
+   "Route 10 Pokemon Center 1F - Oak's Aide Gift (Pokedex Progress)": "Route 10 Pok\u00e9mon Center",
+   "Route 11 - Northwest Item": "Route 11",
+   "Route 11 - Tall Grass Item": "Route 11",
+   "Route 11 - Item Behind Trees": "Route 11",
+   "Route 11 Gate 2F - Oak's Aide Gift (Pokedex Progress)": "Route 11 East Entrance",
+   "Route 12 - North Island Item": "Route 12",
+   "Route 12 - Item Behind Cuttable Tree": "Route 12",
+   "Route 12 Fishing House - Fishing Guru Gift": "Route 12 Fishing House",
+   "Route 12 Gate 2F - Mourning Lass Gift": "Route 12 North Entrance",
+   "Route 15 - Northwest Item": "Route 15",
+   "Route 15 Gate 2F - Oak's Aide Gift (Pokedex Progress)": "Route 15 West Entrance",
+   "Route 16 Fly House - Woman Gift": "Route 16 House",
+   "Route 16 Gate 2F - Oak's Aide Gift (Pokedex Progress)": "Route 16 North Entrance",
+   "Route 24 - Clear Nugget Bridge": "Route 24",
+   "Route 24 - Northwest Ledge Item": "Route 24",
+   "Route 25 - Item Near Bush": "Route 25",
+   "Sea Cottage - Bill Gift": "Route 25 Sea Cottage",
+   "Player's PC - Item": "Pallet Town Players House"
+  }
+ },
+ "drop_start_exits": [
+  "Start Game"
+ ],
+ "runtime": {
+  "warp_destination": 33759328
+ }
+}

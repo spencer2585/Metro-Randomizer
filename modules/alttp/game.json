@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "id": "alttp",
+  "name": "A Link to the Past",
+  "data_version": 1,
+  "colors": ["#3fa45b", "#123d22"],
+  "runs": { "kind": "core", "platform": "SNES", "core": "snes9x", "ram_base": 8257536 },
+  "rom": {
+    "exts": ["sfc", "smc"],
+    "known": [
+      { "md5": "03a63945398191337e896e5771f77173", "label": "Kamigami no Triforce (Japan) v1.0", "rando_ready": true },
+      {
+        "sha1": "6d4f10a8b10e10dbe624cb23cf03b88bb8252973", "label": "A Link to the Past (USA)", "rando_ready": false,
+        "note": "Plays fine, but the randomizer will need the Japanese v1.0 ROM."
+      }
+    ],
+    "header": [
+      { "offset": 32704, "text": "THE LEGEND OF ZELDA", "label": "A Link to the Past" },
+      { "offset": 32704, "text": "ZELDANODENSETSU", "label": "Kamigami no Triforce" }
+    ]
+  },
+  "art": {
+    "system": "Nintendo - Super Nintendo Entertainment System",
+    "titles": [
+      ["Japan", "Zelda no Densetsu - Kamigami no Triforce (Japan)"],
+      ["", "Legend of Zelda, The - A Link to the Past (USA)"]
+    ]
+  },
+  "code": { "adapter": "alttp", "builder": "alttp" },
+  "presets": [
+    { "id": "open", "name": "Open mode · AP defaults, vanilla medallions", "slot_name": "ALttP" }
+  ],
+  "spawns": [
+    {"id": "links_house", "name": "Link's House", "place": "Link's House", "target": {"entrance": 1}},
+    {"id": "sanctuary", "name": "Sanctuary", "place": "Sanctuary", "target": {"entrance": 2}}
+  ]
+}

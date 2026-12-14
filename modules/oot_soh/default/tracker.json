@@ -1,0 +1,2970 @@
+{
+ "format": 1,
+ "pack": "ship-of-harkinian-ap-tracker-1.0.2",
+ "maps": {
+  "Bottom of the Well": {
+   "img": "images/maps/Bottom of the Well.jpg",
+   "size": [
+    1193,
+    900
+   ]
+  },
+  "Death Mountain Crater": {
+   "img": "images/maps/Death Mountain Crater.jpg",
+   "size": [
+    1000,
+    915
+   ]
+  },
+  "Death Mountain Trail": {
+   "img": "images/maps/Death Mountain Trail.jpg",
+   "size": [
+    800,
+    1046
+   ]
+  },
+  "Deku Tree": {
+   "img": "images/maps/Deku Tree.jpg",
+   "size": [
+    1434,
+    700
+   ]
+  },
+  "Desert Colossus": {
+   "img": "images/maps/Desert Colossus.jpg",
+   "size": [
+    1020,
+    874
+   ]
+  },
+  "Dodongo's Cavern": {
+   "img": "images/maps/Dodongo's Cavern.jpg",
+   "size": [
+    1334,
+    850
+   ]
+  },
+  "Fire Temple": {
+   "img": "images/maps/Fire Temple.jpg",
+   "size": [
+    1253,
+    800
+   ]
+  },
+  "Forest Temple": {
+   "img": "images/maps/Forest Temple.jpg",
+   "size": [
+    728,
+    800
+   ]
+  },
+  "Ganon's Castle": {
+   "img": "images/maps/Ganon's Castle.jpg",
+   "size": [
+    1257,
+    900
+   ]
+  },
+  "Gerudo Fortress": {
+   "img": "images/maps/Gerudo Fortress.jpg",
+   "size": [
+    1819,
+    800
+   ]
+  },
+  "Gerudo Training Ground": {
+   "img": "images/maps/Gerudo Training Ground.jpg",
+   "size": [
+    1137,
+    964
+   ]
+  },
+  "Gerudo Valley": {
+   "img": "images/maps/Gerudo Valley.jpg",
+   "size": [
+    900,
+    859
+   ]
+  },
+  "Goron City": {
+   "img": "images/maps/Goron City.jpg",
+   "size": [
+    850,
+    961
+   ]
+  },
+  "Graveyard": {
+   "img": "images/maps/Graveyard.jpg",
+   "size": [
+    1311,
+    700
+   ]
+  },
+  "Haunted Wasteland": {
+   "img": "images/maps/Haunted Wasteland.jpg",
+   "size": [
+    1164,
+    896
+   ]
+  },
+  "Hyrule Castle": {
+   "img": "images/maps/Hyrule Castle.jpg",
+   "size": [
+    1000,
+    918
+   ]
+  },
+  "Hyrule Field": {
+   "img": "images/maps/Hyrule Field.jpg",
+   "size": [
+    1000,
+    976
+   ]
+  },
+  "Ice Cavern": {
+   "img": "images/maps/Ice Cavern.jpg",
+   "size": [
+    800,
+    1207
+   ]
+  },
+  "Jabu Jabu's Belly": {
+   "img": "images/maps/Jabu Jabu's Belly.jpg",
+   "size": [
+    1102,
+    1000
+   ]
+  },
+  "Kakariko Village": {
+   "img": "images/maps/Kakariko Village.jpg",
+   "size": [
+    1248,
+    850
+   ]
+  },
+  "Dampe Race": {
+   "img": "images/maps/Dampe Race.jpg",
+   "size": [
+    1060,
+    800
+   ]
+  },
+  "Kokiri Forest": {
+   "img": "images/maps/Kokiri Forest.jpg",
+   "size": [
+    1269,
+    800
+   ]
+  },
+  "Lake Hylia": {
+   "img": "images/maps/Lake Hylia.jpg",
+   "size": [
+    1111,
+    900
+   ]
+  },
+  "Lon Lon Ranch": {
+   "img": "images/maps/Lon Lon Ranch.jpg",
+   "size": [
+    639,
+    800
+   ]
+  },
+  "Lost Woods": {
+   "img": "images/maps/Lost Woods.jpg",
+   "size": [
+    1210,
+    700
+   ]
+  },
+  "Market": {
+   "img": "images/maps/Market.jpg",
+   "size": [
+    1216,
+    800
+   ]
+  },
+  "Outside Ganon's Castle": {
+   "img": "images/maps/Outside Ganon's Castle.jpg",
+   "size": [
+    1000,
+    930
+   ]
+  },
+  "Sacred Forest Meadow": {
+   "img": "images/maps/Sacred Forest Meadow.jpg",
+   "size": [
+    667,
+    800
+   ]
+  },
+  "Shadow Temple": {
+   "img": "images/maps/Shadow Temple.jpg",
+   "size": [
+    1575,
+    700
+   ]
+  },
+  "Spirit Temple": {
+   "img": "images/maps/Spirit Temple.jpg",
+   "size": [
+    1472,
+    700
+   ]
+  },
+  "Temple of Time": {
+   "img": "images/maps/Temple of Time.jpg",
+   "size": [
+    1425,
+    603
+   ]
+  },
+  "Water Temple": {
+   "img": "images/maps/Water Temple.jpg",
+   "size": [
+    1472,
+    700
+   ]
+  },
+  "Zora's Domain": {
+   "img": "images/maps/Zora's Domain.jpg",
+   "size": [
+    646,
+    800
+   ]
+  },
+  "Zora's Fountain": {
+   "img": "images/maps/Zora's Fountain.jpg",
+   "size": [
+    900,
+    881
+   ]
+  },
+  "Zora's River": {
+   "img": "images/maps/Zora's River.jpg",
+   "size": [
+    1315,
+    700
+   ]
+  }
+ },
+ "pins": [
+  {
+   "map": "Bottom of the Well",
+   "x": 487,
+   "y": 339,
+   "label": "Front Left Fake Wall",
+   "locations": [
+    "Bottom of the Well Front Left Fake Wall Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 538,
+   "y": 332,
+   "label": "Front Center Bombable Mound",
+   "locations": [
+    "Bottom of the Well Front Center Bombable Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 345,
+   "y": 49,
+   "label": "Back Left Bombable Mound",
+   "locations": [
+    "Bottom of the Well Back Left Bombable Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 287,
+   "y": 219,
+   "label": "Underwater Left",
+   "locations": [
+    "Bottom of the Well Underwater Left Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 72,
+   "y": 245,
+   "label": "Coffin Room Back Left Coffin",
+   "locations": [
+    "Bottom of the Well Freestanding Key"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 515,
+   "y": 290,
+   "label": "Compass Room",
+   "locations": [
+    "Bottom of the Well Compass Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 654,
+   "y": 290,
+   "label": "Center Skulltula",
+   "locations": [
+    "Bottom of the Well Center Skulltula Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 683,
+   "y": 341,
+   "label": "Right Bottom Fake Wall",
+   "locations": [
+    "Bottom of the Well Right Bottom Fake Wall Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 835,
+   "y": 181,
+   "label": "Fire Keese Room Southeast",
+   "locations": [
+    "Bottom of the Well Fire Keese Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 824,
+   "y": 219,
+   "label": "Like Like",
+   "locations": [
+    "Bottom of the Well Like Like Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 564,
+   "y": 430,
+   "label": "Underwater Front",
+   "locations": [
+    "Bottom of the Well Underwater Front Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 862,
+   "y": 426,
+   "label": "Dead Hand Room Lens of Truth Chest",
+   "locations": [
+    "Bottom of the Well Lens of Truth Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 926,
+   "y": 426,
+   "label": "Dead Hand Room Invisible Chest",
+   "locations": [
+    "Bottom of the Well Invisible Chest"
+   ]
+  },
+  {
+   "map": "Bottom of the Well",
+   "x": 1043,
+   "y": 838,
+   "label": "Map Chest",
+   "locations": [
+    "Bottom of the Well Map Chest"
+   ]
+  },
+  {
+   "map": "Death Mountain Crater",
+   "x": 344,
+   "y": 274,
+   "label": "Sheik in Crater",
+   "locations": [
+    "Sheik in Crater"
+   ]
+  },
+  {
+   "map": "Death Mountain Crater",
+   "x": 308,
+   "y": 391,
+   "label": "Volcano",
+   "locations": [
+    "DMC Volcano Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Death Mountain Crater",
+   "x": 497,
+   "y": 634,
+   "label": "Wall",
+   "locations": [
+    "DMC Wall Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Death Mountain Crater",
+   "x": 500,
+   "y": 797,
+   "label": "Upper Boulder Grotto",
+   "locations": [
+    "DMC Upper Grotto Chest"
+   ]
+  },
+  {
+   "map": "Death Mountain Crater",
+   "x": 136,
+   "y": 608,
+   "label": "Great Fairy Fountain",
+   "locations": [
+    "DMC Great Fairy Reward"
+   ]
+  },
+  {
+   "map": "Death Mountain Trail",
+   "x": 185,
+   "y": 577,
+   "label": "Above Dodongo's Cavern",
+   "locations": [
+    "DMT Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Death Mountain Trail",
+   "x": 736,
+   "y": 643,
+   "label": "Storms Grotto",
+   "locations": [
+    "DMT Storms Grotto Chest"
+   ]
+  },
+  {
+   "map": "Death Mountain Trail",
+   "x": 491,
+   "y": 98,
+   "label": "Biggoron",
+   "locations": [
+    "DMT Trade Claim Check"
+   ]
+  },
+  {
+   "map": "Death Mountain Trail",
+   "x": 392,
+   "y": 32,
+   "label": "Great Fairy Fountain",
+   "locations": [
+    "DMT Great Fairy Reward"
+   ]
+  },
+  {
+   "map": "Death Mountain Trail",
+   "x": 331,
+   "y": 744,
+   "label": "Red Rupee Boulder",
+   "locations": [
+    "DMT Chest"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 1189,
+   "y": 226,
+   "label": "Boss Room",
+   "locations": [
+    "Deku Tree Queen Gohma Heart Container",
+    "Queen Gohma"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 389,
+   "y": 357,
+   "label": "Lobby Middle Map Chest",
+   "locations": [
+    "Deku Tree Map Chest"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 59,
+   "y": 576,
+   "label": "Slingshot Room",
+   "locations": [
+    "Deku Tree Slingshot Chest"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 113,
+   "y": 615,
+   "label": "Slingshot Room Side Room",
+   "locations": [
+    "Deku Tree Slingshot Room Side Chest"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 121,
+   "y": 199,
+   "label": "Compass Room Side Room",
+   "locations": [
+    "Deku Tree Compass Room Side Chest"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 40,
+   "y": 109,
+   "label": "Compass Room Compass Chest",
+   "locations": [
+    "Deku Tree Compass Chest"
+   ]
+  },
+  {
+   "map": "Deku Tree",
+   "x": 1007,
+   "y": 352,
+   "label": "Basement Torch",
+   "locations": [
+    "Deku Tree Basement Chest"
+   ]
+  },
+  {
+   "map": "Desert Colossus",
+   "x": 243,
+   "y": 423,
+   "label": "Sheik at Colossus",
+   "locations": [
+    "Sheik at Colossus"
+   ]
+  },
+  {
+   "map": "Desert Colossus",
+   "x": 656,
+   "y": 235,
+   "label": "Great Fairy Fountain",
+   "locations": [
+    "Colossus Great Fairy Reward"
+   ]
+  },
+  {
+   "map": "Desert Colossus",
+   "x": 316,
+   "y": 421,
+   "label": "Rock Structure",
+   "locations": [
+    "Colossus Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 982,
+   "y": 574,
+   "label": "Boss Room",
+   "locations": [
+    "Dodongos Cavern King Dodongo Heart Container",
+    "King Dodongo"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 546,
+   "y": 238,
+   "label": "Blade Room South",
+   "locations": [
+    "Dodongos Cavern Bomb Flower Platform Chest"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 954,
+   "y": 709,
+   "label": "Above Boss Room",
+   "locations": [
+    "Dodongos Cavern Boss Room Chest"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 195,
+   "y": 609,
+   "label": "Lobby Map Chest",
+   "locations": [
+    "Dodongos Cavern Map Chest"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 65,
+   "y": 691,
+   "label": "Compass Room",
+   "locations": [
+    "Dodongos Cavern Compass Chest"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 525,
+   "y": 135,
+   "label": "Bomb Bag Chest",
+   "locations": [
+    "Dodongos Cavern Bomb Bag Chest"
+   ]
+  },
+  {
+   "map": "Dodongo's Cavern",
+   "x": 210,
+   "y": 87,
+   "label": "End of Bridge",
+   "locations": [
+    "Dodongos Cavern End Of Bridge Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 193,
+   "y": 587,
+   "label": "Boss Room",
+   "locations": [
+    "Fire Temple Volvagia Heart Container",
+    "Volvagia"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 359,
+   "y": 705,
+   "label": "Before Boss Room Goron",
+   "locations": [
+    "Fire Temple Near Boss Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 474,
+   "y": 427,
+   "label": "Boss Key Loop Flare Dancer Room",
+   "locations": [
+    "Fire Temple Flare Dancer Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 486,
+   "y": 540,
+   "label": "Boss Key Room",
+   "locations": [
+    "Fire Temple Boss Key Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 758,
+   "y": 354,
+   "label": "Big Lava Room North Open Door",
+   "locations": [
+    "Fire Temple Big Lava Room Lower Open Door Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 707,
+   "y": 776,
+   "label": "Big Lava Room South Door",
+   "locations": [
+    "Fire Temple Big Lava Room Blocked Door Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 963,
+   "y": 336,
+   "label": "Boulder Maze Lower",
+   "locations": [
+    "Fire Temple Boulder Maze Lower Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 909,
+   "y": 16,
+   "label": "Boulder Maze Side Room",
+   "locations": [
+    "Fire Temple Boulder Maze Side Room Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 843,
+   "y": 173,
+   "label": "Map Room",
+   "locations": [
+    "Fire Temple Map Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 1034,
+   "y": 511,
+   "label": "Boulder Maze Shortcut",
+   "locations": [
+    "Fire Temple Boulder Maze Shortcut Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 912,
+   "y": 357,
+   "label": "Boulder Maze Upper South",
+   "locations": [
+    "Fire Temple Boulder Maze Upper Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 1190,
+   "y": 304,
+   "label": "Scarecrow Top Platform",
+   "locations": [
+    "Fire Temple Scarecrow Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 610,
+   "y": 44,
+   "label": "Flame Maze Compass Room",
+   "locations": [
+    "Fire Temple Compass Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 141,
+   "y": 372,
+   "label": "Megaton Hammer Room",
+   "locations": [
+    "Fire Temple Megaton Hammer Chest"
+   ]
+  },
+  {
+   "map": "Fire Temple",
+   "x": 499,
+   "y": 204,
+   "label": "Highest Goron",
+   "locations": [
+    "Fire Temple Highest Goron Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 645,
+   "y": 351,
+   "label": "Boss Room",
+   "locations": [
+    "Forest Temple Phantom Ganon Heart Container",
+    "Phantom Ganon"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 320,
+   "y": 750,
+   "label": "First Room Upper Tree",
+   "locations": [
+    "Forest Temple First Room Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 346,
+   "y": 378,
+   "label": "First Stalfos Room",
+   "locations": [
+    "Forest Temple First Stalfos Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 486,
+   "y": 438,
+   "label": "Raised Island Courtyard",
+   "locations": [
+    "Forest Temple Raised Island Courtyard Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 344,
+   "y": 159,
+   "label": "Map Room",
+   "locations": [
+    "Forest Temple Map Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 607,
+   "y": 660,
+   "label": "Well East",
+   "locations": [
+    "Forest Temple Well Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 74,
+   "y": 569,
+   "label": "Block Push Room Eye Switch",
+   "locations": [
+    "Forest Temple Eye Switch Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 179,
+   "y": 33,
+   "label": "Boss Key Room",
+   "locations": [
+    "Forest Temple Boss Key Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 138,
+   "y": 505,
+   "label": "Floormaster Room",
+   "locations": [
+    "Forest Temple Floormaster Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 289,
+   "y": 87,
+   "label": "Red Poe Room",
+   "locations": [
+    "Forest Temple Red Poe Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 405,
+   "y": 85,
+   "label": "Blue Poe Room",
+   "locations": [
+    "Forest Temple Blue Poe Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 525,
+   "y": 488,
+   "label": "Falling Ceiling Room",
+   "locations": [
+    "Forest Temple Falling Ceiling Room Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 599,
+   "y": 574,
+   "label": "Basement Side Room",
+   "locations": [
+    "Forest Temple Basement Chest"
+   ]
+  },
+  {
+   "map": "Forest Temple",
+   "x": 344,
+   "y": 106,
+   "label": "Upper Stalfos Room",
+   "locations": [
+    "Forest Temple Bow Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 649,
+   "y": 656,
+   "label": "Forest Trial First Room",
+   "locations": [
+    "Ganon's Castle Forest Trial Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 804,
+   "y": 441,
+   "label": "Water Trial Left",
+   "locations": [
+    "Ganon's Castle Water Trial Left Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 804,
+   "y": 502,
+   "label": "Water Trial Right",
+   "locations": [
+    "Ganon's Castle Water Trial Right Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 605,
+   "y": 267,
+   "label": "Shadow Trial Front",
+   "locations": [
+    "Ganon's Castle Shadow Trial Front Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 722,
+   "y": 194,
+   "label": "Shadow Trial Golden Gauntlets Chest",
+   "locations": [
+    "Ganon's Castle Shadow Trial Golden Gauntlets Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 337,
+   "y": 472,
+   "label": "Light Trial First Room",
+   "locations": [
+    "Ganon's Castle Light Trial First Left Chest",
+    "Ganon's Castle Light Trial First Right Chest",
+    "Ganon's Castle Light Trial Invisible Enemies Chest",
+    "Ganon's Castle Light Trial Second Left Chest",
+    "Ganon's Castle Light Trial Second Right Chest",
+    "Ganon's Castle Light Trial Third Left Chest",
+    "Ganon's Castle Light Trial Third Right Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 276,
+   "y": 458,
+   "label": "Light Trial Lullaby Chest",
+   "locations": [
+    "Ganon's Castle Light Trial Lullaby Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 342,
+   "y": 648,
+   "label": "Spirit Trial Crystal Switch Room Before Door",
+   "locations": [
+    "Ganon's Castle Spirit Trial Crystal Switch Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 313,
+   "y": 695,
+   "label": "Spirit Trial Crystal Switch Room After Door",
+   "locations": [
+    "Ganon's Castle Spirit Trial Invisible Chest"
+   ]
+  },
+  {
+   "map": "Ganon's Castle",
+   "x": 1166,
+   "y": 566,
+   "label": "Boss Key Room",
+   "locations": [
+    "Ganon's Castle Tower Boss Key Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Fortress",
+   "x": 522,
+   "y": 198,
+   "label": "Top Floor Chest",
+   "locations": [
+    "GF Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Fortress",
+   "x": 1677,
+   "y": 552,
+   "label": "Horseback Archery Canopy",
+   "locations": [
+    "GF HBA 1000 Points",
+    "GF HBA 1500 Points"
+   ]
+  },
+  {
+   "map": "Gerudo Fortress",
+   "x": 764,
+   "y": 189,
+   "label": "1 Torch Cell",
+   "locations": [
+    "GF 1 Torch Carpenter"
+   ]
+  },
+  {
+   "map": "Gerudo Fortress",
+   "x": 258,
+   "y": 387,
+   "label": "Gerudo Fortress",
+   "locations": [
+    "GF Freed All Carpenters"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 436,
+   "y": 801,
+   "label": "Lobby Left",
+   "locations": [
+    "Gerudo Training Ground Lobby Left Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 546,
+   "y": 801,
+   "label": "Lobby Right",
+   "locations": [
+    "Gerudo Training Ground Lobby Right Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 99,
+   "y": 778,
+   "label": "Stalfos Room",
+   "locations": [
+    "Gerudo Training Ground Stalfos Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 174,
+   "y": 204,
+   "label": "Heavy Block Room",
+   "locations": [
+    "Gerudo Training Ground Before Heavy Block Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 99,
+   "y": 19,
+   "label": "Like Like Room Fourth Chest",
+   "locations": [
+    "Gerudo Training Ground Heavy Block Fourth Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 149,
+   "y": 39,
+   "label": "Like Like Room Third Chest",
+   "locations": [
+    "Gerudo Training Ground Heavy Block Third Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 100,
+   "y": 65,
+   "label": "Like Like Room Second Chest",
+   "locations": [
+    "Gerudo Training Ground Heavy Block Second Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 141,
+   "y": 100,
+   "label": "Like Like Room First Chest",
+   "locations": [
+    "Gerudo Training Ground Heavy Block First Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 519,
+   "y": 222,
+   "label": "Eye Statue Room",
+   "locations": [
+    "Gerudo Training Ground Eye Statue Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 697,
+   "y": 676,
+   "label": "Near Scarecrow",
+   "locations": [
+    "Gerudo Training Ground Near Scarecrow Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 854,
+   "y": 166,
+   "label": "Hammer Room Clear Chest",
+   "locations": [
+    "Gerudo Training Ground Hammer Room Clear Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 854,
+   "y": 233,
+   "label": "Hammer Room Switch Chest",
+   "locations": [
+    "Gerudo Training Ground Hammer Room Switch Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 758,
+   "y": 530,
+   "label": "Lava Room Upper",
+   "locations": [
+    "Gerudo Training Ground Freestanding Key"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 706,
+   "y": 763,
+   "label": "Hidden Ceiling Room",
+   "locations": [
+    "Gerudo Training Ground Hidden Ceiling Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 349,
+   "y": 526,
+   "label": "Maze Left Path First Chest",
+   "locations": [
+    "Gerudo Training Ground Maze Path First Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 396,
+   "y": 409,
+   "label": "Maze Left Path Second Chest",
+   "locations": [
+    "Gerudo Training Ground Maze Path Second Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 432,
+   "y": 414,
+   "label": "Maze Left Path Third Chest",
+   "locations": [
+    "Gerudo Training Ground Maze Path Third Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 490,
+   "y": 512,
+   "label": "Maze Left Path Final Chest",
+   "locations": [
+    "Gerudo Training Ground Maze Path Final Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 547,
+   "y": 531,
+   "label": "Maze Right Central Chest",
+   "locations": [
+    "Gerudo Training Ground Maze Right Central Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 586,
+   "y": 491,
+   "label": "Maze Right Side Chest",
+   "locations": [
+    "Gerudo Training Ground Maze Right Side Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 1032,
+   "y": 515,
+   "label": "Water Room",
+   "locations": [
+    "Gerudo Training Ground Underwater Silver Rupee Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Training Ground",
+   "x": 862,
+   "y": 855,
+   "label": "Beamos Room Chest",
+   "locations": [
+    "Gerudo Training Ground Beamos Chest"
+   ]
+  },
+  {
+   "map": "Gerudo Valley",
+   "x": 437,
+   "y": 656,
+   "label": "Piece of Heart Crate",
+   "locations": [
+    "GV Crate Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Gerudo Valley",
+   "x": 500,
+   "y": 60,
+   "label": "Waterfall",
+   "locations": [
+    "GV Waterfall Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Gerudo Valley",
+   "x": 295,
+   "y": 564,
+   "label": "Behind Hammer Boulders",
+   "locations": [
+    "GV Chest"
+   ]
+  },
+  {
+   "map": "Goron City",
+   "x": 503,
+   "y": 45,
+   "label": "Darunia",
+   "locations": [
+    "GC Darunias Joy"
+   ]
+  },
+  {
+   "map": "Goron City",
+   "x": 475,
+   "y": 485,
+   "label": "Spinning Pot",
+   "locations": [
+    "GC Pot Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Goron City",
+   "x": 357,
+   "y": 313,
+   "label": "Rolling Goron",
+   "locations": [
+    "GC Rolling Goron as Adult",
+    "GC Rolling Goron as Child"
+   ]
+  },
+  {
+   "map": "Goron City",
+   "x": 98,
+   "y": 100,
+   "label": "Boulder Maze Gossip Stone",
+   "locations": [
+    "GC Maze Center Chest",
+    "GC Maze Right Chest"
+   ]
+  },
+  {
+   "map": "Goron City",
+   "x": 19,
+   "y": 95,
+   "label": "Boulder Maze Left",
+   "locations": [
+    "GC Maze Left Chest"
+   ]
+  },
+  {
+   "map": "Graveyard",
+   "x": 445,
+   "y": 115,
+   "label": "Royal Family's Tomb Torch Room",
+   "locations": [
+    "Graveyard Royal Family's Tomb Chest"
+   ]
+  },
+  {
+   "map": "Graveyard",
+   "x": 1230,
+   "y": 115,
+   "label": "Royal Family's Tomb End",
+   "locations": [
+    "Song from Royal Family's Tomb"
+   ]
+  },
+  {
+   "map": "Graveyard",
+   "x": 384,
+   "y": 472,
+   "label": "Shield Grave",
+   "locations": [
+    "Graveyard Shield Grave Chest"
+   ]
+  },
+  {
+   "map": "Graveyard",
+   "x": 534,
+   "y": 518,
+   "label": "Heart Piece Grave",
+   "locations": [
+    "Graveyard Heart Piece Grave Chest"
+   ]
+  },
+  {
+   "map": "Graveyard",
+   "x": 174,
+   "y": 313,
+   "label": "Piece of Heart Crate",
+   "locations": [
+    "Graveyard Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Graveyard",
+   "x": 344,
+   "y": 442,
+   "label": "Dampe Gravedigging Tour",
+   "locations": [
+    "Graveyard Dampe Gravedigging Tour"
+   ]
+  },
+  {
+   "map": "Dampe Race",
+   "x": 150,
+   "y": 686,
+   "label": "Dampe Race Finish",
+   "locations": [
+    "Graveyard Dampe Race Freestanding PoH",
+    "Graveyard Hookshot Chest"
+   ]
+  },
+  {
+   "map": "Haunted Wasteland",
+   "x": 480,
+   "y": 233,
+   "label": "Tower",
+   "locations": [
+    "Wasteland Chest"
+   ]
+  },
+  {
+   "map": "Hyrule Castle",
+   "x": 484,
+   "y": 57,
+   "label": "Meeting Zelda",
+   "locations": [
+    "HC Zeldas Letter",
+    "Song from Impa"
+   ]
+  },
+  {
+   "map": "Hyrule Castle",
+   "x": 408,
+   "y": 631,
+   "label": "Malon",
+   "locations": [
+    "HC Malon Egg"
+   ]
+  },
+  {
+   "map": "Hyrule Castle",
+   "x": 844,
+   "y": 509,
+   "label": "Great Fairy Fountain",
+   "locations": [
+    "HC Great Fairy Reward"
+   ]
+  },
+  {
+   "map": "Hyrule Field",
+   "x": 622,
+   "y": 117,
+   "label": "Ocarina of Time",
+   "locations": [
+    "HF Ocarina of Time Item",
+    "Song from Ocarina of Time"
+   ]
+  },
+  {
+   "map": "Hyrule Field",
+   "x": 526,
+   "y": 117,
+   "label": "Near Market Grotto",
+   "locations": [
+    "HF Near Market Grotto Chest"
+   ]
+  },
+  {
+   "map": "Hyrule Field",
+   "x": 302,
+   "y": 235,
+   "label": "Tektite Grotto",
+   "locations": [
+    "HF Tektite Grotto Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Hyrule Field",
+   "x": 591,
+   "y": 822,
+   "label": "Southeast Grotto",
+   "locations": [
+    "HF Southeast Grotto Chest"
+   ]
+  },
+  {
+   "map": "Hyrule Field",
+   "x": 346,
+   "y": 909,
+   "label": "Open Grotto",
+   "locations": [
+    "HF Open Grotto Chest"
+   ]
+  },
+  {
+   "map": "Ice Cavern",
+   "x": 201,
+   "y": 823,
+   "label": "White Wolfos Room",
+   "locations": [
+    "Ice Cavern Iron Boots Chest",
+    "Sheik in Ice Cavern"
+   ]
+  },
+  {
+   "map": "Ice Cavern",
+   "x": 697,
+   "y": 757,
+   "label": "Compass Room South",
+   "locations": [
+    "Ice Cavern Compass Chest"
+   ]
+  },
+  {
+   "map": "Ice Cavern",
+   "x": 722,
+   "y": 636,
+   "label": "Compass Room North",
+   "locations": [
+    "Ice Cavern Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Ice Cavern",
+   "x": 499,
+   "y": 55,
+   "label": "Map Room Frozen Chest",
+   "locations": [
+    "Ice Cavern Map Chest"
+   ]
+  },
+  {
+   "map": "Jabu Jabu's Belly",
+   "x": 502,
+   "y": 447,
+   "label": "Boss Room",
+   "locations": [
+    "Barinade",
+    "Jabu Jabus Belly Barinade Heart Container"
+   ]
+  },
+  {
+   "map": "Jabu Jabu's Belly",
+   "x": 530,
+   "y": 215,
+   "label": "Boomerang Room",
+   "locations": [
+    "Jabu Jabus Belly Boomerang Chest"
+   ]
+  },
+  {
+   "map": "Jabu Jabu's Belly",
+   "x": 32,
+   "y": 213,
+   "label": "Map Room",
+   "locations": [
+    "Jabu Jabus Belly Map Chest"
+   ]
+  },
+  {
+   "map": "Jabu Jabu's Belly",
+   "x": 199,
+   "y": 66,
+   "label": "Compass Room",
+   "locations": [
+    "Jabu Jabus Belly Compass Chest"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 990,
+   "y": 511,
+   "label": "Windmill",
+   "locations": [
+    "Kak Windmill Freestanding PoH",
+    "Song from Windmill"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 328,
+   "y": 563,
+   "label": "Sheik in Kakariko",
+   "locations": [
+    "Sheik in Kakariko"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 817,
+   "y": 730,
+   "label": "Anju",
+   "locations": [
+    "Kak Anju as Adult",
+    "Kak Anju as Child"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 756,
+   "y": 791,
+   "label": "Impa's House Back Entrance",
+   "locations": [
+    "Kak Impas House Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 789,
+   "y": 405,
+   "label": "Man on Roof",
+   "locations": [
+    "Kak Man on Roof"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 909,
+   "y": 320,
+   "label": "Open Grotto",
+   "locations": [
+    "Kak Open Grotto Chest"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 606,
+   "y": 482,
+   "label": "Redead Grotto",
+   "locations": [
+    "Kak Redead Grotto Chest"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 754,
+   "y": 578,
+   "label": "Shooting Gallery",
+   "locations": [
+    "Kak Shooting Gallery Reward"
+   ]
+  },
+  {
+   "map": "Kakariko Village",
+   "x": 627,
+   "y": 630,
+   "label": "House of Skulltula",
+   "locations": [
+    "Kak 10 Gold Skulltula Reward",
+    "Kak 20 Gold Skulltula Reward",
+    "Kak 30 Gold Skulltula Reward",
+    "Kak 40 Gold Skulltula Reward",
+    "Kak 50 Gold Skulltula Reward"
+   ]
+  },
+  {
+   "map": "Kokiri Forest",
+   "x": 313,
+   "y": 314,
+   "label": "Mido's House",
+   "locations": [
+    "KF Mido Bottom Left Chest",
+    "KF Mido Bottom Right Chest",
+    "KF Mido Top Left Chest",
+    "KF Mido Top Right Chest"
+   ]
+  },
+  {
+   "map": "Kokiri Forest",
+   "x": 346,
+   "y": 767,
+   "label": "Kokiri Sword",
+   "locations": [
+    "KF Kokiri Sword Chest"
+   ]
+  },
+  {
+   "map": "Kokiri Forest",
+   "x": 319,
+   "y": 224,
+   "label": "Storms Grotto",
+   "locations": [
+    "KF Storms Grotto Chest"
+   ]
+  },
+  {
+   "map": "Lake Hylia",
+   "x": 467,
+   "y": 355,
+   "label": "Near Zora's Domain Shortcut",
+   "locations": [
+    "LH Underwater Item"
+   ]
+  },
+  {
+   "map": "Lake Hylia",
+   "x": 798,
+   "y": 324,
+   "label": "Fishing Hole",
+   "locations": [
+    "LH Adult Fishing",
+    "LH Child Fishing"
+   ]
+  },
+  {
+   "map": "Lake Hylia",
+   "x": 154,
+   "y": 107,
+   "label": "Laboratory",
+   "locations": [
+    "LH Lab Dive"
+   ]
+  },
+  {
+   "map": "Lake Hylia",
+   "x": 267,
+   "y": 338,
+   "label": "Lab Roof",
+   "locations": [
+    "LH Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Lake Hylia",
+   "x": 669,
+   "y": 743,
+   "label": "Small Island",
+   "locations": [
+    "LH Sun"
+   ]
+  },
+  {
+   "map": "Lon Lon Ranch",
+   "x": 330,
+   "y": 416,
+   "label": "Ranch Center",
+   "locations": [
+    "Song from Malon"
+   ]
+  },
+  {
+   "map": "Lon Lon Ranch",
+   "x": 562,
+   "y": 68,
+   "label": "Talon's House",
+   "locations": [
+    "LLR Talons Chickens"
+   ]
+  },
+  {
+   "map": "Lon Lon Ranch",
+   "x": 104,
+   "y": 697,
+   "label": "Tower",
+   "locations": [
+    "LLR Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Lost Woods",
+   "x": 218,
+   "y": 590,
+   "label": "Bridge",
+   "locations": [
+    "LW Gift From Saria"
+   ]
+  },
+  {
+   "map": "Lost Woods",
+   "x": 944,
+   "y": 540,
+   "label": "Target in Woods",
+   "locations": [
+    "LW Target in Woods"
+   ]
+  },
+  {
+   "map": "Lost Woods",
+   "x": 899,
+   "y": 615,
+   "label": "Ocarina Memory Game",
+   "locations": [
+    "LW Ocarina Memory Game"
+   ]
+  },
+  {
+   "map": "Lost Woods",
+   "x": 860,
+   "y": 371,
+   "label": "Shortcuts Boulder Grotto",
+   "locations": [
+    "LW Near Shortcuts Grotto Chest"
+   ]
+  },
+  {
+   "map": "Lost Woods",
+   "x": 704,
+   "y": 243,
+   "label": "Deku Theater",
+   "locations": [
+    "LW Deku Theater Mask of Truth",
+    "LW Deku Theater Skull Mask"
+   ]
+  },
+  {
+   "map": "Lost Woods",
+   "x": 467,
+   "y": 525,
+   "label": "Skull Kid",
+   "locations": [
+    "LW Skull Kid"
+   ]
+  },
+  {
+   "map": "Market",
+   "x": 555,
+   "y": 196,
+   "label": "Shooting Gallery",
+   "locations": [
+    "Market Shooting Gallery"
+   ]
+  },
+  {
+   "map": "Market",
+   "x": 484,
+   "y": 386,
+   "label": "Bombchu Bowling",
+   "locations": [
+    "Market Bombchu Bowling First Prize",
+    "Market Bombchu Bowling Second Prize"
+   ]
+  },
+  {
+   "map": "Market",
+   "x": 90,
+   "y": 647,
+   "label": "Treasure Chest Game",
+   "locations": [
+    "Market Treasure Chest Game Reward"
+   ]
+  },
+  {
+   "map": "Market",
+   "x": 719,
+   "y": 705,
+   "label": "Guard House",
+   "locations": [
+    "Market 10 Big Poes"
+   ]
+  },
+  {
+   "map": "Market",
+   "x": 254,
+   "y": 533,
+   "label": "Lost Dog",
+   "locations": [
+    "Market Lost Dog"
+   ]
+  },
+  {
+   "map": "Outside Ganon's Castle",
+   "x": 832,
+   "y": 357,
+   "label": "Great Fairy Fountain",
+   "locations": [
+    "OGC Great Fairy Reward"
+   ]
+  },
+  {
+   "map": "Sacred Forest Meadow",
+   "x": 524,
+   "y": 285,
+   "label": "Near Forest Temple",
+   "locations": [
+    "Sheik in Forest",
+    "Song from Saria"
+   ]
+  },
+  {
+   "map": "Sacred Forest Meadow",
+   "x": 162,
+   "y": 624,
+   "label": "Wolfos Grotto",
+   "locations": [
+    "SFM Wolfos Grotto Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 485,
+   "y": 578,
+   "label": "Boss Room",
+   "locations": [
+    "Bongo Bongo",
+    "Shadow Temple Bongo Bongo Heart Container"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 903,
+   "y": 79,
+   "label": "Map Room",
+   "locations": [
+    "Shadow Temple Map Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 714,
+   "y": 126,
+   "label": "Hover Boots Room",
+   "locations": [
+    "Shadow Temple Hover Boots Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1311,
+   "y": 248,
+   "label": "Compass Room",
+   "locations": [
+    "Shadow Temple Compass Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1372,
+   "y": 89,
+   "label": "Early Silver Rupee Room",
+   "locations": [
+    "Shadow Temple Early Silver Rupee Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1562,
+   "y": 461,
+   "label": "Invisible Blades Room Past Gate",
+   "locations": [
+    "Shadow Temple Invisible Blades Invisible Chest",
+    "Shadow Temple Invisible Blades Visible Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1027,
+   "y": 610,
+   "label": "Falling Spikes Room Lower Chest",
+   "locations": [
+    "Shadow Temple Falling Spikes Lower Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1003,
+   "y": 651,
+   "label": "Falling Spikes Room Upper Chest",
+   "locations": [
+    "Shadow Temple Falling Spikes Upper Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1094,
+   "y": 610,
+   "label": "Falling Spikes Room Switch Chest",
+   "locations": [
+    "Shadow Temple Falling Spikes Switch Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 848,
+   "y": 623,
+   "label": "Invisible Spikes Room",
+   "locations": [
+    "Shadow Temple Invisible Spikes Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1089,
+   "y": 510,
+   "label": "Wind Hint Room",
+   "locations": [
+    "Shadow Temple Wind Hint Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 1036,
+   "y": 422,
+   "label": "After Wind Room",
+   "locations": [
+    "Shadow Temple After Wind Enemy Chest",
+    "Shadow Temple After Wind Hidden Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 182,
+   "y": 489,
+   "label": "Invisible Floormaster Room",
+   "locations": [
+    "Shadow Temple Invisible Floormaster Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 751,
+   "y": 630,
+   "label": "Single Giant Pot Room",
+   "locations": [
+    "Shadow Temple Freestanding Key"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 149,
+   "y": 263,
+   "label": "Moving Spike Walls Room Left",
+   "locations": [
+    "Shadow Temple Spike Walls Left Chest"
+   ]
+  },
+  {
+   "map": "Shadow Temple",
+   "x": 215,
+   "y": 263,
+   "label": "Moving Spike Walls Room Right",
+   "locations": [
+    "Shadow Temple Boss Key Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 1143,
+   "y": 146,
+   "label": "Boss Room",
+   "locations": [
+    "Spirit Temple Twinrova Heart Container",
+    "Twinrova"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 20,
+   "y": 326,
+   "label": "Early Child West Bridge Room",
+   "locations": [
+    "Spirit Temple Child Bridge Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 217,
+   "y": 350,
+   "label": "Early Child Torches Room",
+   "locations": [
+    "Spirit Temple Child Early Torches Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 136,
+   "y": 106,
+   "label": "Early Child Climb North",
+   "locations": [
+    "Spirit Temple Child Climb North Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 158,
+   "y": 132,
+   "label": "Early Child Climb East",
+   "locations": [
+    "Spirit Temple Child Climb East Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 277,
+   "y": 127,
+   "label": "Central Chamber Map Chest",
+   "locations": [
+    "Spirit Temple Map Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 671,
+   "y": 484,
+   "label": "Sun Block Room",
+   "locations": [
+    "Spirit Temple Sun Block Room Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 785,
+   "y": 641,
+   "label": "Silver Gauntlets Chest",
+   "locations": [
+    "Spirit Temple Silver Gauntlets Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 322,
+   "y": 328,
+   "label": "Compass Room",
+   "locations": [
+    "Spirit Temple Compass Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 504,
+   "y": 257,
+   "label": "After Boulder Room",
+   "locations": [
+    "Spirit Temple Early Adult Right Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 464,
+   "y": 178,
+   "label": "First Mirror Room North",
+   "locations": [
+    "Spirit Temple First Mirror Left Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 464,
+   "y": 208,
+   "label": "First Mirror Room South",
+   "locations": [
+    "Spirit Temple First Mirror Right Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 812,
+   "y": 233,
+   "label": "Central Chamber Upper Hand",
+   "locations": [
+    "Spirit Temple Statue Room Hand Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 963,
+   "y": 220,
+   "label": "Central Chamber Upper Northeast",
+   "locations": [
+    "Spirit Temple Statue Room Northeast Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 1143,
+   "y": 318,
+   "label": "Near Four Armos Room",
+   "locations": [
+    "Spirit Temple Near Four Armos Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 1155,
+   "y": 543,
+   "label": "Hallway Before Mirror Shield",
+   "locations": [
+    "Spirit Temple Hallway Left Invisible Chest",
+    "Spirit Temple Hallway Right Invisible Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 979,
+   "y": 642,
+   "label": "Mirror Shield Chest",
+   "locations": [
+    "Spirit Temple Mirror Shield Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 1431,
+   "y": 319,
+   "label": "Boss Key Room",
+   "locations": [
+    "Spirit Temple Boss Key Chest"
+   ]
+  },
+  {
+   "map": "Spirit Temple",
+   "x": 1228,
+   "y": 422,
+   "label": "Mirror Puzzle Room",
+   "locations": [
+    "Spirit Temple Topmost Chest"
+   ]
+  },
+  {
+   "map": "Temple of Time",
+   "x": 308,
+   "y": 303,
+   "label": "Temple of Time",
+   "locations": [
+    "Gift from Rauru",
+    "Market ToT Light Arrow Cutscene",
+    "Sheik at Temple"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 457,
+   "y": 197,
+   "label": "Boss Room",
+   "locations": [
+    "Morpha",
+    "Water Temple Morpha Heart Container"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 649,
+   "y": 421,
+   "label": "Compass Room",
+   "locations": [
+    "Water Temple Compass Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 659,
+   "y": 529,
+   "label": "Map Room",
+   "locations": [
+    "Water Temple Map Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 1030,
+   "y": 531,
+   "label": "Cracked Wall Room",
+   "locations": [
+    "Water Temple Cracked Wall Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 1432,
+   "y": 541,
+   "label": "Torches Room",
+   "locations": [
+    "Water Temple Torches Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 1112,
+   "y": 186,
+   "label": "Boss Key Room",
+   "locations": [
+    "Water Temple Boss Key Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 1398,
+   "y": 659,
+   "label": "Below Central Pillar (Raise Water)",
+   "locations": [
+    "Water Temple Central Pillar Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 117,
+   "y": 53,
+   "label": "Longshot Room",
+   "locations": [
+    "Water Temple Longshot Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 940,
+   "y": 318,
+   "label": "River End",
+   "locations": [
+    "Water Temple River Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 1014,
+   "y": 294,
+   "label": "Dragon Room",
+   "locations": [
+    "Water Temple Dragon Chest"
+   ]
+  },
+  {
+   "map": "Water Temple",
+   "x": 938,
+   "y": 619,
+   "label": "Central Bow Room",
+   "locations": [
+    "Water Temple Central Bow Target Chest"
+   ]
+  },
+  {
+   "map": "Zora's Domain",
+   "x": 335,
+   "y": 422,
+   "label": "Waterfall",
+   "locations": [
+    "ZD Chest",
+    "ZD Diving Minigame"
+   ]
+  },
+  {
+   "map": "Zora's Domain",
+   "x": 520,
+   "y": 245,
+   "label": "King Zora",
+   "locations": [
+    "ZD King Zora Thawed"
+   ]
+  },
+  {
+   "map": "Zora's Fountain",
+   "x": 546,
+   "y": 818,
+   "label": "Great Fairy Fountain",
+   "locations": [
+    "ZF Great Fairy Reward"
+   ]
+  },
+  {
+   "map": "Zora's Fountain",
+   "x": 672,
+   "y": 351,
+   "label": "Iceberg",
+   "locations": [
+    "ZF Iceberg Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Zora's Fountain",
+   "x": 488,
+   "y": 336,
+   "label": "Fountain Bottom",
+   "locations": [
+    "ZF Bottom Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Zora's River",
+   "x": 516,
+   "y": 338,
+   "label": "Open Grotto",
+   "locations": [
+    "ZR Open Grotto Chest"
+   ]
+  },
+  {
+   "map": "Zora's River",
+   "x": 624,
+   "y": 106,
+   "label": "Frogs",
+   "locations": [
+    "ZR Frogs Ocarina Game",
+    "ZR Frogs in the Rain"
+   ]
+  },
+  {
+   "map": "Zora's River",
+   "x": 517,
+   "y": 103,
+   "label": "Pillar Near Fairy Grotto",
+   "locations": [
+    "ZR Near Open Grotto Freestanding PoH"
+   ]
+  },
+  {
+   "map": "Zora's River",
+   "x": 1066,
+   "y": 31,
+   "label": "Ledge Near Zora's Domain",
+   "locations": [
+    "ZR Near Domain Freestanding PoH"
+   ]
+  }
+ ],
+ "rooms": {
+  "Bottom of the Well": [
+   {
+    "map": "Bottom of the Well",
+    "crop": null
+   }
+  ],
+  "Death Mountain Crater": [
+   {
+    "map": "Death Mountain Crater",
+    "crop": null
+   }
+  ],
+  "DMC Upper Grotto": [
+   {
+    "map": "Death Mountain Crater",
+    "crop": [
+     372,
+     669,
+     628,
+     915
+    ]
+   }
+  ],
+  "DMC Great Fairy Fountain": [
+   {
+    "map": "Death Mountain Crater",
+    "crop": [
+     8,
+     480,
+     264,
+     736
+    ]
+   }
+  ],
+  "Death Mountain Trail": [
+   {
+    "map": "Death Mountain Trail",
+    "crop": null
+   }
+  ],
+  "DMT Storms Grotto": [
+   {
+    "map": "Death Mountain Trail",
+    "crop": [
+     608,
+     515,
+     800,
+     771
+    ]
+   }
+  ],
+  "DMT Great Fairy Fountain": [
+   {
+    "map": "Death Mountain Trail",
+    "crop": [
+     264,
+     0,
+     520,
+     160
+    ]
+   }
+  ],
+  "Deku Tree": [
+   {
+    "map": "Deku Tree",
+    "crop": null
+   }
+  ],
+  "Desert Colossus": [
+   {
+    "map": "Desert Colossus",
+    "crop": null
+   }
+  ],
+  "Colossus Great Fairy Fountain": [
+   {
+    "map": "Desert Colossus",
+    "crop": [
+     528,
+     107,
+     784,
+     363
+    ]
+   }
+  ],
+  "Dodongo's Cavern": [
+   {
+    "map": "Dodongo's Cavern",
+    "crop": null
+   }
+  ],
+  "Fire Temple": [
+   {
+    "map": "Fire Temple",
+    "crop": null
+   }
+  ],
+  "Forest Temple": [
+   {
+    "map": "Forest Temple",
+    "crop": null
+   }
+  ],
+  "Ganon's Castle": [
+   {
+    "map": "Ganon's Castle",
+    "crop": null
+   }
+  ],
+  "Ganon's Tower": [
+   {
+    "map": "Ganon's Castle",
+    "crop": [
+     1038,
+     438,
+     1257,
+     694
+    ]
+   }
+  ],
+  "Gerudo's Fortress": [
+   {
+    "map": "Gerudo Fortress",
+    "crop": null
+   }
+  ],
+  "Thieves' Hideout": [
+   {
+    "map": "Gerudo Fortress",
+    "crop": [
+     210,
+     141,
+     812,
+     435
+    ]
+   }
+  ],
+  "Gerudo Training Ground": [
+   {
+    "map": "Gerudo Training Ground",
+    "crop": null
+   }
+  ],
+  "Gerudo Valley": [
+   {
+    "map": "Gerudo Valley",
+    "crop": null
+   }
+  ],
+  "Goron City": [
+   {
+    "map": "Goron City",
+    "crop": null
+   }
+  ],
+  "Graveyard Composers Grave": [
+   {
+    "map": "Graveyard",
+    "crop": [
+     397,
+     0,
+     1278,
+     243
+    ]
+   }
+  ],
+  "Graveyard Shield Grave": [
+   {
+    "map": "Graveyard",
+    "crop": [
+     256,
+     344,
+     512,
+     600
+    ]
+   }
+  ],
+  "Graveyard Heart Piece Grave": [
+   {
+    "map": "Graveyard",
+    "crop": [
+     406,
+     390,
+     662,
+     646
+    ]
+   }
+  ],
+  "Graveyard": [
+   {
+    "map": "Graveyard",
+    "crop": null
+   }
+  ],
+  "Graveyard Dampes Grave": [
+   {
+    "map": "Dampe Race",
+    "crop": null
+   }
+  ],
+  "Haunted Wasteland": [
+   {
+    "map": "Haunted Wasteland",
+    "crop": null
+   }
+  ],
+  "Castle Courtyard": [
+   {
+    "map": "Hyrule Castle",
+    "crop": [
+     356,
+     0,
+     612,
+     185
+    ]
+   }
+  ],
+  "Hyrule Castle": [
+   {
+    "map": "Hyrule Castle",
+    "crop": null
+   }
+  ],
+  "HC Great Fairy Fountain": [
+   {
+    "map": "Hyrule Castle",
+    "crop": [
+     716,
+     381,
+     972,
+     637
+    ]
+   }
+  ],
+  "Hyrule Field": [
+   {
+    "map": "Hyrule Field",
+    "crop": null
+   }
+  ],
+  "HF Near Market Grotto": [
+   {
+    "map": "Hyrule Field",
+    "crop": [
+     398,
+     0,
+     654,
+     245
+    ]
+   }
+  ],
+  "HF Tektite Grotto": [
+   {
+    "map": "Hyrule Field",
+    "crop": [
+     174,
+     107,
+     430,
+     363
+    ]
+   }
+  ],
+  "HF Southeast Grotto": [
+   {
+    "map": "Hyrule Field",
+    "crop": [
+     463,
+     694,
+     719,
+     950
+    ]
+   }
+  ],
+  "HF Open Grotto": [
+   {
+    "map": "Hyrule Field",
+    "crop": [
+     218,
+     781,
+     474,
+     976
+    ]
+   }
+  ],
+  "Ice Cavern": [
+   {
+    "map": "Ice Cavern",
+    "crop": null
+   }
+  ],
+  "Jabu-Jabu's Belly": [
+   {
+    "map": "Jabu Jabu's Belly",
+    "crop": null
+   }
+  ],
+  "Kak Windmill": [
+   {
+    "map": "Kakariko Village",
+    "crop": [
+     862,
+     383,
+     1118,
+     639
+    ]
+   }
+  ],
+  "Kakariko Village": [
+   {
+    "map": "Kakariko Village",
+    "crop": null
+   }
+  ],
+  "Kak Impas House Back": [
+   {
+    "map": "Kakariko Village",
+    "crop": [
+     628,
+     663,
+     884,
+     850
+    ]
+   }
+  ],
+  "Kak Open Grotto": [
+   {
+    "map": "Kakariko Village",
+    "crop": [
+     781,
+     192,
+     1037,
+     448
+    ]
+   }
+  ],
+  "Kak Redead Grotto": [
+   {
+    "map": "Kakariko Village",
+    "crop": [
+     478,
+     354,
+     734,
+     610
+    ]
+   }
+  ],
+  "Kak Shooting Gallery": [
+   {
+    "map": "Kakariko Village",
+    "crop": [
+     626,
+     450,
+     882,
+     706
+    ]
+   }
+  ],
+  "Kak House of Skulltula": [
+   {
+    "map": "Kakariko Village",
+    "crop": [
+     499,
+     502,
+     755,
+     758
+    ]
+   }
+  ],
+  "KF Mido's House": [
+   {
+    "map": "Kokiri Forest",
+    "crop": [
+     185,
+     186,
+     441,
+     442
+    ]
+   }
+  ],
+  "Kokiri Forest": [
+   {
+    "map": "Kokiri Forest",
+    "crop": null
+   }
+  ],
+  "KF Storms Grotto": [
+   {
+    "map": "Kokiri Forest",
+    "crop": [
+     191,
+     96,
+     447,
+     352
+    ]
+   }
+  ],
+  "Lake Hylia": [
+   {
+    "map": "Lake Hylia",
+    "crop": null
+   }
+  ],
+  "LH Fishing Hole": [
+   {
+    "map": "Lake Hylia",
+    "crop": [
+     670,
+     196,
+     926,
+     452
+    ]
+   }
+  ],
+  "LH Lab": [
+   {
+    "map": "Lake Hylia",
+    "crop": [
+     26,
+     0,
+     282,
+     235
+    ]
+   }
+  ],
+  "Lon Lon Ranch": [
+   {
+    "map": "Lon Lon Ranch",
+    "crop": null
+   }
+  ],
+  "LLR Talons House": [
+   {
+    "map": "Lon Lon Ranch",
+    "crop": [
+     434,
+     0,
+     639,
+     196
+    ]
+   }
+  ],
+  "LLR Tower": [
+   {
+    "map": "Lon Lon Ranch",
+    "crop": [
+     0,
+     569,
+     232,
+     800
+    ]
+   }
+  ],
+  "Lost Woods": [
+   {
+    "map": "Lost Woods",
+    "crop": null
+   }
+  ],
+  "LW Near Shortcuts Grotto": [
+   {
+    "map": "Lost Woods",
+    "crop": [
+     732,
+     243,
+     988,
+     499
+    ]
+   }
+  ],
+  "Deku Theater": [
+   {
+    "map": "Lost Woods",
+    "crop": [
+     576,
+     115,
+     832,
+     371
+    ]
+   }
+  ],
+  "Market Shooting Gallery": [
+   {
+    "map": "Market",
+    "crop": [
+     427,
+     68,
+     683,
+     324
+    ]
+   }
+  ],
+  "Market Bombchu Bowling": [
+   {
+    "map": "Market",
+    "crop": [
+     356,
+     258,
+     612,
+     514
+    ]
+   }
+  ],
+  "Market Treasure Chest Game": [
+   {
+    "map": "Market",
+    "crop": [
+     0,
+     519,
+     218,
+     775
+    ]
+   }
+  ],
+  "Market Guard House": [
+   {
+    "map": "Market",
+    "crop": [
+     591,
+     577,
+     847,
+     800
+    ]
+   }
+  ],
+  "Market Dog Lady House": [
+   {
+    "map": "Market",
+    "crop": [
+     126,
+     405,
+     382,
+     661
+    ]
+   }
+  ],
+  "OGC Great Fairy Fountain": [
+   {
+    "map": "Outside Ganon's Castle",
+    "crop": null
+   }
+  ],
+  "SFM Wolfos Grotto": [
+   {
+    "map": "Sacred Forest Meadow",
+    "crop": [
+     34,
+     496,
+     290,
+     752
+    ]
+   }
+  ],
+  "Sacred Forest Meadow": [
+   {
+    "map": "Sacred Forest Meadow",
+    "crop": null
+   }
+  ],
+  "Shadow Temple": [
+   {
+    "map": "Shadow Temple",
+    "crop": null
+   }
+  ],
+  "Spirit Temple": [
+   {
+    "map": "Spirit Temple",
+    "crop": null
+   }
+  ],
+  "Temple of Time": [
+   {
+    "map": "Temple of Time",
+    "crop": null
+   }
+  ],
+  "Water Temple": [
+   {
+    "map": "Water Temple",
+    "crop": null
+   }
+  ],
+  "Zora's Domain": [
+   {
+    "map": "Zora's Domain",
+    "crop": null
+   }
+  ],
+  "Zora's Fountain": [
+   {
+    "map": "Zora's Fountain",
+    "crop": null
+   }
+  ],
+  "ZF Great Fairy Fountain": [
+   {
+    "map": "Zora's Fountain",
+    "crop": [
+     418,
+     690,
+     674,
+     881
+    ]
+   }
+  ],
+  "Zora's River": [
+   {
+    "map": "Zora's River",
+    "crop": null
+   }
+  ],
+  "ZR Open Grotto": [
+   {
+    "map": "Zora's River",
+    "crop": [
+     388,
+     210,
+     644,
+     466
+    ]
+   }
+  ]
+ }
+}

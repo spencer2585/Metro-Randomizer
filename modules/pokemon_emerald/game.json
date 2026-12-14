@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "id": "emerald",
+  "name": "Pokémon Emerald",
+  "data_version": 1,
+  "colors": ["#2fae6b", "#0f4a2c"],
+  "runs": { "kind": "core", "platform": "GBA", "core": "mgba", "ram_base": 33554432 },
+  "rom": {
+    "exts": ["gba"],
+    "known": [
+      { "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7", "label": "Emerald (USA/Europe)", "rando_ready": true }
+    ],
+    "header": [
+      { "offset": 172, "text": "BPEE", "label": "Emerald" }
+    ]
+  },
+  "art": {
+    "system": "Nintendo - Game Boy Advance",
+    "titles": [
+      ["", "Pokemon - Emerald Version (USA, Europe)"]
+    ]
+  },
+  "code": { "adapter": "gen3", "builder": "gen3" },
+  "presets": [
+    { "id": "emerald", "name": "Emerald · AP defaults", "slot_name": "Emerald" }
+  ],
+  "options": [
+    {
+      "id": "gender", "label": "Player", "affects": "opening",
+      "type": "choice", "default": "boy",
+      "choices": [{ "id": "boy", "label": "Boy" }, { "id": "girl", "label": "Girl" }]
+    },
+    {
+      "id": "starter", "label": "Starter", "affects": "opening",
+      "type": "choice", "default": "random", "random": true,
+      "choices": [
+        { "id": "treecko", "label": "Treecko" },
+        { "id": "torchic", "label": "Torchic" },
+        { "id": "mudkip", "label": "Mudkip" }
+      ]
+    },
+    {
+      "id": "level_scaling", "label": "Level scaling", "affects": "rom",
+      "help": "Trainers, wild Pokémon and legendaries get levels by how early you can reach them in this run, the same way as FireRed's level scaling (spheres).",
+      "type": "bool", "default": true, "text": "By when you can reach them"
+    },
+    {
+      "id": "trainer_levels", "label": "Trainer levels", "affects": "rom",
+      "help": "Every trainer Pokémon's level times this (after scaling).",
+      "type": "number", "min": 0, "max": 200, "step": 5, "unit": "%", "default": 100
+    },
+    {
+      "id": "exp_multiplier", "label": "Exp", "affects": "rom",
+      "help": "Exp from battles times this (AP's Exp Modifier option).",
+      "type": "number", "min": 0, "max": 1000, "step": 10, "unit": "%", "default": 100
+    }
+  ],
+  "options_note": "The app plays the opening for you with these choices: from Birch's speech through picking your starter, up to Birch's lab.",
+  "spawns": [
+    {"id": "home", "name": "Player's House", "place": "Littleroot Town Brendans House", "when": {"gender": "boy"}, "target": {"warp": [1, 0, 1]}},
+    {"id": "home_may", "name": "Player's House", "place": "Littleroot Town Mays House", "when": {"gender": "girl"}, "target": {"warp": [1, 2, 1]}}
+  ]
+}

@@ -1,0 +1,26 @@
+[package]
+name = "er-randomizer"
+version = "0.1.0"
+edition = "2021"
+description = "Cross-game entrance randomizer"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+cpal = "0.15"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+sha1 = "0.10"
+md-5 = "0.10"
+base64 = "0.22"
+retro-host = { path = "../crates/retro-host" }
+gilrs = "0.11"
+generator = { path = "../crates/generator" }
+romgen = { path = "../crates/romgen" }
+session = { path = "../crates/session" }
+modules = { path = "../crates/modules" }
