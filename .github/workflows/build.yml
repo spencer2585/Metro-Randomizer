@@ -14,6 +14,9 @@ concurrency:
 jobs:
   windows:
     runs-on: windows-latest
+    env:
+      # SDL2's CMake files predate CMake 4, which refuses them without this.
+      CMAKE_POLICY_VERSION_MINIMUM: "3.5"
     permissions:
       contents: write
     steps:
