@@ -31,7 +31,8 @@ jobs:
       shell: pwsh
       run: |
         Remove-Item -Recurse -Force target/release/bundle
-        npx tauri build --config '{\"bundle\":{\"windows\":{\"webviewInstallMode\":{\"type\":\"skip\"}}}}'
+        Set-Content -Path src-tauri/skip-webview.json -Value '{"bundle":{"windows":{"webviewInstallMode":{"type":"skip"}}}}'
+        npx tauri build --config src-tauri/skip-webview.json
     - uses: actions/upload-artifact@v4
       with:
         name: C-installer-no-webview-download
