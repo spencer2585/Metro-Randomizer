@@ -123,6 +123,12 @@ fn input_devices(emu: State<'_, Emu>) -> Vec<input::PadState> {
     emu.shared.pads.lock().unwrap().clone()
 }
 
+/// What SDL sees: every device, with or without a known layout (Options' details).
+#[tauri::command]
+fn input_report(emu: State<'_, Emu>) -> Option<pads::Report> {
+    emu.shared.pads_report.lock().unwrap().clone()
+}
+
 /// Why controllers can't be read (None when they can).
 #[tauri::command]
 fn input_error(emu: State<'_, Emu>) -> Option<String> {
@@ -441,6 +447,7 @@ fn main() {
             controls_info,
             input_devices,
             input_error,
+            input_report,
             library_check_rom,
             library_install_rom,
             library_install_core,

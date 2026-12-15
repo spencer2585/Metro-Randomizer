@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { api, ControlsInfo, DeviceRef, errText, GameEntry, Input, PadState, Settings } from "../api";
+import { api, ControlsInfo, DeviceRef, errText, GameEntry, Input, PadReport, PadState, Settings } from "../api";
 
 // ---------- how inputs read ----------
 
@@ -60,6 +60,8 @@ export default function Options() {
   const [capture, setCapture] = useState<Capture | null>(null);
   const [error, setError] = useState("");
   const [padError, setPadError] = useState<string | null>(null);
+  const [report, setReport] = useState<PadReport | null>(null);
+  const [showReport, setShowReport] = useState(false);
   const captureRef = useRef<Capture | null>(null);
   captureRef.current = capture;
 
@@ -80,6 +82,14 @@ export default function Options() {
       padsRef.current = p;
       setPads(p);
     }, 50);
+    return () => clearInterval(t);
+  }, []);
+  // What SDL sees (controller details), and errors, every half second.
+  useEffect(() => {
+    const t = setInterval(() => {
+      api.inputReport().then(setReport, () => {});
+      api.inputError().then(setPadError, () => {});
+    }, 500);
     return () => clearInterval(t);
   }, []);
 
@@ -329,6 +339,45 @@ export default function Options() {
           <input type="checkbox" checked={settings.background_input} onChange={(e) => save({ ...settings, background_input: e.target.checked })} />
           Keep reading controllers when the window isn't focused
         </label>
+        <label className="opt">
+          <input type="checkbox" checked={settings.compat_controllers} onChange={(e) => save({ ...settings, compat_controllers: e.target.checked })} />
+          Compatibility mode
+          <span className="dim"> · try this if a controller doesn't show up, shows up late or acts strangely (Switch and PlayStation controllers, adapters, clones)</span>
+        </label>
+        <button className="ghost" onClick={() => setShowReport(!showReport)}>
+          {showReport ? "Hide" : "Show"} controller details
+        </button>
+        {showReport && (
+          <div className="dim">
+            {!report ? (
+              <p>Controllers haven't started yet.</p>
+            ) : (
+              <>
+                <p>
+                  {report.devices.length} device{report.devices.length === 1 ? "" : "s"} found
+                  {report.compat ? " (compatibility mode)" : ""}:
+                </p>
+                <ul>
+                  {report.devices.map((d, i) => (
+                    <li key={i}>
+                      {d.name || "(no name)"} · {d.layout ? "known layout" : "no layout: buttons by number"} · <code>{d.guid}</code>
+                    </li>
+                  ))}
+                </ul>
+                {report.errors.length > 0 && (
+                  <>
+                    <p>Problems:</p>
+                    <ul>
+                      {report.errors.map((e, i) => (
+                        <li key={i}>{e}</li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+              </>
+            )}
+          </div>
+        )}
       </section>
 
       {/* ---------------- hotkeys ---------------- */}

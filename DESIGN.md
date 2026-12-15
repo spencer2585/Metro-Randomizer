@@ -1009,3 +1009,15 @@ Also:
 **Untested on a real PC** (the build machines have no controllers): plugging in and out
 while Metro runs, and each of Spencer's adapters.
 
+**Still not seeing the SNES pads (Magic NS); the GameCube adapter shows up late.** Likely
+SDL's HIDAPI drivers: SDL speaks to Switch, PlayStation and some other controllers directly
+over HID, and a device it claims that way is skipped by the ordinary Windows paths. An
+adapter that pretends to be a Switch Pro controller but doesn't answer the handshake
+properly can be dropped altogether, and the handshake's timeouts would hold up finding the
+other devices. Not confirmed, so two things were added to find out:
+- Options → Controllers → **Compatibility mode** (`compat_controllers`): SDL restarts on the
+  controller thread with `SDL_JOYSTICK_HIDAPI=0`, so everything is read through XInput,
+  DirectInput or raw input, with the database's layouts.
+- **Controller details**: every device SDL lists (name, GUID, known layout or not) and any
+  that wouldn't open, refreshed every half second.
+

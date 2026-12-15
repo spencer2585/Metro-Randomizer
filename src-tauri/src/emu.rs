@@ -97,6 +97,8 @@ pub struct Shared {
     pub pads: Mutex<Vec<PadState>>,
     /// Why controllers can't be read, if they can't.
     pub pads_error: Mutex<Option<String>>,
+    /// What SDL sees, for Options' controller details.
+    pub pads_report: Mutex<Option<crate::pads::Report>>,
     pub status: Mutex<Status>,
 }
 
@@ -152,6 +154,7 @@ pub fn start(settings: Settings, emit: Box<dyn Fn(&str) + Send>) -> Emu {
         settings: Mutex::new(settings),
         pads: Mutex::new(Vec::new()),
         pads_error: Mutex::new(None),
+        pads_report: Mutex::new(None),
         status: Mutex::new(Status::default()),
     });
     let (tx, rx) = mpsc::channel();
@@ -430,10 +433,12 @@ fn run(shared: Arc<Shared>, rx: Receiver<Cmd>, emit: Box<dyn Fn(&str) + Send>) {
         }
 
         // ---- input: controllers + keyboard -> buttons; hotkeys ----
-        reader.poll();
+        let compat = shared.settings.lock().unwrap().compat_controllers;
+        reader.poll(compat);
         if loop_count % 6 == 0 {
             *shared.pads.lock().unwrap() = reader.pads.clone();
             *shared.pads_error.lock().unwrap() = reader.error.clone();
+            *shared.pads_report.lock().unwrap() = reader.report();
         }
         let mut buttons = 0u16;
         let mut speed = 1.0f32;

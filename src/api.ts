@@ -24,12 +24,14 @@ export interface DeviceRef { name: string; uuid: string }
 export interface Settings {
   version: number;
   background_input: boolean;
+  compat_controllers: boolean;
   controls: { consoles: Record<string, Profile>; games: Record<string, Profile> };
   controllers: { consoles: Record<string, DeviceRef>; games: Record<string, DeviceRef> };
   hotkeys: Record<string, Input[][]>;
   fast_forward: { speed: number };
 }
 export interface ControlsInfo { consoles: [string, string[]][]; hotkeys: string[] }
+export interface PadReport { compat: boolean; devices: { name: string; guid: string; layout: boolean }[]; errors: string[] }
 export interface PadState { index: number; name: string; uuid: string; buttons: string[]; axes: [string, number][] }
 
 export interface GameProgress { id: string; name: string; checked: number; locations: number; pending: number; goal: boolean }
@@ -203,6 +205,7 @@ export const api = {
   controlsInfo: () => invoke<ControlsInfo>("controls_info"),
   inputDevices: () => invoke<PadState[]>("input_devices"),
   inputError: () => invoke<string | null>("input_error"),
+  inputReport: () => invoke<PadReport | null>("input_report"),
   status: () => invoke<EmuStatus>("get_status"),
   switchGame: (id: string) => invoke<void>("switch_game", { id }),
   setPaused: (paused: boolean) => invoke<void>("set_paused", { paused }),

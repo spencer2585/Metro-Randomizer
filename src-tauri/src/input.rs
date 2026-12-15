@@ -85,6 +85,9 @@ pub struct Settings {
     pub version: u32,
     /// Keep reading controllers when the window isn't focused.
     pub background_input: bool,
+    /// Read controllers without SDL's HIDAPI drivers (Switch/PlayStation/... spoken to
+    /// directly), for adapters and clones that don't answer those drivers properly.
+    pub compat_controllers: bool,
     pub controls: Controls,
     pub controllers: Controllers,
     /// Action -> combos (each combo: all of its inputs held).
@@ -97,6 +100,7 @@ impl Default for Settings {
         let mut s = Settings {
             version: 1,
             background_input: false,
+            compat_controllers: false,
             controls: Controls::default(),
             controllers: Controllers::default(),
             hotkeys: default_hotkeys(),
@@ -268,9 +272,15 @@ impl Reader {
         Reader { feed: Some(crate::pads::spawn()), error: None, pads: Vec::new(), hotkeys_held: HashSet::new() }
     }
 
+    /// What SDL sees (Options' controller details).
+    pub fn report(&self) -> Option<crate::pads::Report> {
+        self.feed.as_ref().map(|f| f.report.lock().unwrap().clone())
+    }
+
     /// Take the controller thread's latest reading into `pads`.
-    pub fn poll(&mut self) {
+    pub fn poll(&mut self, compat: bool) {
         if let Some(f) = &self.feed {
+            f.compat.store(compat, std::sync::atomic::Ordering::Relaxed);
             self.pads = f.pads.lock().unwrap().clone();
             if self.error.is_none() {
                 self.error = f.error.lock().unwrap().clone();

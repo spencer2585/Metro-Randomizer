@@ -17,6 +17,7 @@ use sdl2::controller::{Axis, Button, GameController};
 use sdl2::event::Event;
 use sdl2::joystick::{HatState, Joystick};
 use std::collections::BTreeMap;
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
@@ -26,6 +27,26 @@ pub struct Feed {
     pub pads: Arc<Mutex<Vec<PadState>>>,
     /// Why controllers can't be read, if they can't.
     pub error: Arc<Mutex<Option<String>>>,
+    /// What SDL sees right now (for Options).
+    pub report: Arc<Mutex<Report>>,
+    /// Asked for: compatibility mode (no HIDAPI drivers). SDL restarts when it changes.
+    pub compat: Arc<AtomicBool>,
+}
+
+/// Every device SDL lists, whether it has a layout, and what went wrong opening any.
+#[derive(Clone, Default, Debug, serde::Serialize)]
+pub struct Report {
+    pub compat: bool,
+    pub devices: Vec<DeviceInfo>,
+    pub errors: Vec<String>,
+}
+
+#[derive(Clone, Debug, serde::Serialize)]
+pub struct DeviceInfo {
+    pub name: String,
+    pub guid: String,
+    /// SDL knows its layout (read as a controller); otherwise read raw.
+    pub layout: bool,
 }
 
 /// Start reading controllers on a thread of their own (about 250 times a second).
@@ -33,18 +54,38 @@ pub fn spawn() -> Feed {
     let feed = Feed::default();
     let out = feed.clone();
     let started = std::thread::Builder::new().name("controllers".into()).spawn(move || {
-        let mut pads = match Pads::new() {
-            Ok(p) => p,
-            Err(e) => {
-                eprintln!("controllers unavailable: {e}");
-                *out.error.lock().unwrap() = Some(e);
-                return;
-            }
-        };
+        let mut pads: Option<Pads> = None;
+        let mut mode = None;
+        let mut frame = 0u32;
         loop {
+            let compat = out.compat.load(Ordering::Relaxed);
+            if mode != Some(compat) {
+                // (Re)start SDL in the mode asked for. Drop the old one first: SDL is
+                // started again on this same thread.
+                mode = Some(compat);
+                pads = None;
+                match Pads::new(compat) {
+                    Ok(p) => {
+                        pads = Some(p);
+                        *out.error.lock().unwrap() = None;
+                    }
+                    Err(e) => {
+                        eprintln!("controllers unavailable: {e}");
+                        *out.error.lock().unwrap() = Some(e);
+                    }
+                }
+            }
             pump_window_messages();
-            let read = pads.read();
-            *out.pads.lock().unwrap() = read;
+            if let Some(p) = pads.as_mut() {
+                let read = p.read();
+                *out.pads.lock().unwrap() = read;
+                frame = frame.wrapping_add(1);
+                if frame % 50 == 0 {
+                    *out.report.lock().unwrap() = p.report(compat);
+                }
+            } else {
+                out.pads.lock().unwrap().clear();
+            }
             std::thread::sleep(Duration::from_millis(4));
         }
     });
@@ -101,6 +142,8 @@ pub struct Pads {
     open: BTreeMap<u32, GameController>,
     /// Devices with no known layout, with each axis's resting value when opened.
     raw: BTreeMap<u32, (Joystick, Vec<f32>)>,
+    /// Devices that wouldn't open (for the report), latest last.
+    errors: Vec<String>,
 }
 
 const BUTTONS: [(Button, &str); 15] = [
@@ -133,7 +176,11 @@ const STICKS: [(Axis, &str, f32); 4] = [
 const TRIGGERS: [(Axis, &str, &str); 2] = [(Axis::TriggerLeft, "LeftZ", "LeftTrigger2"), (Axis::TriggerRight, "RightZ", "RightTrigger2")];
 
 impl Pads {
-    pub fn new() -> Result<Pads, String> {
+    pub fn new(compat: bool) -> Result<Pads, String> {
+        // Compatibility mode: no HIDAPI drivers. Switch, PlayStation and other controllers
+        // are then read the ordinary Windows ways (XInput, DirectInput, raw input) with the
+        // database's layouts; some adapters and clones only work like that.
+        sdl2::hint::set("SDL_JOYSTICK_HIDAPI", if compat { "0" } else { "1" });
         // Keep reading while another window has focus: whether input counts is decided
         // by the app (window focus, or the background input option).
         sdl2::hint::set("SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS", "1");
@@ -146,18 +193,39 @@ impl Pads {
         }
         let joysticks = sdl.joystick()?;
         let events = sdl.event_pump()?;
-        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new() })
+        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new(), errors: Vec::new() })
+    }
+
+    fn note(&mut self, e: String) {
+        eprintln!("{e}");
+        self.errors.push(e);
+        if self.errors.len() > 10 {
+            self.errors.remove(0);
+        }
+    }
+
+    pub fn report(&self, compat: bool) -> Report {
+        let n = self.joysticks.num_joysticks().unwrap_or(0);
+        let devices = (0..n)
+            .map(|i| DeviceInfo {
+                name: self.joysticks.name_for_index(i).unwrap_or_default(),
+                guid: self.joysticks.device_guid(i).map(|g| g.to_string()).unwrap_or_default(),
+                layout: self.subsystem.is_game_controller(i),
+            })
+            .collect();
+        Report { compat, devices, errors: self.errors.clone() }
     }
 
     /// Handle plugging and unplugging, then read every connected controller.
     pub fn read(&mut self) -> Vec<PadState> {
-        for event in self.events.poll_iter() {
+        let events: Vec<Event> = self.events.poll_iter().collect();
+        for event in events {
             match event {
                 Event::ControllerDeviceAdded { which, .. } => match self.subsystem.open(which) {
                     Ok(c) => {
                         self.open.insert(c.instance_id(), c);
                     }
-                    Err(e) => eprintln!("controller {which}: {e}"),
+                    Err(e) => self.note(format!("controller {which}: {e}")),
                 },
                 Event::ControllerDeviceRemoved { which, .. } => {
                     self.open.remove(&which);
@@ -168,7 +236,7 @@ impl Pads {
                         let rest = (0..j.num_axes()).map(|a| j.axis(a).unwrap_or(0) as f32 / 32767.0).collect();
                         self.raw.insert(j.instance_id(), (j, rest));
                     }
-                    Err(e) => eprintln!("joystick {which}: {e}"),
+                    Err(e) => self.note(format!("device {which}: {e}")),
                 },
                 Event::JoyDeviceRemoved { which, .. } => {
                     self.raw.remove(&which);
@@ -257,5 +325,10 @@ mod tests {
         std::thread::sleep(std::time::Duration::from_millis(300));
         assert_eq!(*feed.error.lock().unwrap(), None);
         let _ = feed.pads.lock().unwrap().len();
+        // Compatibility mode: SDL restarts on the same thread.
+        feed.compat.store(true, std::sync::atomic::Ordering::Relaxed);
+        std::thread::sleep(std::time::Duration::from_millis(600));
+        assert_eq!(*feed.error.lock().unwrap(), None);
+        assert!(feed.report.lock().unwrap().compat);
     }
 }
