@@ -9,7 +9,12 @@ preset dir), where the age split made two copies of every region and exit:
 "<Parent> [child]" with exit "<Parent> -> <Connected> [child]", and the same for adult.
 
 The pool (decided Dec 10): interiors, special interiors, grottos/graves -> "building";
-dungeons and Ganon's Castle -> "dungeon". Thieves' Hideout and overworld stay vanilla.
+dungeons and Ganon's Castle -> "dungeon". Since Dec 14 also the two-way overworld
+transitions -> "overworld" (a run option; the generator mixes them with buildings).
+Thieves' Hideout and one-way overworld drops (Gerudo Valley's river) stay vanilla.
+
+"oneways": warp songs and owl drops (run options), each with its exit, region and ages
+like a door side, and its SoH entrance number.
 
 Each door gets:
   outside / inside   exit, region, to: the age-less names; the generator adds " [child]"
@@ -38,11 +43,17 @@ KINDS = {
     "GrottoGrave": "building",
     "Dungeon": "dungeon",
     "GanonDungeon": "dungeon",
+    "Overworld": "overworld",
 }
+# One-way entrances the run can shuffle (doors.json "oneways").
+ONE_WAY_KINDS = {"WarpSong": "warp_song", "OwlDrop": "owl"}
 AGES = ("child", "adult")
 
 # Doors whose way out the apworld leads somewhere else than 9.3.2's table says
 BACK_TO = {"Deku Theater": "Lost Woods"}
+
+# Where a one-way entrance lands, when the apworld names it differently
+ONE_WAY_TO = {"DMC Pad Entry": "DMC Central Local"}
 
 # SoH 9.3.2 regions the apworld (written for SoH 9.2.x) names differently, mostly
 # overworld spots that 9.3.2 split off from the area around them
@@ -68,6 +79,12 @@ RENAMES = {
     "DMC Scrub Grotto": "DMC Hammer Grotto",
     "DMC Rock Grotto": "DMC Upper Nearby",
     "DMC Rocks Grotto Entry": "DMC Upper Local",
+    # overworld transitions (Dec 14)
+    "HF to Lake Hylia": "Hyrule Field",
+    "DMC Pots Entry": "DMC Lower Local",
+    "DMC Pots": "DMC Lower Nearby",
+    "DMC Upper Entry": "DMC Upper Local",
+    "DMC Crate": "DMC Upper Nearby",
 }
 
 
@@ -152,7 +169,7 @@ def main(soh, preset):
     for kind, parent, connected, enter, kind2, back_from, back_to, leave in pairs:
         if kind not in KINDS:
             continue
-        if back_from != connected:
+        if back_from != connected and kind != "Overworld":
             problems.append(f"{parent}: reverse entrance doesn't leave {connected}")
             continue
 
@@ -164,12 +181,16 @@ def main(soh, preset):
 
         p_name, c_name = name(parent, connected), name(connected, parent)
         back_name = BACK_TO.get(c_name, name(back_to, connected))  # some dungeons come out somewhere else
+        # where the way back is taken: the area itself (an overworld area SoH split in
+        # two, like LW Bridge From Forest / LW Bridge, is left from the other part)
+        b_name = name(back_from, back_to) if kind == "Overworld" else c_name
         door = {
-            "name": c_name,
+            # overworld transitions are named by both ends (several lead into one area)
+            "name": f"{p_name} → {c_name}" if kind == "Overworld" else c_name,
             "type": KINDS[kind],
             "aged": True,
             "outside": {"exit": f"{p_name} -> {c_name}", "region": p_name, "to": c_name},
-            "inside": {"exit": f"{c_name} -> {back_name}", "region": c_name, "to": back_name},
+            "inside": {"exit": f"{b_name} -> {back_name}", "region": b_name, "to": back_name},
             "ages": {"outside": [], "inside": []},
             "soh": {"outside": entrances[enter], "inside": entrances[leave]},
             "soh_kind": kind,
@@ -192,6 +213,26 @@ def main(soh, preset):
                 problems.append(f"{door['name']}: no age can take its {side} exit")
         doors.append(door)
 
+    oneways = []
+    single = re.findall(r"\{\s*" + entry + r",\s*NO_RETURN_ENTRANCE\s*\}", table)
+    for kind, parent, connected, enter in single:
+        if kind not in ONE_WAY_KINDS:
+            continue
+        p_name, c_name = region_names[parent], region_names[connected]
+        p_name, c_name = RENAMES.get(p_name, p_name), ONE_WAY_TO.get(c_name, RENAMES.get(c_name, c_name))
+        ow = {"name": p_name, "type": ONE_WAY_KINDS[kind], "aged": True,
+              "exit": f"{p_name} -> {c_name}", "region": p_name, "to": c_name, "ages": [],
+              "soh": entrances[enter], "soh_kind": kind}
+        for age in AGES:
+            key = (f"{p_name} [{age}]", f"{ow['exit']} [{age}]")
+            if key in exits:
+                if exits[key] != f"{c_name} [{age}]":
+                    problems.append(f"{key}: leads to {exits[key]}")
+                ow["ages"].append(age)
+        if not ow["ages"]:
+            problems.append(f"{p_name}: no age can take {ow['exit']}")
+        oneways.append(ow)
+
     names = [d["name"] for d in doors]
     dupes = {n for n in names if names.count(n) > 1}
     for d in doors:
@@ -199,12 +240,13 @@ def main(soh, preset):
             d["name"] = f"{d['inside_place']} ({d['outside_place']})"
 
     places = rooms(doors, logic, region_scene, soh, problems)
-    # warp songs and blue warps: jumps, not paths, on the map
-    places["jump_entrances"] = sorted(n for e, n in entrances.items() if "WARP_PAD" in e or "BLUE_WARP" in e)
-    out = {"format": 1, "game": "Ship of Harkinian", "doors": doors, "places": places, "drop_start_exits": []}
+    # warp songs, blue warps and owl drops: jumps, not paths, on the map
+    places["jump_entrances"] = sorted(n for e, n in entrances.items() if "WARP_PAD" in e or "BLUE_WARP" in e or "OWL_DROP" in e)
+    out = {"format": 1, "game": "Ship of Harkinian", "doors": doors, "oneways": oneways, "places": places,
+           "drop_start_exits": []}
     (preset / "doors.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     kinds = {}
-    for d in doors:
+    for d in doors + oneways:
         kinds[d["soh_kind"]] = kinds.get(d["soh_kind"], 0) + 1
     print(f"{len(doors)} doors {kinds} -> {preset / 'doors.json'}")
     for p in problems:

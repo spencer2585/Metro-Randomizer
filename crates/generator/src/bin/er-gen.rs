@@ -3,7 +3,8 @@
 //!   er-gen <seed> <spoiler.json|-> [--doors <start game id>] <game id>=<logic.json> [...]
 //!
 //! --doors shuffles every game's doors (doors.json next to each logic.json) and
-//! starts the run in the given game.
+//! starts the run in the given game. Env ER_OVERWORLD=0 keeps OoT's overworld vanilla;
+//! ER_WARP_SONGS / ER_OWLS = game|all shuffle those one-ways.
 //!
 //! e.g. er-gen 42 out.json frlg=modules/pokemon_frlg/firered/logic.json alttp=modules/alttp/open/logic.json
 
@@ -57,7 +58,17 @@ fn main() {
             for (gi, a) in rest.iter().enumerate() {
                 let p = std::path::Path::new(a.split_once('=').unwrap().1);
                 let text = std::fs::read_to_string(p.with_file_name("doors.json")).expect("read doors.json");
-                doors.add(gi as u16, &text).unwrap_or_else(|e| panic!("{e}"));
+                let scope = |v: &str| match std::env::var(v).as_deref() {
+                    Ok("game") => Some(generator::Scope::Game),
+                    Ok("all") => Some(generator::Scope::All),
+                    _ => None,
+                };
+                let opts = generator::DoorOptions {
+                    overworld: std::env::var("ER_OVERWORLD").as_deref() != Ok("0"),
+                    warp_songs: scope("ER_WARP_SONGS"),
+                    owls: scope("ER_OWLS"),
+                };
+                doors.add_with(gi as u16, &text, &opts).unwrap_or_else(|e| panic!("{e}"));
             }
             let start = logic.game_index(start).expect("unknown start game");
             generator::generate_with_doors(&logic, &doors, start, &settings)
@@ -73,6 +84,9 @@ fn main() {
     if !s.doors.is_empty() {
         let cross_doors = s.doors.iter().filter(|d| d.from_game != d.to_game).count();
         println!("{} doors shuffled ({} lead into another game), start in {}", s.doors.len(), cross_doors, s.start_game.as_deref().unwrap_or("?"));
+        for o in &s.oneways {
+            println!("  one-way {}:{} -> {}:{} ({})", o.from_game, o.from, o.to_game, o.to, o.side);
+        }
     }
     println!("{} locations filled ({} hold another game's item), {} spheres", s.placements.len(), cross, s.playthrough.len());
     for (i, sphere) in s.playthrough.iter().enumerate().take(3) {

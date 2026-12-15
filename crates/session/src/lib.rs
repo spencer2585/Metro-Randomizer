@@ -333,6 +333,17 @@ struct DoorLink {
     to: String,
 }
 
+/// A one-way entrance (OoT's warp songs, owls) pointed at a door end: "outside" lands
+/// inside that door, "inside" in front of it.
+#[derive(Deserialize)]
+struct OneWayLink {
+    from_game: String,
+    from: String,
+    to_game: String,
+    to: String,
+    side: String,
+}
+
 #[derive(Deserialize)]
 struct Spoiler {
     #[serde(default)]
@@ -340,6 +351,8 @@ struct Spoiler {
     placements: Vec<serde_json::Value>,
     #[serde(default)]
     doors: Vec<DoorLink>,
+    #[serde(default)]
+    oneways: Vec<OneWayLink>,
     #[serde(default)]
     start_game: Option<String>,
 }
@@ -439,6 +452,8 @@ pub struct Session {
     door_links: HashMap<(String, String), (String, String)>,
     /// The reverse: whose outside door leads into this one.
     door_from: HashMap<(String, String), (String, String)>,
+    /// (game, one-way) -> (game, door, side it lands at).
+    oneway_links: HashMap<(String, String), (String, String, Side)>,
     current: Option<String>,
     /// Teleport asked for from the map: (game index, spawn index), done once the
     /// game being played is in ordinary play.
@@ -582,6 +597,11 @@ impl Session {
             door_links.insert((l.from_game.clone(), l.from.clone()), (l.to_game.clone(), l.to.clone()));
             door_from.insert((l.to_game.clone(), l.to.clone()), (l.from_game.clone(), l.from.clone()));
         }
+        let mut oneway_links = HashMap::new();
+        for l in &spoiler.oneways {
+            let side = if l.side == "outside" { Side::Outside } else { Side::Inside };
+            oneway_links.insert((l.from_game.clone(), l.from.clone()), (l.to_game.clone(), l.to.clone(), side));
+        }
         // Tell each game which of its door ends lead into another game.
         for g in games.iter_mut() {
             let mut ends = Vec::new();
@@ -593,13 +613,17 @@ impl Session {
                 if door_from.get(&key).is_some_and(|(fg, _)| *fg != g.id) {
                     ends.push((di, Side::Inside));
                 }
+                if oneway_links.get(&key).is_some_and(|(tg, _, _)| *tg != g.id) {
+                    ends.push((di, Side::Outside));
+                }
             }
             if doors_on {
                 g.adapter.set_foreign_ends(ends);
             }
         }
         let current = if doors_on { spoiler.start_game.clone() } else { None };
-        let mut s = Session { run_dir: run_dir.to_path_buf(), games, complete: false, door_links, door_from, current, teleport: None };
+        let mut s =
+            Session { run_dir: run_dir.to_path_buf(), games, complete: false, door_links, door_from, oneway_links, current, teleport: None };
         s.replay();
         // The run's start counts as a spawn room been to: the start game's first one.
         if let Some(g) = spoiler.start_game.as_deref().and_then(|id| s.games.iter_mut().find(|g| g.id == id)) {
@@ -848,7 +872,9 @@ impl Session {
                 let key = (game.to_string(), door.clone());
                 // Outside door: leads inside its linked door. Way out: leads to the
                 // outside of the door whose outside leads in here.
+                let oneway = self.oneway_links.get(&key).cloned();
                 let (to_game, to_door, to_side) = match side {
+                    Side::Outside if oneway.is_some() => oneway.clone().unwrap(),
                     Side::Outside => match self.door_links.get(&key) {
                         Some((tg, td)) => (tg.clone(), td.clone(), Side::Outside),
                         None => return (None, notes),
@@ -864,8 +890,14 @@ impl Session {
                 self.games[gi].via_door = true;
                 append_event(
                     &self.run_dir,
-                    serde_json::json!({ "event": "door", "game": game, "door": door, "side": side,
-                                        "to_game": to_game, "to_door": to_door }),
+                    if oneway.is_some() {
+                        // A warp song or owl: lands at (to_door, to_side), no way back.
+                        serde_json::json!({ "event": "door", "game": game, "door": door, "side": side, "oneway": true,
+                                            "to_game": to_game, "to_door": to_door, "to_side": to_side })
+                    } else {
+                        serde_json::json!({ "event": "door", "game": game, "door": door, "side": side,
+                                            "to_game": to_game, "to_door": to_door })
+                    },
                 );
                 if ti == gi {
                     self.games[gi].adapter.redirect(mem, &end);

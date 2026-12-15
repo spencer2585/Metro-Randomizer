@@ -91,6 +91,9 @@ pub struct Spoiler {
     /// Door shuffle: where each door leads (empty when doors aren't shuffled).
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub doors: Vec<crate::doors::DoorLink>,
+    /// One-way entrances (warp songs, owls) pointed somewhere else (door runs only).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub oneways: Vec<crate::doors::OneWayLink>,
     /// The game the run starts in (door runs only).
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub start_game: Option<String>,
@@ -134,8 +137,8 @@ pub fn generate_with_doors(logic: &Logic, doors: &crate::doors::Doors, start: cr
     settings.flags.push(("entrances_randomized".into(), true));
     let mut last_err = String::new();
     let everything = everything_state(logic, &settings);
-    for layout in 1..=50 {
-        let (shuffled, pairing) = match doors.connect(logic, start, &everything, &mut rng) {
+    for layout in 1..=100 {
+        let (shuffled, pairing, oneways) = match doors.connect(logic, start, &everything, &mut rng) {
             Ok(x) => x,
             Err(e) => {
                 last_err = format!("door layout {layout}: {e}");
@@ -150,6 +153,7 @@ pub fn generate_with_doors(logic: &Logic, doors: &crate::doors::Doors, start: cr
         match generate(&shuffled, &settings) {
             Ok(mut out) => {
                 out.spoiler.doors = doors.links(logic, &pairing);
+                out.spoiler.oneways = doors.oneway_links(logic, &oneways);
                 out.spoiler.start_game = Some(logic.games[start as usize].id.clone());
                 out.spoiler.seed = settings.seed;
                 return Ok(out);
@@ -380,7 +384,7 @@ fn make_spoiler(logic: &Logic, settings: &Settings, contents: &[Option<Placed>],
     for req in &settings.scaling {
         level_order.insert(req.game.clone(), level_spheres(logic, settings, contents, req)?);
     }
-    Ok(Spoiler { games, seed: settings.seed, attempts, placements, playthrough, doors: Vec::new(), start_game: None, level_order })
+    Ok(Spoiler { games, seed: settings.seed, attempts, placements, playthrough, doors: Vec::new(), oneways: Vec::new(), start_game: None, level_order })
 }
 
 /// AP's FRLG level scaling sphere walk (worlds/pokemon_frlg/level_scaling.py),

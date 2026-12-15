@@ -125,9 +125,21 @@ pub fn build(
 ) -> Result<MapData, String> {
     let mut doors: HashMap<String, Vec<Door>> = HashMap::new();
     let mut loc_room: HashMap<String, HashMap<String, String>> = HashMap::new();
+    // The doors this run shuffled (a door kind can be a run option: OoT's overworld).
+    let spoiler: serde_json::Value =
+        std::fs::read_to_string(run_dir.join("spoiler.json")).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
+    let pooled: std::collections::HashSet<(String, String)> = spoiler["doors"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .map(|l| (l["from_game"].as_str().unwrap_or_default().to_string(), l["from"].as_str().unwrap_or_default().to_string()))
+        .collect();
     for (id, _, dir) in games {
         let text = modules::read_data(&dir.join("doors.json"), modules::formats::DOORS).map_err(|e| format!("{id}: {e}"))?;
-        let f: DoorFile = serde_json::from_str(&text).map_err(|e| format!("{id}: doors.json: {e}"))?;
+        let mut f: DoorFile = serde_json::from_str(&text).map_err(|e| format!("{id}: doors.json: {e}"))?;
+        if !pooled.is_empty() {
+            f.doors.retain(|d| pooled.contains(&(id.clone(), d.name.clone())));
+        }
         doors.insert(id.clone(), f.doors);
         loc_room.insert(id.clone(), f.places.locations);
     }
@@ -194,6 +206,14 @@ pub fn build(
             continue;
         }
         let (g, d, tg, td) = (s("game"), s("door"), s("to_game"), s("to_door"));
+        if v["oneway"] == true {
+            // A warp song or owl: you're now at the door end it lands at (a jump, no link).
+            let Some(t) = find(&tg, &td) else { continue };
+            let r = room(&tg, if v["to_side"] == "outside" { &t.inside_place } else { &t.outside_place });
+            visited.insert(r.clone());
+            current = Some(r);
+            continue;
+        }
         // Outside door of (g, d) leads inside (tg, td); or the way out of (g, d)
         // leads in front of (tg, td), whose outside door leads inside (g, d).
         let (outer, inner) = if v["side"] == "outside" { ((g, d), (tg, td)) } else { ((tg, td), (g, d)) };

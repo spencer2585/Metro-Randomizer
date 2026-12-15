@@ -19,6 +19,25 @@
   "presets": [
     { "id": "default", "name": "Ship apworld defaults · SoH 9.3.2", "slot_name": "OoT" }
   ],
+  "options": [
+    { "id": "overworld", "label": "Overworld", "affects": "rom", "doors_only": true, "type": "bool", "default": true,
+      "text": "Shuffle area exits with the doors",
+      "help": "The ways between OoT's areas (Hyrule Field to Kakariko, Lost Woods to Goron City, ...) join the building doors: leaving an area can lead into a house in any game." },
+    { "id": "warp_songs", "label": "Warp songs", "affects": "rom", "doors_only": true, "type": "choice", "default": "off",
+      "help": "Where Minuet, Bolero, Serenade, Requiem, Nocturne and Prelude take you.",
+      "choices": [
+        { "id": "off", "label": "Where they always go" },
+        { "id": "game", "label": "Somewhere in OoT" },
+        { "id": "all", "label": "Somewhere in any game" }
+      ] },
+    { "id": "owls", "label": "Owls", "affects": "rom", "doors_only": true, "type": "choice", "default": "off",
+      "help": "Where the owls at Lake Hylia and Death Mountain drop you.",
+      "choices": [
+        { "id": "off", "label": "Where they always go" },
+        { "id": "game", "label": "Somewhere in OoT" },
+        { "id": "all", "label": "Somewhere in any game" }
+      ] }
+  ],
   "spawns": [
     {"id": "links_house", "name": "Link's House", "place": "KF Link's House", "target": {"entrance": 626}},
     {"id": "temple_of_time", "name": "Temple of Time", "place": "Temple of Time", "target": {"entrance": 83}}

@@ -927,3 +927,52 @@ or someone who moves once you talk to them or battle them (Wally at Mauville Gym
 at Lilycove Department Store, Victor Winstrate, Captain Stern's cutscene). Blockers further
 from a door (on the path to it) aren't covered by that check.
 
+## 38. OoT's overworld, warp songs and owls in the door pool (Dec 14)
+
+Feedback: once you reach Hyrule Field, OoT takes the run over. Its overworld is one hub
+that leads almost everywhere, so most of OoT's doors are a walk away and runs pile up there.
+
+**Decided (with Spencer):**
+- OoT's two-way overworld transitions join the cross-game pool, mixed with buildings. A run
+  option, on by default ("Overworld"). Leaving Kakariko toward Hyrule Field can lead into a
+  Pokémon Center, and that Pokémon Center's way out comes back to Kakariko's gate. Dungeons
+  stay their own pool.
+- Warp songs and owls are options, off by default: "Where they always go", "Somewhere in
+  OoT" or "Somewhere in any game".
+- Spawns aren't shuffled.
+- Options that only matter in door runs are marked `doors_only` in game.json; the new-run
+  form hides them when doors are off.
+
+**Export** (`export_soh_doors.py`): SoH's entrance table's `Overworld` pairs become doors of
+type `overworld` (26; named "Area → Area" since several lead into one area). Where SoH split
+an area in two (LW Bridge From Forest / LW Bridge), the way back is taken from the other
+part. A few 9.3.2 region names map to the apworld's (`RENAMES`: the crater's Darunia and
+summit exits, HF to Lake Hylia). Gerudo Valley's river (one-way) stays vanilla.
+`WarpSong` and `OwlDrop` entries become `oneways` (exit, region, ages, SoH entrance).
+
+**Generator** (`doors.rs`): `DoorOptions` per game (overworld; warp songs and owls: none,
+`Scope::Game` or `Scope::All`). `pool()` puts overworld with building for pairing (`fits`,
+`shuffle`). One-ways are picked first in `connect`: each gets a door end of the
+building/overworld pool (its game, or any game), where it can land at every age it's taken
+at, no two at the same place (SoH's own rule). Where they land doesn't depend on the pairing,
+so the layout search counts on them. Spoiler: `oneways` (from, to door, side: "outside" =
+inside that door, "inside" = its way out). Layout attempts went from 50 to 100: OoT alone
+with its overworld mixed in gets a beatable layout about one time in ten (it was similar
+before); with other games most layouts work.
+
+**SoH** (`romgen::soh`): OoT-to-OoT links of overworld doors use SoH's Overworld type (22);
+one-ways that stay in OoT become overrides (WarpSong 3, OwlDrop 1). "Overworld Entrances",
+"Warp Songs" and "Owl Drops" are switched on to match the options, which turns on SoH's own
+handling (dismounting Epona, grotto returns after a warp, owls going through the override).
+One-ways into another game aren't overridden: warp songs and owls go through
+`Entrance_OverrideNextIndex`, so the Metro build's door hold stops them like a door.
+
+**Session:** the SoH adapter lists one-ways after the doors (one side: taking them).
+`oneway_links` sends one to its door end in any game; the event log marks it `oneway`, and
+the run map shows it as a jump (no link). The map, tracking and the logic only use the doors
+a run shuffled (from its spoiler), so older runs and runs with the option off are unchanged.
+
+**Untested in the game:** a warp song or owl going into another game, and walking through an
+overworld transition into another game (including on Epona), need checking in Metro's SoH
+build on a real PC.
+

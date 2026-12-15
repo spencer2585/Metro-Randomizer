@@ -80,9 +80,20 @@ pub struct SohEntrances {
     pub inside: i32,
 }
 
+/// One OoT one-way entrance (warp song, owl drop) from doors.json "oneways".
+#[derive(Deserialize, Clone, Debug)]
+pub struct SohOneWay {
+    pub name: String,
+    pub soh_kind: String,
+    /// Its SoH entrance number.
+    pub soh: i32,
+}
+
 #[derive(Deserialize)]
 struct DoorsFile {
     doors: Vec<SohDoor>,
+    #[serde(default)]
+    oneways: Vec<SohOneWay>,
 }
 
 impl SohDoor {
@@ -95,6 +106,7 @@ impl SohDoor {
             "Interior" => (15, 16),
             "SpecialInterior" => (17, 17),
             "GrottoGrave" => (20, 21),
+            "Overworld" => (22, 22),
             _ => (0, 0),
         }
     }
@@ -105,13 +117,28 @@ impl SohDoor {
 /// the Metro build stops at those and the app takes over.
 pub struct DoorWiring {
     pub doors: Vec<SohDoor>,
+    pub oneways: Vec<SohOneWay>,
     pub links: Vec<(String, String)>,
+    /// One-ways that stay in OoT: (one-way, door, true = where its outside door leads /
+    /// false = where its way out leads).
+    pub oneway_links: Vec<(String, String, bool)>,
+    /// What the run shuffles (SoH settings that switch on its own handling for them).
+    pub overworld: bool,
+    pub warp_songs: bool,
+    pub owls: bool,
+}
+
+fn load_file(preset_dir: &Path) -> Result<DoorsFile, String> {
+    let text = std::fs::read_to_string(preset_dir.join("doors.json")).map_err(|e| format!("doors.json: {e}"))?;
+    serde_json::from_str(&text).map_err(|e| format!("doors.json: {e}"))
 }
 
 pub fn load_doors(preset_dir: &Path) -> Result<Vec<SohDoor>, String> {
-    let text = std::fs::read_to_string(preset_dir.join("doors.json")).map_err(|e| format!("doors.json: {e}"))?;
-    let file: DoorsFile = serde_json::from_str(&text).map_err(|e| format!("doors.json: {e}"))?;
-    Ok(file.doors)
+    Ok(load_file(preset_dir)?.doors)
+}
+
+pub fn load_oneways(preset_dir: &Path) -> Result<Vec<SohOneWay>, String> {
+    Ok(load_file(preset_dir)?.oneways)
 }
 
 impl DoorWiring {
@@ -132,6 +159,14 @@ impl DoorWiring {
             // ...and b's way out lands outside a.
             out.push(json!({ "type": db.types().1, "index": db.soh.inside, "destination": db.soh.outside,
                              "override": da.soh.inside, "overrideDestination": da.soh.outside }));
+        }
+        for (o, d, outside) in &self.oneway_links {
+            let ow = self.oneways.iter().find(|x| &x.name == o).ok_or_else(|| format!("OoT has no one-way {o:?}"))?;
+            let d = by_name.get(d.as_str()).ok_or_else(|| format!("OoT has no door {d:?}"))?;
+            let (to, back) = if *outside { (d.soh.outside, d.soh.inside) } else { (d.soh.inside, d.soh.outside) };
+            // SoH's EntranceType: OwlDrop 1, WarpSong 3. One-ways have no way back.
+            let kind = if ow.soh_kind == "OwlDrop" { 1 } else { 3 };
+            out.push(json!({ "type": kind, "index": ow.soh, "destination": -1, "override": to, "overrideDestination": back }));
         }
         Ok(out)
     }
@@ -209,6 +244,12 @@ impl Preset {
                     return Err(format!("SoH has no setting {k:?}"));
                 }
                 settings.insert((*k).into(), json!(v));
+            }
+            for (k, on) in [("Overworld Entrances", w.overworld), ("Warp Songs", w.warp_songs), ("Owl Drops", w.owls)] {
+                if !settings.contains_key(k) {
+                    return Err(format!("SoH has no setting {k:?}"));
+                }
+                settings.insert(k.into(), json!(if on { "On" } else { "Off" }));
             }
             entrances = w.entrances()?;
         }
@@ -291,10 +332,25 @@ mod tests {
         let doors = load_doors(&module().join("default")).unwrap();
         let get = |n: &str| doors.iter().find(|d| d.name == n).unwrap().clone();
         let (house, shop) = (get("KF Link's House"), get("KF Kokiri Shop"));
-        let w = DoorWiring { doors: doors.clone(), links: vec![("KF Kokiri Shop".into(), "KF Link's House".into())] };
+        let w = DoorWiring {
+            doors: doors.clone(),
+            oneways: load_oneways(&module().join("default")).unwrap(),
+            links: vec![("KF Kokiri Shop".into(), "KF Link's House".into())],
+            oneway_links: vec![("Minuet of Forest Warp".into(), "KF Link's House".into(), false)],
+            overworld: true,
+            warp_songs: true,
+            owls: false,
+        };
         let doc: Value = serde_json::from_slice(&preset.build(&[], &Slots { me: 1, names: vec!["OoT".into()] }, 1, Some(&w)).unwrap()).unwrap();
         let e = doc["entrances"].as_array().unwrap();
-        assert_eq!(e.len(), 2);
+        assert_eq!(e.len(), 3);
+        // Minuet now lands in front of Link's house
+        assert_eq!(e[2]["type"], 3);
+        assert_eq!(e[2]["index"], 0x600);
+        assert_eq!(e[2]["override"], house.soh.inside);
+        assert_eq!(doc["settings"]["Warp Songs"], "On");
+        assert_eq!(doc["settings"]["Owl Drops"], "Off");
+        assert_eq!(doc["settings"]["Overworld Entrances"], "On");
         assert_eq!(e[0]["index"], shop.soh.outside);
         assert_eq!(e[0]["override"], house.soh.outside);
         assert_eq!(e[1]["index"], house.soh.inside);

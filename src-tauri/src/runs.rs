@@ -193,10 +193,10 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
     }
     let out = if req.doors {
         let mut doors = generator::Doors::default();
-        for (gi, l) in loaded.iter().enumerate() {
+        for (gi, (l, o)) in loaded.iter().zip(&rom_options).enumerate() {
             let text = std::fs::read_to_string(l.dir.join("doors.json"))
                 .map_err(|_| format!("{} has no door data for this preset", l.def.name))?;
-            doors.add(gi as u16, &text)?;
+            doors.add_with(gi as u16, &text, &door_options(o))?;
         }
         let start = match req.start.as_deref() {
             None | Some("random") => (seed % req.games.len() as u64) as u16,
@@ -223,7 +223,24 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
                     .filter(|d| d.from_game == g.id && d.to_game == g.id)
                     .map(|d| (d.from.clone(), d.to.clone()))
                     .collect();
-                Some(romgen::soh::DoorWiring { doors: romgen::soh::load_doors(&l.dir)?, links })
+                // One-ways within OoT are SoH overrides; ones into other games the app handles.
+                let oneways = out
+                    .spoiler
+                    .oneways
+                    .iter()
+                    .filter(|d| d.from_game == g.id && d.to_game == g.id)
+                    .map(|d| (d.from.clone(), d.to.clone(), d.side == "outside"))
+                    .collect();
+                let opts = door_options(o);
+                Some(romgen::soh::DoorWiring {
+                    doors: romgen::soh::load_doors(&l.dir)?,
+                    oneways: romgen::soh::load_oneways(&l.dir)?,
+                    links,
+                    oneway_links: oneways,
+                    overworld: opts.overworld,
+                    warp_songs: opts.warp_songs.is_some(),
+                    owls: opts.owls.is_some(),
+                })
             } else {
                 None
             };
@@ -472,6 +489,17 @@ pub fn open_session(lib: &Library, id: &str) -> Result<session::Session, String>
         });
     }
     session::Session::open(&run_dir, &setups)
+}
+
+/// What a game's door run shuffles, from its resolved options (OoT's "overworld",
+/// "warp_songs", "owls"; other games have none and get the defaults).
+fn door_options(o: &serde_json::Value) -> generator::DoorOptions {
+    let scope = |k: &str| match o[k].as_str() {
+        Some("game") => Some(generator::Scope::Game),
+        Some("all") => Some(generator::Scope::All),
+        _ => None,
+    };
+    generator::DoorOptions { overworld: o["overworld"].as_bool().unwrap_or(true), warp_songs: scope("warp_songs"), owls: scope("owls") }
 }
 
 /// The run map (door runs): rooms visited and the doors found, from the event log.

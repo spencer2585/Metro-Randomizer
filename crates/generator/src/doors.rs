@@ -8,6 +8,14 @@
 //!   * taking B's way out puts you where A's way out would (outside A).
 //! Every door of the pool is shuffled; A and B can be in different games.
 //!
+//! Kinds: "building" and "dungeon" pair within their kind; OoT's two-way overworld
+//! transitions ("overworld", a run option) pair with buildings and each other (one
+//! mixed pool), so leaving an area can lead into a house in any game.
+//!
+//! One-way entrances (OoT's warp songs and owl drops, run options) are `oneways`: each
+//! is pointed at a door end of the building/overworld pool, in its own game or any game,
+//! no two at the same place. They don't change the door pairing.
+//!
 //! "Doors only" (decided Dec 2026): the run starts in one game and you can only
 //! reach another game through doors. A game you haven't visited plays its opening
 //! when you first arrive, and its first door (the session handles that) takes you
@@ -37,6 +45,10 @@ struct RawDoor {
     kind: String,
     outside: DoorSide,
     inside: DoorSide,
+    #[serde(default)]
+    outside_place: String,
+    #[serde(default)]
+    inside_place: String,
     /// The game's logic is split by Link's age (OoT): region and exit names get " [child]"
     /// or " [adult]", and `ages` says which ages can take each side.
     #[serde(default)]
@@ -62,8 +74,76 @@ struct RawFile {
     format: u32,
     doors: Vec<RawDoor>,
     #[serde(default)]
+    oneways: Vec<RawOneWay>,
+    #[serde(default)]
     drop_start_exits: Vec<String>,
 }
+
+#[derive(Deserialize, Clone, Debug)]
+struct RawOneWay {
+    name: String,
+    #[serde(rename = "type")]
+    kind: String,
+    exit: String,
+    region: String,
+    to: String,
+    #[serde(default)]
+    aged: bool,
+    #[serde(default)]
+    ages: Vec<String>,
+}
+
+/// Where a one-way entrance may lead.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Scope {
+    /// Its own game.
+    Game,
+    /// Any game of the run.
+    All,
+}
+
+/// Which of a game's doors.json entries a run shuffles.
+#[derive(Clone, Debug)]
+pub struct DoorOptions {
+    /// Two-way overworld transitions ("overworld" doors).
+    pub overworld: bool,
+    /// Warp songs (None: they go where they always do).
+    pub warp_songs: Option<Scope>,
+    /// Owl drops.
+    pub owls: Option<Scope>,
+}
+
+impl Default for DoorOptions {
+    fn default() -> Self {
+        DoorOptions { overworld: true, warp_songs: None, owls: None }
+    }
+}
+
+#[derive(Clone, Debug)]
+pub struct OneWay {
+    pub game: GameIdx,
+    pub name: String,
+    pub kind: String,
+    pub side: DoorSide,
+    pub aged: bool,
+    pub ages: [bool; 2],
+    pub scope: Scope,
+}
+
+/// In the spoiler: the one-way entrance `from` (in `from_game`) leads where `to`'s
+/// `side` leads ("outside": inside that door; "inside": in front of it).
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq, Eq)]
+pub struct OneWayLink {
+    pub from_game: String,
+    pub from: String,
+    pub to_game: String,
+    pub to: String,
+    pub side: String,
+}
+
+/// A one-way's destination: (door, true = where its outside door leads / false = where
+/// its way out leads).
+pub type OneWayTarget = (usize, bool);
 
 #[derive(Clone, Debug)]
 pub struct Door {
@@ -72,6 +152,8 @@ pub struct Door {
     pub kind: String,
     pub outside: DoorSide,
     pub inside: DoorSide,
+    pub outside_place: String,
+    pub inside_place: String,
     pub aged: bool,
     /// Aged doors: which ages can take the outside / inside exit.
     pub out_ages: [bool; 2],
@@ -82,6 +164,7 @@ pub struct Door {
 #[derive(Clone, Debug, Default)]
 pub struct Doors {
     pub doors: Vec<Door>,
+    pub oneways: Vec<OneWay>,
     drop_start_exits: HashMap<GameIdx, Vec<String>>,
 }
 
@@ -95,13 +178,21 @@ pub struct DoorLink {
 }
 
 impl Doors {
-    /// Add one game's doors.json (game index as in the Logic).
+    /// Add one game's doors.json (game index as in the Logic), with the default options.
     pub fn add(&mut self, game: GameIdx, text: &str) -> Result<(), String> {
+        self.add_with(game, text, &DoorOptions::default())
+    }
+
+    /// Add one game's doors.json, shuffling what `opts` says.
+    pub fn add_with(&mut self, game: GameIdx, text: &str, opts: &DoorOptions) -> Result<(), String> {
         let raw: RawFile = serde_json::from_str(text).map_err(|e| format!("doors.json: {e}"))?;
         if raw.format != 1 {
             return Err(format!("doors.json: unsupported format {}", raw.format));
         }
         for d in raw.doors {
+            if d.kind == "overworld" && !opts.overworld {
+                continue;
+            }
             let ages = d.ages.unwrap_or_default();
             let has = |list: &[String]| [list.iter().any(|a| a == "child"), list.iter().any(|a| a == "adult")];
             let (out_ages, in_ages) = if d.aged { (has(&ages.outside), has(&ages.inside)) } else { ([true, false], [true, false]) };
@@ -111,23 +202,49 @@ impl Doors {
                 kind: d.kind,
                 outside: d.outside,
                 inside: d.inside,
+                outside_place: d.outside_place,
+                inside_place: d.inside_place,
                 aged: d.aged,
                 out_ages,
                 in_ages,
+            });
+        }
+        for o in raw.oneways {
+            let scope = match o.kind.as_str() {
+                "warp_song" => opts.warp_songs,
+                "owl" => opts.owls,
+                _ => None,
+            };
+            let Some(scope) = scope else { continue };
+            let ages = if o.aged { [o.ages.iter().any(|a| a == "child"), o.ages.iter().any(|a| a == "adult")] } else { [true, false] };
+            self.oneways.push(OneWay {
+                game,
+                name: o.name,
+                kind: o.kind,
+                side: DoorSide { exit: o.exit, region: o.region, to: o.to },
+                aged: o.aged,
+                ages,
+                scope,
             });
         }
         self.drop_start_exits.insert(game, raw.drop_start_exits);
         Ok(())
     }
 
+    /// Keep only the doors and one-ways `keep` says (a run's pool, from its spoiler).
+    pub fn retain(&mut self, keep_door: impl Fn(&Door) -> bool, keep_oneway: impl Fn(&OneWay) -> bool) {
+        self.doors.retain(|d| keep_door(d));
+        self.oneways.retain(|o| keep_oneway(o));
+    }
+
     /// A random coupled, type-matched pairing: result[a] = b means a's outside leads into b.
     pub fn shuffle(&self, rng: &mut impl Rng) -> Vec<usize> {
         let mut result = vec![0; self.doors.len()];
-        let mut kinds: Vec<&str> = self.doors.iter().map(|d| d.kind.as_str()).collect();
+        let mut kinds: Vec<&str> = self.doors.iter().map(|d| pool(&d.kind)).collect();
         kinds.sort();
         kinds.dedup();
         for kind in kinds {
-            let idx: Vec<usize> = (0..self.doors.len()).filter(|&i| self.doors[i].kind == kind).collect();
+            let idx: Vec<usize> = (0..self.doors.len()).filter(|&i| pool(&self.doors[i].kind) == kind).collect();
             let mut targets = idx.clone();
             targets.shuffle(rng);
             for (a, b) in idx.into_iter().zip(targets) {
@@ -144,7 +261,83 @@ impl Doors {
     /// pass through them with carries over (see `split_by_age`).
     pub fn fits(&self, a: usize, b: usize) -> bool {
         let (da, db) = (&self.doors[a], &self.doors[b]);
-        da.kind == db.kind && !(da.aged && db.aged && da.game == db.game && da.out_ages != db.out_ages)
+        pool(&da.kind) == pool(&db.kind) && !(da.aged && db.aged && da.game == db.game && da.out_ages != db.out_ages)
+    }
+
+    pub fn oneway_links(&self, logic: &Logic, targets: &[OneWayTarget]) -> Vec<OneWayLink> {
+        self.oneways
+            .iter()
+            .zip(targets)
+            .map(|(o, &(d, outside))| OneWayLink {
+                from_game: logic.games[o.game as usize].id.clone(),
+                from: o.name.clone(),
+                to_game: logic.games[self.doors[d].game as usize].id.clone(),
+                to: self.doors[d].name.clone(),
+                side: if outside { "outside" } else { "inside" }.into(),
+            })
+            .collect()
+    }
+
+    /// Pick where each one-way leads: a door end of the building/overworld pool, in its
+    /// own game or any (its scope), that it can land at for every age it's taken at.
+    /// No two lead to the same place.
+    fn pick_oneways(&self, ids: &[Resolved], ow: &[End], rng: &mut impl Rng) -> Result<Vec<OneWayTarget>, String> {
+        let mut used: std::collections::HashSet<(GameIdx, String)> = std::collections::HashSet::new();
+        let mut out = Vec::new();
+        for (o, end) in self.oneways.iter().zip(ow) {
+            let mut cands: Vec<OneWayTarget> = (0..self.doors.len())
+                .filter(|&j| pool(&self.doors[j].kind) == "building" && (o.scope == Scope::All || self.doors[j].game == o.game))
+                .flat_map(|j| [(j, true), (j, false)])
+                .filter(|&(j, outside)| {
+                    let to = if outside { &ids[j].out.to } else { &ids[j].inside.to };
+                    (0..2).all(|t| end.from[t].is_none() || to[t].is_some())
+                })
+                .collect();
+            cands.shuffle(rng);
+            let place = |&(j, outside): &OneWayTarget| {
+                let d = &self.doors[j];
+                (d.game, if outside { d.inside_place.clone() } else { d.outside_place.clone() })
+            };
+            let pick = cands.into_iter().find(|c| !used.contains(&place(c))).ok_or_else(|| format!("nowhere for {} to lead", o.name))?;
+            used.insert(place(&pick));
+            out.push(pick);
+        }
+        Ok(out)
+    }
+
+    /// Point the one-ways at their targets in `l` (rewired by `apply` or `connect`).
+    pub fn apply_oneways(&self, l: &mut Logic, targets: &[OneWayTarget]) -> Result<(), String> {
+        let ids = self.resolve(l)?;
+        let ow = self.resolve_oneways(l)?;
+        for (end, &(d, outside)) in ow.iter().zip(targets) {
+            end.point(l, if outside { &ids[d].out } else { &ids[d].inside });
+        }
+        Ok(())
+    }
+
+    fn resolve_oneways(&self, l: &Logic) -> Result<Vec<End>, String> {
+        let index: HashMap<(GameIdx, &str), RegionId> =
+            l.regions.iter().enumerate().map(|(i, r)| ((r.game, r.name.as_str()), i as RegionId)).collect();
+        self.oneways
+            .iter()
+            .map(|o| {
+                let mut e = End::default();
+                for t in 0..2 {
+                    let (region, exit) = if o.aged {
+                        (format!("{} [{}]", o.side.region, AGES[t]), format!("{} [{}]", o.side.exit, AGES[t]))
+                    } else if t == 0 {
+                        (o.side.region.clone(), o.side.exit.clone())
+                    } else {
+                        continue;
+                    };
+                    if o.ages[t] {
+                        e.from[t] = Some(*index.get(&(o.game, region.as_str())).ok_or_else(|| format!("one-way region {region} not in logic"))?);
+                        e.exit[t] = exit;
+                    }
+                }
+                Ok(e)
+            })
+            .collect()
     }
 
     pub fn links(&self, logic: &Logic, pairing: &[usize]) -> Vec<DoorLink> {
@@ -164,7 +357,13 @@ impl Doors {
     /// every item): always extend from a door end you can already reach, prefer
     /// links that open up somewhere new, and never close the last open end while
     /// unreached doors remain. Returns the rewired logic and the pairing.
-    pub fn connect(&self, logic: &Logic, start: GameIdx, everything: &crate::state::State, rng: &mut impl Rng) -> Result<(Logic, Vec<usize>), String> {
+    pub fn connect(
+        &self,
+        logic: &Logic,
+        start: GameIdx,
+        everything: &crate::state::State,
+        rng: &mut impl Rng,
+    ) -> Result<(Logic, Vec<usize>, Vec<OneWayTarget>), String> {
         let n = self.doors.len();
         // Start from the doors-only logic with every door exit disconnected.
         let identity: Vec<usize> = (0..n).collect();
@@ -173,6 +372,13 @@ impl Doors {
         for r in &ids {
             r.out.clear(&mut l);
             r.inside.clear(&mut l);
+        }
+        // One-ways first: where they land doesn't depend on the pairing, and the
+        // layout below can then count on them.
+        let ow = self.resolve_oneways(&l)?;
+        let targets = self.pick_oneways(&ids, &ow, rng)?;
+        for (end, &(d, outside)) in ow.iter().zip(&targets) {
+            end.point(&mut l, if outside { &ids[d].out } else { &ids[d].inside });
         }
         let mut out_free = vec![true; n]; // a's outside end not linked yet
         let mut in_free = vec![true; n]; // b's inside end not linked yet
@@ -239,7 +445,7 @@ impl Doors {
                 return Err(format!("no safe link for {}", self.doors[e].name));
             }
         }
-        Ok((l, pairing))
+        Ok((l, pairing, targets))
     }
 
     /// Where each door's ends are in `l`, per age. A game without ages uses the
@@ -448,6 +654,15 @@ fn split_by_age(l: &mut Logic, aged: &[GameIdx]) {
         widen(&mut g.completion, &copy);
     }
     widen(&mut l.completion, &copy);
+}
+
+/// The pool a door kind is shuffled in: overworld transitions mix with buildings.
+fn pool(kind: &str) -> &str {
+    if kind == "overworld" {
+        "building"
+    } else {
+        kind
+    }
 }
 
 fn set_exit(l: &mut Logic, from: RegionId, name: &str, to: Option<RegionId>) {

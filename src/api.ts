@@ -85,7 +85,7 @@ export interface RegionInfo { start: number; len: number; name: string }
 
 export interface OptionChoice { id: string; label: string }
 /** A game option from its game.json; the backend resolves and validates it again. */
-export type GameOption = { id: string; label: string; help?: string; affects: "rom" | "opening" } & (
+export type GameOption = { id: string; label: string; help?: string; affects: "rom" | "opening"; doors_only?: boolean } & (
   | { type: "choice"; choices: OptionChoice[]; random?: boolean; default: string }
   | { type: "number"; min: number; max: number; step: number; unit?: string; default: number }
   | { type: "bool"; default: boolean; text?: string }
@@ -151,6 +151,8 @@ export interface Spoiler {
   placements: Placement[];
   playthrough: Placement[][];
   doors: DoorLink[];
+  /** Warp songs and owls pointed at a door end ("outside": inside it; "inside": in front of it). */
+  oneways: (DoorLink & { side: "outside" | "inside" })[];
   start_game?: string;
 }
 
@@ -166,6 +168,7 @@ function normalizeSpoiler(raw: any, run: RunInfo): Spoiler {
     placements: (raw.placements ?? []).map(fix),
     playthrough: (raw.playthrough ?? []).map((s: any[]) => s.map(fix)),
     doors: raw.doors ?? [],
+    oneways: raw.oneways ?? [],
     start_game: raw.start_game,
   };
 }

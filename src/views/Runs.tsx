@@ -340,7 +340,7 @@ function NewRunWizard({
                     ))}
                 </select>
               </div>
-              {(presets.find((p) => p.game === g.id)?.options ?? []).map((o) => (
+              {(presets.find((p) => p.game === g.id)?.options ?? []).filter((o) => doors || !o.doors_only).map((o) => (
                 <OptionRow
                   key={o.id}
                   option={o}
@@ -496,6 +496,26 @@ function SpoilerView({ run, onClose }: { run: RunInfo; onClose: () => void }) {
                     </div>
                   ))}
               </div>
+              {spoiler.oneways.length > 0 && (
+                <>
+                  <h4>Warp songs and owls</h4>
+                  <div className="placements">
+                    {spoiler.oneways.map((d) => (
+                      <div key={d.from_game + d.from} className="placement">
+                        <span>
+                          {multi && <span className="dim">{label(d.from_game)} · </span>}
+                          {d.from}
+                        </span>
+                        <span>
+                          → {multi && d.to_game !== d.from_game && <span className="tag">{label(d.to_game)}</span>}{" "}
+                          {d.to}
+                          {d.side === "inside" && <span className="dim"> (its way out)</span>}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
             </>
           )}
           <h4>All locations</h4>

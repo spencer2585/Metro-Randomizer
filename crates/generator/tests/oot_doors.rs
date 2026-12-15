@@ -48,8 +48,8 @@ fn shuffled_oot_doors_keep_ages_and_are_often_beatable() {
     let everything = everything_state(&logic, &settings);
     let mut rng = rand_chacha::ChaCha8Rng::seed_from_u64(5);
     let mut beatable = 0;
-    for _ in 0..10 {
-        let Ok((l, pairing)) = doors.connect(&logic, 0, &everything, &mut rng) else { continue };
+    for _ in 0..40 {
+        let Ok((l, pairing, _)) = doors.connect(&logic, 0, &everything, &mut rng) else { continue };
         for (a, &b) in pairing.iter().enumerate() {
             assert!(doors.fits(a, b), "{} -> {}", doors.doors[a].name, doors.doors[b].name);
             assert_eq!(doors.doors[a].out_ages, doors.doors[b].out_ages);
@@ -59,6 +59,7 @@ fn shuffled_oot_doors_keep_ages_and_are_often_beatable() {
         }
     }
     // Some layouts strand a child-only spot behind a door only an adult can reach in
-    // practice; generation retries those (up to 50 layouts).
-    assert!(beatable >= 1, "no beatable layout in 10");
+    // practice; generation retries those (up to 100 layouts). OoT alone (with its overworld
+    // mixed in, Dec 14) gets about one in ten; with other games most layouts work.
+    assert!(beatable >= 1, "no beatable layout in 40");
 }

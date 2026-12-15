@@ -160,7 +160,8 @@ pub struct Soh {
     paused: bool,
     pause_sent: Option<bool>,
     // ---- door runs ----
-    /// OoT's doors (doors.json order): name, entrance in, entrance out.
+    /// OoT's doors (doors.json order), then its one-ways: name, entrance in, entrance out
+    /// (-1 for a one-way).
     doors: Vec<(String, i64, i64)>,
     /// Entrance number -> (door, side).
     by_entrance: HashMap<i64, (usize, Side)>,
@@ -200,8 +201,17 @@ pub struct Soh {
 #[derive(Deserialize)]
 struct DoorsFile {
     doors: Vec<DoorEntry>,
+    /// Warp songs and owl drops: listed after the doors, one-way (no way out).
+    #[serde(default)]
+    oneways: Vec<OneWayEntry>,
     #[serde(default)]
     places: DoorPlaces,
+}
+
+#[derive(Deserialize)]
+struct OneWayEntry {
+    name: String,
+    soh: i64,
 }
 
 #[derive(Deserialize, Default)]
@@ -301,6 +311,12 @@ impl Soh {
                 s.by_entrance.insert(d.soh.inside, (i, Side::Inside));
                 s.doors.push((d.name, d.soh.outside, d.soh.inside));
                 s.door_rooms.push((d.outside_place, d.inside_place));
+            }
+            // One-ways come after the doors: their only side is "outside" (taking them).
+            for o in file.oneways {
+                s.by_entrance.insert(o.soh, (s.doors.len(), Side::Outside));
+                s.doors.push((o.name, o.soh, -1));
+                s.door_rooms.push((String::new(), String::new()));
             }
             s.scene_rooms = file.places.scenes.into_iter().filter_map(|(k, v)| Some((k.parse().ok()?, v))).collect();
             s.jump_entrances = file.places.jump_entrances.into_iter().collect();
@@ -1073,6 +1089,15 @@ mod tests {
         assert_eq!(soh.locate(&mut mem).unwrap().place.as_deref(), Some("KF Saria's House"));
         soh.external();
         assert!(!game.sent().iter().any(|m| m["command"].as_str().is_some_and(|c| c.starts_with("metro_warp"))));
+
+        // A warp song into another game: listed after the doors, stopped like a door.
+        let minuet = names.iter().position(|n| n == "Minuet of Forest Warp").unwrap();
+        assert!(minuet >= file["doors"].as_array().unwrap().len());
+        soh.set_foreign_ends(vec![(shop, Side::Outside), (minuet, Side::Outside)]);
+        soh.external();
+        assert!(game.sent().iter().any(|m| m["command"] == format!("metro_doors {shop_in} 1536")));
+        game.hook(serde_json::json!({"type": "MetroDoor", "entrance": 1536}));
+        assert_eq!(soh.transition(&mut mem).unwrap().door, Some((minuet, Side::Outside)));
 
         crate::sail::shutdown(&sail);
         let _ = std::fs::remove_dir_all(&dir);

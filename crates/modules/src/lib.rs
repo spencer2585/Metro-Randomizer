@@ -211,6 +211,9 @@ pub struct OptionDef {
     pub help: Option<String>,
     /// What it changes: the game files ("rom") or the opening the app plays ("opening").
     pub affects: Affects,
+    /// Only matters when doors are shuffled (the new-run form hides it otherwise).
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub doors_only: bool,
     #[serde(flatten)]
     pub kind: OptionKind,
 }

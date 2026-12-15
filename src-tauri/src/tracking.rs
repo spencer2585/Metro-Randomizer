@@ -68,10 +68,20 @@ fn build(run_dir: &Path, games: &[Game]) -> Result<Built, String> {
     if doors_on {
         // The run's door layout, as the generator made it.
         let mut doors = Doors::default();
+        let all = generator::DoorOptions {
+            overworld: true,
+            warp_songs: Some(generator::Scope::All),
+            owls: Some(generator::Scope::All),
+        };
         for (gi, g) in games.iter().enumerate() {
             let text = modules::read_data(&g.dir.join("doors.json"), modules::formats::DOORS)?;
-            doors.add(gi as u16, &text)?;
+            doors.add_with(gi as u16, &text, &all)?;
         }
+        // Only what this run shuffled (its options; runs from before a kind existed).
+        let id = |g: u16| games[g as usize].id.as_str();
+        let pooled: std::collections::HashSet<(&str, &str)> = spoiler.doors.iter().map(|l| (l.from_game.as_str(), l.from.as_str())).collect();
+        let oneway: std::collections::HashSet<(&str, &str)> = spoiler.oneways.iter().map(|l| (l.from_game.as_str(), l.from.as_str())).collect();
+        doors.retain(|d| pooled.contains(&(id(d.game), d.name.as_str())), |o| oneway.contains(&(id(o.game), o.name.as_str())));
         let index: HashMap<(&str, &str), usize> = doors
             .doors
             .iter()
@@ -95,6 +105,16 @@ fn build(run_dir: &Path, games: &[Game]) -> Result<Built, String> {
             .and_then(|s| games.iter().position(|g| g.id == s))
             .unwrap_or(0) as u16;
         logic = doors.apply(&logic, &pairing, start)?;
+        let targets = doors
+            .oneways
+            .iter()
+            .map(|o| {
+                let l = spoiler.oneways.iter().find(|l| l.from_game == id(o.game) && l.from == o.name).ok_or("one-way missing")?;
+                let &d = index.get(&(l.to_game.as_str(), l.to.as_str())).ok_or_else(|| format!("one-way target {} isn't in the doors", l.to))?;
+                Ok((d, l.side == "outside"))
+            })
+            .collect::<Result<Vec<_>, String>>()?;
+        doors.apply_oneways(&mut logic, &targets)?;
     }
     Ok(Built { logic, spoiler, flags: vec![("entrances_randomized".into(), doors_on)] })
 }
