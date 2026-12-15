@@ -1046,3 +1046,15 @@ error). Suspects and changes:
 - Panics on any thread now go to `errors.log` in the data folder, and CI uploads the build's
   `.pdb` ("metro-symbols") so a crash offset from Windows' Event Viewer can be looked up.
 
+**Compatibility mode result (after the startup-only change):** everything listed within
+2 seconds (4 GameCube ports, 2 "MAGIC-S PRO" ports: Spencer's SNES adapter, a Switch Pro
+clone, d620:a710), all with known layouts, no crash. But the SNES ports weren't in the
+controller list. Their layout comes from the database, which was loaded after SDL started:
+SDL had already listed them as plain joysticks, and our handler skipped joysticks that
+(by then) had a layout, waiting for a controller announcement that never came. Fixes:
+- The database goes in through `SDL_GAMECONTROLLERCONFIG` before SDL starts (Windows lines
+  only), so devices get their layout as they're found.
+- Devices are also opened by going through SDL's list four times a second, not only on
+  its announcements; gone ones are dropped.
+- The details show how many layouts SDL knows and whether each device is being read.
+

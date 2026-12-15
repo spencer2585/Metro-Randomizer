@@ -70,6 +70,8 @@ pub struct Feed {
 #[derive(Clone, Default, Debug, serde::Serialize)]
 pub struct Report {
     pub mode: String,
+    /// Controller layouts SDL knows (its own and the database's).
+    pub mappings: i32,
     pub devices: Vec<DeviceInfo>,
     pub errors: Vec<String>,
     /// Times SDL kept the controller thread busy for a while (finding devices), latest last.
@@ -82,6 +84,8 @@ pub struct DeviceInfo {
     pub guid: String,
     /// SDL knows its layout (read as a controller); otherwise read raw.
     pub layout: bool,
+    /// Open and being read.
+    pub open: bool,
 }
 
 /// Start reading controllers on a thread of their own (about 250 times a second), in
@@ -180,6 +184,7 @@ pub struct Pads {
     errors: Vec<String>,
     slow: Vec<String>,
     started: Instant,
+    reads: u32,
 }
 
 const BUTTONS: [(Button, &str); 15] = [
@@ -227,14 +232,42 @@ impl Pads {
         sdl2::hint::set("SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS", "1");
         // Buttons by position, not label (a Switch controller's A is on the right: East).
         sdl2::hint::set("SDL_GAMECONTROLLER_USE_BUTTON_LABELS", "0");
+        // The database goes in before SDL starts, so devices already plugged in get their
+        // layout as they're found (added afterwards, SDL had already listed them as plain
+        // joysticks and never announced them as controllers). Windows lines only.
+        let db: String = CONTROLLER_DB.lines().filter(|l| l.contains("platform:Windows")).collect::<Vec<_>>().join("\n");
+        sdl2::hint::set("SDL_GAMECONTROLLERCONFIG", &db);
         let sdl = sdl2::init()?;
         let subsystem = sdl.game_controller()?;
-        if let Err(e) = subsystem.load_mappings_from_read(&mut CONTROLLER_DB.as_bytes()) {
-            eprintln!("controller database: {e}");
-        }
         let joysticks = sdl.joystick()?;
         let events = sdl.event_pump()?;
-        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new(), errors: Vec::new(), slow: Vec::new(), started: Instant::now() })
+        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new(), errors: Vec::new(), slow: Vec::new(), started: Instant::now(), reads: 0 })
+    }
+
+    /// Open device `index` (SDL's list), as a controller if SDL knows its layout or raw,
+    /// unless it's open already.
+    fn open_device(&mut self, index: u32) {
+        let id = unsafe { sdl2::sys::SDL_JoystickGetDeviceInstanceID(index as i32) };
+        if id < 0 || self.open.contains_key(&(id as u32)) || self.raw.contains_key(&(id as u32)) {
+            return;
+        }
+        let uuid = self.joysticks.device_guid(index).map(|g| g.to_string()).unwrap_or_default();
+        if self.subsystem.is_game_controller(index) {
+            match self.subsystem.open(index) {
+                Ok(c) => {
+                    self.open.insert(c.instance_id(), (c, uuid));
+                }
+                Err(e) => self.note(format!("controller {index}: {e}")),
+            }
+        } else {
+            match self.joysticks.open(index) {
+                Ok(j) => {
+                    let rest = (0..j.num_axes()).map(|a| j.axis(a).unwrap_or(0) as f32 / 32767.0).collect();
+                    self.raw.insert(j.instance_id(), (j, uuid, rest));
+                }
+                Err(e) => self.note(format!("device {index}: {e}")),
+            }
+        }
     }
 
     fn note(&mut self, e: String) {
@@ -264,9 +297,14 @@ impl Pads {
                 name: self.joysticks.name_for_index(i).unwrap_or_default(),
                 guid: self.joysticks.device_guid(i).map(|g| g.to_string()).unwrap_or_default(),
                 layout: self.subsystem.is_game_controller(i),
+                open: {
+                    let id = unsafe { sdl2::sys::SDL_JoystickGetDeviceInstanceID(i as i32) } as u32;
+                    self.open.contains_key(&id) || self.raw.contains_key(&id)
+                },
             })
             .collect();
-        Report { mode: mode.name().into(), devices, errors: self.errors.clone(), slow: self.slow.clone() }
+        let mappings = unsafe { sdl2::sys::SDL_GameControllerNumMappings() };
+        Report { mode: mode.name().into(), mappings, devices, errors: self.errors.clone(), slow: self.slow.clone() }
     }
 
     /// Handle plugging and unplugging, then read every connected controller.
@@ -274,30 +312,24 @@ impl Pads {
         let events: Vec<Event> = self.events.poll_iter().collect();
         for event in events {
             match event {
-                Event::ControllerDeviceAdded { which, .. } => match self.subsystem.open(which) {
-                    Ok(c) => {
-                        let uuid = self.joysticks.device_guid(which).map(|g| g.to_string()).unwrap_or_default();
-                        self.open.insert(c.instance_id(), (c, uuid));
-                    }
-                    Err(e) => self.note(format!("controller {which}: {e}")),
-                },
-                Event::ControllerDeviceRemoved { which, .. } => {
+                Event::ControllerDeviceAdded { which, .. } | Event::JoyDeviceAdded { which, .. } => self.open_device(which),
+                Event::ControllerDeviceRemoved { which, .. } | Event::JoyDeviceRemoved { which, .. } => {
                     self.open.remove(&which);
-                }
-                // Every device comes as a joystick too; the ones with a layout are above.
-                Event::JoyDeviceAdded { which, .. } if !self.subsystem.is_game_controller(which) => match self.joysticks.open(which) {
-                    Ok(j) => {
-                        let rest = (0..j.num_axes()).map(|a| j.axis(a).unwrap_or(0) as f32 / 32767.0).collect();
-                        let uuid = self.joysticks.device_guid(which).map(|g| g.to_string()).unwrap_or_default();
-                        self.raw.insert(j.instance_id(), (j, uuid, rest));
-                    }
-                    Err(e) => self.note(format!("device {which}: {e}")),
-                },
-                Event::JoyDeviceRemoved { which, .. } => {
                     self.raw.remove(&which);
                 }
                 _ => {}
             }
+        }
+        // Also go by what SDL lists (four times a second), not only its announcements: a
+        // device whose announcement was missed is still opened, a gone one dropped.
+        self.reads = self.reads.wrapping_add(1);
+        if self.reads % 60 == 0 {
+            let n = self.joysticks.num_joysticks().unwrap_or(0);
+            for i in 0..n {
+                self.open_device(i);
+            }
+            self.open.retain(|_, (c, _)| c.attached());
+            self.raw.retain(|_, (j, _, _)| j.attached());
         }
         let mut pads: Vec<PadState> = self
             .open
@@ -374,6 +406,8 @@ mod tests {
         std::thread::sleep(std::time::Duration::from_millis(600));
         assert_eq!(*feed.error.lock().unwrap(), None);
         let _ = feed.pads.lock().unwrap().len();
-        assert_eq!(feed.report.lock().unwrap().mode, "compat");
+        let r = feed.report.lock().unwrap().clone();
+        assert_eq!(r.mode, "compat");
+        assert!(r.mappings > 800, "the database's layouts went in: {}", r.mappings);
     }
 }

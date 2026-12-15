@@ -362,12 +362,13 @@ export default function Options() {
               <>
                 <p>
                   {report.devices.length} device{report.devices.length === 1 ? "" : "s"} found
-                  {" "}({report.mode} mode):
+                  {" "}({report.mode} mode, {report.mappings} layouts known):
                 </p>
                 <ul>
                   {report.devices.map((d, i) => (
                     <li key={i}>
-                      {d.name || "(no name)"} · {d.layout ? "known layout" : "no layout: buttons by number"} · <code>{d.guid}</code>
+                      {d.name || "(no name)"} · {d.layout ? "known layout" : "no layout: buttons by number"} · {d.open ? "reading" : "not open"} ·{" "}
+                      <code>{d.guid}</code>
                     </li>
                   ))}
                 </ul>

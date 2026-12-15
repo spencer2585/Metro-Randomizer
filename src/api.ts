@@ -31,7 +31,7 @@ export interface Settings {
   fast_forward: { speed: number };
 }
 export interface ControlsInfo { consoles: [string, string[]][]; hotkeys: string[] }
-export interface PadReport { mode: string; devices: { name: string; guid: string; layout: boolean }[]; errors: string[]; slow: string[] }
+export interface PadReport { mode: string; mappings: number; devices: { name: string; guid: string; layout: boolean; open: boolean }[]; errors: string[]; slow: string[] }
 export interface PadState { index: number; name: string; uuid: string; buttons: string[]; axes: [string, number][] }
 
 export interface GameProgress { id: string; name: string; checked: number; locations: number; pending: number; goal: boolean }
