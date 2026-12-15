@@ -987,8 +987,16 @@ being plugged in, and reads raw-input ones, through messages to a hidden window.
 `SDL_JOYSTICK_THREAD` is on, those messages are only delivered by the app's own window loop
 (SDL's video subsystem). Metro uses SDL with no window of its own, so they never were:
 controllers present at start were found once, and nothing after that (no hot-plugging; raw
-input never updating). Now `pads.rs` sets `SDL_JOYSTICK_THREAD=1`: SDL runs its own thread
-with a message loop for that.
+input never updating).
+
+First fix tried: `SDL_JOYSTICK_THREAD=1` (SDL runs its own thread with a message loop). With
+it, starting a game failed with "emulator didn't answer": the emulation thread, which also
+ran SDL, stopped answering (most likely stuck inside SDL waiting on its joystick thread).
+Now SDL has a thread of its own (`pads::spawn`, "controllers"): it starts SDL, delivers the
+Windows messages of the hidden windows SDL made on it (`PeekMessage`/`DispatchMessage`, what
+an SDL app's window loop would do), reads every controller about 250 times a second, and
+leaves the latest reading where the emulation thread picks it up. Nothing SDL does can hold
+up emulation any more. (The sdl2 crate lets only one thread per process start SDL.)
 
 Also:
 - The SDL community controller database (`src-tauri/gamecontrollerdb.txt`, ~870 Windows

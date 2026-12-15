@@ -9,13 +9,84 @@
 //! gamecontrollerdb.txt, bundled) are still read, as plain buttons, axes and hats
 //! ("Button3", "Axis1", "Hat0Up"), so they can be bound in Options.
 //!
-//! Must live on one thread (the emulation thread): SDL isn't thread-safe here.
+//! SDL lives on a thread of its own (`spawn`), which hands the emulation thread the
+//! latest reading: nothing SDL does (finding devices can be slow) can hold up emulation.
 
 use crate::input::PadState;
 use sdl2::controller::{Axis, Button, GameController};
 use sdl2::event::Event;
 use sdl2::joystick::{HatState, Joystick};
 use std::collections::BTreeMap;
+use std::sync::{Arc, Mutex};
+use std::time::Duration;
+
+/// The controller thread's output, read by the emulation thread.
+#[derive(Clone, Default)]
+pub struct Feed {
+    pub pads: Arc<Mutex<Vec<PadState>>>,
+    /// Why controllers can't be read, if they can't.
+    pub error: Arc<Mutex<Option<String>>>,
+}
+
+/// Start reading controllers on a thread of their own (about 250 times a second).
+pub fn spawn() -> Feed {
+    let feed = Feed::default();
+    let out = feed.clone();
+    let started = std::thread::Builder::new().name("controllers".into()).spawn(move || {
+        let mut pads = match Pads::new() {
+            Ok(p) => p,
+            Err(e) => {
+                eprintln!("controllers unavailable: {e}");
+                *out.error.lock().unwrap() = Some(e);
+                return;
+            }
+        };
+        loop {
+            pump_window_messages();
+            let read = pads.read();
+            *out.pads.lock().unwrap() = read;
+            std::thread::sleep(Duration::from_millis(4));
+        }
+    });
+    if let Err(e) = started {
+        *feed.error.lock().unwrap() = Some(e.to_string());
+    }
+    feed
+}
+
+/// Windows: SDL finds plugged-in controllers (and reads raw-input ones) through messages
+/// to hidden windows it made on this thread. An SDL app's window loop would deliver
+/// them; we have none, so this thread does it.
+#[cfg(windows)]
+fn pump_window_messages() {
+    #[repr(C)]
+    struct Msg {
+        hwnd: *mut std::ffi::c_void,
+        message: u32,
+        wparam: usize,
+        lparam: isize,
+        time: u32,
+        pt: [i32; 2],
+        private: u32,
+    }
+    #[link(name = "user32")]
+    extern "system" {
+        fn PeekMessageW(msg: *mut Msg, hwnd: *mut std::ffi::c_void, min: u32, max: u32, remove: u32) -> i32;
+        fn TranslateMessage(msg: *const Msg) -> i32;
+        fn DispatchMessageW(msg: *const Msg) -> isize;
+    }
+    const PM_REMOVE: u32 = 1;
+    let mut msg = Msg { hwnd: std::ptr::null_mut(), message: 0, wparam: 0, lparam: 0, time: 0, pt: [0; 2], private: 0 };
+    unsafe {
+        while PeekMessageW(&mut msg, std::ptr::null_mut(), 0, 0, PM_REMOVE) != 0 {
+            TranslateMessage(&msg);
+            DispatchMessageW(&msg);
+        }
+    }
+}
+
+#[cfg(not(windows))]
+fn pump_window_messages() {}
 
 /// The SDL community controller database (zlib License), for controllers SDL doesn't
 /// know itself (adapters, clones, ...).
@@ -68,11 +139,6 @@ impl Pads {
         sdl2::hint::set("SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS", "1");
         // Buttons by position, not label (a Switch controller's A is on the right: East).
         sdl2::hint::set("SDL_GAMECONTROLLER_USE_BUTTON_LABELS", "0");
-        // Windows: SDL hears about plugged-in controllers (and reads raw-input ones)
-        // through messages to a hidden window. With no SDL window of ours to run the
-        // message loop, it needs its own thread for that, or controllers are found once
-        // at start and never again (and some never update).
-        sdl2::hint::set("SDL_JOYSTICK_THREAD", "1");
         let sdl = sdl2::init()?;
         let subsystem = sdl.game_controller()?;
         if let Err(e) = subsystem.load_mappings_from_read(&mut CONTROLLER_DB.as_bytes()) {
@@ -180,12 +246,16 @@ impl Pads {
 
 #[cfg(test)]
 mod tests {
-    /// SDL starts and reads (no controllers on a build machine, so nothing connected).
+    /// The controller thread starts without holding up its caller, SDL starts on it and it
+    /// keeps reading (no controllers on a build machine). One test only: the sdl2 crate
+    /// lets one thread per process start SDL.
     #[test]
-    fn starts_and_reads() {
-        let mut p = super::Pads::new().expect("SDL controllers start");
-        for _ in 0..3 {
-            let _ = p.read();
-        }
+    fn thread_feeds() {
+        let t = std::time::Instant::now();
+        let feed = super::spawn();
+        assert!(t.elapsed() < std::time::Duration::from_millis(500));
+        std::thread::sleep(std::time::Duration::from_millis(300));
+        assert_eq!(*feed.error.lock().unwrap(), None);
+        let _ = feed.pads.lock().unwrap().len();
     }
 }

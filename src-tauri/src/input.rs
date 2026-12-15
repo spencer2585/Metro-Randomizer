@@ -244,7 +244,7 @@ impl PadState {
 
 /// Reads controllers and turns everything into buttons and hotkeys.
 pub struct Reader {
-    pads_reader: Option<crate::pads::Pads>,
+    feed: Option<crate::pads::Feed>,
     /// Why controllers can't be read, if they can't.
     pub error: Option<String>,
     pub pads: Vec<PadState>,
@@ -263,21 +263,18 @@ pub struct Frame {
 }
 
 impl Reader {
+    /// Starts the controller thread (pads.rs).
     pub fn new() -> Reader {
-        let (pads_reader, error) = match crate::pads::Pads::new() {
-            Ok(p) => (Some(p), None),
-            Err(e) => {
-                eprintln!("controllers unavailable: {e}");
-                (None, Some(e))
-            }
-        };
-        Reader { pads_reader, error, pads: Vec::new(), hotkeys_held: HashSet::new() }
+        Reader { feed: Some(crate::pads::spawn()), error: None, pads: Vec::new(), hotkeys_held: HashSet::new() }
     }
 
-    /// Read the controllers and refresh `pads`.
+    /// Take the controller thread's latest reading into `pads`.
     pub fn poll(&mut self) {
-        if let Some(p) = self.pads_reader.as_mut() {
-            self.pads = p.read();
+        if let Some(f) = &self.feed {
+            self.pads = f.pads.lock().unwrap().clone();
+            if self.error.is_none() {
+                self.error = f.error.lock().unwrap().clone();
+            }
         }
     }
 
@@ -361,7 +358,7 @@ mod tests {
     #[test]
     fn defaults_and_overrides() {
         let mut s = Settings::default();
-        let mut r = Reader { pads_reader: None, error: None, pads: Vec::new(), hotkeys_held: HashSet::new() };
+        let mut r = Reader { feed: None, error: None, pads: Vec::new(), hotkeys_held: HashSet::new() };
         // default keyboard
         let f = r.frame(&s, "SNES", "alttp", &keys(&["KeyX", "ArrowUp", "KeyS"]), true);
         assert_eq!(f.buttons, joypad::A | joypad::UP | joypad::X);
@@ -387,7 +384,7 @@ mod tests {
         let pad = |i: usize, name: &str, uuid: &str, buttons: &[&str]| PadState {
             index: i, name: name.into(), uuid: uuid.into(), buttons: buttons.iter().map(|b| b.to_string()).collect(), axes: vec![("LeftStickX".into(), -0.9)],
         };
-        let mut r = Reader { pads_reader: None, error: None, pads: vec![pad(0, "Xbox", "aa", &["East"]), pad(1, "8BitDo", "bb", &["South"])], hotkeys_held: HashSet::new() };
+        let mut r = Reader { feed: None, error: None, pads: vec![pad(0, "Xbox", "aa", &["East"]), pad(1, "8BitDo", "bb", &["South"])], hotkeys_held: HashSet::new() };
         // any controller: both count
         let f = r.frame(&s, "SNES", "alttp", &keys(&[]), true);
         assert_eq!(f.buttons, joypad::A | joypad::B | joypad::LEFT);
