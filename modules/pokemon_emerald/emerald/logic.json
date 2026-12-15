@@ -21714,7 +21714,17 @@
      "name": "MAP_ROUTE116:1/MAP_ROUTE116_TUNNELERS_REST_HOUSE:0",
      "to": "REGION_ROUTE116_TUNNELERS_REST_HOUSE/MAIN",
      "rule": {
-      "rule": "True_"
+      "rule": "And",
+      "children": [
+       {
+        "rule": "True_"
+       },
+       {
+        "rule": "Has",
+        "item_name": "EVENT_RECOVER_DEVON_GOODS",
+        "count": 1
+       }
+      ]
      }
     }
    ],
@@ -21783,7 +21793,17 @@
      "name": "MAP_ROUTE116_TUNNELERS_REST_HOUSE:0,1/MAP_ROUTE116:1",
      "to": "REGION_ROUTE116/WEST",
      "rule": {
-      "rule": "True_"
+      "rule": "And",
+      "children": [
+       {
+        "rule": "True_"
+       },
+       {
+        "rule": "Has",
+        "item_name": "EVENT_RECOVER_DEVON_GOODS",
+        "count": 1
+       }
+      ]
      }
     }
    ],

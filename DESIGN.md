@@ -908,3 +908,22 @@ by name (and the names SDL gives can differ: pick it again in Options).
 
 If SDL can't start, Options says why instead of just showing no controllers.
 
+## 37. Doors the game blocks that AP's logic leaves open (Dec 14)
+
+AP only gives rules to the way to a check. A building with nothing in it can sit behind
+something the game puts in the way, and AP leaves its door "always open". With door
+shuffle that door leads somewhere, so the logic (and the map) said it was usable too early.
+
+Reported: Emerald's Tunneler's Rest House (Route 116). Wanda's boyfriend stands on the tile
+in front of it until the Devon Goods are recovered in Rusturf Tunnel (which needs Roxanne
+beaten). `export_ap_world.py` now adds a rule to both directions of such doors
+(`EMERALD_BLOCKED_DOORS`; arriving from inside puts you on the same blocked tile), and the
+current logic.json has the same change.
+
+To look for others, every warp in the pokeemerald and pokefirered decomps was checked for
+an NPC standing next to it. Apart from this one, each was either a door AP already gates
+(Oceanic Museum, Sootopolis Gym, Magma Hideout, FireRed's Dotted Hole), not a shuffled door,
+or someone who moves once you talk to them or battle them (Wally at Mauville Gym, the rival
+at Lilycove Department Store, Victor Winstrate, Captain Stern's cutscene). Blockers further
+from a door (on the path to it) aren't covered by that check.
+

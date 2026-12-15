@@ -431,7 +431,33 @@ def _soh_prefill_sets(world):
 PREFILL = {"Ship of Harkinian": _soh_prefill}
 PLACEMENT["Ship of Harkinian"] = lambda world: _soh_prefill_sets(world)[1]
 
-POSTPROCESS = {"Ship of Harkinian": soh_split_ages}
+# Doors AP's logic leaves open because nothing behind them is ever a check, but which
+# the game blocks: with door shuffle they lead somewhere, so they need the real rule.
+# Exit name -> rule (both directions of a door, since arriving puts you on the same tile).
+EMERALD_BLOCKED_DOORS = {
+    # Wanda's boyfriend stands on the tile in front of the door (Route116 object at
+    # 38,9) until the Devon Goods are recovered from the Aqua grunt in Rusturf Tunnel,
+    # then stands aside (Route116_EventScript_SetWandasBoyfriendPos).
+    "MAP_ROUTE116:1/MAP_ROUTE116_TUNNELERS_REST_HOUSE:0": "EVENT_RECOVER_DEVON_GOODS",
+    "MAP_ROUTE116_TUNNELERS_REST_HOUSE:0,1/MAP_ROUTE116:1": "EVENT_RECOVER_DEVON_GOODS",
+}
+
+
+def emerald_blocked_doors(out):
+    found = set()
+    for r in out["regions"]:
+        for e in r["exits"]:
+            if e["name"] in EMERALD_BLOCKED_DOORS:
+                e["rule"] = {"rule": "And", "children": [
+                    e["rule"], {"rule": "Has", "item_name": EMERALD_BLOCKED_DOORS[e["name"]], "count": 1}]}
+                found.add(e["name"])
+    missing = set(EMERALD_BLOCKED_DOORS) - found
+    if missing:
+        raise SystemExit(f"blocked doors not in the export: {sorted(missing)}")
+    return out
+
+
+POSTPROCESS = {"Ship of Harkinian": soh_split_ages, "Pokemon Emerald": emerald_blocked_doors}
 
 LOWERERS = {
     "Pokemon FireRed and LeafGreen": {
