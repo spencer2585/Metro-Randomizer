@@ -347,7 +347,10 @@ export default function Options() {
             <option value="nodinput">Without DirectInput (if controllers take minutes to show up)</option>
           </select>
         </div>
-        <p className="dim">Try another mode if a controller doesn't show up, shows up late or acts strangely.</p>
+        <p className="dim">
+          Try another mode if a controller doesn't show up, shows up late or acts strangely.
+          {report && report.mode !== settings.controller_mode && <b> Restart Metro to switch to this mode.</b>}
+        </p>
         <button className="ghost" onClick={() => setShowReport(!showReport)}>
           {showReport ? "Hide" : "Show"} controller details
         </button>

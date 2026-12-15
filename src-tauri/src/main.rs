@@ -412,6 +412,18 @@ fn main() {
         .setup(|app| {
             let data_dir = app.path().app_data_dir()?;
             std::fs::create_dir_all(&data_dir)?;
+            // A panic on any thread goes into errors.log too (there's no console to see it).
+            let log = data_dir.join("errors.log");
+            let default_hook = std::panic::take_hook();
+            std::panic::set_hook(Box::new(move |info| {
+                use std::io::Write;
+                let thread = std::thread::current().name().unwrap_or("?").to_string();
+                let secs = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).map(|d| d.as_secs()).unwrap_or(0);
+                if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(&log) {
+                    let _ = writeln!(f, "[{secs}] panic on thread {thread}: {info}");
+                }
+                default_hook(info);
+            }));
             let settings = input::Settings::load(&data_dir.join("settings.json"));
             app.manage(Mutex::new(Library::open(data_dir)));
             let handle = app.handle().clone();

@@ -38,6 +38,12 @@ jobs:
       with:
         name: metro-windows
         path: target/release/bundle/nsis/*.exe
+    # Debug symbols, to turn a crash's offset in Metro.exe into a function.
+    - name: Upload symbols
+      uses: actions/upload-artifact@v4
+      with:
+        name: metro-symbols
+        path: target/release/*.pdb
     # Run by hand with a release tag: publishes a prerelease of this commit with the
     # installer (notes: release-notes.md), or replaces the installer if that release exists.
     - name: Publish release

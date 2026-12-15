@@ -1032,3 +1032,17 @@ about every controller it sees. Hence the third mode, to test without DirectInpu
 gives input to the app it thinks has focus, the old gilrs problem, so that needs checking
 too), and the "Slow" lines, to see where the time goes.
 
+**Crash (Dec 15):** Spencer switched to Compatibility; after a while the GameCube adapter
+appeared, then Metro crashed. Not caught yet (a crash inside SDL's C code leaves no Rust
+error). Suspects and changes:
+- Switching modes restarted SDL inside the running app (quit, then start again on the same
+  thread). Starting SDL's joystick drivers a second time in one process isn't something to
+  count on on Windows, so the mode now applies at startup only (Options says to restart).
+- SDL's Windows.Gaming.Input driver is now only on in "Without DirectInput" mode: it calls
+  into DirectInput for each controller it sees and has had crash fixes in later SDL versions.
+- `GameController::mapping()` made SDL allocate a new string on every read (250 a second,
+  never freed by the sdl2 crate): a leak. GUIDs are now read once when a device opens, without
+  the sdl2 crate's panicking `Joystick::guid()`.
+- Panics on any thread now go to `errors.log` in the data folder, and CI uploads the build's
+  `.pdb` ("metro-symbols") so a crash offset from Windows' Event Viewer can be looked up.
+

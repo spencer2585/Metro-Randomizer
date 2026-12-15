@@ -267,9 +267,9 @@ pub struct Frame {
 }
 
 impl Reader {
-    /// Starts the controller thread (pads.rs).
-    pub fn new() -> Reader {
-        Reader { feed: Some(crate::pads::spawn()), error: None, pads: Vec::new(), hotkeys_held: HashSet::new() }
+    /// Starts the controller thread (pads.rs) in `mode` (Settings::controller_mode).
+    pub fn new(mode: &str) -> Reader {
+        Reader { feed: Some(crate::pads::spawn(crate::pads::Mode::from_name(mode))), error: None, pads: Vec::new(), hotkeys_held: HashSet::new() }
     }
 
     /// What SDL sees (Options' controller details).
@@ -278,9 +278,8 @@ impl Reader {
     }
 
     /// Take the controller thread's latest reading into `pads`.
-    pub fn poll(&mut self, mode: &str) {
+    pub fn poll(&mut self) {
         if let Some(f) = &self.feed {
-            f.mode.store(crate::pads::Mode::from_name(mode) as u8, std::sync::atomic::Ordering::Relaxed);
             self.pads = f.pads.lock().unwrap().clone();
             if self.error.is_none() {
                 self.error = f.error.lock().unwrap().clone();

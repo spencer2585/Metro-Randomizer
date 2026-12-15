@@ -176,7 +176,8 @@ struct Slot {
 }
 
 fn run(shared: Arc<Shared>, rx: Receiver<Cmd>, emit: Box<dyn Fn(&str) + Send>) {
-    let mut reader = Reader::new();
+    let mode = shared.settings.lock().unwrap().controller_mode.clone();
+    let mut reader = Reader::new(&mode);
     let mut ff_toggled = false;
     let mut fast_forward = false;
     // Fractional speeds: frames owed, carried between loops.
@@ -433,8 +434,7 @@ fn run(shared: Arc<Shared>, rx: Receiver<Cmd>, emit: Box<dyn Fn(&str) + Send>) {
         }
 
         // ---- input: controllers + keyboard -> buttons; hotkeys ----
-        let mode = shared.settings.lock().unwrap().controller_mode.clone();
-        reader.poll(&mode);
+        reader.poll();
         if loop_count % 6 == 0 {
             *shared.pads.lock().unwrap() = reader.pads.clone();
             *shared.pads_error.lock().unwrap() = reader.error.clone();
