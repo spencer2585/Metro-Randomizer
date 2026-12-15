@@ -976,3 +976,28 @@ a run shuffled (from its spoiler), so older runs and runs with the option off ar
 overworld transition into another game (including on Epona), need checking in Metro's SoH
 build on a real PC.
 
+## 39. Controllers: SDL's joystick thread, the controller database, unknown devices (Dec 14)
+
+Spencer's controllers (Mayflash Magic NS with SNES pads, a Mayflash GameCube adapter and a
+generic Switch controller, adapters in PC mode) mostly didn't show up in Options; the
+GameCube one appeared after a while, and stopped when the other was unplugged.
+
+**Cause (from SDL's source, `SDL_windowsjoystick.c`):** on Windows, SDL finds controllers
+being plugged in, and reads raw-input ones, through messages to a hidden window. Unless
+`SDL_JOYSTICK_THREAD` is on, those messages are only delivered by the app's own window loop
+(SDL's video subsystem). Metro uses SDL with no window of its own, so they never were:
+controllers present at start were found once, and nothing after that (no hot-plugging; raw
+input never updating). Now `pads.rs` sets `SDL_JOYSTICK_THREAD=1`: SDL runs its own thread
+with a message loop for that.
+
+Also:
+- The SDL community controller database (`src-tauri/gamecontrollerdb.txt`, ~870 Windows
+  mappings, zlib) is built in and loaded at start: adapters and clones SDL doesn't know
+  itself (Mayflash's included) get a layout.
+- Devices with no layout at all are read anyway, as raw `ButtonN`, `AxisN` and
+  `HatN{Up,Down,Left,Right}`, so they can be bound in Options. Axes are measured from where
+  they rest when the device is found (a trigger resting at one end reads 0 until pressed).
+
+**Untested on a real PC** (the build machines have no controllers): plugging in and out
+while Metro runs, and each of Spencer's adapters.
+

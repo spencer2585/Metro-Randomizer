@@ -53,6 +53,9 @@ shows them from the player's own copy of the pack.
 
 The program includes SDL2 (zlib License, Copyright (C) 1997-2023 Sam Lantinga), built from
 source and linked in, to read controllers.
+`src-tauri/gamecontrollerdb.txt` is the SDL Game Controller DB
+(https://github.com/mdqinc/SDL_GameControllerDB, zlib License, Copyright (C) 1997-2025 Sam
+Lantinga), built into the program so SDL knows more controllers' layouts.
 
 The app is built with Tauri, React and other Rust crates and npm packages, listed in
 `Cargo.lock` and `package-lock.json`. Each is under its own license, mostly MIT and/or

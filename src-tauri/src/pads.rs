@@ -5,19 +5,31 @@
 //! turned into the gilrs-style names the settings already use ("South", "LeftStickY", ...),
 //! by position: South is the bottom face button on every controller.
 //!
+//! Controllers SDL has no layout for (not in its own list or the community database,
+//! gamecontrollerdb.txt, bundled) are still read, as plain buttons, axes and hats
+//! ("Button3", "Axis1", "Hat0Up"), so they can be bound in Options.
+//!
 //! Must live on one thread (the emulation thread): SDL isn't thread-safe here.
 
 use crate::input::PadState;
 use sdl2::controller::{Axis, Button, GameController};
 use sdl2::event::Event;
+use sdl2::joystick::{HatState, Joystick};
 use std::collections::BTreeMap;
+
+/// The SDL community controller database (zlib License), for controllers SDL doesn't
+/// know itself (adapters, clones, ...).
+const CONTROLLER_DB: &str = include_str!("../gamecontrollerdb.txt");
 
 pub struct Pads {
     _sdl: sdl2::Sdl,
     subsystem: sdl2::GameControllerSubsystem,
+    joysticks: sdl2::JoystickSubsystem,
     events: sdl2::EventPump,
     /// Open controllers by SDL instance id (which also orders them by plugging order).
     open: BTreeMap<u32, GameController>,
+    /// Devices with no known layout, with each axis's resting value when opened.
+    raw: BTreeMap<u32, (Joystick, Vec<f32>)>,
 }
 
 const BUTTONS: [(Button, &str); 15] = [
@@ -56,10 +68,19 @@ impl Pads {
         sdl2::hint::set("SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS", "1");
         // Buttons by position, not label (a Switch controller's A is on the right: East).
         sdl2::hint::set("SDL_GAMECONTROLLER_USE_BUTTON_LABELS", "0");
+        // Windows: SDL hears about plugged-in controllers (and reads raw-input ones)
+        // through messages to a hidden window. With no SDL window of ours to run the
+        // message loop, it needs its own thread for that, or controllers are found once
+        // at start and never again (and some never update).
+        sdl2::hint::set("SDL_JOYSTICK_THREAD", "1");
         let sdl = sdl2::init()?;
         let subsystem = sdl.game_controller()?;
+        if let Err(e) = subsystem.load_mappings_from_read(&mut CONTROLLER_DB.as_bytes()) {
+            eprintln!("controller database: {e}");
+        }
+        let joysticks = sdl.joystick()?;
         let events = sdl.event_pump()?;
-        Ok(Pads { _sdl: sdl, subsystem, events, open: BTreeMap::new() })
+        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new() })
     }
 
     /// Handle plugging and unplugging, then read every connected controller.
@@ -75,10 +96,22 @@ impl Pads {
                 Event::ControllerDeviceRemoved { which, .. } => {
                     self.open.remove(&which);
                 }
+                // Every device comes as a joystick too; the ones with a layout are above.
+                Event::JoyDeviceAdded { which, .. } if !self.subsystem.is_game_controller(which) => match self.joysticks.open(which) {
+                    Ok(j) => {
+                        let rest = (0..j.num_axes()).map(|a| j.axis(a).unwrap_or(0) as f32 / 32767.0).collect();
+                        self.raw.insert(j.instance_id(), (j, rest));
+                    }
+                    Err(e) => eprintln!("joystick {which}: {e}"),
+                },
+                Event::JoyDeviceRemoved { which, .. } => {
+                    self.raw.remove(&which);
+                }
                 _ => {}
             }
         }
-        self.open
+        let mut pads: Vec<PadState> = self
+            .open
             .iter()
             .filter(|(_, c)| c.attached())
             .map(|(&id, c)| {
@@ -111,7 +144,37 @@ impl Pads {
                 }
                 st
             })
-            .collect()
+            .collect();
+        for (&id, (j, rest)) in &self.raw {
+            if !j.attached() {
+                continue;
+            }
+            let mut st = PadState { index: id as usize, name: j.name(), uuid: j.guid().to_string(), ..Default::default() };
+            for b in 0..j.num_buttons() {
+                if j.button(b).unwrap_or(false) {
+                    st.buttons.push(format!("Button{b}"));
+                }
+            }
+            // From where it rested when found: a trigger that rests at one end reads 0
+            // until pressed, like a stick.
+            for (a, r) in rest.iter().enumerate() {
+                let v = (j.axis(a as u32).unwrap_or(0) as f32 / 32767.0 - r).clamp(-1.0, 1.0);
+                if v.abs() > 0.05 {
+                    st.axes.push((format!("Axis{a}"), v));
+                }
+            }
+            for h in 0..j.num_hats() {
+                let bits = j.hat(h).map(|s| s as u8).unwrap_or(0);
+                for (bit, dir) in [(HatState::Up, "Up"), (HatState::Down, "Down"), (HatState::Left, "Left"), (HatState::Right, "Right")] {
+                    if bits & bit as u8 != 0 {
+                        st.buttons.push(format!("Hat{h}{dir}"));
+                    }
+                }
+            }
+            pads.push(st);
+        }
+        pads.sort_by_key(|p| p.index);
+        pads
     }
 }
 
