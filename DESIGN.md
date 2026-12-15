@@ -1015,9 +1015,20 @@ over HID, and a device it claims that way is skipped by the ordinary Windows pat
 adapter that pretends to be a Switch Pro controller but doesn't answer the handshake
 properly can be dropped altogether, and the handshake's timeouts would hold up finding the
 other devices. Not confirmed, so two things were added to find out:
-- Options → Controllers → **Compatibility mode** (`compat_controllers`): SDL restarts on the
-  controller thread with `SDL_JOYSTICK_HIDAPI=0`, so everything is read through XInput,
-  DirectInput or raw input, with the database's layouts.
-- **Controller details**: every device SDL lists (name, GUID, known layout or not) and any
-  that wouldn't open, refreshed every half second.
+- Options → Controllers → **Controller mode** (`controller_mode`; SDL restarts on the
+  controller thread when it changes): Standard; Compatibility (`SDL_JOYSTICK_HIDAPI=0`, so
+  everything goes through XInput, DirectInput or raw input with the database's layouts);
+  Without DirectInput (also `SDL_DIRECTINPUT_ENABLED=0`: generic controllers through SDL's
+  Windows.Gaming.Input driver).
+- **Controller details**: every device SDL lists (name, GUID, known layout or not), any
+  that wouldn't open, and any time SDL kept the thread busy over half a second ("Slow").
+
+Result (Spencer, Compatibility): nothing for 1–2 minutes, then both the GameCube adapter
+and the SNES pads; in Standard the SNES pads never came. So HIDAPI was dropping the Magic NS,
+and something takes a minute or two before generic devices appear in both modes. SDL's own
+source notes that DirectInput's setup and search "can take a minute even with no
+controllers" in some environments; SDL's Windows.Gaming.Input driver also asks DirectInput
+about every controller it sees. Hence the third mode, to test without DirectInput (WGI only
+gives input to the app it thinks has focus, the old gilrs problem, so that needs checking
+too), and the "Slow" lines, to see where the time goes.
 

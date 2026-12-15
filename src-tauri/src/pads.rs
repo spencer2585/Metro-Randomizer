@@ -17,9 +17,48 @@ use sdl2::controller::{Axis, Button, GameController};
 use sdl2::event::Event;
 use sdl2::joystick::{HatState, Joystick};
 use std::collections::BTreeMap;
-use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::atomic::{AtomicU8, Ordering};
 use std::sync::{Arc, Mutex};
-use std::time::Duration;
+use std::time::{Duration, Instant};
+
+/// How SDL finds controllers (Options' "Controller mode").
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[repr(u8)]
+pub enum Mode {
+    /// Everything: HIDAPI drivers (Switch, PlayStation, ... spoken to directly), XInput,
+    /// raw input, DirectInput, Windows.Gaming.Input.
+    Standard = 0,
+    /// No HIDAPI drivers: for adapters and clones that claim to be a Switch or PlayStation
+    /// controller but don't answer like one (SDL can drop them).
+    Compat = 1,
+    /// No HIDAPI and no DirectInput: generic controllers through Windows.Gaming.Input.
+    /// DirectInput's search can take a minute or more on some PCs (SDL's own notes say so).
+    NoDirectInput = 2,
+}
+
+impl Mode {
+    pub fn from_name(s: &str) -> Mode {
+        match s {
+            "compat" => Mode::Compat,
+            "nodinput" => Mode::NoDirectInput,
+            _ => Mode::Standard,
+        }
+    }
+    fn from_u8(v: u8) -> Mode {
+        match v {
+            1 => Mode::Compat,
+            2 => Mode::NoDirectInput,
+            _ => Mode::Standard,
+        }
+    }
+    fn name(self) -> &'static str {
+        match self {
+            Mode::Standard => "standard",
+            Mode::Compat => "compat",
+            Mode::NoDirectInput => "nodinput",
+        }
+    }
+}
 
 /// The controller thread's output, read by the emulation thread.
 #[derive(Clone, Default)]
@@ -29,16 +68,18 @@ pub struct Feed {
     pub error: Arc<Mutex<Option<String>>>,
     /// What SDL sees right now (for Options).
     pub report: Arc<Mutex<Report>>,
-    /// Asked for: compatibility mode (no HIDAPI drivers). SDL restarts when it changes.
-    pub compat: Arc<AtomicBool>,
+    /// The mode asked for (`Mode` as u8). SDL restarts when it changes.
+    pub mode: Arc<AtomicU8>,
 }
 
 /// Every device SDL lists, whether it has a layout, and what went wrong opening any.
 #[derive(Clone, Default, Debug, serde::Serialize)]
 pub struct Report {
-    pub compat: bool,
+    pub mode: String,
     pub devices: Vec<DeviceInfo>,
     pub errors: Vec<String>,
+    /// Times SDL kept the controller thread busy for a while (finding devices), latest last.
+    pub slow: Vec<String>,
 }
 
 #[derive(Clone, Debug, serde::Serialize)]
@@ -58,14 +99,16 @@ pub fn spawn() -> Feed {
         let mut mode = None;
         let mut frame = 0u32;
         loop {
-            let compat = out.compat.load(Ordering::Relaxed);
-            if mode != Some(compat) {
+            let want = Mode::from_u8(out.mode.load(Ordering::Relaxed));
+            if mode != Some(want) {
                 // (Re)start SDL in the mode asked for. Drop the old one first: SDL is
                 // started again on this same thread.
-                mode = Some(compat);
+                mode = Some(want);
                 pads = None;
-                match Pads::new(compat) {
-                    Ok(p) => {
+                let t = Instant::now();
+                match Pads::new(want) {
+                    Ok(mut p) => {
+                        p.timed("starting", t);
                         pads = Some(p);
                         *out.error.lock().unwrap() = None;
                     }
@@ -77,11 +120,13 @@ pub fn spawn() -> Feed {
             }
             pump_window_messages();
             if let Some(p) = pads.as_mut() {
+                let t = Instant::now();
                 let read = p.read();
+                p.timed("finding devices", t);
                 *out.pads.lock().unwrap() = read;
                 frame = frame.wrapping_add(1);
                 if frame % 50 == 0 {
-                    *out.report.lock().unwrap() = p.report(compat);
+                    *out.report.lock().unwrap() = p.report(want);
                 }
             } else {
                 out.pads.lock().unwrap().clear();
@@ -144,6 +189,8 @@ pub struct Pads {
     raw: BTreeMap<u32, (Joystick, Vec<f32>)>,
     /// Devices that wouldn't open (for the report), latest last.
     errors: Vec<String>,
+    slow: Vec<String>,
+    started: Instant,
 }
 
 const BUTTONS: [(Button, &str); 15] = [
@@ -176,11 +223,13 @@ const STICKS: [(Axis, &str, f32); 4] = [
 const TRIGGERS: [(Axis, &str, &str); 2] = [(Axis::TriggerLeft, "LeftZ", "LeftTrigger2"), (Axis::TriggerRight, "RightZ", "RightTrigger2")];
 
 impl Pads {
-    pub fn new(compat: bool) -> Result<Pads, String> {
-        // Compatibility mode: no HIDAPI drivers. Switch, PlayStation and other controllers
-        // are then read the ordinary Windows ways (XInput, DirectInput, raw input) with the
-        // database's layouts; some adapters and clones only work like that.
-        sdl2::hint::set("SDL_JOYSTICK_HIDAPI", if compat { "0" } else { "1" });
+    pub fn new(mode: Mode) -> Result<Pads, String> {
+        // Without HIDAPI drivers, Switch, PlayStation and other controllers are read the
+        // ordinary Windows ways with the database's layouts; some adapters and clones only
+        // work like that.
+        sdl2::hint::set("SDL_JOYSTICK_HIDAPI", if mode == Mode::Standard { "1" } else { "0" });
+        sdl2::hint::set("SDL_DIRECTINPUT_ENABLED", if mode == Mode::NoDirectInput { "0" } else { "1" });
+        sdl2::hint::set("SDL_JOYSTICK_WGI", "1");
         // Keep reading while another window has focus: whether input counts is decided
         // by the app (window focus, or the background input option).
         sdl2::hint::set("SDL_JOYSTICK_ALLOW_BACKGROUND_EVENTS", "1");
@@ -193,7 +242,7 @@ impl Pads {
         }
         let joysticks = sdl.joystick()?;
         let events = sdl.event_pump()?;
-        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new(), errors: Vec::new() })
+        Ok(Pads { _sdl: sdl, subsystem, joysticks, events, open: BTreeMap::new(), raw: BTreeMap::new(), errors: Vec::new(), slow: Vec::new(), started: Instant::now() })
     }
 
     fn note(&mut self, e: String) {
@@ -204,7 +253,19 @@ impl Pads {
         }
     }
 
-    pub fn report(&self, compat: bool) -> Report {
+    /// Note it if SDL took a while (over half a second) doing `what`.
+    fn timed(&mut self, what: &str, since: Instant) {
+        let d = since.elapsed();
+        if d > Duration::from_millis(500) {
+            let at = since.saturating_duration_since(self.started).as_secs_f32();
+            self.slow.push(format!("{what}: {:.1} s (at {:.0} s)", d.as_secs_f32(), at));
+            if self.slow.len() > 10 {
+                self.slow.remove(0);
+            }
+        }
+    }
+
+    pub fn report(&self, mode: Mode) -> Report {
         let n = self.joysticks.num_joysticks().unwrap_or(0);
         let devices = (0..n)
             .map(|i| DeviceInfo {
@@ -213,7 +274,7 @@ impl Pads {
                 layout: self.subsystem.is_game_controller(i),
             })
             .collect();
-        Report { compat, devices, errors: self.errors.clone() }
+        Report { mode: mode.name().into(), devices, errors: self.errors.clone(), slow: self.slow.clone() }
     }
 
     /// Handle plugging and unplugging, then read every connected controller.
@@ -325,10 +386,12 @@ mod tests {
         std::thread::sleep(std::time::Duration::from_millis(300));
         assert_eq!(*feed.error.lock().unwrap(), None);
         let _ = feed.pads.lock().unwrap().len();
-        // Compatibility mode: SDL restarts on the same thread.
-        feed.compat.store(true, std::sync::atomic::Ordering::Relaxed);
-        std::thread::sleep(std::time::Duration::from_millis(600));
-        assert_eq!(*feed.error.lock().unwrap(), None);
-        assert!(feed.report.lock().unwrap().compat);
+        // Another mode: SDL restarts on the same thread.
+        for (m, name) in [(super::Mode::Compat, "compat"), (super::Mode::NoDirectInput, "nodinput")] {
+            feed.mode.store(m as u8, std::sync::atomic::Ordering::Relaxed);
+            std::thread::sleep(std::time::Duration::from_millis(600));
+            assert_eq!(*feed.error.lock().unwrap(), None);
+            assert_eq!(feed.report.lock().unwrap().mode, name);
+        }
     }
 }

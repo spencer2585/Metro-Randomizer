@@ -24,14 +24,14 @@ export interface DeviceRef { name: string; uuid: string }
 export interface Settings {
   version: number;
   background_input: boolean;
-  compat_controllers: boolean;
+  controller_mode: "standard" | "compat" | "nodinput";
   controls: { consoles: Record<string, Profile>; games: Record<string, Profile> };
   controllers: { consoles: Record<string, DeviceRef>; games: Record<string, DeviceRef> };
   hotkeys: Record<string, Input[][]>;
   fast_forward: { speed: number };
 }
 export interface ControlsInfo { consoles: [string, string[]][]; hotkeys: string[] }
-export interface PadReport { compat: boolean; devices: { name: string; guid: string; layout: boolean }[]; errors: string[] }
+export interface PadReport { mode: string; devices: { name: string; guid: string; layout: boolean }[]; errors: string[]; slow: string[] }
 export interface PadState { index: number; name: string; uuid: string; buttons: string[]; axes: [string, number][] }
 
 export interface GameProgress { id: string; name: string; checked: number; locations: number; pending: number; goal: boolean }

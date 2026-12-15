@@ -339,11 +339,15 @@ export default function Options() {
           <input type="checkbox" checked={settings.background_input} onChange={(e) => save({ ...settings, background_input: e.target.checked })} />
           Keep reading controllers when the window isn't focused
         </label>
-        <label className="opt">
-          <input type="checkbox" checked={settings.compat_controllers} onChange={(e) => save({ ...settings, compat_controllers: e.target.checked })} />
-          Compatibility mode
-          <span className="dim"> · try this if a controller doesn't show up, shows up late or acts strangely (Switch and PlayStation controllers, adapters, clones)</span>
-        </label>
+        <div className="opt-row">
+          <label>Controller mode</label>
+          <select value={settings.controller_mode} onChange={(e) => save({ ...settings, controller_mode: e.target.value as Settings["controller_mode"] })}>
+            <option value="standard">Standard</option>
+            <option value="compat">Compatibility (adapters and clones)</option>
+            <option value="nodinput">Without DirectInput (if controllers take minutes to show up)</option>
+          </select>
+        </div>
+        <p className="dim">Try another mode if a controller doesn't show up, shows up late or acts strangely.</p>
         <button className="ghost" onClick={() => setShowReport(!showReport)}>
           {showReport ? "Hide" : "Show"} controller details
         </button>
@@ -355,7 +359,7 @@ export default function Options() {
               <>
                 <p>
                   {report.devices.length} device{report.devices.length === 1 ? "" : "s"} found
-                  {report.compat ? " (compatibility mode)" : ""}:
+                  {" "}({report.mode} mode):
                 </p>
                 <ul>
                   {report.devices.map((d, i) => (
@@ -364,6 +368,16 @@ export default function Options() {
                     </li>
                   ))}
                 </ul>
+                {report.slow.length > 0 && (
+                  <>
+                    <p>Slow:</p>
+                    <ul>
+                      {report.slow.map((e, i) => (
+                        <li key={i}>{e}</li>
+                      ))}
+                    </ul>
+                  </>
+                )}
                 {report.errors.length > 0 && (
                   <>
                     <p>Problems:</p>

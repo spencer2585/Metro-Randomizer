@@ -433,8 +433,8 @@ fn run(shared: Arc<Shared>, rx: Receiver<Cmd>, emit: Box<dyn Fn(&str) + Send>) {
         }
 
         // ---- input: controllers + keyboard -> buttons; hotkeys ----
-        let compat = shared.settings.lock().unwrap().compat_controllers;
-        reader.poll(compat);
+        let mode = shared.settings.lock().unwrap().controller_mode.clone();
+        reader.poll(&mode);
         if loop_count % 6 == 0 {
             *shared.pads.lock().unwrap() = reader.pads.clone();
             *shared.pads_error.lock().unwrap() = reader.error.clone();

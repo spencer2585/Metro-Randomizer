@@ -85,9 +85,9 @@ pub struct Settings {
     pub version: u32,
     /// Keep reading controllers when the window isn't focused.
     pub background_input: bool,
-    /// Read controllers without SDL's HIDAPI drivers (Switch/PlayStation/... spoken to
-    /// directly), for adapters and clones that don't answer those drivers properly.
-    pub compat_controllers: bool,
+    /// How SDL finds controllers (pads::Mode): "standard", "compat" (no HIDAPI drivers)
+    /// or "nodinput" (no HIDAPI, no DirectInput: Windows.Gaming.Input for the rest).
+    pub controller_mode: String,
     pub controls: Controls,
     pub controllers: Controllers,
     /// Action -> combos (each combo: all of its inputs held).
@@ -100,7 +100,7 @@ impl Default for Settings {
         let mut s = Settings {
             version: 1,
             background_input: false,
-            compat_controllers: false,
+            controller_mode: "standard".into(),
             controls: Controls::default(),
             controllers: Controllers::default(),
             hotkeys: default_hotkeys(),
@@ -278,9 +278,9 @@ impl Reader {
     }
 
     /// Take the controller thread's latest reading into `pads`.
-    pub fn poll(&mut self, compat: bool) {
+    pub fn poll(&mut self, mode: &str) {
         if let Some(f) = &self.feed {
-            f.compat.store(compat, std::sync::atomic::Ordering::Relaxed);
+            f.mode.store(crate::pads::Mode::from_name(mode) as u8, std::sync::atomic::Ordering::Relaxed);
             self.pads = f.pads.lock().unwrap().clone();
             if self.error.is_none() {
                 self.error = f.error.lock().unwrap().clone();
