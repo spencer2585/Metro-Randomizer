@@ -1178,10 +1178,25 @@ SDL had already listed them as plain joysticks, and our handler skipped joystick
 - `smprep`: SM's opening frozen at its first door.
 - `smrecv`: items through the queue (Bombs, Missiles).
 
+**Teleports (added the same day):**
+- Setting game state $09 alone doesn't start a transition: the game drops back to
+  play. It also needs the transition step $099C = $E17D ("hit a door"), what a real
+  door hit has on its first frame. With both, plus a door header in $078D and Samus'
+  position set for that door's direction, a transition starts from anywhere and
+  arrives like a real door. Checked for right, left, down and up headers and an
+  elevator: she lands where the vanilla door puts her.
+- `teleport_ready`: playing (state $08), not in the escape. The adapter ignores the
+  state-$09 frame it caused itself, so it isn't taken for a door.
+- Spawn: the Landing Site, as an arrival through its bottom-left door (game.json
+  `spawns`; targets can name a door instead of its index).
+- `smtele`, SM + ALttP:
+  - SM mid-room → ALttP's Link's House.
+  - ALttP → SM's Landing Site, with SM sitting idle mid-room.
+  - Within SM, after a door into the Morph Ball Room → Landing Site.
+  - All arrive and play on.
+
 **Not done:**
-- **Teleports into or out of SM.** Its spawn list is empty. Forcing state $09 doesn't start
-  a transition, so a warp from ordinary play needs another way in. For now, SM's own save
-  stations and death/continue are the way out of a dead end.
 - **Tracker pack:** Spencer doesn't have one yet.
 - **Elevators** taken in play (only arriving through one is tested).
 - **Other skill presets.**
+- **More spawn rooms** (save rooms, for example).

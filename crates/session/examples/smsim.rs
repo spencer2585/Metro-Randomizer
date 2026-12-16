@@ -97,6 +97,14 @@ fn main() {
         let room = sm.read_u16(0x7E079B).unwrap();
         println!("SM: state {:#04x} room {room:#06x} x {} y {}", sm.read(0x7E0998, 1).unwrap()[0], sm.read_u16(0x7E0AF6).unwrap(), sm.read_u16(0x7E0AFA).unwrap());
         assert_eq!(room, 0x91F8, "should be back in the Landing Site");
+        // Straight back out through the same door (turn around, shoot it open).
+        let mut again = None;
+        for f in 0..1500 {
+            frame(&mut sm, if f % 16 < 2 { joypad::LEFT | joypad::X } else { joypad::LEFT });
+            let (to, _) = s.watch("sm", &mut sm);
+            if to.is_some() { again = to; break; }
+        }
+        println!("out again: {again:?}; SM {}", sm.read_u16(0x7E0AF6).unwrap());
     }
     println!("OK");
 }

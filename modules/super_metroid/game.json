@@ -24,5 +24,8 @@
   "presets": [
     { "id": "casual", "name": "Casual · room-by-room logic (sm-json-data), Landing Site start", "slot_name": "SM" }
   ],
-  "spawns": []
+  "spawns": [
+    {"id": "ship", "name": "Landing Site", "place": "Landing Site",
+     "target": {"door": "Parlor and Alcatraz: Top Right Door / Landing Site: Bottom Left Door", "side": "outside"}}
+  ]
 }

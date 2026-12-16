@@ -65,6 +65,16 @@ fn main() {
             if let Some(t) = a.get(6) {
                 let t = u16::from_str_radix(t.trim_start_matches("0x"), 16).unwrap();
                 core.write_memory(0x7E078D, &t.to_le_bytes());
+                if let Ok(step) = std::env::var("SMSTEP") {
+                    let st = u16::from_str_radix(step.trim_start_matches("0x"), 16).unwrap();
+                    core.write_memory(0x7E099C, &st.to_le_bytes());
+                }
+                for (var, addr) in [("SMSETX", 0x7E0AF6usize), ("SMSETY", 0x7E0AFAusize)] {
+                    if let Ok(v) = std::env::var(var) {
+                        let cur = rd(&core, addr);
+                        core.write_memory(addr, &((cur & 0xFF00) | v.parse::<u16>().unwrap()).to_le_bytes());
+                    }
+                }
                 core.write_memory(0x7E0998, &[0x09, 0]);
                 println!("forced door {t:#06x}");
             }

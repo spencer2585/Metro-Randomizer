@@ -111,6 +111,9 @@ const SAMUS_Y: usize = WRAM + 0x0AFA;
 const STATE_HIT_DOOR: u8 = 0x09;
 /// Door transition step that loads the next room (it reads $078D).
 const STEP_LOAD_ROOM: u16 = 0xE2F7;
+/// The step a door transition starts at ("Samus hit a door"). Setting it with game
+/// state $09 starts a transition from anywhere (teleports).
+const STEP_HIT_DOOR: u16 = 0xE17D;
 
 pub struct Sm {
     /// Item location name -> its bit in $D870.
@@ -297,6 +300,33 @@ impl Adapter for Sm {
             _ => true,
         };
         pos_ok && mem.write(DOOR_PTR, &ptr.to_le_bytes())
+    }
+
+    /// Playing, with no transition going on (and not in the escape).
+    fn teleport_ready(&mut self, mem: &mut dyn Memory) -> bool {
+        !self.doors.is_empty() && self.state(mem) == Some(STATE_PLAYING) && !self.escaping(mem)
+    }
+
+    /// `spawn`: {"door": index or name, "side": "outside"/"inside"}: arrive as if
+    /// through that door end. Frozen on a door, that transition is pointed there; from
+    /// ordinary play a transition is started (game state $09 + the "hit a door" step).
+    fn teleport(&mut self, mem: &mut dyn Memory, spawn: &serde_json::Value, mid_door: bool) -> bool {
+        let door = match &spawn["door"] {
+            serde_json::Value::Number(n) => n.as_u64().map(|i| i as usize),
+            serde_json::Value::String(name) => self.doors.iter().position(|d| &d.name == name),
+            _ => None,
+        };
+        let Some(door) = door else { return false };
+        let side = if spawn["side"] == "inside" { Side::Inside } else { Side::Outside };
+        if mid_door {
+            return self.redirect(mem, &DoorEnd { door, side });
+        }
+        if !self.teleport_ready(mem) || !self.redirect(mem, &DoorEnd { door, side }) {
+            return false;
+        }
+        // Our own transition: `transition` mustn't take it for a door Samus walked into.
+        self.last_state = STATE_HIT_DOOR;
+        mem.write(DOOR_STEP, &STEP_HIT_DOOR.to_le_bytes()) && mem.write(GAME_STATE, &[STATE_HIT_DOOR, 0])
     }
 
     fn door_names(&self) -> Vec<String> {
