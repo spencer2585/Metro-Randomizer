@@ -177,7 +177,7 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
         }
     }
     let pairs: Vec<(&str, &str)> = req.games.iter().zip(&loaded).map(|(g, l)| (g.id.as_str(), l.logic_text.as_str())).collect();
-    let logic = generator::Logic::from_games(&pairs)?;
+    let mut logic = generator::Logic::from_games(&pairs)?;
     let mut settings = generator::Settings { seed, ..Default::default() };
     // FireRed level scaling: the generator works out the order, romgen writes the levels.
     // The player's options, made concrete (defaults, ranges, "random" from the seed).
@@ -189,6 +189,15 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
             let text = std::fs::read_to_string(l.dir.join("scaling.json"))
                 .map_err(|_| format!("{} has no level scaling data for this preset", l.def.name))?;
             settings.scaling.push(generator::ScalingRequest::from_json(&g.id, &text)?);
+        }
+    }
+    // Super Metroid's "round trip" (only counting places you can get back from) is a
+    // door-run option; item runs always have it (there's no teleport home there).
+    if req.doors {
+        for (gi, o) in rom_options.iter().enumerate() {
+            if o["round_trip"].as_bool() == Some(false) {
+                logic.games[gi].round_trip = false;
+            }
         }
     }
     let out = if req.doors {
@@ -515,11 +524,20 @@ pub fn map(lib: &Library, id: &str) -> Result<crate::map::MapData, String> {
             Ok((g.id.clone(), name, preset_dir(&g.id, &g.preset)?))
         })
         .collect::<Result<_, String>>()?;
-    let tgames: Vec<crate::tracking::Game> = games.iter().map(|(id, _, dir)| crate::tracking::Game { id: id.clone(), dir: dir.clone() }).collect();
+    let tgames: Vec<crate::tracking::Game> = games
+        .iter()
+        .zip(&info.games)
+        .map(|((id, _, dir), g)| crate::tracking::Game { id: id.clone(), dir: dir.clone(), round_trip: round_trip(g) })
+        .collect();
     // What's in logic: worth showing even if it fails (old run, changed preset).
     let status = crate::tracking::status(&run_dir, &tgames).map_err(|e| eprintln!("run map logic: {e}")).ok();
     let with_maps = crate::tracker::rooms_with_maps(&games.iter().map(|(id, _, d)| (id.clone(), d.clone())).collect::<Vec<_>>());
     crate::map::build(&run_dir, &games, status.as_deref(), &with_maps)
+}
+
+/// Super Metroid's "round trip" door-run option (on unless the run turned it off).
+fn round_trip(g: &RunGame) -> bool {
+    g.options["round_trip"].as_bool() != Some(false)
 }
 
 /// The run's games: (id, preset dir).
@@ -529,7 +547,7 @@ fn run_game_dirs(lib: &Library, id: &str) -> Result<(PathBuf, Vec<crate::trackin
     let games = info
         .games
         .iter()
-        .map(|g| Ok(crate::tracking::Game { id: g.id.clone(), dir: preset_dir(&g.id, &g.preset)? }))
+        .map(|g| Ok(crate::tracking::Game { id: g.id.clone(), dir: preset_dir(&g.id, &g.preset)?, round_trip: round_trip(g) }))
         .collect::<Result<_, String>>()?;
     Ok((run_dir, games))
 }

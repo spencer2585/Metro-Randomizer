@@ -59,6 +59,10 @@ pub struct Region {
     pub exits: Vec<Exit>,
     /// Indices into `Logic::locations`.
     pub locations: Vec<usize>,
+    /// Standing here is standing where you came from (a location's own little region,
+    /// e.g. Super Metroid's "(item)"): for round trips, you can get back from here if
+    /// you can from where you got here (logic.json region "stay": true).
+    pub stay: bool,
 }
 
 #[derive(Debug, Clone)]
@@ -102,6 +106,13 @@ pub struct GameInfo {
     pub completion: Rule,
     /// AP accessibility: true = every location must be reachable.
     pub full_accessibility: bool,
+    /// A place of this game only counts as reached if you can also get back from it
+    /// (to where the run starts) with what you have then (logic.json option
+    /// "round_trip"; Super Metroid). See `state::sweep`.
+    pub round_trip: bool,
+    /// Items the fill places last (so they end up early), in this order: logic.json
+    /// option "early_items" (Super Metroid: Morph Ball, a Missile pack).
+    pub early_items: Vec<ItemId>,
     pub options: serde_json::Map<String, Value>,
 }
 
@@ -166,6 +177,8 @@ struct RawFile {
 struct RawRegion {
     name: String,
     exits: Vec<RawExit>,
+    #[serde(default)]
+    stay: bool,
 }
 
 #[derive(Deserialize)]
@@ -326,7 +339,7 @@ impl Logic {
         let mut item_locations = HashMap::new();
 
         // Root region first.
-        regions.push(Region { name: "Root".into(), game: 0, exits: Vec::new(), locations: Vec::new() });
+        regions.push(Region { name: "Root".into(), game: 0, exits: Vec::new(), locations: Vec::new(), stay: false });
 
         for (gi, (game_id, text)) in games.iter().enumerate() {
             let gi = gi as GameIdx;
@@ -373,7 +386,7 @@ impl Logic {
                     };
                     exits.push(Exit { name: e.name.clone(), to, rule: b.rule(&e.rule).map_err(|x| format!("exit {}: {x}", e.name))? });
                 }
-                regions.push(Region { name: r.name.clone(), game: gi, exits, locations: std::mem::take(&mut loc_by_region[i]) });
+                regions.push(Region { name: r.name.clone(), game: gi, exits, locations: std::mem::take(&mut loc_by_region[i]), stay: r.stay });
             }
 
             let completion = b.rule(&raw.completion)?;
@@ -408,6 +421,13 @@ impl Logic {
                 start,
                 completion,
                 full_accessibility: raw.options.get("accessibility").and_then(Value::as_i64).unwrap_or(0) == 0,
+                round_trip: raw.options.get("round_trip").and_then(Value::as_bool).unwrap_or(false),
+                early_items: raw
+                    .options
+                    .get("early_items")
+                    .and_then(Value::as_array)
+                    .map(|a| a.iter().filter_map(Value::as_str).filter_map(|n| item_ids.get(&(gi, n.to_string())).copied()).collect())
+                    .unwrap_or_default(),
                 options: raw.options,
             });
         }

@@ -13,7 +13,7 @@ use std::time::Instant;
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.len() < 3 {
-        eprintln!("usage: er-gen <seed> <spoiler.json|-> [--scale] [--doors <start game>] <game>=<logic.json> ...");
+        eprintln!("usage: er-gen <seed> <spoiler.json|-> [--scale] [--no-round-trip] [--doors <start game>] <game>=<logic.json> ...");
         eprintln!("  --scale: level scaling for every game whose preset has a scaling.json");
         std::process::exit(2);
     }
@@ -23,6 +23,11 @@ fn main() {
     let mut scale = false;
     if rest.first().map(String::as_str) == Some("--scale") {
         scale = true;
+        rest = &rest[1..];
+    }
+    let mut round_trip = true;
+    if rest.first().map(String::as_str) == Some("--no-round-trip") {
+        round_trip = false;
         rest = &rest[1..];
     }
     if rest.first().map(String::as_str) == Some("--doors") {
@@ -39,7 +44,12 @@ fn main() {
     let refs: Vec<(&str, &str)> = texts.iter().map(|(g, t)| (g.as_str(), t.as_str())).collect();
 
     let t0 = Instant::now();
-    let logic = generator::Logic::from_games(&refs).unwrap_or_else(|e| panic!("{e}"));
+    let mut logic = generator::Logic::from_games(&refs).unwrap_or_else(|e| panic!("{e}"));
+    if !round_trip {
+        for g in &mut logic.games {
+            g.round_trip = false;
+        }
+    }
     let t_load = t0.elapsed();
     let t1 = Instant::now();
     let mut settings = generator::Settings { seed, ..Default::default() };

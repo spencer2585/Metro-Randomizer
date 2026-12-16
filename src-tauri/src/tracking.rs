@@ -9,7 +9,7 @@
 //! Building the logic takes a moment (parsing every game's logic.json), so it's
 //! kept per run; the reachability is redone when the run's event log grows.
 
-use generator::state::{fixed_contents, sweep, State};
+use generator::state::{fixed_contents, locations_in_logic, sweep, State};
 use generator::{Doors, Logic, Spoiler};
 use std::collections::{HashMap, HashSet};
 use std::path::{Path, PathBuf};
@@ -18,6 +18,8 @@ use std::sync::{Arc, Mutex};
 pub struct Game {
     pub id: String,
     pub dir: PathBuf,
+    /// The run's "round trip" option (door runs; item runs always have it).
+    pub round_trip: bool,
 }
 
 /// Where each item location stands.
@@ -66,6 +68,11 @@ fn build(run_dir: &Path, games: &[Game]) -> Result<Built, String> {
     let mut logic = Logic::from_games(&pairs)?;
     let doors_on = !spoiler.doors.is_empty();
     if doors_on {
+        for (gi, g) in games.iter().enumerate() {
+            if !g.round_trip {
+                logic.games[gi].round_trip = false;
+            }
+        }
         // The run's door layout, as the generator made it.
         let mut doors = Doors::default();
         let all = generator::DoorOptions {
@@ -160,6 +167,9 @@ fn evaluate(b: &Built, run_dir: &Path) -> Status {
     let mut collected = vec![false; logic.locations.len()];
     sweep(logic, &mut state, &contents, &mut collected);
 
+    // Round trips: somewhere you can't get back from yet still counts if what's there
+    // (an event) gets you back, as the generator counts it.
+    let in_logic = locations_in_logic(logic, &state, &contents, &collected);
     let mut locations = HashMap::new();
     for p in &b.spoiler.placements {
         let key = (p.game.clone(), p.location.clone());
@@ -167,7 +177,7 @@ fn evaluate(b: &Built, run_dir: &Path) -> Status {
             LocStatus::Checked
         } else {
             match logic.game_index(&p.game).and_then(|gi| logic.location_in(gi, &p.location)) {
-                Some(i) if state.can_reach_location(logic, i) => LocStatus::Logic,
+                Some(i) if in_logic[i] => LocStatus::Logic,
                 _ => LocStatus::Locked,
             }
         };
@@ -226,7 +236,8 @@ mod tests {
             .iter()
             .map(|g| {
                 let def = crate::games::find(g["id"].as_str().unwrap()).unwrap();
-                super::Game { id: def.id.into(), dir: def.manifest.preset_dir(g["preset"].as_str().unwrap()).unwrap() }
+                let round_trip = g["options"]["round_trip"].as_bool() != Some(false);
+                super::Game { id: def.id.into(), dir: def.manifest.preset_dir(g["preset"].as_str().unwrap()).unwrap(), round_trip }
             })
             .collect();
         let t = std::time::Instant::now();

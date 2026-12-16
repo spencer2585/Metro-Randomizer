@@ -135,19 +135,44 @@ pub fn generate_with_doors(logic: &Logic, doors: &crate::doors::Doors, start: cr
     let mut settings = settings.clone();
     settings.flags.retain(|(n, _)| n != "entrances_randomized");
     settings.flags.push(("entrances_randomized".into(), true));
+    // A layout whose fill keeps failing is usually a bad layout: move on sooner.
+    if logic.games.iter().any(|g| g.round_trip) {
+        settings.max_attempts = settings.max_attempts.min(10);
+    }
     let mut last_err = String::new();
     let everything = everything_state(logic, &settings);
+    // Each round-trip game's early items, and nothing else.
+    let early = logic.games.iter().any(|g| g.round_trip && !g.early_items.is_empty()).then(|| {
+        let mut st = base_state(logic, &settings);
+        for g in logic.games.iter().filter(|g| g.round_trip) {
+            for &item in &g.early_items {
+                st.collect_placed(logic, Placed { item, progression: true });
+            }
+        }
+        st
+    });
+    let dbg = std::env::var("ER_DOOR_DEBUG").is_ok();
+    let t0 = std::time::Instant::now();
     for layout in 1..=100 {
-        let (shuffled, pairing, oneways) = match doors.connect(logic, start, &everything, &mut rng) {
+        if dbg {
+            eprintln!("[{:.1}s] layout {layout}: {last_err}", t0.elapsed().as_secs_f64());
+        }
+        let (shuffled, pairing, oneways) = match doors.connect(logic, start, &everything, early.as_ref(), &mut rng) {
             Ok(x) => x,
             Err(e) => {
                 last_err = format!("door layout {layout}: {e}");
                 continue;
             }
         };
+        if dbg {
+            eprintln!("[{:.1}s] connected", t0.elapsed().as_secs_f64());
+        }
         if let Err(e) = beatable_with_everything(&shuffled, &settings) {
             last_err = format!("door layout {layout}: {e}");
             continue;
+        }
+        if dbg {
+            eprintln!("[{:.1}s] beatable", t0.elapsed().as_secs_f64());
         }
         settings.seed = rng.gen::<u64>() & ((1 << 53) - 1);
         match generate(&shuffled, &settings) {
@@ -209,14 +234,70 @@ pub fn generate(logic: &Logic, settings: &Settings) -> Result<Output, String> {
                 let spoiler = make_spoiler(logic, settings, &contents, attempt)?;
                 return Ok(Output { contents, spoiler });
             }
-            Err(e) => last_err = e,
+            Err(e) => {
+                if std::env::var("ER_FILL_DEBUG").is_ok() {
+                    eprintln!("  attempt {attempt}: {e}");
+                }
+                last_err = e
+            }
         }
     }
     Err(format!("couldn't generate after {} attempts: {last_err}", settings.max_attempts))
 }
 
+/// Where `p` may go now: empty locations you can reach (and, for round-trip games, get
+/// back from, counting `p` and what's around there) with the items still to place.
+fn spots_for(
+    logic: &Logic,
+    settings: &Settings,
+    contents: &[Option<Placed>],
+    empty: &[usize],
+    items: &[Placed],
+    assumed: &[Placed],
+    p: Placed,
+) -> Vec<usize> {
+    let mut state = base_state(logic, settings);
+    for &other in items.iter().chain(assumed) {
+        state.collect_placed(logic, other);
+    }
+    let mut collected = vec![false; logic.locations.len()];
+    sweep(logic, &mut state, contents, &mut collected);
+    let mut candidates: Vec<usize> =
+        empty.iter().copied().filter(|&l| contents[l].is_none() && logic.can_place(p.item, l) && state.can_reach_location(logic, l)).collect();
+    // Round-trip games: a spot you can get to but not back from is still fine for
+    // `p` if `p` (and whatever else is around there) gets you back.
+    if logic.games.iter().any(|g| g.round_trip) {
+        let fwd = crate::state::forward(logic, &state);
+        let homes = crate::state::homes(logic);
+        let mut with_p = state.clone();
+        with_p.collect_placed(logic, p);
+        let mut memo: std::collections::HashMap<usize, bool> = std::collections::HashMap::new();
+        for &l in empty {
+            let loc = &logic.locations[l];
+            let r = loc.region as usize;
+            if contents[l].is_some() || state.regions[r] || !fwd[r] || !logic.can_place(p.item, l) || !state.eval(&loc.rule) {
+                continue;
+            }
+            if !logic.games[logic.regions[r].game as usize].round_trip {
+                continue;
+            }
+            let ok = *memo.entry(r).or_insert_with(|| {
+                // A location's own region: from where you get to it.
+                crate::state::stay_sources(logic, &state, &fwd, r)
+                    .into_iter().any(|s| state.regions[s] || crate::state::pocket(logic, &with_p, contents, &collected, s, &homes).0)
+            });
+            if ok {
+                candidates.push(l);
+            }
+        }
+    }
+    candidates
+}
+
 /// Place each item of `items` (taken from the back) with assumed fill. `assumed`
-/// are progression items still to be placed after these.
+/// are progression items still to be placed after these. When an item has nowhere
+/// to go, an item placed earlier in this call is taken back out of a spot that would
+/// do (AP's swap), and placed again later.
 fn assumed_fill(
     logic: &Logic,
     settings: &Settings,
@@ -226,22 +307,64 @@ fn assumed_fill(
     items: &mut Vec<Placed>,
     assumed: &[Placed],
 ) -> Result<(), String> {
+    let mut placed_here: Vec<usize> = Vec::new();
+    let mut swaps = 0;
     while let Some(p) = items.pop() {
-        let mut state = base_state(logic, settings);
-        for &other in items.iter().chain(assumed) {
-            state.collect_placed(logic, other);
+        let candidates = spots_for(logic, settings, contents, empty, items, assumed, p);
+        if !candidates.is_empty() {
+            let l = candidates[rng.gen_range(0..candidates.len())];
+            contents[l] = Some(p);
+            placed_here.push(l);
+            continue;
         }
-        let mut collected = vec![false; logic.locations.len()];
-        sweep(logic, &mut state, contents, &mut collected);
-        let candidates: Vec<usize> = empty
-            .iter()
-            .copied()
-            .filter(|&l| contents[l].is_none() && logic.can_place(p.item, l) && state.can_reach_location(logic, l))
-            .collect();
-        if candidates.is_empty() {
+        // Swap: free a spot taken earlier in this call if `p` could go there.
+        let mut done = false;
+        let mut tries: Vec<usize> = (0..placed_here.len()).collect();
+        tries.shuffle(rng);
+        for &k in tries.iter().take(12) {
+            if swaps >= 40 {
+                break;
+            }
+            let l2 = placed_here[k];
+            let q = contents[l2].take().unwrap();
+            items.push(q);
+            let c = spots_for(logic, settings, contents, empty, items, assumed, p);
+            if c.contains(&l2) {
+                contents[l2] = Some(p);
+                swaps += 1;
+                done = true;
+                break; // q stays at the end of `items`: placed next
+            }
+            items.pop();
+            contents[l2] = Some(q);
+        }
+        if !done {
+            if std::env::var("ER_FILL_DEBUG").is_ok() {
+                let mut st = base_state(logic, settings);
+                for &o in items.iter().chain(assumed) {
+                    st.collect_placed(logic, o);
+                }
+                let mut col = vec![false; logic.locations.len()];
+                crate::state::sweep_forward(logic, &mut st, contents, &mut col);
+                let fl = empty.iter().filter(|&&l| st.can_reach_location(logic, l)).count();
+                let fe = empty.iter().filter(|&&l| contents[l].is_none() && st.can_reach_location(logic, l)).count();
+                let mut st2 = base_state(logic, settings);
+                for &o in items.iter().chain(assumed) {
+                    st2.collect_placed(logic, o);
+                }
+                let mut col2 = vec![false; logic.locations.len()];
+                crate::state::sweep(logic, &mut st2, contents, &mut col2);
+                let rl = empty.iter().filter(|&&l| st2.can_reach_location(logic, l)).count();
+                eprintln!(
+                    "    {}: placed {} left {} assumed {}; fwd-reach {fl} (empty {fe}), rt-reach {rl}",
+                    logic.items[p.item as usize].name,
+                    placed_here.len(),
+                    items.len(),
+                    assumed.len()
+                );
+            }
             return Err(format!("no reachable spot for {}", logic.items[p.item as usize].name));
         }
-        contents[candidates[rng.gen_range(0..candidates.len())]] = Some(p);
     }
     Ok(())
 }
@@ -289,9 +412,30 @@ fn try_fill(logic: &Logic, settings: &Settings, rng: &mut ChaCha8Rng) -> Result<
     prefill_prog.shuffle(rng);
     prefill_prog.sort_by_key(|p| std::cmp::Reverse(freedom(logic, p.item, n)));
     pool_prog.shuffle(rng);
-
-    // 1. prefill progression, assuming the pool's progression is owned
+    // 1. prefill progression (dungeon keys: few spots each, so before the early items
+    // can take them), assuming the pool's progression is owned
     assumed_fill(logic, settings, rng, &mut contents, &empty, &mut prefill_prog, &pool_prog)?;
+
+    // Then each game's early items, each where it can be reached with only the early
+    // items placed after it (and the prefill), like AP's early items: Super Metroid's start needs
+    // Morph and Missiles before anything else can be counted on (with round trips).
+    let mut early: Vec<Placed> = Vec::new();
+    for g in logic.games.iter().filter(|g| g.round_trip) {
+        for &item in &g.early_items {
+            if let Some(i) = pool_prog.iter().position(|p| p.item == item) {
+                early.push(pool_prog.remove(i));
+            }
+        }
+    }
+    // Best effort: with doors shuffled there may be nothing you can get to and back
+    // from with no items at all; then they go in with the rest (placed first).
+    let before = contents.clone();
+    let all_early = early.clone();
+    if assumed_fill(logic, settings, rng, &mut contents, &empty, &mut early, &[]).is_err() {
+        contents = before;
+        pool_prog.extend(all_early);
+    }
+
     // 2. pool progression
     assumed_fill(logic, settings, rng, &mut contents, &empty, &mut pool_prog, &[])?;
 
@@ -359,9 +503,10 @@ fn make_spoiler(logic: &Logic, settings: &Settings, contents: &[Option<Placed>],
         if state.eval(&logic.completion) {
             break;
         }
+        let in_logic = crate::state::locations_in_logic(logic, &state, contents, &collected);
         let sphere: Vec<usize> = (0..logic.locations.len())
             .filter(|&i| !logic.locations[i].is_event() && !collected[i] && contents[i].is_some())
-            .filter(|&i| state.can_reach_location(logic, i))
+            .filter(|&i| in_logic[i])
             .collect();
         if sphere.is_empty() {
             return Err("playthrough got stuck".into());
@@ -437,8 +582,9 @@ fn level_spheres(logic: &Logic, settings: &Settings, contents: &[Option<Placed>]
             while events_found {
                 events_found = false;
                 sweep(logic, &mut state, &no_items, &mut scratch); // regions only
+                let in_logic = crate::state::locations_in_logic(logic, &state, contents, &collected);
                 for &i in &remaining {
-                    if state.can_reach_location(logic, i) {
+                    if in_logic[i] {
                         sphere.insert(i);
                     }
                 }

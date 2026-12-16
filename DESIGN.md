@@ -1195,6 +1195,48 @@ SDL had already listed them as plain joysticks, and our handler skipped joystick
   - Within SM, after a door into the Morph Ball Room → Landing Site.
   - All arrive and play on.
 
+**Round trips (added the same day):**
+- The worry (Spencer's): vanilla logic counts a place as reached even if the way back
+  out needs something you only get there (the Morph Ball gets you out of its room).
+  Counting such a place as "in logic" before you can leave it is how you get stuck.
+- Rule: a Super Metroid place only counts if, with what you have, you can also get
+  back to where the run started. Spencer: "back to where it started is fine".
+  - "Where it started": the root and where it leads, or anywhere in a game without
+    round trips (in a multi-game run, getting out of SM into ALttP is enough).
+  - **Pocket credit:** a place you can't get back from still counts if what you'd pick
+    up there (and around it) gets you back. Without this the vanilla start (Blue
+    Brinstar needs Morph and Missiles to climb out) can never be in logic.
+  - An item's or event's own spot ("(item)", "(fXXX)" regions, `"stay": true`) is fine
+    if where you reach it from is. With OoT in a door run the age split adds an
+    "@any age" spot after it, so this follows chains of them.
+  - Beating Mother Brain leads back to the ship (the escape is vanilla).
+- Where: `state::sweep` does a forward pass, a backward pass to the homes, then the
+  pockets, and repeats until nothing new is picked up. `state::returnable` is the
+  cheap version (no pockets) for the door layout search. `locations_in_logic` adds
+  pocket credit for locations whose items aren't taken yet (spheres, the run map).
+- Fill: `spots_for` counts the item being placed in the pocket check. SM's
+  `early_items` (Morph Ball, a Missile) go in right after dungeon prefill, each where
+  it can be reached with only the early items: AP-style early items. If that's
+  impossible they go in with the rest. `assumed_fill` also has AP's swap: up to 40
+  swaps, 12 tries each.
+- Doors: the greedy layout uses plain forward reach. Then links are swapped until every
+  place is reachable and returnable with every item, and (round trips on) at least 4
+  places are reachable and returnable with only the early items. A layout whose fill
+  fails 10 times is dropped.
+- Option: on for item runs always (no teleport home there). Door runs: game.json option
+  `round_trip`, default on. Off sets `games[i].round_trip = false` in the run's logic
+  (runs.rs, and the run map in tracking.rs). `er-gen --no-round-trip` for testing.
+- Checked:
+  - Item-only SM seeds 1–6: 0 stuck locations by an independent checker. Before: 11–15.
+  - `check_door_seed.py` does round trips too (`--no-round-trip` to turn it off). SM
+    door seeds with it on: PASS. A seed made with it off: FAIL under round trips
+    (2/99), PASS without, so the checker does tell them apart.
+- Generation time: SM door seeds about 3–50 s. SM + ALttP + FRLG door seeds 10 s to
+  2 min (about 20 s with round trips off); most of it is fill attempts on layouts
+  that don't work out (ALttP dungeon keys). All five games with doors: about 20 s.
+- `check_door_seed.py` still can't read OoT's age-split doors, so the five-game seed
+  isn't checked independently.
+
 **Not done:**
 - **Tracker pack:** Spencer doesn't have one yet.
 - **Elevators** taken in play (only arriving through one is tested).

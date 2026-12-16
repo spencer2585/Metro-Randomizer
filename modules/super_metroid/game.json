@@ -24,6 +24,11 @@
   "presets": [
     { "id": "casual", "name": "Casual · room-by-room logic (sm-json-data), Landing Site start", "slot_name": "SM" }
   ],
+  "options": [
+    { "id": "round_trip", "label": "Round trips", "affects": "rom", "doors_only": true, "type": "bool", "default": true,
+      "text": "Only count places you can get back from",
+      "help": "Logic only counts an item or boss if you can also get back to where the run started from it, with what you have by then (or what you'd find on the way). Off: anywhere you can get to counts, and a teleport home gets you out. Item-only runs always have this on." }
+  ],
   "spawns": [
     {"id": "ship", "name": "Landing Site", "place": "Landing Site",
      "target": {"door": "Parlor and Alcatraz: Top Right Door / Landing Site: Bottom Left Door", "side": "outside"}}

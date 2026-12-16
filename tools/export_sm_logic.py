@@ -709,6 +709,8 @@ def main():
                     lock = dnf_and(lock, alts)
                 for st in states[nid]:
                     add_exit(rname(room, nid, st), item_r, dnf_rule(lock, skill, st))
+                # Standing at the item is standing at the node (round trips).
+                region(item_r)["stay"] = True
                 region(item_r)["locations"].append(loc)
             for fl in n.get("yields", []):
                 if fl in data.flags and fl not in ("f_BeatSuperMetroid", "f_ZebesSetAblaze", "f_AnimalsSaved"):
@@ -774,6 +776,11 @@ def main():
             continue
         ev_r = f"{rn} ({fl})"
         add_exit(rn, ev_r, rule)
+        region(ev_r)["stay"] = True
+        if fl == "f_DefeatedMotherBrain":
+            # The goal: the escape (vanilla doors, not in logic) takes you back to the
+            # ship, so the round trip holds.
+            add_exit(ev_r, "Landing Site: Ship", {"rule": "True_"})
         region(ev_r)["locations"].append(("event", fl))
 
     # ---- output ----
@@ -783,7 +790,7 @@ def main():
     loc_seen = set()
     for r in regions.values():
         exits = [{"name": to, "to": to, "rule": r_or(rules)} for to, rules in r["exits"].items()]
-        out_regions.append({"name": r["name"], "exits": exits})
+        out_regions.append({"name": r["name"], "exits": exits, **({"stay": True} if r.get("stay") else {})})
         for l in r["locations"]:
             if isinstance(l, tuple):
                 name = f"{l[1]} @ {r['name']}"
@@ -847,7 +854,12 @@ def main():
         "format": 2,
         "game": "Super Metroid",
         "world_version": "sm-json-data " + skill.get("data_version", ""),
-        "options": {"skill": skill["name"]},
+        # Only count a place as reached if you can get back from it (see DESIGN.md):
+        # the generator's round-trip sweep.
+        "options": {"skill": skill["name"], "round_trip": True,
+                    # Placed last by the fill, so they end up early: the start (Blue
+                    # Brinstar) has no way back up without Morph and Missiles.
+                    "early_items": ["Morph Ball", "Missile"]},
         "start_region": start,
         "completion": {"rule": "Has", "item_name": "f_DefeatedMotherBrain", "count": 1},
         "precollected": [],

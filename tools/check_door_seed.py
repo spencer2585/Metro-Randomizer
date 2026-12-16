@@ -7,6 +7,10 @@ the spoiler put at each reachable location, and repeats until nothing changes.
 The seed passes if every game's goal is reached and, for full-accessibility
 games, every location. Shares no code with the Rust generator.
 
+Games with round trips on (Super Metroid) only count a place if you can also get
+back to where the run started from it, with what you have plus what you'd pick up
+on the way (--no-round-trip turns this off, as the run option does).
+
     python check_door_seed.py spoiler.json frlg=<preset dir> alttp=<preset dir>
 """
 
@@ -19,8 +23,10 @@ from check_logic import collect, evaluate, is_progression
 
 
 def main() -> None:
-    spoiler = json.loads(Path(sys.argv[1]).read_text())
-    presets = dict(a.split("=", 1) for a in sys.argv[2:])
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    round_trip_on = "--no-round-trip" not in sys.argv
+    spoiler = json.loads(Path(args[0]).read_text())
+    presets = dict(a.split("=", 1) for a in args[1:])
     games = spoiler["games"]
     data = {g: json.loads((Path(presets[g]) / "logic.json").read_text()) for g in games}
     doors = {g: {d["name"]: d for d in json.loads((Path(presets[g]) / "doors.json").read_text())["doors"]} for g in games}
@@ -59,33 +65,86 @@ def main() -> None:
     for g in games:
         for l in data[g]["locations"]:
             locs.setdefault((g, l["region"]), []).append(l)
-    reached = {(start, data[start]["start_region"])}
-    got = set()
-    changed = True
-    while changed:
-        changed = False
-        regions_of = {g: {r for (gg, r) in reached if gg == g} for g in games}
-        for (g, region) in list(reached):
-            for rule, to in exits.get((g, region), {}).values():
-                if to and to not in reached and evaluate(rule, items[g], regions_of[g], flags):
-                    reached.add(to)
-                    regions_of[to[0]].add(to[1])
+    root = (start, data[start]["start_region"])
+    homes = {root} | {to for _, to in exits[root].values() if to}
+    strict = {g: round_trip_on and bool(data[g]["options"].get("round_trip")) for g in games}
+    stay = {(g, r["name"]) for g in games for r in data[g]["regions"] if r.get("stay")}
+    preds = {}
+    for src, ex in exits.items():
+        for rule, to in ex.values():
+            if to:
+                preds.setdefault(to, []).append((src, rule))
+
+    def pick_up(key, l, items):
+        g = key[0]
+        if l["id"] is None:
+            collect(data[g], items[g], l["event_item"])
+        elif key in placed:
+            p = placed[key]
+            collect(data[p["item_game"]], items[p["item_game"]], p["item"], p["progression"])
+        elif l.get("locked_item"):
+            collect(data[g], items[g], l["locked_item"])
+
+    def walk(starts, items, got, take):
+        """Everywhere you can get to from `starts`; with `take`, picking up what's
+        there as you go (into `items`/`got`, which the caller may pass as copies)."""
+        reached = set(starts)
+        changed = True
+        while changed:
+            changed = False
+            regions_of = {g: {r for (gg, r) in reached if gg == g} for g in games}
+            for (g, region) in list(reached):
+                for rule, to in exits.get((g, region), {}).values():
+                    if to and to not in reached and evaluate(rule, items[g], regions_of[g], flags):
+                        reached.add(to)
+                        regions_of[to[0]].add(to[1])
+                        changed = True
+                if not take:
+                    continue
+                for l in locs.get((g, region), []):
+                    key = (g, l["name"])
+                    if key in got or not evaluate(l["rule"], items[g], regions_of[g], flags):
+                        continue
+                    got.add(key)
                     changed = True
+                    pick_up(key, l, items)
+        return reached
+
+    got = set()
+    while True:
+        reached = walk({root}, items, set(), False)
+        regions_of = {g: {r for (gg, r) in reached if gg == g} for g in games}
+        new = []
+        back = {}  # start region -> can get home from it (with a pocket)
+
+        def returns(region):
+            if region not in back:
+                pocket_items = {g: Counter(c) for g, c in items.items()}
+                back[region] = bool(walk({region}, pocket_items, set(got), True) & homes)
+            return back[region]
+
+        for (g, region) in reached:
             for l in locs.get((g, region), []):
                 key = (g, l["name"])
                 if key in got or not evaluate(l["rule"], items[g], regions_of[g], flags):
                     continue
-                got.add(key)
-                changed = True
-                if l["id"] is None:
-                    collect(data[g], items[g], l["event_item"])
-                elif key in placed:
-                    p = placed[key]
-                    collect(data[p["item_game"]], items[p["item_game"]], p["item"], p["progression"])
-                elif l.get("locked_item"):
-                    collect(data[g], items[g], l["locked_item"])
+                if strict[g]:
+                    if (g, region) in stay:
+                        froms = [src for src, rule in preds.get((g, region), [])
+                                 if src in reached and evaluate(rule, items[src[0]], regions_of[src[0]], flags)]
+                    else:
+                        froms = [(g, region)]
+                    if not any(returns(f) for f in froms):
+                        continue
+                new.append((key, l))
+        if not new:
+            break
+        for key, l in new:
+            got.add(key)
+            pick_up(key, l, items)
 
     ok = True
+    reached = walk({root}, items, set(), False)
     for g in games:
         regions_of = {r for (gg, r) in reached if gg == g}
         goal = evaluate(data[g]["completion"], items[g], regions_of, flags)

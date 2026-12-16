@@ -197,7 +197,8 @@ mod tests {
         let out = std::path::PathBuf::from(out);
         let m = crate::runs::modules_dir();
         let dirs = [("frlg", "FireRed", m.join("pokemon_frlg/firered")), ("alttp", "ALttP", m.join("alttp/open"))];
-        let games: Vec<crate::tracking::Game> = dirs.iter().map(|(id, _, d)| crate::tracking::Game { id: id.to_string(), dir: d.clone() }).collect();
+        let games: Vec<crate::tracking::Game> =
+            dirs.iter().map(|(id, _, d)| crate::tracking::Game { id: id.to_string(), dir: d.clone(), round_trip: true }).collect();
         let status = crate::tracking::status(&run, &games).unwrap();
         let with = super::rooms_with_maps(&dirs.iter().map(|(i, _, d)| (i.to_string(), d.clone())).collect::<Vec<_>>());
         let gs: Vec<(String, String, std::path::PathBuf)> = dirs.iter().map(|(i, n, d)| (i.to_string(), n.to_string(), d.clone())).collect();

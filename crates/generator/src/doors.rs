@@ -163,6 +163,10 @@ pub struct Door {
     pub in_ages: [bool; 2],
 }
 
+/// With round trips: how many places a door layout must let you get to and back
+/// from with only the early items.
+const EARLY_SPOTS: usize = 4;
+
 /// Every game's doors, in game order.
 #[derive(Clone, Debug, Default)]
 pub struct Doors {
@@ -370,6 +374,7 @@ impl Doors {
         logic: &Logic,
         start: GameIdx,
         everything: &crate::state::State,
+        early: Option<&crate::state::State>,
         rng: &mut impl Rng,
     ) -> Result<(Logic, Vec<usize>, Vec<OneWayTarget>), String> {
         let n = self.doors.len();
@@ -397,7 +402,7 @@ impl Doors {
             st.regions = vec![false; l.regions.len()];
             let contents = crate::state::fixed_contents(l);
             let mut collected = vec![false; l.locations.len()];
-            crate::state::sweep(l, &mut st, &contents, &mut collected);
+            crate::state::sweep_forward(l, &mut st, &contents, &mut collected);
             st.regions
         };
         // How many other door ends you can get to from where each door end lands
@@ -410,7 +415,7 @@ impl Doors {
             st.regions = vec![false; vanilla.regions.len()];
             let contents = crate::state::fixed_contents(&vanilla);
             let mut collected = vec![false; vanilla.locations.len()];
-            crate::state::sweep(&vanilla, &mut st, &contents, &mut collected);
+            crate::state::sweep_forward(&vanilla, &mut st, &contents, &mut collected);
             let local = |from: Option<RegionId>, own: usize| -> usize {
                 let Some(from) = from else { return 0 };
                 let mut seen = vec![false; l.regions.len()];
@@ -496,7 +501,7 @@ impl Doors {
             if !done {
                 // Greedy got stuck (Super Metroid's rooms have one-way parts): link the
                 // rest at random and repair the layout by swapping links.
-                if let Some(p) = self.repair(&mut l, &ids, everything, &mut pairing, &mut out_free, &mut in_free, rng) {
+                if let Some(p) = self.repair(&mut l, &ids, everything, early, &mut pairing, &mut out_free, &mut in_free, rng) {
                     return Ok((l, p, targets));
                 }
                 let (e, _) = ends[0];
@@ -513,7 +518,13 @@ impl Doors {
                 return Err(format!("no safe link for {}", self.doors[e].name));
             }
         }
-        Ok((l, pairing, targets))
+        // The greedy build only keeps door ends reachable: some places (an event behind
+        // a one-way, or, with round trips, somewhere you can't get back from) may still
+        // be out of reach. Fix that by swapping links.
+        match self.swap_until_ok(&mut l, &ids, everything, early, &mut pairing, rng) {
+            Some(p) => Ok((l, p, targets)),
+            None => Err("couldn't make every place reachable (and returnable)".into()),
+        }
     }
 
     /// Finish a partial layout at random, then swap pairs of links (same kinds) until
@@ -525,6 +536,7 @@ impl Doors {
         l: &mut Logic,
         ids: &[Resolved],
         everything: &crate::state::State,
+        early: Option<&crate::state::State>,
         pairing: &mut [usize],
         out_free: &mut [bool],
         in_free: &mut [bool],
@@ -584,22 +596,67 @@ impl Doors {
             out_free[a] = false;
             in_free[pairing[a]] = false;
         }
+        self.swap_until_ok(l, ids, everything, early, pairing, rng)
+    }
+
+    /// Swap pairs of links (same kinds) until every goal, and every location of a
+    /// full-accessibility game, can be reached with every item, by the real rules
+    /// (round trips included). None if that doesn't happen within a few thousand swaps.
+    fn swap_until_ok(
+        &self,
+        l: &mut Logic,
+        ids: &[Resolved],
+        everything: &crate::state::State,
+        early: Option<&crate::state::State>,
+        pairing: &mut [usize],
+        rng: &mut impl Rng,
+    ) -> Option<Vec<usize>> {
+        let n = self.doors.len();
+        let link = |l: &mut Logic, a: usize, b: usize| {
+            ids[a].out.point(l, &ids[b].out);
+            ids[b].inside.point(l, &ids[a].inside);
+        };
         let score = |l: &Logic| -> usize {
             let mut st = everything.clone();
             st.regions = vec![false; l.regions.len()];
             let contents = crate::state::fixed_contents(l);
             let mut collected = vec![false; l.locations.len()];
-            crate::state::sweep(l, &mut st, &contents, &mut collected);
+            crate::state::sweep_forward(l, &mut st, &contents, &mut collected);
+            // Round trips: only count places you can also get back from (no pockets:
+            // with every item there's nothing left to pick up but events).
+            let rt = l.games.iter().any(|g| g.round_trip);
+            if rt {
+                st.regions = crate::state::returnable(l, &st);
+            }
             let mut bad = 0;
             for (gi, g) in l.games.iter().enumerate() {
                 if !st.eval(&g.completion) {
                     bad += 1000;
                 }
                 if g.full_accessibility {
-                    bad += (0..l.locations.len())
-                        .filter(|&li| l.locations[li].game as usize == gi && !l.locations[li].is_event() && !st.can_reach_location(l, li))
-                        .count();
+                    let miss: Vec<usize> =
+                        (0..l.locations.len()).filter(|&li| l.locations[li].game as usize == gi && !st.can_reach_location(l, li)).collect();
+                    if std::env::var("ER_SCORE_DEBUG").is_ok() && !miss.is_empty() {
+                        eprintln!(
+                            "score: {} misses {} e.g. {:?}",
+                            g.id,
+                            miss.len(),
+                            miss.iter().take(4).map(|&li| &l.locations[li].name).collect::<Vec<_>>()
+                        );
+                    }
+                    bad += miss.len();
                 }
+            }
+            // Round trips: with only the early items (Super Metroid's Morph Ball and
+            // Missiles), enough places to get to and back from to put them in.
+            if let (true, Some(e)) = (rt, early) {
+                let mut st = e.clone();
+                st.regions = vec![false; l.regions.len()];
+                let mut collected = vec![false; l.locations.len()];
+                crate::state::sweep_forward(l, &mut st, &contents, &mut collected);
+                st.regions = crate::state::returnable(l, &st);
+                let open = (0..l.locations.len()).filter(|&li| !l.locations[li].is_event() && st.can_reach_location(l, li)).count();
+                bad += 100 * EARLY_SPOTS.saturating_sub(open);
             }
             bad
         };
@@ -787,7 +844,7 @@ fn split_by_age(l: &mut Logic, aged: &[GameIdx]) {
             continue;
         }
         let r = &l.regions[ri];
-        let c = Region { name: format!("{}{ADULT_COPY}", r.name), game: r.game, exits: r.exits.clone(), locations: Vec::new() };
+        let c = Region { name: format!("{}{ADULT_COPY}", r.name), game: r.game, exits: r.exits.clone(), locations: Vec::new(), stay: r.stay };
         copy[ri] = Some(l.regions.len() as RegionId);
         l.regions.push(c);
     }
@@ -808,7 +865,7 @@ fn split_by_age(l: &mut Logic, aged: &[GameIdx]) {
             }
             let name = l.regions[ri].name.clone();
             let game = l.regions[ri].game;
-            l.regions.push(Region { name: format!("{name} @any age"), game, exits: Vec::new(), locations: locs });
+            l.regions.push(Region { name: format!("{name} @any age"), game, exits: Vec::new(), locations: locs, stay: true });
             for from in [ri as RegionId, c] {
                 l.regions[from as usize].exits.push(Exit { name: format!("{name} locations"), to: Some(here), rule: Rule::True });
             }
