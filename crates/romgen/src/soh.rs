@@ -367,6 +367,7 @@ mod tests {
             owner: 2,
             code: None,
             trap: false,
+            progression: true,
         }];
         let slots = Slots { me: 1, names: vec!["OoT".into(), "ALttP".into()] };
         let doc: Value = serde_json::from_slice(&preset.build(&items, &slots, 1, None).unwrap()).unwrap();

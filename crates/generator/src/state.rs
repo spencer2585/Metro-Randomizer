@@ -96,35 +96,74 @@ impl State {
 /// nothing changes. `contents[loc]` is the item at each location (events carry
 /// their own); `collected` marks locations already taken so each is collected once.
 pub fn sweep(logic: &Logic, state: &mut State, contents: &[Option<Placed>], collected: &mut [bool]) {
+    // Worklist version of "repeat until nothing changes": regions are expanded once,
+    // and exits/locations whose rule failed are re-checked whenever something new
+    // was collected. Same fixed point as the plain loop (rules only get easier).
     state.regions[logic.start as usize] = true;
+    let mut queue: Vec<u16> = (0..logic.regions.len() as u16).filter(|&r| state.regions[r as usize]).collect();
+    let mut blocked_exits: Vec<(u16, u16)> = Vec::new(); // (region, exit index)
+    let mut blocked_locs: Vec<usize> = Vec::new();
     loop {
-        let mut changed = false;
-        for (ri, region) in logic.regions.iter().enumerate() {
-            if !state.regions[ri] {
-                continue;
-            }
-            for exit in &region.exits {
+        let mut got_item = false;
+        while let Some(ri) = queue.pop() {
+            let region = &logic.regions[ri as usize];
+            for (ei, exit) in region.exits.iter().enumerate() {
                 if let Some(to) = exit.to {
-                    if !state.regions[to as usize] && state.eval(&exit.rule) {
+                    if state.regions[to as usize] {
+                        continue;
+                    }
+                    if state.eval(&exit.rule) {
                         state.regions[to as usize] = true;
-                        changed = true;
+                        queue.push(to);
+                    } else {
+                        blocked_exits.push((ri, ei as u16));
                     }
                 }
             }
             for &li in &region.locations {
-                if collected[li] {
+                if collected[li] || contents[li].is_none() {
                     continue;
                 }
-                if let Some(p) = contents[li] {
-                    if state.eval(&logic.locations[li].rule) {
-                        collected[li] = true;
-                        state.collect_placed(logic, p);
-                        changed = true;
-                    }
+                if state.eval(&logic.locations[li].rule) {
+                    collected[li] = true;
+                    state.collect_placed(logic, contents[li].unwrap());
+                    got_item = true;
+                } else {
+                    blocked_locs.push(li);
                 }
             }
         }
-        if !changed {
+        // Region rules ("can reach") can also open up as regions are reached.
+        let mut changed = got_item;
+        let exits = std::mem::take(&mut blocked_exits);
+        for (ri, ei) in exits {
+            let exit = &logic.regions[ri as usize].exits[ei as usize];
+            let to = exit.to.unwrap();
+            if state.regions[to as usize] {
+                continue;
+            }
+            if state.eval(&exit.rule) {
+                state.regions[to as usize] = true;
+                queue.push(to);
+                changed = true;
+            } else {
+                blocked_exits.push((ri, ei));
+            }
+        }
+        let locs = std::mem::take(&mut blocked_locs);
+        for li in locs {
+            if collected[li] {
+                continue;
+            }
+            if state.eval(&logic.locations[li].rule) {
+                collected[li] = true;
+                state.collect_placed(logic, contents[li].unwrap());
+                changed = true;
+            } else {
+                blocked_locs.push(li);
+            }
+        }
+        if !changed && queue.is_empty() {
             break;
         }
     }

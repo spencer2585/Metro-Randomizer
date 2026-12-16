@@ -1,0 +1,56 @@
+{
+ "name": "Casual",
+ "data_version": "",
+ "note": "Map Rando's Implicit + Basic techs (wall jumps, mid-air morph, frozen enemies, simple shinesparks from a full 33-tile run) without heat runs, plus understanding when Zebes wakes up. Shinesparks stay in because vanilla needs them for 5 items. Damage counts double (leniency 2).",
+ "techs": [
+  "canStopOnADime",
+  "canTrivialMidAirMorph",
+  "canUseGrapple",
+  "canTurnaroundSpinJump",
+  "canUseEnemies",
+  "canTrivialUseFrozenEnemies",
+  "canEscapeEnemyGrab",
+  "canSpecialBeamAttack",
+  "canDash",
+  "canMidAirMorph",
+  "canWallJump",
+  "canUseFrozenEnemies",
+  "canAwakenZebes",
+  "canShinespark"
+ ],
+ "notables": [
+  [
+   "Crab Hole",
+   "Gravity Space Jump Climb"
+  ],
+  [
+   "Shaktool Room",
+   "Reverse"
+  ]
+ ],
+ "shinecharge_tiles": 33,
+ "damage_leniency": 2,
+ "ammo_leniency": 1.5,
+ "boss_ammo_leniency": 1.5,
+ "boss_energy": {
+  "Phantoon": 150,
+  "Draygon": 200,
+  "Ridley": 250,
+  "Mother Brain 2": 200,
+  "Botwoon 1": 100,
+  "Botwoon 2": 0,
+  "Golden Torizo": 200,
+  "Crocomire": 50
+ },
+ "out_of_logic": [
+  "Missile (green Maridia shinespark)"
+ ],
+ "out_of_logic_note": "Vanilla needs a run in from the next room for this one; it stays a vanilla missile pack and is never required.",
+ "max_packs": {
+  "Missile": 10,
+  "Super": 6,
+  "PowerBomb": 4
+ },
+ "max_tanks": 10,
+ "max_note": "Ways that need more than this many packs of an ammo type, or more Energy + Reserve Tanks, aren't in logic."
+}

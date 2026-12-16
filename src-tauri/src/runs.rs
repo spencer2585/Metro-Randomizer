@@ -19,7 +19,7 @@ pub const GENERATOR_VERSION: &str = env!("CARGO_PKG_VERSION");
 /// games ("runs.runner"). Keep in step with the matches in `create`; the module check
 /// makes sure every manifest names known ones.
 #[allow(dead_code)] // read by the module check
-pub const BUILDERS: &[&str] = &["gen3", "alttp", "soh"];
+pub const BUILDERS: &[&str] = &["gen3", "alttp", "sm", "soh"];
 #[allow(dead_code)]
 pub const RUNNERS: &[&str] = &["soh"];
 
@@ -258,6 +258,7 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
                 romgen::gen3::Preset::load(&l.dir)?.build_for_play(&base_rom, &items, &slots, &levels)?
             }
             "alttp" => romgen::alttp::Preset::load(&l.dir)?.build(&base_rom, &items, &slots, &elsewhere)?,
+            "sm" => romgen::sm::Preset::load(&l.dir)?.build(&base_rom, &items, &slots, &romgen::sm::own_items(&out.spoiler, &g.id))?,
             other => return Err(format!("{}: no ROM builder called {other:?} in this app", l.def.name)),
         };
         roms.push(rom);

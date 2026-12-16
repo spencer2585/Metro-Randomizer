@@ -10,7 +10,10 @@
 //!
 //! Kinds: "building" and "dungeon" pair within their kind; OoT's two-way overworld
 //! transitions ("overworld", a run option) pair with buildings and each other (one
-//! mixed pool), so leaving an area can lead into a house in any game.
+//! mixed pool), so leaving an area can lead into a house in any game. Super Metroid's
+//! doors ("sm_horizontal", "sm_vertical", "sm_elevator": every transition, outside =
+//! the side that exits right/down) pair within their kind inside Super Metroid, and
+//! with any door of another game.
 //!
 //! One-way entrances (OoT's warp songs and owl drops, run options) are `oneways`: each
 //! is pointed at a door end of the building/overworld pool, in its own game or any game,
@@ -261,6 +264,11 @@ impl Doors {
     /// pass through them with carries over (see `split_by_age`).
     pub fn fits(&self, a: usize, b: usize) -> bool {
         let (da, db) = (&self.doors[a], &self.doors[b]);
+        if da.game != db.game && (is_sm(&da.kind) || is_sm(&db.kind)) {
+            // A Super Metroid door can lead into any other game's door: only Samus's own
+            // transitions need to keep their direction (left/right, up/down, elevator).
+            return true;
+        }
         pool(&da.kind) == pool(&db.kind) && !(da.aged && db.aged && da.game == db.game && da.out_ages != db.out_ages)
     }
 
@@ -392,6 +400,36 @@ impl Doors {
             crate::state::sweep(l, &mut st, &contents, &mut collected);
             st.regions
         };
+        // How many other door ends you can get to from where each door end lands
+        // (with every item, in the doors-disconnected logic): 0 = a dead end. While
+        // there are plenty of open ends, dead ends are linked first; when few are left,
+        // places that open up more.
+        let fanout: Vec<[usize; 2]> = {
+            let vanilla = self.apply(logic, &identity, start)?;
+            let mut st = everything.clone();
+            st.regions = vec![false; vanilla.regions.len()];
+            let contents = crate::state::fixed_contents(&vanilla);
+            let mut collected = vec![false; vanilla.locations.len()];
+            crate::state::sweep(&vanilla, &mut st, &contents, &mut collected);
+            let local = |from: Option<RegionId>, own: usize| -> usize {
+                let Some(from) = from else { return 0 };
+                let mut seen = vec![false; l.regions.len()];
+                let mut todo = vec![from];
+                seen[from as usize] = true;
+                while let Some(r) = todo.pop() {
+                    for e in &l.regions[r as usize].exits {
+                        if let Some(t) = e.to {
+                            if !seen[t as usize] && st.eval(&e.rule) {
+                                seen[t as usize] = true;
+                                todo.push(t);
+                            }
+                        }
+                    }
+                }
+                (0..n).filter(|&i| i != own).map(|i| ids[i].out.can_take(&seen) as usize + ids[i].inside.can_take(&seen) as usize).sum()
+            };
+            (0..n).map(|j| [local(ids[j].out.to[0], j), local(ids[j].inside.to[0], j)]).collect()
+        };
         let link = |l: &mut Logic, a: usize, b: usize| {
             ids[a].out.point(l, &ids[b].out);
             ids[b].inside.point(l, &ids[a].inside);
@@ -416,36 +454,182 @@ impl Doors {
             if ends.is_empty() {
                 return Err("door layout closed off before every door was linked".into());
             }
-            let &(e, outside) = ends.choose(rng).unwrap();
-            // Candidate partners: free opposite ends that fit, ones that open somewhere new first.
-            let mut cands: Vec<usize> = (0..n)
-                .filter(|&j| self.fits(e, j) && if outside { in_free[j] } else { out_free[j] })
-                .collect();
-            cands.shuffle(rng);
-            let reached = |j: usize| if outside { ids[j].out.landed(&r) } else { ids[j].inside.landed(&r) };
-            cands.sort_by_key(|&j| reached(j)); // false (new) first
+            ends.shuffle(rng);
             let free_left = out_free.iter().filter(|&&f| f).count() - 1;
             let mut done = false;
-            for j in cands {
-                let (a, b) = if outside { (e, j) } else { (j, e) };
-                link(&mut l, a, b);
-                let r2 = reach(&l);
-                let open = (0..n)
-                    .any(|i| (out_free[i] && i != a && ids[i].out.can_take(&r2)) || (in_free[i] && i != b && ids[i].inside.can_take(&r2)));
-                if free_left == 0 || open {
+            let mut tried = 0;
+            for &(e, outside) in &ends {
+                // Candidate partners: free opposite ends that fit, ones that open somewhere new first.
+                let mut cands: Vec<usize> = (0..n)
+                    .filter(|&j| self.fits(e, j) && if outside { in_free[j] } else { out_free[j] })
+                    .collect();
+                cands.shuffle(rng);
+                let reached = |j: usize| if outside { ids[j].out.landed(&r) } else { ids[j].inside.landed(&r) };
+                let plenty = ends.len() >= 8;
+                let fan = |j: usize| fanout[j][if outside { 0 } else { 1 }] as i64;
+                // New places first; then dead ends first while there are plenty of open ends.
+                cands.sort_by_key(|&j| (reached(j), if plenty { fan(j) } else { -fan(j) }));
+                for j in cands {
+                    let (a, b) = if outside { (e, j) } else { (j, e) };
+                    link(&mut l, a, b);
+                    let r2 = reach(&l);
                     out_free[a] = false;
                     in_free[b] = false;
-                    pairing[a] = b;
-                    done = true;
+                    let open = (0..n).any(|i| (out_free[i] && ids[i].out.can_take(&r2)) || (in_free[i] && ids[i].inside.can_take(&r2)));
+                    if free_left == 0 || open {
+                        pairing[a] = b;
+                        done = true;
+                        break;
+                    }
+                    out_free[a] = true;
+                    in_free[b] = true;
+                    unlink(&mut l, a, b);
+                }
+                if done {
                     break;
                 }
-                unlink(&mut l, a, b);
+                tried += 1;
+                if tried >= 16 {
+                    break;
+                }
             }
             if !done {
+                // Greedy got stuck (Super Metroid's rooms have one-way parts): link the
+                // rest at random and repair the layout by swapping links.
+                if let Some(p) = self.repair(&mut l, &ids, everything, &mut pairing, &mut out_free, &mut in_free, rng) {
+                    return Ok((l, p, targets));
+                }
+                let (e, _) = ends[0];
+                if std::env::var("ER_DOOR_DEBUG").is_ok() {
+                    let mut free: HashMap<&str, usize> = HashMap::new();
+                    for i in 0..n {
+                        if out_free[i] {
+                            *free.entry(self.doors[i].kind.as_str()).or_default() += 1;
+                        }
+                    }
+                    let fr: Vec<String> = ends.iter().map(|&(i, o)| format!("{} {} ({})", self.doors[i].name, if o { "out" } else { "in" }, self.doors[i].kind)).collect();
+                    eprintln!("stuck: free {free:?}; ends {fr:?}");
+                }
                 return Err(format!("no safe link for {}", self.doors[e].name));
             }
         }
         Ok((l, pairing, targets))
+    }
+
+    /// Finish a partial layout at random, then swap pairs of links (same kinds) until
+    /// every location of a full-accessibility game and every goal can be reached with
+    /// every item. None if that doesn't happen within a few thousand swaps.
+    #[allow(clippy::too_many_arguments)]
+    fn repair(
+        &self,
+        l: &mut Logic,
+        ids: &[Resolved],
+        everything: &crate::state::State,
+        pairing: &mut [usize],
+        out_free: &mut [bool],
+        in_free: &mut [bool],
+        rng: &mut impl Rng,
+    ) -> Option<Vec<usize>> {
+        let n = self.doors.len();
+        let link = |l: &mut Logic, a: usize, b: usize| {
+            ids[a].out.point(l, &ids[b].out);
+            ids[b].inside.point(l, &ids[a].inside);
+        };
+        // Complete the pairing with a bipartite matching (outsides to insides that fit),
+        // starting from the links made so far; augmenting paths may move some of them.
+        let mut owner: Vec<Option<usize>> = vec![None; n]; // inside b -> outside a
+        for a in 0..n {
+            if !out_free[a] {
+                owner[pairing[a]] = Some(a);
+            }
+        }
+        let mut cand: Vec<Vec<usize>> = (0..n)
+            .map(|a| {
+                let mut c: Vec<usize> = (0..n).filter(|&b| self.fits(a, b)).collect();
+                c.shuffle(rng);
+                c
+            })
+            .collect();
+        fn augment(a: usize, cand: &[Vec<usize>], owner: &mut [Option<usize>], seen: &mut [bool]) -> bool {
+            for &b in &cand[a] {
+                if seen[b] {
+                    continue;
+                }
+                seen[b] = true;
+                if owner[b].is_none_or(|o| augment(o, cand, owner, seen)) {
+                    owner[b] = Some(a);
+                    return true;
+                }
+            }
+            false
+        }
+        let mut outs: Vec<usize> = (0..n).filter(|&i| out_free[i]).collect();
+        outs.shuffle(rng);
+        for a in outs {
+            let mut seen = vec![false; n];
+            if !augment(a, &cand, &mut owner, &mut seen) {
+                if std::env::var("ER_DOOR_DEBUG").is_ok() {
+                    eprintln!("repair: nothing fits {} ({})", self.doors[a].name, self.doors[a].kind);
+                }
+                return None;
+            }
+        }
+        cand.clear();
+        for (b, o) in owner.iter().enumerate() {
+            let a = o.expect("perfect matching");
+            pairing[a] = b;
+        }
+        for a in 0..n {
+            link(l, a, pairing[a]);
+            out_free[a] = false;
+            in_free[pairing[a]] = false;
+        }
+        let score = |l: &Logic| -> usize {
+            let mut st = everything.clone();
+            st.regions = vec![false; l.regions.len()];
+            let contents = crate::state::fixed_contents(l);
+            let mut collected = vec![false; l.locations.len()];
+            crate::state::sweep(l, &mut st, &contents, &mut collected);
+            let mut bad = 0;
+            for (gi, g) in l.games.iter().enumerate() {
+                if !st.eval(&g.completion) {
+                    bad += 1000;
+                }
+                if g.full_accessibility {
+                    bad += (0..l.locations.len())
+                        .filter(|&li| l.locations[li].game as usize == gi && !l.locations[li].is_event() && !st.can_reach_location(l, li))
+                        .count();
+                }
+            }
+            bad
+        };
+        let mut cur = score(l);
+        for _ in 0..4000 {
+            if cur == 0 {
+                return Some(pairing.to_vec());
+            }
+            let a = rng.gen_range(0..n);
+            let c = rng.gen_range(0..n);
+            let (b, d) = (pairing[a], pairing[c]);
+            if a == c || !self.fits(a, d) || !self.fits(c, b) {
+                continue;
+            }
+            link(l, a, d);
+            link(l, c, b);
+            let s = score(l);
+            if s <= cur {
+                pairing[a] = d;
+                pairing[c] = b;
+                cur = s;
+            } else {
+                link(l, a, b);
+                link(l, c, d);
+            }
+        }
+        if std::env::var("ER_DOOR_DEBUG").is_ok() {
+            eprintln!("repair: still {cur} after the swaps");
+        }
+        None
     }
 
     /// Where each door's ends are in `l`, per age. A game without ages uses the
@@ -654,6 +838,11 @@ fn split_by_age(l: &mut Logic, aged: &[GameIdx]) {
         widen(&mut g.completion, &copy);
     }
     widen(&mut l.completion, &copy);
+}
+
+/// Super Metroid's door kinds ("sm_horizontal", "sm_vertical", "sm_elevator").
+fn is_sm(kind: &str) -> bool {
+    kind.starts_with("sm_")
 }
 
 /// The pool a door kind is shuffled in: overworld transitions mix with buildings.

@@ -1058,3 +1058,130 @@ SDL had already listed them as plain joysticks, and our handler skipped joystick
   its announcements; gone ones are dropped.
 - The details show how many layouts SDL knows and whether each device is being read.
 
+
+## 40. Game 5: Super Metroid (Dec 16)
+
+**Decided with Spencer:**
+- Every transition can be shuffled: doors you shoot open, elevators, the lot.
+- The room logic comes from **sm-json-data** (what Map Rando uses, CC BY 4.0), not AP:
+  AP's Super Metroid world (VARIA) only has logic between areas (about 16 area connections
+  plus 4 boss doors).
+- Skill preset **Casual**.
+- AP still gives the ROM and the 100 item locations.
+
+**ROM** (`romgen::sm`, `tools/export_sm_patch.py`):
+- AP's ROM for the preset (VARIA's patches + AP's multiworld basepatch) is saved as a
+  static patch against the JU ROM. The preset turns AP's layout patches off and keeps
+  vanilla gravity, so the rooms are vanilla, which is what sm-json-data describes.
+- The Rust builder rewrites what depends on the run:
+  - the item table (8 bytes per location: whose item, which item, sender, progression)
+  - other games' item names (the "found X for Y" box)
+  - the player tables
+  - each location's item PLM (only visibility matters)
+  - the Morph Ball eye check
+  - the credits spoiler
+  - the checksum
+- **Byte-identical to AP's ROM** for SM-only placements (3/3, the item pool from the
+  export). The credits spoiler orders other games' items by our spoiler, not AP's
+  location order (cosmetic).
+
+**Logic** (`tools/export_sm_logic.py`; skill in the preset's `skill.json`):
+- **Regions:**
+  - one per (room, node, obstacles cleared since entering)
+  - door nodes also get "(enter)" and "(exit)"
+  - the transition is an exit from one room's "(exit)" to the next room's "(enter)"
+- **Strats** are edges. Left out (stricter, never wrong):
+  - strats that depend on how you entered or will leave (anything but `comeInNormally` /
+    `leaveNormally`)
+  - shinecharge carrying, flash/blue suit, G-mode, R-mode
+  - room resets
+  - "item not collected yet"
+- **Requirements** become AND/OR of items, flags and counts:
+  - **Techs and notables:** only the ones Casual enables. That's Map Rando's Implicit and
+    Basic techs (wall jumps, mid-air morph, frozen enemies, simple shinesparks from a full
+    33-tile run), no heat runs, and understanding when Zebes wakes up.
+  - **Ammo:** each type is summed per strat, then turned into packs of 5. Ways needing
+    more than 10 Missile, 6 Super or 4 Power Bomb packs are dropped.
+  - **Damage** (enemies, spikes, heat, lava, acid, ...): summed per strat and per suit
+    (none, Varia, Gravity, both), then doubled. It becomes "suit and enough Energy +
+    Reserve Tanks", at most 10 tanks. Heat with no suit isn't allowed in Casual.
+  - **Enemy kills:** each valid weapon's shots, from enemy HP and damage multipliers.
+    Bosses add the preset's boss energy.
+  - **Door locks:** colours, gray doors and boss doors are rules on the "(exit)" step.
+- **Events:** game flags (bosses, Maridia tube, Zebes awake, ...).
+- **Goal:** Mother Brain. Once she's dead, doors are vanilla again for the escape (the
+  adapter stops redirecting).
+- **Ceres:** left out (AP's ROM starts at the Landing Site).
+- **"Missile (green Maridia shinespark)":** vanilla only gets it with a run in from the
+  next room. It stays a vanilla missile pack, out of logic (`out_of_logic`).
+- **Shinesparks:** in Casual after all. Vanilla needs simple ones for 5 items (Climb
+  supers, the two Aqueduct items, the Wrecked Ship reserve, ...).
+- **Pool:** AP's, but only as many Missile/Super/PB packs and tanks as any rule counts are
+  progression (10/6/4 packs, 10 Energy Tanks). The rest is filler, like AP. With
+  everything progression, the fill failed often (SM's start has one reachable item).
+- **Results:**
+  - Size: 3455 regions, 6657 exits, 99 locations.
+  - Full pool: everything is reachable.
+  - Fill: 30/30 seeds generated, usually in 1–3 attempts.
+  - Against AP: AP's VARIA logic agreed on 9 of the first 12 seeds. The 3 it refused are
+    places where sm-json-data allows something VARIA doesn't, e.g. Bomb Torizo through
+    Parlor's Alcatraz with just Morph and Missiles, which is the vanilla route.
+
+**Doors** (`doors.json`: 258 doors):
+- **Pool:**
+  - 229 horizontal, 23 vertical, 6 elevators
+  - "outside" = the side that exits right or down
+  - Tourian, the sand pits (one-way) and the Main Street morph tunnel stay vanilla
+- **Pairing:** within SM, doors pair within their kind, so directions always match. An SM
+  door can pair with any other game's door (`Doors::fits`).
+- **Generator changes** for SM's one-way rooms (the greedy layout used to close off near
+  the end):
+  - it tries other open ends before giving up
+  - while there are plenty of open ends, it links dead ends first (precomputed fan-out)
+  - if it still gets stuck, it finishes with a bipartite matching and repairs by swapping
+    pairs of links until every location and goal is reachable
+- **Sweep:** now uses a worklist (same fixed point, about 8× faster on SM's big graph).
+- **Timing:**
+  - SM alone: 1.5–3.5 s per door seed
+  - SM + ALttP: 11/12 seeds; one took 10 s of repairs
+  - SM + ALttP + FireRed: about 1–2.5 s
+- `check_door_seed.py` passes on all of them.
+
+**Play** (`session::sm`, from AP's SNI client + RAM watching):
+- **Checks:** the game's own collected-item bits ($7E:D870). AP's location ids are those
+  bit numbers (checked against every PLM in the ROM).
+- **Items:** AP's receive queue in cartridge RAM ($70:2000, write count $70:2602). The
+  ROM's own count is in the save data ($7E:D8AE). snes9x gives no memory map, so
+  retro-host now maps its save RAM at $70:0000 itself.
+- **Goal:** the time bomb event ($0E), or the ending.
+- **Doors:**
+  - The first frame of game state $09 says which door: $078D holds the door header.
+  - The header is only read when the next room loads (transition step $E2F7, after the
+    fade-out). Writing another header there sends Samus through that door. Same game:
+    right away. Into another game: SM freezes at that step (`door_faded`).
+  - Arriving from a door of another direction (only across games): her position on the
+    screen is moved to where that door expects (X low byte 236 right / 19 left, Y 210
+    down / 32 up). Without it she landed off-screen.
+  - An elevator header works from any door: she rides it down.
+- **Opening:**
+  - Title, file A, new game. AP's ROM skips Ceres.
+  - To the first door: walk left off the ship, shooting, into the Parlor door.
+- **Run map:** rooms from `places.rooms` ($079B → room). Doors that aren't shuffled count
+  as "fixed".
+
+**Tested with real cores:**
+- `smdoor`: redirecting doors, positions, elevators.
+- `smsim`, SM + ALttP:
+  - The Landing Site door leads into ALttP, and Link walks back in to land at the Landing
+    Site door.
+  - On another seed, it leads to the Morph Ball Room (same game).
+- `smprep`: SM's opening frozen at its first door.
+- `smrecv`: items through the queue (Bombs, Missiles).
+
+**Not done:**
+- **Teleports into or out of SM.** Its spawn list is empty. Forcing state $09 doesn't start
+  a transition, so a warp from ordinary play needs another way in. For now, SM's own save
+  stations and death/continue are the way out of a dead end.
+- **Tracker pack:** Spencer doesn't have one yet.
+- **Elevators** taken in play (only arriving through one is tested).
+- **Other skill presets.**

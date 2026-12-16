@@ -18,5 +18,10 @@
   "id": "soh",
   "ap_name": "Ship of Harkinian",
   "options": "../modules/oot_soh/default/options.json"
+ },
+ {
+  "id": "sm",
+  "ap_name": "Super Metroid",
+  "options": "../modules/super_metroid/casual/options.json"
  }
 ]

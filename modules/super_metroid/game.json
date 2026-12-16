@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "sm",
+  "name": "Super Metroid",
+  "data_version": 1,
+  "colors": ["#c2553a", "#3a1410"],
+  "runs": { "kind": "core", "platform": "SNES", "core": "snes9x", "ram_base": 8257536 },
+  "rom": {
+    "exts": ["sfc", "smc"],
+    "known": [
+      { "md5": "21f3e98df4780ee1c667b84e57d88675", "label": "Super Metroid (Japan, USA)", "rando_ready": true }
+    ],
+    "header": [
+      { "offset": 32704, "text": "Super Metroid", "label": "Super Metroid" }
+    ]
+  },
+  "art": {
+    "system": "Nintendo - Super Nintendo Entertainment System",
+    "titles": [
+      ["", "Super Metroid (Japan, USA) (En,Ja)"]
+    ]
+  },
+  "code": { "adapter": "sm", "builder": "sm" },
+  "presets": [
+    { "id": "casual", "name": "Casual · room-by-room logic (sm-json-data), Landing Site start", "slot_name": "SM" }
+  ],
+  "spawns": []
+}

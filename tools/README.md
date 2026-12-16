@@ -24,6 +24,9 @@ Archipelago 0.6.8 checkout and Python 3.11+, with the FRLG apworld in
 | `export_emerald_scaling.py` | Emerald: `export_emerald_scaling.py <preset dir> <Emerald ROM>`. AP's Emerald has no level scaling, so this adds FireRed-style scaling events to the preset's logic.json (run it right after `export_ap_world.py`) and writes `scaling.json` in FireRed's format. |
 | `verify_emerald_rom.py` | `verify_emerald_rom.py verify_games.json spoiler.json <Emerald ROM> ours.gba`: our Emerald ROM must equal AP's for the same multiworld (built without level scaling / trainer %, which AP's Emerald doesn't have). |
 | `export_frlg_scaling.py` | FRLG only: writes the preset's `scaling.json` for level scaling. It holds the scaling locations with their vanilla levels and order, the battle events, and the ROM addresses of every trainer party, wild slot and static Pokémon. |
+| `export_sm_patch.py` | Super Metroid: `export_sm_patch.py options.json <JU ROM> <preset dir>` builds AP's ROM for the preset (VARIA + AP's multiworld basepatch) and saves it as `static.bsdiff4`, plus `patch.json` (what `romgen::sm` rewrites per run: item table, other games' item names, player tables, item PLMs, the Morph Ball eye, the credits spoiler) and `ap_items.json` (AP's item/location ids and the item pool, for `export_sm_logic.py`). |
+| `sm_ap_rom.py` | Helper: the ROM AP would build for an SM placement (used by `export_sm_patch.py` and for checking `sm-rom` against AP). |
+| `export_sm_logic.py` | Super Metroid: `export_sm_logic.py <sm-json-data checkout> <preset dir>` writes `logic.json` and `doors.json` from sm-json-data's rooms, for the skill level in the preset's `skill.json`. Run it after `export_sm_patch.py`. |
 | `verify_frlg_rom.py`, `verify_alttp_rom.py` | Old single-game versions, replaced by `verify_roms.py`. Safe to delete. |
 
 ```
@@ -49,6 +52,16 @@ python ..\app\tools\export_emerald_scaling.py %P% %R% < NUL
 python ..\app\tools\export_emerald_patch.py %P%\options.json %P% < NUL
 python ..\app\tools\export_doors.py "Pokemon Emerald" %P% --rom %R% < NUL
 python ..\app\tools\export_tracker.py ..\trackers\Archipelago-Emerald-AP-Tracker-v.2.1.1 %P%
+```
+
+Super Metroid (the logic comes from sm-json-data, not AP; AP only gives the ROM):
+
+```
+set P=..\app\modules\super_metroid\casual
+set R="<your Super Metroid (JU) ROM>"
+python ..\app\tools\export_sm_patch.py %P%\options.json %R% %P% < NUL
+python ..\app\tools\export_sm_logic.py <sm-json-data checkout> %P%
+python ..\app\tools\check_logic.py %P%\logic.json
 ```
 
 Generate seeds with the Rust generator (any mix of games) and have AP verify them:

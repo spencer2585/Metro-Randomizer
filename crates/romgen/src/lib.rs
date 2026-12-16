@@ -12,6 +12,7 @@ pub mod ap_patch;
 pub mod gen3;
 pub mod gen3_hold;
 pub mod gen3_levels;
+pub mod sm;
 pub mod soh;
 
 /// The slots (games) of a run, as AP player numbers 1..=n.
@@ -32,6 +33,8 @@ pub struct RomItem {
     /// AP item id in the owner's game (some ALttP texts look items up by code).
     pub code: Option<i64>,
     pub trap: bool,
+    /// Whether this copy is progression (SM's item table records it).
+    pub progression: bool,
 }
 
 impl Slots {
@@ -55,6 +58,7 @@ pub fn from_spoiler(spoiler: &generator::Spoiler, game: &str, slot_names: &[Stri
             owner: slot_of(&p.item_game),
             code: p.item_id,
             trap: p.trap,
+            progression: p.progression,
         })
         .collect();
     let elsewhere = spoiler

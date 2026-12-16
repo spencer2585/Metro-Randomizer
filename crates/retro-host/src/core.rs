@@ -170,6 +170,9 @@ impl Api {
     }
 }
 
+/// Where SNES cartridge RAM is mapped when the core gives no memory map (see `load`).
+pub const SNES_SRAM_BASE: usize = 0x700000;
+
 pub struct Core {
     api: Api,
     state: Box<CoreState>,
@@ -306,6 +309,25 @@ impl Core {
                     len,
                     addrspace: c"SYSTEM_RAM (fallback)".as_ptr(),
                 });
+            }
+            // SNES cartridge RAM (snes9x gives no memory map): where a LoROM game sees
+            // it, $70:0000 (Super Metroid's AP item queues live there).
+            if ram_base == 0x7E0000 {
+                let (p, len) = core.enter(|api, _| unsafe {
+                    ((api.get_memory_data)(RETRO_MEMORY_SAVE_RAM), (api.get_memory_size)(RETRO_MEMORY_SAVE_RAM))
+                });
+                if !p.is_null() && len > 0 {
+                    core.state.memory_descriptors.push(retro_memory_descriptor {
+                        flags: 0,
+                        ptr: p,
+                        offset: 0,
+                        start: SNES_SRAM_BASE,
+                        select: 0,
+                        disconnect: 0,
+                        len,
+                        addrspace: c"SAVE_RAM (fallback)".as_ptr(),
+                    });
+                }
             }
         }
 

@@ -1,0 +1,15 @@
+{
+ "preset": "casual",
+ "start_location": "Landing_Site",
+ "max_difficulty": "hardcore",
+ "layout_patches": false,
+ "gravity_behaviour": "Vanilla",
+ "remote_items": false,
+ "death_link": "disable",
+ "area_randomization": "off",
+ "doors_colors_rando": false,
+ "boss_randomization": false,
+ "elevators_speed": true,
+ "doors_speed": true,
+ "tourian": "Vanilla"
+}

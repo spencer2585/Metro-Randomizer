@@ -1,0 +1,1585 @@
+{
+ "format": 1,
+ "source_md5": "21f3e98df4780ee1c667b84e57d88675",
+ "addresses": {
+  "rando_item_table": 1859584,
+  "message_item_names": 170339,
+  "player_name_table": 1855488,
+  "player_id_table": 1858720,
+  "config_player_id": 2588424,
+  "morph_eye": [
+   1315046,
+   1337522
+  ],
+  "credits_spoiler": 3101248,
+  "checksum": 32732,
+  "rom_name": 32704
+ },
+ "pre_checksum": [
+  184,
+  98,
+  71,
+  157
+ ],
+ "player_limit": 202,
+ "vanilla_item_types": 21,
+ "archipelago_item_id": 21,
+ "location_order": [
+  "Energy Tank, Gauntlet",
+  "Bomb",
+  "Energy Tank, Terminator",
+  "Reserve Tank, Brinstar",
+  "Charge Beam",
+  "Morphing Ball",
+  "Energy Tank, Brinstar Ceiling",
+  "Energy Tank, Etecoons",
+  "Energy Tank, Waterway",
+  "Energy Tank, Brinstar Gate",
+  "X-Ray Scope",
+  "Spazer",
+  "Energy Tank, Kraid",
+  "Kraid",
+  "Varia Suit",
+  "Ice Beam",
+  "Energy Tank, Crocomire",
+  "Hi-Jump Boots",
+  "Grapple Beam",
+  "Reserve Tank, Norfair",
+  "Speed Booster",
+  "Wave Beam",
+  "Ridley",
+  "Energy Tank, Ridley",
+  "Screw Attack",
+  "Energy Tank, Firefleas",
+  "Reserve Tank, Wrecked Ship",
+  "Energy Tank, Wrecked Ship",
+  "Phantoon",
+  "Right Super, Wrecked Ship",
+  "Gravity Suit",
+  "Energy Tank, Mama turtle",
+  "Plasma Beam",
+  "Reserve Tank, Maridia",
+  "Spring Ball",
+  "Energy Tank, Botwoon",
+  "Draygon",
+  "Space Jump",
+  "Mother Brain",
+  "Spore Spawn",
+  "Botwoon",
+  "Crocomire",
+  "Golden Torizo",
+  "Power Bomb (Crateria surface)",
+  "Missile (outside Wrecked Ship bottom)",
+  "Missile (outside Wrecked Ship top)",
+  "Missile (outside Wrecked Ship middle)",
+  "Missile (Crateria moat)",
+  "Missile (Crateria bottom)",
+  "Missile (Crateria gauntlet right)",
+  "Missile (Crateria gauntlet left)",
+  "Super Missile (Crateria)",
+  "Missile (Crateria middle)",
+  "Power Bomb (green Brinstar bottom)",
+  "Super Missile (pink Brinstar)",
+  "Missile (green Brinstar below super missile)",
+  "Super Missile (green Brinstar top)",
+  "Missile (green Brinstar behind missile)",
+  "Missile (green Brinstar behind reserve tank)",
+  "Missile (pink Brinstar top)",
+  "Missile (pink Brinstar bottom)",
+  "Power Bomb (pink Brinstar)",
+  "Missile (green Brinstar pipe)",
+  "Power Bomb (blue Brinstar)",
+  "Missile (blue Brinstar middle)",
+  "Super Missile (green Brinstar bottom)",
+  "Missile (blue Brinstar bottom)",
+  "Missile (blue Brinstar top)",
+  "Missile (blue Brinstar behind missile)",
+  "Power Bomb (red Brinstar sidehopper room)",
+  "Power Bomb (red Brinstar spike room)",
+  "Missile (red Brinstar spike room)",
+  "Missile (Kraid)",
+  "Missile (lava room)",
+  "Missile (below Ice Beam)",
+  "Missile (above Crocomire)",
+  "Missile (Hi-Jump Boots)",
+  "Energy Tank (Hi-Jump Boots)",
+  "Power Bomb (Crocomire)",
+  "Missile (below Crocomire)",
+  "Missile (Grapple Beam)",
+  "Missile (Norfair Reserve Tank)",
+  "Missile (bubble Norfair green door)",
+  "Missile (bubble Norfair)",
+  "Missile (Speed Booster)",
+  "Missile (Wave Beam)",
+  "Missile (Gold Torizo)",
+  "Super Missile (Gold Torizo)",
+  "Missile (Mickey Mouse room)",
+  "Missile (lower Norfair above fire flea room)",
+  "Power Bomb (lower Norfair above fire flea room)",
+  "Power Bomb (Power Bombs of shame)",
+  "Missile (lower Norfair near Wave Beam)",
+  "Missile (Wrecked Ship middle)",
+  "Missile (Gravity Suit)",
+  "Missile (Wrecked Ship top)",
+  "Super Missile (Wrecked Ship left)",
+  "Missile (green Maridia shinespark)",
+  "Super Missile (green Maridia)",
+  "Missile (green Maridia tatori)",
+  "Super Missile (yellow Maridia)",
+  "Missile (yellow Maridia super missile)",
+  "Missile (yellow Maridia false wall)",
+  "Missile (left Maridia sand pit room)",
+  "Missile (right Maridia sand pit room)",
+  "Power Bomb (right Maridia sand pit room)",
+  "Missile (pink Maridia)",
+  "Super Missile (pink Maridia)",
+  "Missile (Draygon)"
+ ],
+ "locations": {
+  "Energy Tank, Gauntlet": {
+   "id": 5,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492132
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Gauntlet",
+   "vanilla_item": "Energy Tank"
+  },
+  "Bomb": {
+   "id": 7,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492548
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Bomb",
+   "vanilla_item": "Bomb"
+  },
+  "Energy Tank, Terminator": {
+   "id": 8,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492594
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Terminator",
+   "vanilla_item": "Energy Tank"
+  },
+  "Reserve Tank, Brinstar": {
+   "id": 17,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492844
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Reserve Tank, Brinstar",
+   "vanilla_item": "Reserve Tank"
+  },
+  "Charge Beam": {
+   "id": 23,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493076
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Charge Beam",
+   "vanilla_item": "Charge Beam"
+  },
+  "Morphing Ball": {
+   "id": 26,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493278,
+    518560
+   ],
+   "visibility": "Visible",
+   "credits_name": "Morphing Ball",
+   "vanilla_item": "Morph Ball"
+  },
+  "Energy Tank, Brinstar Ceiling": {
+   "id": 29,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493470
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Energy Tank, Brinstar Ceiling",
+   "vanilla_item": "Energy Tank"
+  },
+  "Energy Tank, Etecoons": {
+   "id": 30,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493506
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Etecoons",
+   "vanilla_item": "Energy Tank"
+  },
+  "Energy Tank, Waterway": {
+   "id": 33,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493562
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Waterway",
+   "vanilla_item": "Energy Tank"
+  },
+  "Energy Tank, Brinstar Gate": {
+   "id": 35,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493604
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Brinstar Gate",
+   "vanilla_item": "Energy Tank"
+  },
+  "X-Ray Scope": {
+   "id": 38,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493686
+   ],
+   "visibility": "Chozo",
+   "credits_name": "X-Ray Scope",
+   "vanilla_item": "X-Ray Scope"
+  },
+  "Spazer": {
+   "id": 42,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493934
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Spazer",
+   "vanilla_item": "Spazer"
+  },
+  "Energy Tank, Kraid": {
+   "id": 43,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493980
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Energy Tank, Kraid",
+   "vanilla_item": "Energy Tank"
+  },
+  "Kraid": {
+   "id": null,
+   "boss": true,
+   "miniboss": false,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Kraid",
+   "vanilla_item": null
+  },
+  "Varia Suit": {
+   "id": 48,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494282
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Varia Suit",
+   "vanilla_item": "Varia Suit"
+  },
+  "Ice Beam": {
+   "id": 50,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494372
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Ice Beam",
+   "vanilla_item": "Ice Beam"
+  },
+  "Energy Tank, Crocomire": {
+   "id": 52,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494500
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Crocomire",
+   "vanilla_item": "Energy Tank"
+  },
+  "Hi-Jump Boots": {
+   "id": 53,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494508
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Hi-Jump Boots",
+   "vanilla_item": "Hi-Jump Boots"
+  },
+  "Grapple Beam": {
+   "id": 60,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494646
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Grapple Beam",
+   "vanilla_item": "Grappling Beam"
+  },
+  "Reserve Tank, Norfair": {
+   "id": 61,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494654
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Reserve Tank, Norfair",
+   "vanilla_item": "Reserve Tank"
+  },
+  "Speed Booster": {
+   "id": 66,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494722
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Speed Booster",
+   "vanilla_item": "Speed Booster"
+  },
+  "Wave Beam": {
+   "id": 68,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494794
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Wave Beam",
+   "vanilla_item": "Wave Beam"
+  },
+  "Ridley": {
+   "id": 170,
+   "boss": true,
+   "miniboss": false,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Ridley",
+   "vanilla_item": null
+  },
+  "Energy Tank, Ridley": {
+   "id": 78,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495880
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Energy Tank, Ridley",
+   "vanilla_item": "Energy Tank"
+  },
+  "Screw Attack": {
+   "id": 79,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495888
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Screw Attack",
+   "vanilla_item": "Screw Attack"
+  },
+  "Energy Tank, Firefleas": {
+   "id": 80,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    496004
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Firefleas",
+   "vanilla_item": "Energy Tank"
+  },
+  "Reserve Tank, Wrecked Ship": {
+   "id": 129,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508649
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Reserve Tank, Wrecked Ship",
+   "vanilla_item": "Reserve Tank"
+  },
+  "Energy Tank, Wrecked Ship": {
+   "id": 132,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508727
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Wrecked Ship",
+   "vanilla_item": "Energy Tank"
+  },
+  "Phantoon": {
+   "id": null,
+   "boss": true,
+   "miniboss": false,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Phantoon",
+   "vanilla_item": null
+  },
+  "Right Super, Wrecked Ship": {
+   "id": 134,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508773
+   ],
+   "visibility": "Visible",
+   "credits_name": "Right Super, Wrecked Ship",
+   "vanilla_item": "Super Missile"
+  },
+  "Gravity Suit": {
+   "id": 135,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508781
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Gravity Suit",
+   "vanilla_item": "Gravity Suit"
+  },
+  "Energy Tank, Mama turtle": {
+   "id": 138,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509053
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Mama turtle",
+   "vanilla_item": "Energy Tank"
+  },
+  "Plasma Beam": {
+   "id": 143,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509273
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Plasma Beam",
+   "vanilla_item": "Plasma Beam"
+  },
+  "Reserve Tank, Maridia": {
+   "id": 145,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509411
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Reserve Tank, Maridia",
+   "vanilla_item": "Reserve Tank"
+  },
+  "Spring Ball": {
+   "id": 150,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509669
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Spring Ball",
+   "vanilla_item": "Spring Ball"
+  },
+  "Energy Tank, Botwoon": {
+   "id": 152,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509781
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank, Botwoon",
+   "vanilla_item": "Energy Tank"
+  },
+  "Draygon": {
+   "id": null,
+   "boss": true,
+   "miniboss": false,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Draygon",
+   "vanilla_item": null
+  },
+  "Space Jump": {
+   "id": 154,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509863
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Space Jump",
+   "vanilla_item": "Space Jump"
+  },
+  "Mother Brain": {
+   "id": null,
+   "boss": true,
+   "miniboss": false,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Mother Brain",
+   "vanilla_item": null
+  },
+  "Spore Spawn": {
+   "id": null,
+   "boss": true,
+   "miniboss": true,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Spore Spawn",
+   "vanilla_item": null
+  },
+  "Botwoon": {
+   "id": null,
+   "boss": true,
+   "miniboss": true,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Botwoon",
+   "vanilla_item": null
+  },
+  "Crocomire": {
+   "id": null,
+   "boss": true,
+   "miniboss": true,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Crocomire",
+   "vanilla_item": null
+  },
+  "Golden Torizo": {
+   "id": null,
+   "boss": true,
+   "miniboss": true,
+   "plm": [],
+   "visibility": null,
+   "credits_name": "Golden Torizo",
+   "vanilla_item": null
+  },
+  "Power Bomb (Crateria surface)": {
+   "id": 0,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    491980
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (Crateria surface)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (outside Wrecked Ship bottom)": {
+   "id": 1,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492008
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (outside Wrecked Ship bottom)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (outside Wrecked Ship top)": {
+   "id": 2,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492014
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (outside Wrecked Ship top)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (outside Wrecked Ship middle)": {
+   "id": 3,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492020
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (outside Wrecked Ship middle)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Crateria moat)": {
+   "id": 4,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492104
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Crateria moat)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Crateria bottom)": {
+   "id": 6,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492526
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Crateria bottom)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Crateria gauntlet right)": {
+   "id": 9,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492644
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Crateria gauntlet right)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Crateria gauntlet left)": {
+   "id": 10,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492650
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Crateria gauntlet left)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (Crateria)": {
+   "id": 11,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492664
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (Crateria)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (Crateria middle)": {
+   "id": 12,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492678
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Crateria middle)",
+   "vanilla_item": "Missile"
+  },
+  "Power Bomb (green Brinstar bottom)": {
+   "id": 13,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492716
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Power Bomb (green Brinstar bottom)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Super Missile (pink Brinstar)": {
+   "id": 14,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492772
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Super Missile (pink Brinstar)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (green Brinstar below super missile)": {
+   "id": 15,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492824
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (green Brinstar below super missile)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (green Brinstar top)": {
+   "id": 16,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492830
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (green Brinstar top)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (green Brinstar behind missile)": {
+   "id": 18,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492850
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (green Brinstar behind missile)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (green Brinstar behind reserve tank)": {
+   "id": 19,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    492856
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (green Brinstar behind reserve tank)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (pink Brinstar top)": {
+   "id": 21,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493064
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (pink Brinstar top)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (pink Brinstar bottom)": {
+   "id": 22,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493070
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (pink Brinstar bottom)",
+   "vanilla_item": "Missile"
+  },
+  "Power Bomb (pink Brinstar)": {
+   "id": 24,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493148
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (pink Brinstar)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (green Brinstar pipe)": {
+   "id": 25,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493174
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (green Brinstar pipe)",
+   "vanilla_item": "Missile"
+  },
+  "Power Bomb (blue Brinstar)": {
+   "id": 27,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493388
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (blue Brinstar)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (blue Brinstar middle)": {
+   "id": 28,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493464
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (blue Brinstar middle)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (green Brinstar bottom)": {
+   "id": 31,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493520
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (green Brinstar bottom)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (blue Brinstar bottom)": {
+   "id": 34,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493570
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Missile (blue Brinstar bottom)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (blue Brinstar top)": {
+   "id": 36,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493622
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (blue Brinstar top)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (blue Brinstar behind missile)": {
+   "id": 37,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493628
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (blue Brinstar behind missile)",
+   "vanilla_item": "Missile"
+  },
+  "Power Bomb (red Brinstar sidehopper room)": {
+   "id": 39,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493770
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (red Brinstar sidehopper room)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Power Bomb (red Brinstar spike room)": {
+   "id": 40,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493838
+   ],
+   "visibility": "Chozo",
+   "credits_name": "Power Bomb (red Brinstar spike room)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (red Brinstar spike room)": {
+   "id": 41,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    493844
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (red Brinstar spike room)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Kraid)": {
+   "id": 44,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494060
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (Kraid)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (lava room)": {
+   "id": 49,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494308
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (lava room)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (below Ice Beam)": {
+   "id": 51,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494406
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (below Ice Beam)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (above Crocomire)": {
+   "id": 54,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494528
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (above Crocomire)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Hi-Jump Boots)": {
+   "id": 55,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494566
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Hi-Jump Boots)",
+   "vanilla_item": "Missile"
+  },
+  "Energy Tank (Hi-Jump Boots)": {
+   "id": 56,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494572
+   ],
+   "visibility": "Visible",
+   "credits_name": "Energy Tank (Hi-Jump Boots)",
+   "vanilla_item": "Energy Tank"
+  },
+  "Power Bomb (Crocomire)": {
+   "id": 57,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494596
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (Crocomire)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (below Crocomire)": {
+   "id": 58,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494612
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (below Crocomire)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Grapple Beam)": {
+   "id": 59,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494634
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Grapple Beam)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Norfair Reserve Tank)": {
+   "id": 62,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494660
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (Norfair Reserve Tank)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (bubble Norfair green door)": {
+   "id": 63,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494674
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (bubble Norfair green door)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (bubble Norfair)": {
+   "id": 64,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494694
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (bubble Norfair)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Speed Booster)": {
+   "id": 65,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494708
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (Speed Booster)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Wave Beam)": {
+   "id": 67,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    494780
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Wave Beam)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Gold Torizo)": {
+   "id": 70,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495214
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Gold Torizo)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (Gold Torizo)": {
+   "id": 71,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495220
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Super Missile (Gold Torizo)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (Mickey Mouse room)": {
+   "id": 73,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495408
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Mickey Mouse room)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (lower Norfair above fire flea room)": {
+   "id": 74,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495562
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (lower Norfair above fire flea room)",
+   "vanilla_item": "Missile"
+  },
+  "Power Bomb (lower Norfair above fire flea room)": {
+   "id": 75,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495570
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (lower Norfair above fire flea room)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Power Bomb (Power Bombs of shame)": {
+   "id": 76,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495808
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (Power Bombs of shame)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (lower Norfair near Wave Beam)": {
+   "id": 77,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    495872
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (lower Norfair near Wave Beam)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Wrecked Ship middle)": {
+   "id": 128,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508517
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Wrecked Ship middle)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Gravity Suit)": {
+   "id": 130,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508655
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Gravity Suit)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (Wrecked Ship top)": {
+   "id": 131,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508697
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (Wrecked Ship top)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (Wrecked Ship left)": {
+   "id": 133,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508759
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (Wrecked Ship left)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (green Maridia shinespark)": {
+   "id": 136,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508983
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (green Maridia shinespark)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (green Maridia)": {
+   "id": 137,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    508989
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (green Maridia)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (green Maridia tatori)": {
+   "id": 139,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509059
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (green Maridia tatori)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (yellow Maridia)": {
+   "id": 140,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509103
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (yellow Maridia)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (yellow Maridia super missile)": {
+   "id": 141,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509109
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (yellow Maridia super missile)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (yellow Maridia false wall)": {
+   "id": 142,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509235
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (yellow Maridia false wall)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (left Maridia sand pit room)": {
+   "id": 144,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509405
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (left Maridia sand pit room)",
+   "vanilla_item": "Missile"
+  },
+  "Missile (right Maridia sand pit room)": {
+   "id": 146,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509419
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (right Maridia sand pit room)",
+   "vanilla_item": "Missile"
+  },
+  "Power Bomb (right Maridia sand pit room)": {
+   "id": 147,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509425
+   ],
+   "visibility": "Visible",
+   "credits_name": "Power Bomb (right Maridia sand pit room)",
+   "vanilla_item": "Power Bomb"
+  },
+  "Missile (pink Maridia)": {
+   "id": 148,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509443
+   ],
+   "visibility": "Visible",
+   "credits_name": "Missile (pink Maridia)",
+   "vanilla_item": "Missile"
+  },
+  "Super Missile (pink Maridia)": {
+   "id": 149,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509449
+   ],
+   "visibility": "Visible",
+   "credits_name": "Super Missile (pink Maridia)",
+   "vanilla_item": "Super Missile"
+  },
+  "Missile (Draygon)": {
+   "id": 151,
+   "boss": false,
+   "miniboss": false,
+   "plm": [
+    509773
+   ],
+   "visibility": "Hidden",
+   "credits_name": "Missile (Draygon)",
+   "vanilla_item": "Missile"
+  }
+ },
+ "items": {
+  "Energy Tank": {
+   "type": "ETank",
+   "id": 0,
+   "code": 64544,
+   "category": "Energy",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Missile": {
+   "type": "Missile",
+   "id": 1,
+   "code": 64544,
+   "category": "Ammo",
+   "class": "Minor",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Super Missile": {
+   "type": "Super",
+   "id": 2,
+   "code": 64544,
+   "category": "Ammo",
+   "class": "Minor",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Power Bomb": {
+   "type": "PowerBomb",
+   "id": 3,
+   "code": 64544,
+   "category": "Ammo",
+   "class": "Minor",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Bomb": {
+   "type": "Bomb",
+   "id": 4,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 4096,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Charge Beam": {
+   "type": "Charge",
+   "id": 5,
+   "code": 64544,
+   "category": "Beam",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 4096,
+   "beam": true
+  },
+  "Ice Beam": {
+   "type": "Ice",
+   "id": 6,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 2,
+   "beam": true
+  },
+  "Hi-Jump Boots": {
+   "type": "HiJump",
+   "id": 7,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 256,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Speed Booster": {
+   "type": "SpeedBooster",
+   "id": 8,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 8192,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Wave Beam": {
+   "type": "Wave",
+   "id": 9,
+   "code": 64544,
+   "category": "Beam",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 1,
+   "beam": true
+  },
+  "Spazer": {
+   "type": "Spazer",
+   "id": 10,
+   "code": 64544,
+   "category": "Beam",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 4,
+   "beam": true
+  },
+  "Spring Ball": {
+   "type": "SpringBall",
+   "id": 11,
+   "code": 64544,
+   "category": "Misc",
+   "class": "Major",
+   "item_bits": 2,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Varia Suit": {
+   "type": "Varia",
+   "id": 12,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 1,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Plasma Beam": {
+   "type": "Plasma",
+   "id": 15,
+   "code": 64544,
+   "category": "Beam",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 8,
+   "beam": true
+  },
+  "Grappling Beam": {
+   "type": "Grapple",
+   "id": 16,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 16384,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Morph Ball": {
+   "type": "Morph",
+   "id": 19,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 4,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Reserve Tank": {
+   "type": "Reserve",
+   "id": 20,
+   "code": 64544,
+   "category": "Energy",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Gravity Suit": {
+   "type": "Gravity",
+   "id": 13,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 32,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "X-Ray Scope": {
+   "type": "XRayScope",
+   "id": 14,
+   "code": 64544,
+   "category": "Misc",
+   "class": "Major",
+   "item_bits": 32768,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Space Jump": {
+   "type": "SpaceJump",
+   "id": 17,
+   "code": 64544,
+   "category": "Progression",
+   "class": "Major",
+   "item_bits": 512,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Screw Attack": {
+   "type": "ScrewAttack",
+   "id": 18,
+   "code": 64544,
+   "category": "Misc",
+   "class": "Major",
+   "item_bits": 8,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Nothing": {
+   "type": "Nothing",
+   "id": 22,
+   "code": 47849,
+   "category": "Nothing",
+   "class": "Minor",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "No Energy": {
+   "type": "NoEnergy",
+   "id": 23,
+   "code": 47849,
+   "category": "Nothing",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  },
+  "Generic": {
+   "type": "ArchipelagoItem",
+   "id": 21,
+   "code": 64544,
+   "category": "ArchipelagoItem",
+   "class": "Major",
+   "item_bits": 0,
+   "beam_bits": 0,
+   "beam": false
+  }
+ },
+ "credits_items": [
+  "Missile",
+  "Super Missile",
+  "Power Bomb",
+  "Charge Beam",
+  "Ice Beam",
+  "Wave Beam",
+  "Spazer",
+  "Plasma Beam",
+  "Varia Suit",
+  "Gravity Suit",
+  "Morph Ball",
+  "Bomb",
+  "Spring Ball",
+  "Screw Attack",
+  "Hi-Jump Boots",
+  "Space Jump",
+  "Speed Booster",
+  "Grappling Beam",
+  "X-Ray Scope"
+ ]
+}

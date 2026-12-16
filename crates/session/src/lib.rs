@@ -16,6 +16,7 @@ pub mod alttp;
 pub mod emerald_opening;
 pub mod gen3;
 pub mod sail;
+pub mod sm;
 pub mod soh;
 
 use serde::{Deserialize, Serialize};
@@ -489,7 +490,7 @@ pub fn append_event(run_dir: &Path, event: serde_json::Value) {
 
 /// Adapter names `adapter_for` knows (game.json "code.adapter"; the module check
 /// makes sure every manifest names one of these). Keep in step with `adapter_for`.
-pub const ADAPTERS: &[&str] = &["gen3", "alttp", "soh"];
+pub const ADAPTERS: &[&str] = &["gen3", "alttp", "sm", "soh"];
 
 /// The adapter a game's manifest names. Adding a game's play-time support = an
 /// adapter here, under the name its game.json gives.
@@ -521,6 +522,7 @@ fn adapter_for(g: &GameSetup, doors: bool) -> Result<Box<dyn Adapter>, String> {
             Box::new(gen3::Gen3::new(&patch, &rom, doors_json.as_deref(), &g.player_name, &g.options)?)
         }
         "alttp" => Box::new(alttp::Alttp::new(&patch, doors_json.as_deref())?),
+        "sm" => Box::new(sm::Sm::new(&patch, doors_json.as_deref())?),
         other => return Err(format!("{}: no adapter called {other:?} in this app", g.id)),
     })
 }
