@@ -15,6 +15,10 @@
 //! the side that exits right/down) pair within their kind inside Super Metroid, and
 //! with any door of another game.
 //!
+//! "Free" doors (games made in Metro Studio) have no set way in: each layout picks a
+//! random direction for each one (`flipped`), so any of their sides can pair with any
+//! other side, and both directions always match. The spoiler lists which were flipped.
+//!
 //! One-way entrances (OoT's warp songs and owl drops, run options) are `oneways`: each
 //! is pointed at a door end of the building/overworld pool, in its own game or any game,
 //! no two at the same place. They don't change the door pairing.
@@ -58,6 +62,9 @@ struct RawDoor {
     aged: bool,
     #[serde(default)]
     ages: Option<SideAges>,
+    /// No set way in (Studio games): either side can act as the outside.
+    #[serde(default)]
+    free: bool,
 }
 
 #[derive(Deserialize, Clone, Debug, Default)]
@@ -161,6 +168,8 @@ pub struct Door {
     /// Aged doors: which ages can take the outside / inside exit.
     pub out_ages: [bool; 2],
     pub in_ages: [bool; 2],
+    /// No set way in: a layout may swap its sides (see `flipped`).
+    pub free: bool,
 }
 
 /// With round trips: how many places a door layout must let you get to and back
@@ -173,6 +182,13 @@ pub struct Doors {
     pub doors: Vec<Door>,
     pub oneways: Vec<OneWay>,
     drop_start_exits: HashMap<GameIdx, Vec<String>>,
+}
+
+/// A door by game id and name (the spoiler's list of flipped free doors).
+#[derive(Serialize, Deserialize, Clone, Debug, PartialEq, Eq)]
+pub struct DoorRef {
+    pub game: String,
+    pub door: String,
 }
 
 /// In the spoiler: taking `from`'s outside door (in `from_game`) leads inside `to`.
@@ -214,6 +230,7 @@ impl Doors {
                 aged: d.aged,
                 out_ages,
                 in_ages,
+                free: d.free,
             });
         }
         for o in raw.oneways {
@@ -236,6 +253,32 @@ impl Doors {
         }
         self.drop_start_exits.insert(game, raw.drop_start_exits);
         Ok(())
+    }
+
+    /// A copy with the sides of each door in `flip` swapped (outside <-> inside).
+    pub fn flipped(&self, flip: &[bool]) -> Doors {
+        let mut d = self.clone();
+        for (door, &f) in d.doors.iter_mut().zip(flip) {
+            if f {
+                std::mem::swap(&mut door.outside, &mut door.inside);
+                std::mem::swap(&mut door.outside_place, &mut door.inside_place);
+                std::mem::swap(&mut door.out_ages, &mut door.in_ages);
+            }
+        }
+        d
+    }
+
+    /// Random directions for a layout: each free door flipped or not.
+    pub fn random_flips(&self, rng: &mut impl Rng) -> Vec<bool> {
+        self.doors.iter().map(|d| d.free && rng.gen_bool(0.5)).collect()
+    }
+
+    /// The flips a spoiler recorded (doors by game id and name).
+    pub fn flips_from(&self, logic: &Logic, flipped: &[DoorRef]) -> Vec<bool> {
+        self.doors
+            .iter()
+            .map(|d| flipped.iter().any(|f| f.door == d.name && f.game == logic.games[d.game as usize].id))
+            .collect()
     }
 
     /// Keep only the doors and one-ways `keep` says (a run's pool, from its spoiler).

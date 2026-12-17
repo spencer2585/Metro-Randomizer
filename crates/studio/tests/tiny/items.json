@@ -1,0 +1,46 @@
+{
+  "trap_percentage": 0,
+  "items": [
+    {
+      "id": "key",
+      "name": "Key",
+      "code": 1,
+      "category": "progression",
+      "quantity": 1
+    },
+    {
+      "id": "sword",
+      "name": "Sword",
+      "code": 2,
+      "category": "progression",
+      "quantity": 1
+    },
+    {
+      "id": "lamp",
+      "name": "Lamp",
+      "code": 3,
+      "category": "progression",
+      "quantity": 0,
+      "overrides": [
+        {
+          "when": [
+            {
+              "setting": "hard",
+              "op": "is",
+              "value": true
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "rupee",
+      "name": "Rupee",
+      "code": 4,
+      "category": "filler",
+      "quantity": 0,
+      "pool": true
+    }
+  ]
+}

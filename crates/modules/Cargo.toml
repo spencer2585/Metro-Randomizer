@@ -7,3 +7,4 @@ description = "Game modules: game.json manifests, discovery, options and data-fi
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+studio = { path = "../studio" }

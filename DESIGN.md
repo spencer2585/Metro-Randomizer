@@ -1242,3 +1242,55 @@ SDL had already listed them as plain joysticks, and our handler skipped joystick
 - **Elevators** taken in play (only arriving through one is tested).
 - **Other skill presets.**
 - **More spawn rooms** (save rooms, for example).
+
+## 41. Games made in Metro Studio (Dec 17)
+
+Metro Studio (its own app, `D:\ER randomizer Project\studio`, local for now) is a
+logic builder: areas, rooms with zones, locations, events, entrances, items,
+settings with overrides, helpers, start and goal, room pictures with pins. People
+can hand Spencer a finished Studio game; the game's integration (adapter, ROM or
+mod, opening) is still written in Metro. Super Mario Galaxy is the first game to
+be built in it.
+
+**Shared crate (`crates/studio`).** The Studio game format (`project`) and the
+converter (`convert`) live in Metro's repo; Studio depends on it (and on
+`generator`) by path, so both apps read and convert a game the same way. The
+converter turns a Studio game, for one set of setting values and a seed, into
+Metro's logic.json (format 2) and doors.json (format 1):
+- regions = zones (`area/room/zone`) plus "Start" → the start spawn's zone
+- connections and entrances' vanilla connections = exits (`door:area/room/entrance`)
+- locations keep their Studio numbers as ids; events are event locations whose
+  item is `@area/room/event`; helpers are written out; setting tests decided
+- items: every item's copies, then the leftover locations drawn from the fill
+  pool (trap percentage of them traps), picked with the seed
+- doors.json: one door per pair of normal entrances, `free` (see below); fixed
+  and one-way entrances stay where they go in the game (one-ways not shuffled yet)
+
+**In Metro.** A module whose game.json has `"studio": "<folder>"` (relative to the
+module) is a Studio game: `Manifest::load` adds its Studio settings as options
+(affects rom; plus "Trap percentage" when the pool has traps), and
+`Manifest::logic_files(preset_dir, options, seed)` makes its logic and doors for a
+run (runs.rs, tracking.rs, the module check). Same options and seed, same files, so
+the run map rebuilds the same logic. The module still needs a preset (for its
+slot name) and its code (adapter, builder). Studio games have no run-map rooms yet
+(map.rs skips a game without doors.json).
+
+**Free doors (decided with Spencer).** Studio entrances have no kinds and no set
+way in: a door pairs with any door, and both directions always match (walk through
+A, arrive at B; walk back through B, arrive at A). So a house door can lead out of
+another building's front door. Metro's shuffle is directional (an outside end links
+to an inside end), so a free door gets a random direction per layout
+(`Doors::random_flips` / `flipped`), which makes any side pair with any side across
+layouts, including with other games' doors. The spoiler's `flipped_doors` lists
+them (tracking applies them when rebuilding the layout; a Studio game's adapter
+will need them too). Non-free doors consume no randomness, so existing games' seeds
+are unchanged. Super Metroid's door kinds stay as they are (Samus's momentum needs
+them); if a Studio game ever needs kinds, an optional group can be added later.
+
+**Studio's Check tab** uses the same converter and Metro's generator: one settings
+combination in detail, or a fuzzer (random settings and seeds, failures grouped),
+as item runs or door runs.
+
+Tested: `module_check::a_studio_game_plays_with_others` (crates/studio/tests/tiny,
+a three-room game, as a module, alone and with ALttP, both settings, item and door
+runs, flips seen).

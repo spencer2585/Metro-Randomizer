@@ -8,6 +8,6 @@ pub mod fill;
 pub mod logic;
 pub mod state;
 
-pub use doors::{DoorLink, DoorOptions, Doors, OneWayLink, Scope};
+pub use doors::{DoorLink, DoorOptions, DoorRef, Doors, OneWayLink, Scope};
 pub use fill::{generate, generate_with_doors, Output, Placement, ScalingRequest, Settings, Spoiler};
 pub use logic::Logic;

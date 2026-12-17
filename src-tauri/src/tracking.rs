@@ -20,6 +20,15 @@ pub struct Game {
     pub dir: PathBuf,
     /// The run's "round trip" option (door runs; item runs always have it).
     pub round_trip: bool,
+    /// The run's options and seed: a Studio game's logic is made from them.
+    pub options: serde_json::Value,
+    pub seed: u64,
+}
+
+/// A game's logic.json and doors.json texts for the run (see `Manifest::logic_files`).
+fn files(g: &Game) -> Result<(String, Option<String>), String> {
+    let m = g.dir.parent().map(modules::Manifest::load).ok_or("preset folder has no module")??;
+    m.logic_files(&g.dir, &g.options, g.seed)
 }
 
 /// Where each item location stands.
@@ -60,10 +69,8 @@ fn build(run_dir: &Path, games: &[Game]) -> Result<Built, String> {
         &std::fs::read_to_string(run_dir.join("spoiler.json")).map_err(|e| format!("spoiler.json: {e}"))?,
     )
     .map_err(|e| format!("spoiler.json: {e}"))?;
-    let texts: Vec<(String, String)> = games
-        .iter()
-        .map(|g| Ok((g.id.clone(), std::fs::read_to_string(g.dir.join("logic.json")).map_err(|e| format!("logic.json: {e}"))?)))
-        .collect::<Result<_, String>>()?;
+    let files: Vec<(String, Option<String>)> = games.iter().map(files).collect::<Result<_, String>>()?;
+    let texts: Vec<(String, String)> = games.iter().zip(&files).map(|(g, f)| (g.id.clone(), f.0.clone())).collect();
     let pairs: Vec<(&str, &str)> = texts.iter().map(|(g, t)| (g.as_str(), t.as_str())).collect();
     let mut logic = Logic::from_games(&pairs)?;
     let doors_on = !spoiler.doors.is_empty();
@@ -81,14 +88,16 @@ fn build(run_dir: &Path, games: &[Game]) -> Result<Built, String> {
             owls: Some(generator::Scope::All),
         };
         for (gi, g) in games.iter().enumerate() {
-            let text = modules::read_data(&g.dir.join("doors.json"), modules::formats::DOORS)?;
-            doors.add_with(gi as u16, &text, &all)?;
+            let text = files[gi].1.as_ref().ok_or_else(|| format!("{} has no door data", g.id))?;
+            doors.add_with(gi as u16, text, &all)?;
         }
         // Only what this run shuffled (its options; runs from before a kind existed).
         let id = |g: u16| games[g as usize].id.as_str();
         let pooled: std::collections::HashSet<(&str, &str)> = spoiler.doors.iter().map(|l| (l.from_game.as_str(), l.from.as_str())).collect();
         let oneway: std::collections::HashSet<(&str, &str)> = spoiler.oneways.iter().map(|l| (l.from_game.as_str(), l.from.as_str())).collect();
         doors.retain(|d| pooled.contains(&(id(d.game), d.name.as_str())), |o| oneway.contains(&(id(o.game), o.name.as_str())));
+        // Free doors (Studio games) the layout used the other way round.
+        let doors = doors.flipped(&doors.flips_from(&logic, &spoiler.flipped_doors));
         let index: HashMap<(&str, &str), usize> = doors
             .doors
             .iter()
@@ -237,7 +246,13 @@ mod tests {
             .map(|g| {
                 let def = crate::games::find(g["id"].as_str().unwrap()).unwrap();
                 let round_trip = g["options"]["round_trip"].as_bool() != Some(false);
-                super::Game { id: def.id.into(), dir: def.manifest.preset_dir(g["preset"].as_str().unwrap()).unwrap(), round_trip }
+                super::Game {
+                    id: def.id.into(),
+                    dir: def.manifest.preset_dir(g["preset"].as_str().unwrap()).unwrap(),
+                    round_trip,
+                    options: g["options"].clone(),
+                    seed: info["seed"].as_u64().unwrap_or(0),
+                }
             })
             .collect();
         let t = std::time::Instant::now();

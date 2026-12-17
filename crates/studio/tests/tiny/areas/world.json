@@ -1,0 +1,152 @@
+{
+  "id": "world",
+  "name": "World",
+  "rooms": [
+    {
+      "id": "town",
+      "name": "Town",
+      "zones": [
+        {
+          "id": "main",
+          "name": "Main"
+        }
+      ],
+      "locations": [
+        {
+          "id": "ground",
+          "name": "On the ground",
+          "code": 1,
+          "zone": "main",
+          "rule": {
+            "all": []
+          }
+        }
+      ],
+      "entrances": [
+        {
+          "id": "house-door",
+          "name": "House door",
+          "zone": "main",
+          "type": "normal",
+          "rule": {
+            "all": [
+              {
+                "item": "key"
+              }
+            ]
+          },
+          "partner": "world/house/out",
+          "overrides": [
+            {
+              "when": [
+                {
+                  "setting": "hard",
+                  "op": "is",
+                  "value": true
+                }
+              ],
+              "rule": {
+                "all": [
+                  {
+                    "item": "lamp"
+                  }
+                ]
+              },
+              "rule_mode": "add"
+            }
+          ]
+        },
+        {
+          "id": "cave-door",
+          "name": "Cave door",
+          "zone": "main",
+          "type": "normal",
+          "rule": {
+            "all": []
+          },
+          "partner": "world/cave/out"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "name": "House",
+      "zones": [
+        {
+          "id": "main",
+          "name": "Main"
+        }
+      ],
+      "locations": [
+        {
+          "id": "chest",
+          "name": "Chest",
+          "code": 2,
+          "zone": "main",
+          "rule": {
+            "all": []
+          }
+        }
+      ],
+      "events": [
+        {
+          "id": "boss",
+          "name": "Boss",
+          "zone": "main",
+          "rule": {
+            "all": [
+              {
+                "item": "sword"
+              }
+            ]
+          }
+        }
+      ],
+      "entrances": [
+        {
+          "id": "out",
+          "name": "Out",
+          "zone": "main",
+          "type": "normal",
+          "rule": {
+            "all": []
+          },
+          "partner": "world/town/house-door"
+        }
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "Cave",
+      "zones": [
+        {
+          "id": "main",
+          "name": "Main"
+        }
+      ],
+      "locations": [
+        {
+          "id": "pool",
+          "name": "By the pool",
+          "code": 3,
+          "zone": "main",
+          "rule": {
+            "all": []
+          }
+        }
+      ],
+      "entrances": [
+        {
+          "id": "out",
+          "name": "Out",
+          "zone": "main",
+          "type": "normal",
+          "rule": {
+            "all": []
+          },
+          "partner": "world/town/cave-door"
+        }
+      ]
+    }
+  ]
+}

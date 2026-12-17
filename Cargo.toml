@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/retro-host", "crates/modules", "crates/generator", "crates/romgen", "crates/session", "src-tauri"]
+members = ["crates/retro-host", "crates/modules", "crates/generator", "crates/romgen", "crates/session", "crates/studio", "src-tauri"]
 
 [profile.dev]
 opt-level = 1

@@ -8,6 +8,10 @@
 //!
 //! Adding a game = a module folder + its code registered under the names its
 //! manifest gives. Nothing else lists games.
+//!
+//! A game made in Metro Studio names its Studio game folder (`studio`): its logic and
+//! doors are made from that for each run's settings (`logic_files`), and its Studio
+//! settings become options here, next to any the manifest lists itself.
 
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
@@ -66,6 +70,9 @@ pub struct Manifest {
     /// Rooms the player can teleport back to from the run map (door runs).
     #[serde(default)]
     pub spawns: Vec<Spawn>,
+    /// A game made in Metro Studio: its Studio game folder, relative to the module.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub studio: Option<String>,
     /// The module's folder (set when loaded).
     #[serde(skip)]
     pub dir: PathBuf,
@@ -270,6 +277,10 @@ impl Manifest {
         check_format(&path.display().to_string(), &json, formats::GAME)?;
         let mut m: Manifest = serde_json::from_value(json).map_err(|e| format!("{}: {e}", path.display()))?;
         m.dir = dir.to_path_buf();
+        if m.studio.is_some() {
+            let game = m.studio_game().map_err(|e| format!("{}: {e}", path.display()))?;
+            m.options.extend(studio_options(&game));
+        }
         m.validate().map_err(|e| format!("{}: {e}", path.display()))?;
         Ok(m)
     }
@@ -311,6 +322,35 @@ impl Manifest {
             }
         }
         Ok(())
+    }
+
+    /// The Studio game a Studio-made module plays.
+    pub fn studio_game(&self) -> Result<studio::Game, String> {
+        let folder = self.studio.as_ref().ok_or(format!("{} isn't a Studio game", self.name))?;
+        studio::project::open(&self.dir.join(folder))
+    }
+
+    /// A preset's logic.json text, and its doors.json text if it has one. A Studio
+    /// game's are made for these option values (the run's `rom` options) and seed
+    /// (which picks the fill pool items), so the same run always gets the same.
+    pub fn logic_files(&self, preset_dir: &Path, options: &Value, seed: u64) -> Result<(String, Option<String>), String> {
+        if self.studio.is_some() {
+            let game = self.studio_game()?;
+            let mut values = studio::defaults(&game);
+            if let Some(o) = options.as_object() {
+                for (k, v) in o {
+                    if values.contains_key(k) {
+                        values.insert(k.clone(), v.clone());
+                    }
+                }
+            }
+            let c = studio::convert(&game, &values, seed).map_err(|e| format!("{}: {e}", self.name))?;
+            return Ok((c.logic, Some(c.doors)));
+        }
+        let logic = read_data(&preset_dir.join("logic.json"), formats::LOGIC)?;
+        let doors_file = preset_dir.join("doors.json");
+        let doors = if doors_file.is_file() { Some(read_data(&doors_file, formats::DOORS)?) } else { None };
+        Ok((logic, doors))
     }
 
     pub fn preset(&self, id: &str) -> Option<&Preset> {
@@ -356,6 +396,46 @@ impl Manifest {
         let obj = |m: serde_json::Map<String, Value>| if m.is_empty() { Value::Null } else { Value::Object(m) };
         (obj(rom), obj(opening))
     }
+}
+
+/// A Studio game's settings as options (they change the game, so `rom`), plus its
+/// trap percentage when the fill pool has traps.
+fn studio_options(game: &studio::Game) -> Vec<OptionDef> {
+    use studio::project::SettingKind;
+    let mut out: Vec<OptionDef> = game
+        .settings
+        .settings
+        .iter()
+        .map(|s| OptionDef {
+            id: s.id.clone(),
+            label: s.name.clone(),
+            help: (!s.help.is_empty()).then(|| s.help.clone()),
+            affects: Affects::Rom,
+            doors_only: false,
+            kind: match &s.kind {
+                SettingKind::Toggle { default } => OptionKind::Bool { default: *default, text: None },
+                SettingKind::Choice { choices, default } => OptionKind::Choice {
+                    choices: choices.iter().map(|c| Choice { id: c.id.clone(), label: c.name.clone() }).collect(),
+                    random: false,
+                    default: default.clone(),
+                },
+                SettingKind::Number { min, max, default } => {
+                    OptionKind::Number { min: *min as f64, max: *max as f64, step: 1.0, unit: None, default: *default as f64 }
+                }
+            },
+        })
+        .collect();
+    if game.items.items.iter().any(|i| i.pool && i.category == studio::project::Category::Trap) {
+        out.push(OptionDef {
+            id: "trap_percentage".into(),
+            label: "Trap percentage".into(),
+            help: Some("How many of the locations filled from the fill pool get a trap.".into()),
+            affects: Affects::Rom,
+            doors_only: false,
+            kind: OptionKind::Number { min: 0.0, max: 100.0, step: 1.0, unit: Some("%".into()), default: game.items.trap_percentage as f64 },
+        });
+    }
+    out
 }
 
 fn resolve(o: &OptionDef, asked: Option<&Value>, seed: u64) -> Value {

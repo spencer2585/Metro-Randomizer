@@ -135,6 +135,11 @@ pub fn build(
         .map(|l| (l["from_game"].as_str().unwrap_or_default().to_string(), l["from"].as_str().unwrap_or_default().to_string()))
         .collect();
     for (id, _, dir) in games {
+        // A game made in Metro Studio has no doors.json rooms (its rooms will come from
+        // Studio's maps): it's left off the run map for now.
+        if !dir.join("doors.json").is_file() {
+            continue;
+        }
         let text = modules::read_data(&dir.join("doors.json"), modules::formats::DOORS).map_err(|e| format!("{id}: {e}"))?;
         let mut f: DoorFile = serde_json::from_str(&text).map_err(|e| format!("{id}: doors.json: {e}"))?;
         if !pooled.is_empty() {

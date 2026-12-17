@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "Tiny",
+  "areas": [
+    "world"
+  ],
+  "spawns": [
+    {
+      "id": "home",
+      "name": "Home",
+      "zone": "world/town/main"
+    }
+  ],
+  "start": "home",
+  "goal": {
+    "all": [
+      {
+        "event": "world/house/boss"
+      }
+    ]
+  },
+  "next_item_code": 5,
+  "next_location_code": 4
+}

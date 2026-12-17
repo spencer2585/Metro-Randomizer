@@ -164,14 +164,21 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
         def: &'static games::GameDef,
         dir: PathBuf,
         logic_text: String,
+        /// doors.json (a Studio game's is made with its logic).
+        doors_text: Option<String>,
         slot_name: String,
     }
+    // The player's options, made concrete (defaults, ranges, "random" from the seed).
+    let mut resolved: Vec<(serde_json::Value, serde_json::Value)> = Vec::new();
     let mut loaded = Vec::new();
     for g in &req.games {
         let def = games::find(&g.id).ok_or("unknown game")?;
         let dir = preset_dir(&g.id, &g.preset)?;
-        let logic_text = std::fs::read_to_string(dir.join("logic.json")).map_err(|e| format!("logic.json: {e}"))?;
-        loaded.push(Loaded { def, dir, logic_text, slot_name: slot_name(&g.id, &g.preset) });
+        let r = def.manifest.resolve_options(&g.options, seed);
+        // A Studio game's logic depends on its options.
+        let (logic_text, doors_text) = def.manifest.logic_files(&dir, &r.0, seed)?;
+        resolved.push(r);
+        loaded.push(Loaded { def, dir, logic_text, doors_text, slot_name: slot_name(&g.id, &g.preset) });
         if def.manifest.code.builder.is_empty() {
             return Err(format!("{} can't be randomized yet", def.name));
         }
@@ -180,9 +187,6 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
     let mut logic = generator::Logic::from_games(&pairs)?;
     let mut settings = generator::Settings { seed, ..Default::default() };
     // FireRed level scaling: the generator works out the order, romgen writes the levels.
-    // The player's options, made concrete (defaults, ranges, "random" from the seed).
-    let resolved: Vec<(serde_json::Value, serde_json::Value)> =
-        req.games.iter().zip(&loaded).map(|(g, l)| l.def.manifest.resolve_options(&g.options, seed)).collect();
     let rom_options: Vec<serde_json::Value> = resolved.iter().map(|r| r.0.clone()).collect();
     for ((g, l), o) in req.games.iter().zip(&loaded).zip(&rom_options) {
         if o["level_scaling"].as_bool() == Some(true) {
@@ -203,9 +207,8 @@ pub fn create(lib: &Library, req: NewRun) -> Result<RunInfo, String> {
     let out = if req.doors {
         let mut doors = generator::Doors::default();
         for (gi, (l, o)) in loaded.iter().zip(&rom_options).enumerate() {
-            let text = std::fs::read_to_string(l.dir.join("doors.json"))
-                .map_err(|_| format!("{} has no door data for this preset", l.def.name))?;
-            doors.add_with(gi as u16, &text, &door_options(o))?;
+            let text = l.doors_text.as_ref().ok_or_else(|| format!("{} has no door data for this preset", l.def.name))?;
+            doors.add_with(gi as u16, text, &door_options(o))?;
         }
         let start = match req.start.as_deref() {
             None | Some("random") => (seed % req.games.len() as u64) as u16,
@@ -527,7 +530,13 @@ pub fn map(lib: &Library, id: &str) -> Result<crate::map::MapData, String> {
     let tgames: Vec<crate::tracking::Game> = games
         .iter()
         .zip(&info.games)
-        .map(|((id, _, dir), g)| crate::tracking::Game { id: id.clone(), dir: dir.clone(), round_trip: round_trip(g) })
+        .map(|((id, _, dir), g)| crate::tracking::Game {
+            id: id.clone(),
+            dir: dir.clone(),
+            round_trip: round_trip(g),
+            options: g.options.clone(),
+            seed: info.seed,
+        })
         .collect();
     // What's in logic: worth showing even if it fails (old run, changed preset).
     let status = crate::tracking::status(&run_dir, &tgames).map_err(|e| eprintln!("run map logic: {e}")).ok();
@@ -547,7 +556,15 @@ fn run_game_dirs(lib: &Library, id: &str) -> Result<(PathBuf, Vec<crate::trackin
     let games = info
         .games
         .iter()
-        .map(|g| Ok(crate::tracking::Game { id: g.id.clone(), dir: preset_dir(&g.id, &g.preset)?, round_trip: round_trip(g) }))
+        .map(|g| {
+            Ok(crate::tracking::Game {
+                id: g.id.clone(),
+                dir: preset_dir(&g.id, &g.preset)?,
+                round_trip: round_trip(g),
+                options: g.options.clone(),
+                seed: info.seed,
+            })
+        })
         .collect::<Result<_, String>>()?;
     Ok((run_dir, games))
 }

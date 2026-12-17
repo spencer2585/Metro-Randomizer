@@ -1,0 +1,11 @@
+{
+  "settings": [
+    {
+      "id": "hard",
+      "name": "Hard",
+      "help": "Needs a lamp too",
+      "type": "toggle",
+      "default": false
+    }
+  ]
+}
